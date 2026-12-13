@@ -1,0 +1,1252 @@
+itm_no_item|无效项目
+itm_no_item_pl|无效项目
+itm_tutorial_spear|钢筋杆
+itm_tutorial_spear_pl|钢筋杆
+itm_tutorial_club|俱乐部
+itm_tutorial_club_pl|俱乐部
+itm_tutorial_battle_axe|拆除斧头
+itm_tutorial_battle_axe_pl|拆除斧头
+itm_tutorial_arrows|合金箭
+itm_tutorial_arrows_pl|合金箭
+itm_tutorial_bolts|弩箭
+itm_tutorial_bolts_pl|弩箭
+itm_tutorial_short_bow|紧凑型弓
+itm_tutorial_short_bow_pl|紧凑型弓
+itm_tutorial_crossbow|非法弩
+itm_tutorial_crossbow_pl|非法弩
+itm_tutorial_throwing_daggers|飞刀
+itm_tutorial_throwing_daggers_pl|飞刀
+itm_tutorial_saddle_horse|巡逻山
+itm_tutorial_saddle_horse_pl|巡逻山
+itm_tutorial_shield|金属板屏蔽
+itm_tutorial_shield_pl|金属板屏蔽
+itm_tutorial_staff_no_attack|竹竿
+itm_tutorial_staff_no_attack_pl|竹竿
+itm_tutorial_staff|铁管杖
+itm_tutorial_staff_pl|铁管杖
+itm_tutorial_sword|剑道木斗
+itm_tutorial_sword_pl|剑道木斗
+itm_tutorial_axe|消防斧
+itm_tutorial_axe_pl|消防斧
+itm_tutorial_dagger|匕 首 
+itm_tutorial_dagger_pl|匕 首 
+itm_horse_meat|马肉生鱼片
+itm_horse_meat_pl|马肉生鱼片
+itm_practice_sword|练习木斗
+itm_practice_sword_pl|练习木斗
+itm_heavy_practice_sword|重型Suburi Bokuto
+itm_heavy_practice_sword_pl|重型Suburi Bokuto
+itm_practice_dagger|练 习 匕 首 
+itm_practice_dagger_pl|练 习 匕 首 
+itm_practice_axe|橡胶训练斧
+itm_practice_axe_pl|橡胶训练斧
+itm_arena_axe|街头斧头
+itm_arena_axe_pl|街头斧头
+itm_arena_sword|拳击博库托
+itm_arena_sword_pl|拳击博库托
+itm_arena_sword_two_handed|双手剑道竹内
+itm_arena_sword_two_handed_pl|双手剑道竹内
+itm_arena_lance|脚手架杆
+itm_arena_lance_pl|脚手架杆
+itm_practice_staff|练习博杖
+itm_practice_staff_pl|练习博杖
+itm_practice_lance|训练杆
+itm_practice_lance_pl|训练杆
+itm_practice_shield|塑料桶盖
+itm_practice_shield_pl|塑料桶盖
+itm_practice_bow|弓道练习弓
+itm_practice_bow_pl|弓道练习弓
+itm_practice_crossbow|目标十字弓
+itm_practice_crossbow_pl|目标十字弓
+itm_practice_javelin|练习扔管子
+itm_practice_javelin_pl|练习扔管子
+itm_practice_javelin_melee|练 习 近 战 标 枪 
+itm_practice_javelin_melee_pl|练 习 近 战 标 枪 
+itm_practice_throwing_daggers|训练飞刀
+itm_practice_throwing_daggers_pl|训练飞刀
+itm_practice_throwing_daggers_100_amount|训练飞刀
+itm_practice_throwing_daggers_100_amount_pl|训练飞刀
+itm_practice_horse|训练巡逻骑
+itm_practice_horse_pl|训练巡逻骑
+itm_practice_arrows|目标箭头
+itm_practice_arrows_pl|目标箭头
+itm_practice_bolts|目标螺栓
+itm_practice_bolts_pl|目标螺栓
+itm_practice_arrows_10_amount|目标箭头
+itm_practice_arrows_10_amount_pl|目标箭头
+itm_practice_arrows_100_amount|目标箭头
+itm_practice_arrows_100_amount_pl|目标箭头
+itm_practice_bolts_9_amount|目标螺栓
+itm_practice_bolts_9_amount_pl|目标螺栓
+itm_practice_boots|训练运动鞋
+itm_practice_boots_pl|训练运动鞋
+itm_red_tourney_armor|红色搏击俱乐部背心
+itm_red_tourney_armor_pl|红色搏击俱乐部背心
+itm_blue_tourney_armor|蓝色搏击俱乐部背心
+itm_blue_tourney_armor_pl|蓝色搏击俱乐部背心
+itm_green_tourney_armor|绿色搏击俱乐部背心
+itm_green_tourney_armor_pl|绿色搏击俱乐部背心
+itm_gold_tourney_armor|金色搏击俱乐部背心
+itm_gold_tourney_armor_pl|金色搏击俱乐部背心
+itm_red_tourney_helmet|红色拳击头饰
+itm_red_tourney_helmet_pl|红色拳击头饰
+itm_blue_tourney_helmet|蓝色拳击头饰
+itm_blue_tourney_helmet_pl|蓝色拳击头饰
+itm_green_tourney_helmet|绿色拳击头饰
+itm_green_tourney_helmet_pl|绿色拳击头饰
+itm_gold_tourney_helmet|金色拳击头饰
+itm_gold_tourney_helmet_pl|金色拳击头饰
+itm_arena_shield_red|红色防暴圆盾
+itm_arena_shield_red_pl|红色防暴圆盾
+itm_arena_shield_blue|蓝色防暴圆盾
+itm_arena_shield_blue_pl|蓝色防暴圆盾
+itm_arena_shield_green|绿色防暴圆盾
+itm_arena_shield_green_pl|绿色防暴圆盾
+itm_arena_shield_yellow|黄色防暴圆盾
+itm_arena_shield_yellow_pl|黄色防暴圆盾
+itm_arena_armor_white|枪械制服
+itm_arena_armor_white_pl|枪械制服
+itm_arena_armor_red|长衬衫
+itm_arena_armor_red_pl|长衬衫
+itm_arena_armor_blue|Kidotai防暴装甲
+itm_arena_armor_blue_pl|Kidotai防暴装甲
+itm_arena_armor_green|专员制服
+itm_arena_armor_green_pl|专员制服
+itm_arena_armor_yellow|蓬松夹克
+itm_arena_armor_yellow_pl|蓬松夹克
+itm_arena_tunic_white|白色道场道服
+itm_arena_tunic_white_pl|白色道场道服
+itm_arena_tunic_red|工人工作服
+itm_arena_tunic_red_pl|工人工作服
+itm_arena_tunic_blue|20 世纪 90 年代大阪警察制服
+itm_arena_tunic_blue_pl|20 世纪 90 年代大阪警察制服
+itm_arena_tunic_green|社区官员夹克
+itm_arena_tunic_green_pl|社区官员夹克
+itm_arena_tunic_yellow|交番巡逻服
+itm_arena_tunic_yellow_pl|交番巡逻服
+itm_arena_helmet_red|红色骑车头盔
+itm_arena_helmet_red_pl|红色骑车头盔
+itm_arena_helmet_blue|蓝色骑行头盔
+itm_arena_helmet_blue_pl|蓝色骑行头盔
+itm_arena_helmet_green|绿色骑行头盔
+itm_arena_helmet_green_pl|绿色骑行头盔
+itm_arena_helmet_yellow|黄色骑车头盔
+itm_arena_helmet_yellow_pl|黄色骑车头盔
+itm_steppe_helmet_white|白色安全帽
+itm_steppe_helmet_white_pl|白色安全帽
+itm_steppe_helmet_red|红色安全帽
+itm_steppe_helmet_red_pl|红色安全帽
+itm_steppe_helmet_blue|蓝色安全帽
+itm_steppe_helmet_blue_pl|蓝色安全帽
+itm_steppe_helmet_green|绿色安全帽
+itm_steppe_helmet_green_pl|绿色安全帽
+itm_steppe_helmet_yellow|黄色安全帽
+itm_steppe_helmet_yellow_pl|黄色安全帽
+itm_tourney_helm_white|白色全盔
+itm_tourney_helm_white_pl|白色全盔
+itm_tourney_helm_red|红色全盔
+itm_tourney_helm_red_pl|红色全盔
+itm_tourney_helm_blue|蓝色全盔
+itm_tourney_helm_blue_pl|蓝色全盔
+itm_tourney_helm_green|绿色全盔
+itm_tourney_helm_green_pl|绿色全盔
+itm_tourney_helm_yellow|黄色全盔
+itm_tourney_helm_yellow_pl|黄色全盔
+itm_arena_turban_red|竞 技 头 巾 
+itm_arena_turban_red_pl|竞 技 头 巾 
+itm_arena_turban_blue|竞 技 头 巾 
+itm_arena_turban_blue_pl|竞 技 头 巾 
+itm_arena_turban_green|竞 技 头 巾 
+itm_arena_turban_green_pl|竞 技 头 巾 
+itm_arena_turban_yellow|竞 技 头 巾 
+itm_arena_turban_yellow_pl|竞 技 头 巾 
+itm_book_tactics|《孙子兵法》
+itm_book_tactics_pl|《孙子兵法》
+itm_book_persuasion|尼尔·施特劳斯的《游戏》
+itm_book_persuasion_pl|尼尔·施特劳斯的《游戏》
+itm_book_leadership|温斯顿·丘吉尔的《后果》
+itm_book_leadership_pl|温斯顿·丘吉尔的《后果》
+itm_book_intelligence|《我非常聪明》，作者：史蒂芬·弗莱
+itm_book_intelligence_pl|《我非常聪明》，作者：史蒂芬·弗莱
+itm_book_trade|朱迪·马什的《我的生活》
+itm_book_trade_pl|朱迪·马什的《我的生活》
+itm_book_weapon_mastery|《勇敢传说 2 零》，安迪·麦克纳布
+itm_book_weapon_mastery_pl|《勇敢传说 2 零》，安迪·麦克纳布
+itm_book_engineering|力学定理法
+itm_book_engineering_pl|力学定理法
+itm_book_wound_treatment_reference|极限身材改造（附图）
+itm_book_wound_treatment_reference_pl|极限身材改造（附图）
+itm_book_training_reference|《How Kick Fuck Oot Folk》作者：Kenny
+itm_book_training_reference_pl|《How Kick Fuck Oot Folk》作者：Kenny
+itm_book_surgery_reference|最酷的腹股沟损伤，卷。 12
+itm_book_surgery_reference_pl|最酷的腹股沟损伤，卷。 12
+itm_spice|劳力士投机与艺术
+itm_spice_pl|劳力士投机与艺术
+itm_salt|走私兴奋剂（Shabu）
+itm_salt_pl|走私兴奋剂（Shabu）
+itm_oil|煤油和发电机燃料
+itm_oil_pl|煤油和发电机燃料
+itm_pottery|弹珠机奖品代币
+itm_pottery_pl|弹珠机奖品代币
+itm_raw_flax|亚 麻 捆 
+itm_raw_flax_pl|亚 麻 捆 
+itm_linen|二手办公套装
+itm_linen_pl|二手办公套装
+itm_wool|进口羊绒面料
+itm_wool_pl|进口羊绒面料
+itm_wool_cloth|毛 呢 
+itm_wool_cloth_pl|毛 呢 
+itm_raw_silk|生 丝 
+itm_raw_silk_pl|生 丝 
+itm_raw_dyes|染 料 
+itm_raw_dyes_pl|染 料 
+itm_velvet|高尔夫俱乐部会员资格
+itm_velvet_pl|高尔夫俱乐部会员资格
+itm_iron|停塔废钢筋
+itm_iron_pl|停塔废钢筋
+itm_tools|拆除和开锁工具
+itm_tools_pl|拆除和开锁工具
+itm_raw_leather|兽 皮 
+itm_raw_leather_pl|兽 皮 
+itm_leatherwork|皮 革 制 品 
+itm_leatherwork_pl|皮 革 制 品 
+itm_raw_date_fruit|枣 肉 
+itm_raw_date_fruit_pl|枣 肉 
+itm_furs|查获的泡泡毛皮大衣
+itm_furs_pl|查获的泡泡毛皮大衣
+itm_wine|泡沫时代三得利威士忌
+itm_wine_pl|泡沫时代三得利威士忌
+itm_ale|朝日生啤酒
+itm_ale_pl|朝日生啤酒
+itm_smoked_fish|一杯清酒（一杯清酒）
+itm_smoked_fish_pl|一杯清酒（一杯清酒）
+itm_cheese|杯面（方便拉面）
+itm_cheese_pl|杯面（方便拉面）
+itm_honey|七星香烟
+itm_honey_pl|七星香烟
+itm_sausages|小巷烤鸡肉串
+itm_sausages_pl|小巷烤鸡肉串
+itm_cabbages|卷心菜
+itm_cabbages_pl|卷心菜
+itm_dried_meat|新世界炸串
+itm_dried_meat_pl|新世界炸串
+itm_apples|Lipovitan D（能量补品）
+itm_apples_pl|Lipovitan D（能量补品）
+itm_raw_grapes|葡 萄 
+itm_raw_grapes_pl|葡 萄 
+itm_raw_olives|橄 榄 
+itm_raw_olives_pl|橄 榄 
+itm_grain|越光米
+itm_grain_pl|越光米
+itm_cattle_meat|神户和牛
+itm_cattle_meat_pl|神户和牛
+itm_bread|道顿堀章鱼烧
+itm_bread_pl|道顿堀章鱼烧
+itm_chicken|拳击手套
+itm_chicken_pl|拳击手套
+itm_pork|大阪猪肉包 (551)
+itm_pork_pl|大阪猪肉包 (551)
+itm_butter|便利店便当
+itm_butter_pl|便利店便当
+itm_siege_supply|耗材
+itm_siege_supply_pl|耗材
+itm_quest_wine|酒
+itm_quest_wine_pl|酒
+itm_quest_ale|麦芽酒
+itm_quest_ale_pl|麦芽酒
+itm_sumpter_horse|主力（牵引安装）
+itm_sumpter_horse_pl|主力（牵引安装）
+itm_saddle_horse|街道巡逻车
+itm_saddle_horse_pl|街道巡逻车
+itm_steppe_horse|Bay Runner 坐骑
+itm_steppe_horse_pl|Bay Runner 坐骑
+itm_arabian_horse_a|沙 漠 马 
+itm_arabian_horse_a_pl|沙 漠 马 
+itm_courser|老警马
+itm_courser_pl|老警马
+itm_arabian_horse_b|萨 兰 德 马 
+itm_arabian_horse_b_pl|萨 兰 德 马 
+itm_hunter|警马
+itm_hunter_pl|警马
+itm_warhorse|Armored Riot Mount
+itm_warhorse_pl|Armored Riot Mount
+itm_charger|重型 Kidotai 充电器
+itm_charger_pl|重型 Kidotai 充电器
+itm_arrows|标准箭头
+itm_arrows_pl|标准箭头
+itm_khergit_arrows|加重碳箭
+itm_khergit_arrows_pl|加重碳箭
+itm_barbed_arrows|刺街箭
+itm_barbed_arrows_pl|刺街箭
+itm_bodkin_arrows|钢头箭
+itm_bodkin_arrows_pl|钢头箭
+itm_bolts|弩箭
+itm_bolts_pl|弩箭
+itm_steel_bolts|重型钢螺栓
+itm_steel_bolts_pl|重型钢螺栓
+itm_cartridges|射弹
+itm_cartridges_pl|射弹
+itm_pilgrim_disguise|码头工人伪装
+itm_pilgrim_disguise_pl|码头工人伪装
+itm_pilgrim_hood|连帽衫
+itm_pilgrim_hood_pl|连帽衫
+itm_leather_gloves|黑色皮革驾驶手套
+itm_leather_gloves_pl|黑色皮革驾驶手套
+itm_mail_mittens|钢网工作手套
+itm_mail_mittens_pl|钢网工作手套
+itm_scale_gauntlets|加重指节手套
+itm_scale_gauntlets_pl|加重指节手套
+itm_lamellar_gauntlets|鳞 片 甲 臂 铠 
+itm_lamellar_gauntlets_pl|鳞 片 甲 臂 铠 
+itm_gauntlets|防暴手套
+itm_gauntlets_pl|防暴手套
+itm_wrapping_boots|Jikatabi（分趾靴）
+itm_wrapping_boots_pl|Jikatabi（分趾靴）
+itm_woolen_hose|工作袜和运动鞋
+itm_woolen_hose_pl|工作袜和运动鞋
+itm_blue_hose|蓝色帆布运动鞋
+itm_blue_hose_pl|蓝色帆布运动鞋
+itm_hunter_boots|橡胶工作靴
+itm_hunter_boots_pl|橡胶工作靴
+itm_hide_boots|普通鞋
+itm_hide_boots_pl|普通鞋
+itm_ankle_boots|钢头安全鞋
+itm_ankle_boots_pl|钢头安全鞋
+itm_nomad_boots|警靴
+itm_nomad_boots_pl|警靴
+itm_leather_boots|抛光正装鞋
+itm_leather_boots_pl|抛光正装鞋
+itm_splinted_leather_greaves|护腿机车靴
+itm_splinted_leather_greaves_pl|护腿机车靴
+itm_mail_chausses|加固机车靴
+itm_mail_chausses_pl|加固机车靴
+itm_splinted_greaves|钢胫防暴靴
+itm_splinted_greaves_pl|钢胫防暴靴
+itm_mail_boots|重工业靴
+itm_mail_boots_pl|重工业靴
+itm_iron_greaves|重型警靴
+itm_iron_greaves_pl|重型警靴
+itm_black_greaves|防暴靴
+itm_black_greaves_pl|防暴靴
+itm_khergit_leather_boots|库 吉 特 皮 靴 
+itm_khergit_leather_boots_pl|库 吉 特 皮 靴 
+itm_sarranid_boots_a|萨 兰 德 鞋 
+itm_sarranid_boots_a_pl|萨 兰 德 鞋 
+itm_sarranid_boots_b|萨 兰 德 皮 靴 
+itm_sarranid_boots_b_pl|萨 兰 德 皮 靴 
+itm_sarranid_boots_c|覆 板 靴 
+itm_sarranid_boots_c_pl|覆 板 靴 
+itm_sarranid_boots_d|萨 兰 德 链 甲 靴 
+itm_sarranid_boots_d_pl|萨 兰 德 链 甲 靴 
+itm_sarranid_head_cloth|女 式 头 布 
+itm_sarranid_head_cloth_pl|女 式 头 布 
+itm_sarranid_head_cloth_b|女 式 头 布 
+itm_sarranid_head_cloth_b_pl|女 式 头 布 
+itm_sarranid_felt_head_cloth|头 布 
+itm_sarranid_felt_head_cloth_pl|头 布 
+itm_sarranid_felt_head_cloth_b|头 布 
+itm_sarranid_felt_head_cloth_b_pl|头 布 
+itm_lady_dress_ruby|红色修身俱乐部连衣裙
+itm_lady_dress_ruby_pl|红色修身俱乐部连衣裙
+itm_lady_dress_green|祖母绿女主人连衣裙
+itm_lady_dress_green_pl|祖母绿女主人连衣裙
+itm_lady_dress_blue|蓝宝石泡泡时代连衣裙
+itm_lady_dress_blue_pl|蓝宝石泡泡时代连衣裙
+itm_red_dress|红 色 连 衣 裙 
+itm_red_dress_pl|红 色 连 衣 裙 
+itm_brown_dress|棕 色 连 衣 裙 
+itm_brown_dress_pl|棕 色 连 衣 裙 
+itm_green_dress|绿 色 连 衣 裙 
+itm_green_dress_pl|绿 色 连 衣 裙 
+itm_khergit_lady_dress|库 吉 特 连 衣 裙 
+itm_khergit_lady_dress_pl|库 吉 特 连 衣 裙 
+itm_khergit_lady_dress_b|库 吉 特 女 式 皮 裙 
+itm_khergit_lady_dress_b_pl|库 吉 特 女 式 皮 裙 
+itm_sarranid_lady_dress|萨 兰 德 连 衣 裙 
+itm_sarranid_lady_dress_pl|萨 兰 德 连 衣 裙 
+itm_sarranid_lady_dress_b|萨 兰 德 连 衣 裙 
+itm_sarranid_lady_dress_b_pl|萨 兰 德 连 衣 裙 
+itm_sarranid_common_dress|萨 兰 德 裙 
+itm_sarranid_common_dress_pl|萨 兰 德 裙 
+itm_sarranid_common_dress_b|萨 兰 德 裙 
+itm_sarranid_common_dress_b_pl|萨 兰 德 裙 
+itm_courtly_outfit|奢华双排扣西装
+itm_courtly_outfit_pl|奢华双排扣西装
+itm_nobleman_outfit|行政细条纹西装
+itm_nobleman_outfit_pl|行政细条纹西装
+itm_nomad_armor|街头运动服
+itm_nomad_armor_pl|街头运动服
+itm_khergit_armor|暴走族机车夹克
+itm_khergit_armor_pl|暴走族机车夹克
+itm_leather_jacket|皮夹克
+itm_leather_jacket_pl|皮夹克
+itm_rawhide_coat|镰崎工作轰炸机
+itm_rawhide_coat_pl|镰崎工作轰炸机
+itm_leather_armor|校服
+itm_leather_armor_pl|校服
+itm_fur_coat|泡沫时代貂皮大衣
+itm_fur_coat_pl|泡沫时代貂皮大衣
+itm_coat|外套
+itm_coat_pl|外套
+itm_leather_coat|皮衣
+itm_leather_coat_pl|皮衣
+itm_mail_coat|隐藏式凯夫拉沟槽
+itm_mail_coat_pl|隐藏式凯夫拉沟槽
+itm_long_mail_coat|长款凯夫拉大衣
+itm_long_mail_coat_pl|长款凯夫拉大衣
+itm_mail_with_tunic_red|链 甲 带 短 袍 
+itm_mail_with_tunic_red_pl|链 甲 带 短 袍 
+itm_mail_with_tunic_green|链 甲 带 短 袍 
+itm_mail_with_tunic_green_pl|链 甲 带 短 袍 
+itm_hide_coat|重皮风衣
+itm_hide_coat_pl|重皮风衣
+itm_merchant_outfit|商人服装
+itm_merchant_outfit_pl|商人服装
+itm_homespun_dress|昭和家庭主妇围裙连衣裙
+itm_homespun_dress_pl|昭和家庭主妇围裙连衣裙
+itm_thick_coat|厚外套
+itm_thick_coat_pl|厚外套
+itm_coat_with_cape|长雨衣
+itm_coat_with_cape_pl|长雨衣
+itm_steppe_outfit|西成工作服
+itm_steppe_outfit_pl|西成工作服
+itm_nordic_outfit|造船厂雨衣
+itm_nordic_outfit_pl|造船厂雨衣
+itm_nordic_armor|加固船坞背心
+itm_nordic_armor_pl|加固船坞背心
+itm_hide_armor|厚厚的机车皮背心
+itm_hide_armor_pl|厚厚的机车皮背心
+itm_cloaked_tunic|防雨斗篷夹克
+itm_cloaked_tunic_pl|防雨斗篷夹克
+itm_sleeveless_tunic|工人实用背心
+itm_sleeveless_tunic_pl|工人实用背心
+itm_sleeveless_leather_tunic|无袖机车夹克
+itm_sleeveless_leather_tunic_pl|无袖机车夹克
+itm_linen_shirt|百褶裙
+itm_linen_shirt_pl|百褶裙
+itm_wool_coat|羊毛大衣
+itm_wool_coat_pl|羊毛大衣
+itm_dress|20 世纪 90 年代休闲连体衣
+itm_dress_pl|20 世纪 90 年代休闲连体衣
+itm_blue_dress|办公室女士制服
+itm_blue_dress_pl|办公室女士制服
+itm_peasant_dress|小吃店女主人围裙
+itm_peasant_dress_pl|小吃店女主人围裙
+itm_woolen_dress|羊毛夹克
+itm_woolen_dress_pl|羊毛夹克
+itm_shirt|泡沫时代黑帮套装
+itm_shirt_pl|泡沫时代黑帮套装
+itm_linen_tunic|阿罗哈衬衫和休闲裤
+itm_linen_tunic_pl|阿罗哈衬衫和休闲裤
+itm_short_tunic|牛仔裤和上衣
+itm_short_tunic_pl|牛仔裤和上衣
+itm_red_shirt|红 色 衬 衫 
+itm_red_shirt_pl|红 色 衬 衫 
+itm_red_tunic|红 色 短 袍 
+itm_red_tunic_pl|红 色 短 袍 
+itm_green_tunic|绿 色 短 袍 
+itm_green_tunic_pl|绿 色 短 袍 
+itm_blue_tunic|蓝 色 短 袍 
+itm_blue_tunic_pl|蓝 色 短 袍 
+itm_robe|浴衣休闲长袍
+itm_robe_pl|浴衣休闲长袍
+itm_coarse_tunic|牛仔外套
+itm_coarse_tunic_pl|牛仔外套
+itm_leather_apron|皮革围裙
+itm_leather_apron_pl|皮革围裙
+itm_tabard|邻里巡逻背心
+itm_tabard_pl|邻里巡逻背心
+itm_leather_vest|破旧的工薪族西装
+itm_leather_vest_pl|破旧的工薪族西装
+itm_steppe_armor|带衬垫结构派克大衣
+itm_steppe_armor_pl|带衬垫结构派克大衣
+itm_gambeson|绗缝冬季 Dokajan
+itm_gambeson_pl|绗缝冬季 Dokajan
+itm_blue_gambeson|海军蓝安全风衣
+itm_blue_gambeson_pl|海军蓝安全风衣
+itm_red_gambeson|深红色暴走族毛衣
+itm_red_gambeson_pl|深红色暴走族毛衣
+itm_padded_cloth|带衬垫棉质工作夹克
+itm_padded_cloth_pl|带衬垫棉质工作夹克
+itm_aketon_green|棉 袍 
+itm_aketon_green_pl|棉 袍 
+itm_leather_jerkin|90 年代复古骑士夹克
+itm_leather_jerkin_pl|90 年代复古骑士夹克
+itm_nomad_vest|深色商务套装
+itm_nomad_vest_pl|深色商务套装
+itm_ragged_outfit|破烂的衣服
+itm_ragged_outfit_pl|破烂的衣服
+itm_padded_leather|装甲机车皮夹克
+itm_padded_leather_pl|装甲机车皮夹克
+itm_tribal_warrior_outfit|镰崎强化夹克
+itm_tribal_warrior_outfit_pl|镰崎强化夹克
+itm_nomad_robe|暴走族长款大衣
+itm_nomad_robe_pl|暴走族长款大衣
+itm_studded_leather_coat|铆钉朋克皮革外套
+itm_studded_leather_coat_pl|铆钉朋克皮革外套
+itm_byrnie|轻型防刺背心
+itm_byrnie_pl|轻型防刺背心
+itm_haubergeon|豪伯让
+itm_haubergeon_pl|豪伯让
+itm_lamellar_vest|战术板载体
+itm_lamellar_vest_pl|战术板载体
+itm_lamellar_vest_khergit|库 吉 特 鳞 甲 背 心 
+itm_lamellar_vest_khergit_pl|库 吉 特 鳞 甲 背 心 
+itm_mail_shirt|衬衫内凯夫拉网布
+itm_mail_shirt_pl|衬衫内凯夫拉网布
+itm_mail_hauberk|重型防刺夹克
+itm_mail_hauberk_pl|重型防刺夹克
+itm_mail_with_surcoat|安全凯夫拉大衣
+itm_mail_with_surcoat_pl|安全凯夫拉大衣
+itm_surcoat_over_mail|隐藏式凯夫拉纤维套装
+itm_surcoat_over_mail_pl|隐藏式凯夫拉纤维套装
+itm_brigandine_red|锁 子 铠 
+itm_brigandine_red_pl|锁 子 铠 
+itm_lamellar_armor|重型防暴躯干装甲
+itm_lamellar_armor_pl|重型防暴躯干装甲
+itm_scale_armor|鱼 鳞 甲 
+itm_scale_armor_pl|鱼 鳞 甲 
+itm_banded_armor|废镀街头装甲
+itm_banded_armor_pl|废镀街头装甲
+itm_cuir_bouilli|库尔·布伊利
+itm_cuir_bouilli_pl|库尔·布伊利
+itm_coat_of_plates|陶瓷防弹背心
+itm_coat_of_plates_pl|陶瓷防弹背心
+itm_coat_of_plates_red|无 袖 板 甲 
+itm_coat_of_plates_red_pl|无 袖 板 甲 
+itm_plate_armor|全套 Kidotai 战术套装
+itm_plate_armor_pl|全套 Kidotai 战术套装
+itm_black_armor|黑甲
+itm_black_armor_pl|黑甲
+itm_pelt_coat|毛 皮 外 套 
+itm_pelt_coat_pl|毛 皮 外 套 
+itm_khergit_elite_armor|库 吉 特 精 锐 甲 
+itm_khergit_elite_armor_pl|库 吉 特 精 锐 甲 
+itm_vaegir_elite_armor|维 基 亚 精 锐 甲 
+itm_vaegir_elite_armor_pl|维 基 亚 精 锐 甲 
+itm_sarranid_elite_armor|萨 兰 德 精 锐 甲 
+itm_sarranid_elite_armor_pl|萨 兰 德 精 锐 甲 
+itm_sarranid_dress_a|连 衣 裙 
+itm_sarranid_dress_a_pl|连 衣 裙 
+itm_sarranid_dress_b|连 衣 裙 
+itm_sarranid_dress_b_pl|连 衣 裙 
+itm_sarranid_cloth_robe|旧 长 袍 
+itm_sarranid_cloth_robe_pl|旧 长 袍 
+itm_sarranid_cloth_robe_b|旧 长 袍 
+itm_sarranid_cloth_robe_b_pl|旧 长 袍 
+itm_skirmisher_armor|游 击 射 手 甲 
+itm_skirmisher_armor_pl|游 击 射 手 甲 
+itm_archers_vest|射 手 棉 背 心 
+itm_archers_vest_pl|射 手 棉 背 心 
+itm_sarranid_leather_armor|萨 兰 德 皮 甲 
+itm_sarranid_leather_armor_pl|萨 兰 德 皮 甲 
+itm_sarranid_cavalry_robe|骑 兵 长 袍 
+itm_sarranid_cavalry_robe_pl|骑 兵 长 袍 
+itm_arabian_armor_b|萨 兰 德 卫 士 甲 
+itm_arabian_armor_b_pl|萨 兰 德 卫 士 甲 
+itm_sarranid_mail_shirt|萨 兰 德 链 甲 衫 
+itm_sarranid_mail_shirt_pl|萨 兰 德 链 甲 衫 
+itm_mamluke_mail|马 穆 鲁 克 链 甲 
+itm_mamluke_mail_pl|马 穆 鲁 克 链 甲 
+itm_burlap_tunic|麻 布 短 袍 
+itm_burlap_tunic_pl|麻 布 短 袍 
+itm_heraldic_mail_with_surcoat|辛迪加装甲外套
+itm_heraldic_mail_with_surcoat_pl|辛迪加装甲外套
+itm_heraldic_mail_with_tunic|纹 章 甲 
+itm_heraldic_mail_with_tunic_pl|纹 章 甲 
+itm_heraldic_mail_with_tunic_b|纹 章 甲 
+itm_heraldic_mail_with_tunic_b_pl|纹 章 甲 
+itm_heraldic_mail_with_tabard|派系战术背心
+itm_heraldic_mail_with_tabard_pl|派系战术背心
+itm_turret_hat_ruby|90 年代红色药盒帽
+itm_turret_hat_ruby_pl|90 年代红色药盒帽
+itm_turret_hat_blue|蓝色 90 年代药盒帽
+itm_turret_hat_blue_pl|蓝色 90 年代药盒帽
+itm_turret_hat_green|巴贝特
+itm_turret_hat_green_pl|巴贝特
+itm_head_wrappings|头部包裹
+itm_head_wrappings_pl|头部包裹
+itm_court_hat|泡沫时代设计师帽子
+itm_court_hat_pl|泡沫时代设计师帽子
+itm_wimple_a|温普尔
+itm_wimple_a_pl|温普尔
+itm_wimple_with_veil|带面纱的温普尔
+itm_wimple_with_veil_pl|带面纱的温普尔
+itm_straw_hat|夏季草帽
+itm_straw_hat_pl|夏季草帽
+itm_common_hood|防雨罩
+itm_common_hood_pl|防雨罩
+itm_hood_b|风 帽 
+itm_hood_b_pl|风 帽 
+itm_hood_c|风 帽 
+itm_hood_c_pl|风 帽 
+itm_hood_d|风 帽 
+itm_hood_d_pl|风 帽 
+itm_headcloth|头巾
+itm_headcloth_pl|头巾
+itm_woolen_hood|针织巴拉克拉法帽
+itm_woolen_hood_pl|针织巴拉克拉法帽
+itm_arming_cap|头盔下帽
+itm_arming_cap_pl|头盔下帽
+itm_fur_hat|冬季毛皮 Ushanka
+itm_fur_hat_pl|冬季毛皮 Ushanka
+itm_nomad_cap|帆布工作帽
+itm_nomad_cap_pl|帆布工作帽
+itm_nomad_cap_b|游 牧 帽 
+itm_nomad_cap_b_pl|游 牧 帽 
+itm_steppe_cap|褪色棒球帽
+itm_steppe_cap_pl|褪色棒球帽
+itm_padded_coif|带衬垫的内衬盖
+itm_padded_coif_pl|带衬垫的内衬盖
+itm_woolen_cap|西成针织帽
+itm_woolen_cap_pl|西成针织帽
+itm_felt_hat|20 世纪 90 年代侦探软呢帽
+itm_felt_hat_pl|20 世纪 90 年代侦探软呢帽
+itm_felt_hat_b|毡 帽 
+itm_felt_hat_b_pl|毡 帽 
+itm_leather_cap|皮革平顶帽
+itm_leather_cap_pl|皮革平顶帽
+itm_female_hood|雨围巾
+itm_female_hood_pl|雨围巾
+itm_leather_steppe_cap_a|机车皮帽
+itm_leather_steppe_cap_a_pl|机车皮帽
+itm_leather_steppe_cap_b|铆钉机车帽
+itm_leather_steppe_cap_b_pl|铆钉机车帽
+itm_leather_steppe_cap_c|复古摩托车帽
+itm_leather_steppe_cap_c_pl|复古摩托车帽
+itm_leather_warrior_cap|加固街道帽
+itm_leather_warrior_cap_pl|加固街道帽
+itm_skullcap|钢衬毛线帽
+itm_skullcap_pl|钢衬毛线帽
+itm_mail_coif|凯夫拉颈部风帽
+itm_mail_coif_pl|凯夫拉颈部风帽
+itm_footman_helmet|建筑安全帽
+itm_footman_helmet_pl|建筑安全帽
+itm_nasal_helmet|半壳滑板车头盔
+itm_nasal_helmet_pl|半壳滑板车头盔
+itm_norman_helmet|复古喷气头盔
+itm_norman_helmet_pl|复古喷气头盔
+itm_segmented_helmet|加固工作头盔
+itm_segmented_helmet_pl|加固工作头盔
+itm_helmet_with_neckguard|带护颈防暴头盔
+itm_helmet_with_neckguard_pl|带护颈防暴头盔
+itm_flat_topped_helmet|焊工的钢面具
+itm_flat_topped_helmet_pl|焊工的钢面具
+itm_kettle_hat|钢质民防头盔
+itm_kettle_hat_pl|钢质民防头盔
+itm_spiked_helmet|定制暴走族头盔
+itm_spiked_helmet_pl|定制暴走族头盔
+itm_nordic_helmet|船坞安全头盔
+itm_nordic_helmet_pl|船坞安全头盔
+itm_khergit_lady_hat|库 吉 特 女 式 帽 
+itm_khergit_lady_hat_pl|库 吉 特 女 式 帽 
+itm_khergit_lady_hat_b|库 吉 特 女 式 皮 帽 
+itm_khergit_lady_hat_b_pl|库 吉 特 女 式 皮 帽 
+itm_sarranid_felt_hat|萨 兰 德 毡 帽 
+itm_sarranid_felt_hat_pl|萨 兰 德 毡 帽 
+itm_turban|头 巾 
+itm_turban_pl|头 巾 
+itm_desert_turban|沙 漠 头 巾 
+itm_desert_turban_pl|沙 漠 头 巾 
+itm_sarranid_warrior_cap|萨 兰 德 勇 士 帽 
+itm_sarranid_warrior_cap_pl|萨 兰 德 勇 士 帽 
+itm_sarranid_horseman_helmet|骑 手 盔 
+itm_sarranid_horseman_helmet_pl|骑 手 盔 
+itm_sarranid_helmet1|萨 兰 德 头 巾 盔 
+itm_sarranid_helmet1_pl|萨 兰 德 头 巾 盔 
+itm_sarranid_mail_coif|萨 兰 德 链 甲 头 肩 巾 
+itm_sarranid_mail_coif_pl|萨 兰 德 链 甲 头 肩 巾 
+itm_sarranid_veiled_helmet|萨 兰 德 遮 面 盔 
+itm_sarranid_veiled_helmet_pl|萨 兰 德 遮 面 盔 
+itm_nordic_archer_helmet|日 耳 曼 皮 盔 
+itm_nordic_archer_helmet_pl|日 耳 曼 皮 盔 
+itm_nordic_veteran_archer_helmet|日 耳 曼 皮 盔 
+itm_nordic_veteran_archer_helmet_pl|日 耳 曼 皮 盔 
+itm_nordic_footman_helmet|日 耳 曼 步 兵 盔 
+itm_nordic_footman_helmet_pl|日 耳 曼 步 兵 盔 
+itm_nordic_fighter_helmet|日 耳 曼 斗 士 盔 
+itm_nordic_fighter_helmet_pl|日 耳 曼 斗 士 盔 
+itm_nordic_huscarl_helmet|日 耳 曼 皇 家 侍 卫 盔 
+itm_nordic_huscarl_helmet_pl|日 耳 曼 皇 家 侍 卫 盔 
+itm_nordic_warlord_helmet|日 耳 曼 战 神 盔 
+itm_nordic_warlord_helmet_pl|日 耳 曼 战 神 盔 
+itm_vaegir_fur_cap|毛 皮 盔 
+itm_vaegir_fur_cap_pl|毛 皮 盔 
+itm_vaegir_fur_helmet|维 基 亚 盔 
+itm_vaegir_fur_helmet_pl|维 基 亚 盔 
+itm_vaegir_spiked_helmet|锥 顶 帽 
+itm_vaegir_spiked_helmet_pl|锥 顶 帽 
+itm_vaegir_lamellar_helmet|鳞 片 护 甲 盔 
+itm_vaegir_lamellar_helmet_pl|鳞 片 护 甲 盔 
+itm_vaegir_noble_helmet|维 基 亚 贵 族 盔 
+itm_vaegir_noble_helmet_pl|维 基 亚 贵 族 盔 
+itm_vaegir_war_helmet|维 基 亚 战 盔 
+itm_vaegir_war_helmet_pl|维 基 亚 战 盔 
+itm_vaegir_mask|维 基 亚 面 具 战 盔 
+itm_vaegir_mask_pl|维 基 亚 面 具 战 盔 
+itm_bascinet|遮阳板防暴头盔
+itm_bascinet_pl|遮阳板防暴头盔
+itm_bascinet_2|带 面 罩 尖 顶 盔 
+itm_bascinet_2_pl|带 面 罩 尖 顶 盔 
+itm_bascinet_3|带 护 鼻 尖 顶 盔 
+itm_bascinet_3_pl|带 护 鼻 尖 顶 盔 
+itm_guard_helmet|安全战术头盔
+itm_guard_helmet_pl|安全战术头盔
+itm_black_helmet|黑色特警头盔
+itm_black_helmet_pl|黑色特警头盔
+itm_full_helm|覆 面 盔 
+itm_full_helm_pl|覆 面 盔 
+itm_great_helmet|重型防弹头盔
+itm_great_helmet_pl|重型防弹头盔
+itm_winged_great_helmet|定制全脸喷漆
+itm_winged_great_helmet_pl|定制全脸喷漆
+itm_wooden_stick|大棒
+itm_wooden_stick_pl|大棒
+itm_cudgel|棍棒
+itm_cudgel_pl|棍棒
+itm_hammer|羊角锤
+itm_hammer_pl|羊角锤
+itm_club|剑道木刀（木剑）
+itm_club_pl|剑道木刀（木剑）
+itm_winged_mace|重型管钳
+itm_winged_mace_pl|重型管钳
+itm_spiked_mace|钉棒球棒
+itm_spiked_mace_pl|钉棒球棒
+itm_military_hammer|军用锤子
+itm_military_hammer_pl|军用锤子
+itm_maul|金属大锤
+itm_maul_pl|金属大锤
+itm_sledgehammer|木制大锤
+itm_sledgehammer_pl|木制大锤
+itm_warhammer|战锤
+itm_warhammer_pl|战锤
+itm_pickaxe|建筑镐
+itm_pickaxe_pl|建筑镐
+itm_spiked_club|铁丝网蝙蝠
+itm_spiked_club_pl|铁丝网蝙蝠
+itm_fighting_pick|格斗精选
+itm_fighting_pick_pl|格斗精选
+itm_military_pick|军事精选
+itm_military_pick_pl|军事精选
+itm_morningstar|重型链条和尖刺管
+itm_morningstar_pl|重型链条和尖刺管
+itm_sickle|园艺镰刀
+itm_sickle_pl|园艺镰刀
+itm_cleaver|屠夫的切肉刀
+itm_cleaver_pl|屠夫的切肉刀
+itm_knife|刀
+itm_knife_pl|刀
+itm_butchering_knife|军刀
+itm_butchering_knife_pl|军刀
+itm_dagger|弹簧刀
+itm_dagger_pl|弹簧刀
+itm_falchion|弯刀
+itm_falchion_pl|弯刀
+itm_scimitar|弧形生鱼片柳叶
+itm_scimitar_pl|弧形生鱼片柳叶
+itm_scimitar_b|精 锐 弯 刀 
+itm_scimitar_b_pl|精 锐 弯 刀 
+itm_arabian_sword_a|萨 兰 德 剑 
+itm_arabian_sword_a_pl|萨 兰 德 剑 
+itm_arabian_sword_b|萨 兰 德 战 士 剑 
+itm_arabian_sword_b_pl|萨 兰 德 战 士 剑 
+itm_sarranid_cavalry_sword|萨 兰 德 骑 兵 剑 
+itm_sarranid_cavalry_sword_pl|萨 兰 德 骑 兵 剑 
+itm_arabian_sword_d|萨 兰 德 卫 士 剑 
+itm_arabian_sword_d_pl|萨 兰 德 卫 士 剑 
+itm_great_sword|野太刀（长展示武士刀）
+itm_great_sword_pl|野太刀（长展示武士刀）
+itm_sword_of_war|定制如龙大太刀
+itm_sword_of_war_pl|定制如龙大太刀
+itm_hatchet|木工斧头
+itm_hatchet_pl|木工斧头
+itm_hand_axe|野营手斧
+itm_hand_axe_pl|野营手斧
+itm_fighting_axe|消防员的斧头
+itm_fighting_axe_pl|消防员的斧头
+itm_axe|拆除斧头
+itm_axe_pl|拆除斧头
+itm_voulge|长混凝土切碎机
+itm_voulge_pl|长混凝土切碎机
+itm_battle_axe|重型伐木斧
+itm_battle_axe_pl|重型伐木斧
+itm_war_axe|双手消防斧
+itm_war_axe_pl|双手消防斧
+itm_sword_two_handed_b|双手武士刀
+itm_sword_two_handed_b_pl|双手武士刀
+itm_sword_two_handed_a|杰作长武士刀
+itm_sword_two_handed_a_pl|杰作长武士刀
+itm_khergit_sword_two_handed_a|双 手 弯 刀 
+itm_khergit_sword_two_handed_a_pl|双 手 弯 刀 
+itm_khergit_sword_two_handed_b|双 手 弯 刀 
+itm_khergit_sword_two_handed_b_pl|双 手 弯 刀 
+itm_two_handed_cleaver|直 刃 战 刀 
+itm_two_handed_cleaver_pl|直 刃 战 刀 
+itm_military_cleaver_b|直 刃 士 兵 刀 
+itm_military_cleaver_b_pl|直 刃 士 兵 刀 
+itm_military_cleaver_c|直 刃 军 用 刀 
+itm_military_cleaver_c_pl|直 刃 军 用 刀 
+itm_military_sickle_a|军 用 镰 刀 
+itm_military_sickle_a_pl|军 用 镰 刀 
+itm_bastard_sword_a|改良居合刃
+itm_bastard_sword_a_pl|改良居合刃
+itm_bastard_sword_b|重型未注册武士刀
+itm_bastard_sword_b_pl|重型未注册武士刀
+itm_one_handed_war_axe_a|钢屋顶工斧头
+itm_one_handed_war_axe_a_pl|钢屋顶工斧头
+itm_one_handed_battle_axe_a|工业劈斧
+itm_one_handed_battle_axe_a_pl|工业劈斧
+itm_one_handed_war_axe_b|重型拆除斧头
+itm_one_handed_war_axe_b_pl|重型拆除斧头
+itm_one_handed_battle_axe_b|强化消防斧
+itm_one_handed_battle_axe_b_pl|强化消防斧
+itm_one_handed_battle_axe_c|锻造街头斧头
+itm_one_handed_battle_axe_c_pl|锻造街头斧头
+itm_two_handed_axe|重型拆除斧
+itm_two_handed_axe_pl|重型拆除斧
+itm_two_handed_battle_axe_2|长柄破坏斧
+itm_two_handed_battle_axe_2_pl|长柄破坏斧
+itm_shortened_voulge|短 柄 砍 刀 
+itm_shortened_voulge_pl|短 柄 砍 刀 
+itm_great_axe|巨型破坏斧
+itm_great_axe_pl|巨型破坏斧
+itm_long_axe|长 斧 
+itm_long_axe_pl|长 斧 
+itm_long_axe_alt|长 斧 
+itm_long_axe_alt_pl|长 斧 
+itm_long_axe_b|长 战 斧 
+itm_long_axe_b_pl|长 战 斧 
+itm_long_axe_b_alt|长 战 斧 
+itm_long_axe_b_alt_pl|长 战 斧 
+itm_long_axe_c|巨 型 长 斧 
+itm_long_axe_c_pl|巨 型 长 斧 
+itm_long_axe_c_alt|巨 型 长 斧 
+itm_long_axe_c_alt_pl|巨 型 长 斧 
+itm_bardiche|长屠夫的切刀
+itm_bardiche_pl|长屠夫的切刀
+itm_great_bardiche|重工业杆刃
+itm_great_bardiche_pl|重工业杆刃
+itm_long_bardiche|长 月 刃 斧 
+itm_long_bardiche_pl|长 月 刃 斧 
+itm_great_long_bardiche|巨 型 长 月 刃 斧 
+itm_great_long_bardiche_pl|巨 型 长 月 刃 斧 
+itm_hafted_blade_b|偃 月 刀 
+itm_hafted_blade_b_pl|偃 月 刀 
+itm_hafted_blade_a|宽 刃 刀 
+itm_hafted_blade_a_pl|宽 刃 刀 
+itm_shortened_military_scythe|改良弯刀
+itm_shortened_military_scythe_pl|改良弯刀
+itm_sword_medieval_a|未注册的武士刀
+itm_sword_medieval_a_pl|未注册的武士刀
+itm_sword_medieval_b|Yakuza Dosu（短刃）
+itm_sword_medieval_b_pl|Yakuza Dosu（短刃）
+itm_sword_medieval_b_small|袖珍豆须
+itm_sword_medieval_b_small_pl|袖珍豆须
+itm_sword_medieval_c|锻造街头武士刀
+itm_sword_medieval_c_pl|锻造街头武士刀
+itm_sword_medieval_c_small|短短刀
+itm_sword_medieval_c_small_pl|短短刀
+itm_sword_medieval_c_long|战 士 剑 
+itm_sword_medieval_c_long_pl|战 士 剑 
+itm_sword_medieval_d_long|战 士 长 剑 
+itm_sword_medieval_d_long_pl|战 士 长 剑 
+itm_sword_viking_1|重型砍刀
+itm_sword_viking_1_pl|重型砍刀
+itm_sword_viking_2|刷子清除纳塔
+itm_sword_viking_2_pl|刷子清除纳塔
+itm_sword_viking_2_small|紧凑型实用纳塔
+itm_sword_viking_2_small_pl|紧凑型实用纳塔
+itm_sword_viking_3|锻造丛林砍刀
+itm_sword_viking_3_pl|锻造丛林砍刀
+itm_sword_viking_3_small|重型战斗刀
+itm_sword_viking_3_small_pl|重型战斗刀
+itm_sword_khergit_1|弯曲街道刀片
+itm_sword_khergit_1_pl|弯曲街道刀片
+itm_sword_khergit_2|展示军刀
+itm_sword_khergit_2_pl|展示军刀
+itm_sword_khergit_3|古董军官军刀
+itm_sword_khergit_3_pl|古董军官军刀
+itm_sword_khergit_4|重型古董军刀
+itm_sword_khergit_4_pl|重型古董军刀
+itm_mace_1|螺栓螺柱管
+itm_mace_1_pl|螺栓螺柱管
+itm_mace_2|套筒扳手大棒
+itm_mace_2_pl|套筒扳手大棒
+itm_mace_3|尖刺钢棒
+itm_mace_3_pl|尖刺钢棒
+itm_mace_4|重型撬棍
+itm_mace_4_pl|重型撬棍
+itm_club_with_spike_head|钉制 2x4 木材
+itm_club_with_spike_head_pl|钉制 2x4 木材
+itm_long_spiked_club|长 钉 棒 
+itm_long_spiked_club_pl|长 钉 棒 
+itm_long_hafted_knobbed_mace|长 柄 圆 头 杖 
+itm_long_hafted_knobbed_mace_pl|长 柄 圆 头 杖 
+itm_long_hafted_spiked_mace|长 柄 尖 头 杖 
+itm_long_hafted_spiked_mace_pl|长 柄 尖 头 杖 
+itm_sarranid_two_handed_mace_1|铁 杖 
+itm_sarranid_two_handed_mace_1_pl|铁 杖 
+itm_sarranid_mace_1|铁 杖 
+itm_sarranid_mace_1_pl|铁 杖 
+itm_sarranid_axe_a|铁 战 斗 斧 
+itm_sarranid_axe_a_pl|铁 战 斗 斧 
+itm_sarranid_axe_b|铁 战 斧 
+itm_sarranid_axe_b_pl|铁 战 斧 
+itm_sarranid_two_handed_axe_a|萨 兰 德 战 斗 斧 
+itm_sarranid_two_handed_axe_a_pl|萨 兰 德 战 斗 斧 
+itm_sarranid_two_handed_axe_b|萨 兰 德 战 斧 
+itm_sarranid_two_handed_axe_b_pl|萨 兰 德 战 斧 
+itm_scythe|长草镰刀
+itm_scythe_pl|长草镰刀
+itm_pitch_fork|废品场干草叉
+itm_pitch_fork_pl|废品场干草叉
+itm_military_fork|钢筋三叉戟
+itm_military_fork_pl|钢筋三叉戟
+itm_battle_fork|重工业叉
+itm_battle_fork_pl|重工业叉
+itm_boar_spear|锋利的支架矛
+itm_boar_spear_pl|锋利的支架矛
+itm_jousting_lance|长铝杆
+itm_jousting_lance_pl|长铝杆
+itm_double_sided_lance|双头钢筋杆
+itm_double_sided_lance_pl|双头钢筋杆
+itm_glaive|胶带刀杆
+itm_glaive_pl|胶带刀杆
+itm_poleaxe|长拆卸撬杆
+itm_poleaxe_pl|长拆卸撬杆
+itm_polehammer|长柄锤
+itm_polehammer_pl|长柄锤
+itm_staff|扫帚
+itm_staff_pl|扫帚
+itm_quarter_staff|木杆
+itm_quarter_staff_pl|木杆
+itm_iron_staff|镰崎钢管
+itm_iron_staff_pl|镰崎钢管
+itm_shortened_spear|缩短的钢筋派克
+itm_shortened_spear_pl|缩短的钢筋派克
+itm_spear|磨尖钢管
+itm_spear_pl|磨尖钢管
+itm_bamboo_spear|竹 矛 
+itm_bamboo_spear_pl|竹 矛 
+itm_war_spear|钢筋脚手架派克
+itm_war_spear_pl|钢筋脚手架派克
+itm_military_scythe|军 用 镰 
+itm_military_scythe_pl|军 用 镰 
+itm_light_lance|长导管
+itm_light_lance_pl|长导管
+itm_lance|重型钢脚手架杆
+itm_lance_pl|重型钢脚手架杆
+itm_heavy_lance|钢筋铁梁杆
+itm_heavy_lance_pl|钢筋铁梁杆
+itm_great_lance|巨 型 骑 枪 
+itm_great_lance_pl|巨 型 骑 枪 
+itm_pike|超长脚手架管
+itm_pike_pl|超长脚手架管
+itm_ashwood_pike|长木梁
+itm_ashwood_pike_pl|长木梁
+itm_awlpike|尖头钢筋
+itm_awlpike_pl|尖头钢筋
+itm_awlpike_long|长 锥 头 枪 
+itm_awlpike_long_pl|长 锥 头 枪 
+itm_bec_de_corbin_a|战 锤 
+itm_bec_de_corbin_a_pl|战 锤 
+itm_wooden_shield|塑料桶盖
+itm_wooden_shield_pl|塑料桶盖
+itm_nordic_shield|日 尔 曼 盾 
+itm_nordic_shield_pl|日 尔 曼 盾 
+itm_fur_covered_shield|带衬垫的垃圾桶盖
+itm_fur_covered_shield_pl|带衬垫的垃圾桶盖
+itm_steel_shield|金属桶盖
+itm_steel_shield_pl|金属桶盖
+itm_plate_covered_round_shield|焊接井盖
+itm_plate_covered_round_shield_pl|焊接井盖
+itm_leather_covered_round_shield|警告标志
+itm_leather_covered_round_shield_pl|警告标志
+itm_hide_covered_round_shield|轮胎胎面圆形防护罩
+itm_hide_covered_round_shield_pl|轮胎胎面圆形防护罩
+itm_shield_heater_c|弯曲路牌盾牌
+itm_shield_heater_c_pl|弯曲路牌盾牌
+itm_norman_shield_1|波纹铁皮屏蔽
+itm_norman_shield_1_pl|波纹铁皮屏蔽
+itm_norman_shield_2|金属板防暴盾牌
+itm_norman_shield_2_pl|金属板防暴盾牌
+itm_norman_shield_3|车门防护罩
+itm_norman_shield_3_pl|车门防护罩
+itm_norman_shield_4|强化标志盾
+itm_norman_shield_4_pl|强化标志盾
+itm_norman_shield_5|彩绘帮派路障
+itm_norman_shield_5_pl|彩绘帮派路障
+itm_norman_shield_6|重型钢板盾
+itm_norman_shield_6_pl|重型钢板盾
+itm_norman_shield_7|焊接百叶罩
+itm_norman_shield_7_pl|焊接百叶罩
+itm_norman_shield_8|胶合板防暴板
+itm_norman_shield_8_pl|胶合板防暴板
+itm_tab_shield_round_a|垃圾桶盖凹陷
+itm_tab_shield_round_a_pl|垃圾桶盖凹陷
+itm_tab_shield_round_b|钢桶盖罩
+itm_tab_shield_round_b_pl|钢桶盖罩
+itm_tab_shield_round_c|焊接钢盘屏蔽
+itm_tab_shield_round_c_pl|焊接钢盘屏蔽
+itm_tab_shield_round_d|重型加固盘
+itm_tab_shield_round_d_pl|重型加固盘
+itm_tab_shield_round_e|定制暴走族圆盾
+itm_tab_shield_round_e_pl|定制暴走族圆盾
+itm_tab_shield_kite_a|破裂的建筑标志
+itm_tab_shield_kite_a_pl|破裂的建筑标志
+itm_tab_shield_kite_b|金属路障板
+itm_tab_shield_kite_b_pl|金属路障板
+itm_tab_shield_kite_c|强化路障盾
+itm_tab_shield_kite_c_pl|强化路障盾
+itm_tab_shield_kite_d|重钢路障
+itm_tab_shield_kite_d_pl|重钢路障
+itm_tab_shield_kite_cav_a|紧凑型标志盾
+itm_tab_shield_kite_cav_a_pl|紧凑型标志盾
+itm_tab_shield_kite_cav_b|战术车门盾
+itm_tab_shield_kite_cav_b_pl|战术车门盾
+itm_tab_shield_heater_a|磨损的有机玻璃防护罩
+itm_tab_shield_heater_a_pl|磨损的有机玻璃防护罩
+itm_tab_shield_heater_b|标准有机玻璃屏蔽
+itm_tab_shield_heater_b_pl|标准有机玻璃屏蔽
+itm_tab_shield_heater_c|安全防暴盾牌
+itm_tab_shield_heater_c_pl|安全防暴盾牌
+itm_tab_shield_heater_d|重型 Kidotai 防暴盾牌
+itm_tab_shield_heater_d_pl|重型 Kidotai 防暴盾牌
+itm_tab_shield_heater_cav_a|紧凑型安全防护罩
+itm_tab_shield_heater_cav_a_pl|紧凑型安全防护罩
+itm_tab_shield_heater_cav_b|弹道战术盾牌
+itm_tab_shield_heater_cav_b_pl|弹道战术盾牌
+itm_tab_shield_pavise_a|胶合板建筑板
+itm_tab_shield_pavise_a_pl|胶合板建筑板
+itm_tab_shield_pavise_b|强化百叶窗面板
+itm_tab_shield_pavise_b_pl|强化百叶窗面板
+itm_tab_shield_pavise_c|全身防暴盾牌
+itm_tab_shield_pavise_c_pl|全身防暴盾牌
+itm_tab_shield_pavise_d|重型弹道突破护盾
+itm_tab_shield_pavise_d_pl|重型弹道突破护盾
+itm_tab_shield_small_round_a|轮毂圆盾
+itm_tab_shield_small_round_a_pl|轮毂圆盾
+itm_tab_shield_small_round_b|钢制锅盖圆盾
+itm_tab_shield_small_round_b_pl|钢制锅盖圆盾
+itm_tab_shield_small_round_c|战术前臂盾
+itm_tab_shield_small_round_c_pl|战术前臂盾
+itm_darts|梭 镖 
+itm_darts_pl|梭 镖 
+itm_war_darts|战 镖 
+itm_war_darts_pl|战 镖 
+itm_javelin|水管工管道
+itm_javelin_pl|水管工管道
+itm_javelin_melee|标 枪 
+itm_javelin_melee_pl|标 枪 
+itm_throwing_spears|投 矛 
+itm_throwing_spears_pl|投 矛 
+itm_throwing_spear_melee|投 矛 
+itm_throwing_spear_melee_pl|投 矛 
+itm_jarid|锋利的投掷管
+itm_jarid_pl|锋利的投掷管
+itm_jarid_melee|短 标 枪 
+itm_jarid_melee_pl|短 标 枪 
+itm_stones|石头
+itm_stones_pl|石头
+itm_throwing_knives|飞刀
+itm_throwing_knives_pl|飞刀
+itm_throwing_daggers|投掷匕首
+itm_throwing_daggers_pl|投掷匕首
+itm_light_throwing_axes|轻 型 飞 斧 
+itm_light_throwing_axes_pl|轻 型 飞 斧 
+itm_light_throwing_axes_melee|轻 型 飞 斧 
+itm_light_throwing_axes_melee_pl|轻 型 飞 斧 
+itm_throwing_axes|投掷斧头
+itm_throwing_axes_pl|投掷斧头
+itm_throwing_axes_melee|飞 斧 
+itm_throwing_axes_melee_pl|飞 斧 
+itm_heavy_throwing_axes|重 型 飞 斧 
+itm_heavy_throwing_axes_pl|重 型 飞 斧 
+itm_heavy_throwing_axes_melee|重 型 飞 斧 
+itm_heavy_throwing_axes_melee_pl|重 型 飞 斧 
+itm_hunting_bow|运动反曲弓
+itm_hunting_bow_pl|运动反曲弓
+itm_short_bow|紧凑型复合弓
+itm_short_bow_pl|紧凑型复合弓
+itm_nomad_bow|可折叠街道弓
+itm_nomad_bow_pl|可折叠街道弓
+itm_long_bow|传统日本由美
+itm_long_bow_pl|传统日本由美
+itm_khergit_bow|调谐狩猎弓
+itm_khergit_bow_pl|调谐狩猎弓
+itm_strong_bow|大拉力复合弓
+itm_strong_bow_pl|大拉力复合弓
+itm_war_bow|非法重型复合弓
+itm_war_bow_pl|非法重型复合弓
+itm_hunting_crossbow|邮购手枪十字弓
+itm_hunting_crossbow_pl|邮购手枪十字弓
+itm_light_crossbow|轻型运动弩
+itm_light_crossbow_pl|轻型运动弩
+itm_crossbow|非法狩猎弩
+itm_crossbow_pl|非法狩猎弩
+itm_heavy_crossbow|重钢弓弩
+itm_heavy_crossbow_pl|重钢弓弩
+itm_sniper_crossbow|带瞄准镜的战术弩
+itm_sniper_crossbow_pl|带瞄准镜的战术弩
+itm_flintlock_pistol|古董火绳枪手枪
+itm_flintlock_pistol_pl|古董火绳枪手枪
+itm_torch|火炬
+itm_torch_pl|火炬
+itm_lyre|里 拉 琴 
+itm_lyre_pl|里 拉 琴 
+itm_lute|鲁 特 琴 
+itm_lute_pl|鲁 特 琴 
+itm_strange_armor|古董武士展示盔甲
+itm_strange_armor_pl|古董武士展示盔甲
+itm_strange_boots|古董 Jikatabi 护腿
+itm_strange_boots_pl|古董 Jikatabi 护腿
+itm_strange_helmet|古董武士甲武斗
+itm_strange_helmet_pl|古董武士甲武斗
+itm_strange_sword|武士刀
+itm_strange_sword_pl|武士刀
+itm_strange_great_sword|大太立
+itm_strange_great_sword_pl|大太立
+itm_strange_short_sword|胁差
+itm_strange_short_sword_pl|胁差
+itm_court_dress|北新地晚礼服
+itm_court_dress_pl|北新地晚礼服
+itm_rich_outfit|丰富的服装
+itm_rich_outfit_pl|丰富的服装
+itm_khergit_guard_armor|辛迪加主席套装
+itm_khergit_guard_armor_pl|辛迪加主席套装
+itm_felt_steppe_cap|毛毡报童帽
+itm_felt_steppe_cap_pl|毛毡报童帽
+itm_khergit_war_helmet|复古骑车半盔
+itm_khergit_war_helmet_pl|复古骑车半盔
+itm_khergit_helmet|开面骑行头盔
+itm_khergit_helmet_pl|开面骑行头盔
+itm_khergit_guard_boots|暴走族工程师靴子
+itm_khergit_guard_boots_pl|暴走族工程师靴子
+itm_khergit_guard_helmet|遮阳骑行头盔
+itm_khergit_guard_helmet_pl|遮阳骑行头盔
+itm_khergit_cavalry_helmet|赛车全盔
+itm_khergit_cavalry_helmet_pl|赛车全盔
+itm_black_hood|黑色滑雪面具
+itm_black_hood_pl|黑色滑雪面具
+itm_light_leather|轻质皮革
+itm_light_leather_pl|轻质皮革
+itm_light_leather_boots|休闲乐福鞋
+itm_light_leather_boots_pl|休闲乐福鞋
+itm_mail_and_plate|重型弹道战壕
+itm_mail_and_plate_pl|重型弹道战壕
+itm_light_mail_and_plate|轻型防弹夹克
+itm_light_mail_and_plate_pl|轻型防弹夹克
+itm_byzantion_helmet_a|进口防暴头盔
+itm_byzantion_helmet_a_pl|进口防暴头盔
+itm_magyar_helmet_a|剩余钢盔
+itm_magyar_helmet_a_pl|剩余钢盔
+itm_rus_helmet_a|剩余战术头盔
+itm_rus_helmet_a_pl|剩余战术头盔
+itm_sipahi_helmet_a|重型遮阳头盔
+itm_sipahi_helmet_a_pl|重型遮阳头盔
+itm_shahi|加固防撞头盔
+itm_shahi_pl|加固防撞头盔
+itm_rabati|蒙面骑车头盔
+itm_rabati_pl|蒙面骑车头盔
+itm_tunic_with_green_cape|绿 色 带 披 风 短 袍 
+itm_tunic_with_green_cape_pl|绿 色 带 披 风 短 袍 
+itm_keys|钥 匙 串 
+itm_keys_pl|钥 匙 串 
+itm_bride_dress|新 娘 装 
+itm_bride_dress_pl|新 娘 装 
+itm_bride_crown|花 冠 
+itm_bride_crown_pl|花 冠 
+itm_bride_shoes|新 娘 鞋 
+itm_bride_shoes_pl|新 娘 鞋 
+itm_practice_bow_2|练 习 弓 
+itm_practice_bow_2_pl|练 习 弓 
+itm_practice_arrows_2|练 习 箭 
+itm_practice_arrows_2_pl|练 习 箭 
+itm_plate_boots|板 甲 靴 
+itm_plate_boots_pl|板 甲 靴 
+itm_mail_boots_for_tableau|链 甲 靴 
+itm_mail_boots_for_tableau_pl|链 甲 靴 
+itm_warhorse_sarranid|萨 兰 德 军 马 
+itm_warhorse_sarranid_pl|萨 兰 德 军 马 
+itm_warhorse_steppe|草 原 战 马 
+itm_warhorse_steppe_pl|草 原 战 马 
+itm_items_end|Items End 
+itm_items_end_pl|Items End 
+itm_flour|伪造本票
+itm_flour_pl|伪造本票
+itm_sleeveless_mail_coat|隐藏式凯夫拉背心
+itm_sleeveless_mail_coat_pl|隐藏式凯夫拉背心
+itm_sleeveless_coat|无袖外套
+itm_sleeveless_coat_pl|无袖外套
+itm_brigandine_a|强化防暴夹克
+itm_brigandine_a_pl|强化防暴夹克
+itm_rock_hammer|岩锤
+itm_rock_hammer_pl|岩锤
+itm_two_handed_battle_axe_3|重型废钢切碎机
+itm_two_handed_battle_axe_3_pl|重型废钢切碎机
+itm_spear_e_2_5m|长割灌机刀片
+itm_spear_e_2_5m_pl|长割灌机刀片
+itm_riot_shield|Kidotai 硬铝盾
+itm_riot_shield_pl|Kidotai 硬铝盾
+itm_plank|平板支撑
+itm_plank_pl|平板支撑
+itm_brick|砖块
+itm_brick_pl|砖块
+itm_buckie_bottle|莫洛托夫清酒瓶
+itm_buckie_bottle_pl|莫洛托夫清酒瓶
+itm_riot_helmet|Kidotai 防暴头盔
+itm_riot_helmet_pl|Kidotai 防暴头盔
+itm_mini_baseball_bat|铝制棒球棒
+itm_mini_baseball_bat_pl|铝制棒球棒
+itm_steel_bat|加重钢棒
+itm_steel_bat_pl|加重钢棒
+itm_police_hat|90 年代大阪警察帽
+itm_police_hat_pl|90 年代大阪警察帽
+itm_ziggyhammer|地上げ屋拆除雪橇
+itm_ziggyhammer_pl|地上げ屋拆除雪橇
+itm_madhat|撒旦面具
+itm_madhat_pl|撒旦面具
+itm_workmanhelmet|暴走族复古头盔
+itm_workmanhelmet_pl|暴走族复古头盔
+itm_balaclava|带衬垫巴拉克拉法帽
+itm_balaclava_pl|带衬垫巴拉克拉法帽
+itm_gang_shield|生锈的建筑标志
+itm_gang_shield_pl|生锈的建筑标志
+itm_deadmensboots|Dead 男士尖头靴子
+itm_deadmensboots_pl|Dead 男士尖头靴子
+itm_pistol|新南部 M60（.38 左轮手枪）
+itm_pistol_pl|新南部 M60（.38 左轮手枪）
+itm_walther|托卡列夫 TT-33
+itm_walther_pl|托卡列夫 TT-33
+itm_sniperrifle|Kidotai防暴霰弹枪
+itm_sniperrifle_pl|Kidotai防暴霰弹枪
+itm_sawshot|短截风衣霰弹枪
+itm_sawshot_pl|短截风衣霰弹枪
+itm_rifle|89式警用战术步枪
+itm_rifle_pl|89式警用战术步枪
+itm_ak47|走私的 56 式突击步枪
+itm_ak47_pl|走私的 56 式突击步枪
+itm_sawblade|圆锯片
+itm_sawblade_pl|圆锯片
+itm_bigsawblade|大型圆锯片
+itm_bigsawblade_pl|大型圆锯片
+itm_nailgun|钉枪
+itm_nailgun_pl|钉枪
+itm_shovel|铲子
+itm_shovel_pl|铲子
+itm_shoulder_phone|1993 砖头肩背式大哥大
+itm_shoulder_phone_pl|1993 砖头肩背式大哥大
+itm_shikomizue|仕込杖（藏刀手杖）
+itm_shikomizue_pl|仕込杖（藏刀手杖）
+itm_koban_baton|派出所警棍
+itm_koban_baton_pl|派出所警棍
+itm_bubble_double_suit|泡沫期双排扣宽肩西装
+itm_bubble_double_suit_pl|泡沫期双排扣宽肩西装
+itm_dokajan_jacket|西成防寒工装夹克（土方衫）
+itm_dokajan_jacket_pl|西成防寒工装夹克（土方衫）
+itm_tokko_fuku|暴走族特攻服
+itm_tokko_fuku_pl|暴走族特攻服
+itm_armani_fixer_suit|阿玛尼不良债权掮客西装
+itm_armani_fixer_suit_pl|阿玛尼不良债权掮客西装
+itm_marubo_trench|丸暴刑警风衣
+itm_marubo_trench_pl|丸暴刑警风衣

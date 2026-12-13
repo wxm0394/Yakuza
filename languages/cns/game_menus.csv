@@ -1,0 +1,1025 @@
+menu_start_game_0|您 好 ， 冒 险 者 ， 欢 迎 来 到 骑 马 与 砍 杀 ： 战 团 。 游 戏 开 始 前 ， 你 必 须 创 建 你 的 角 色 。 请 您 注 意 ， 游 戏 发 生 在 中 世 纪 的 传 统 社 会 里 ， 因 此 ， 战 争 和 政 治 通 常 都 由 男 性 贵 族 来 支 配 。 但 这 并 不 表 示 您 不 能 选 择 一 个 女 性 角 色 ， 或 者 是 平 民 出 身 的 角 色 来 进 行 游 戏 。 选 择 男 性 贵 族 也 许 会 让 游 戏 的 初 期 更 容 易 一 些 ， 不 过 女 性 和 平 民 同 样 可 以 获 得 与 前 者 相 同 的 成 就 — — 实 际 上 ， 游 戏 初 期 更 有 挑 战 性 ， 也 许 会 给 您 带 来 更 多 的 乐 趣 。 
+mno_continue|继续...
+mno_go_back|回去。
+menu_start_phase_2|雨水从道顿堀上方生锈的脚手架上滴下来。 1993 年：泡沫破灭，不良贷款毒害了关西的每一家银行，五个敌对势力——大阪丸保警察、浪速会、西成镰崎联盟、平成暴走族和关西城市银行复兴辛迪加——正在撕裂这座城市。如果你需要快速现金，每个区都有一个小巷里的亚美金高利贷者......只要记住十一贷规则：每 10 天 10%，否则收藏家就会上门。
+mno_town_1|加 入 一 支 商 队 前 往 斯 瓦 迪 亚 王 国 的 帕 拉 汶 。 
+mno_town_2|加 入 一 支 商 队 前 往 维 基 亚 王 国 的 日 瓦 丁 。 
+mno_town_3|加 入 一 支 商 队 前 往 库 吉 特 汗 国 的 图 尔 加 。 
+mno_town_4|坐 船 前 往 诺 德 王 国 的 萨 哥 斯 。 
+mno_town_5|坐 船 前 往 罗 多 克 王 国 的 杰 尔 喀 拉 。 
+mno_town_6|加 入 一 支 商 队 前 往 萨 兰 德 苏 丹 国 的 沙 瑞 兹 。 
+menu_start_game_3|大阪自定义战斗 — 实时阵营名册^^我方阵营：{s1}^敌方阵营：{s2}^战斗规模：{s3}^战场：{s4}
+menu_tutorial|你接近一家体育馆，当地人像往常一样在那里进行武器训练。你可以在这里练习，尽管你尝试的 WWE 动作会遭到嘲笑。
+mno_go_back_dot|回去。
+menu_reports|角色声望：{reg5}^荣誉等级：{reg6}^队伍士气：{reg8}^队伍规模限制：{reg7}^暗金债务：{reg9}日元^
+mno_view_character_report|NPC状态检查。
+mno_view_party_size_report|查看聚会规模报告。
+mno_view_npc_mission_report|任 务 简 报 。 
+mno_view_weekly_budget_report|部 队 收 支 。 
+mno_view_morale_report|查看党的士气报告。
+mno_lord_relations|按 照 关 系 查 看 已 认 识 的 领 主 。 
+mno_courtship_relations|个 人 问 题 。 
+mno_view_faction_relations_report|查看派系关系报告。
+mno_resume_travelling|继续旅行。
+menu_custom_battle_scene|(NO TRANS)
+menu_custom_battle_end|战斗结束了。{s1}在战斗中，你方击倒了{reg5}个敌人并损失了{reg6}个。你亲自殴打了{reg7}个人。
+menu_start_game_1|大阪，1993 年。泡沫破裂了。日经指数已经倒塌，梅田一半的高楼因不良贷款而空置，新的反暴力团法使街道变成了一场关于债务和地盘的无声战争。在踏入雨中之前，你是谁？
+mno_start_male|男性——平成空难的另一位幸存者。
+mno_start_female|女性 — 在泡沫废墟中开辟一条道路。
+menu_start_character_1|在 1991 年泡沫破灭之前，日本认为土地价格永远不会下跌。你的家人是...
+mno_start_noble|泡沫时代的房地产高管。
+mno_start_merchant|商店街店主因银行贷款而陷入困境。
+mno_start_guard|大阪丸宝的资深刑警。
+mno_start_forester|镰崎的西成日工。
+mno_start_nomad|阪神高速公路夜间机械师。
+mno_start_thief|一个后巷的亚美金高利贷者。
+menu_start_character_2|{s10}^^在泡沫经济狂热的最后几年，你度过了你的青春……
+mno_page|北滨证券公司的初级交易员。
+mno_apprentice|难波弹珠店的学徒。
+mno_stockboy|道顿堀的霓虹灯巷叫卖者。
+mno_urchin|新世界的街头跑者。
+mno_nomad|大阪湾码头上的一名少年扳手工。
+menu_start_character_3|{s11}^^当泡沫最终在 1991-1992 年崩溃时，你的生计是......
+mno_squire|被停职的丸宝侦探。
+mno_lady|被停职的丸宝侦探。
+mno_troubadour|破产的小吃店老板躲避亚米金（以 1,500 日元债务开始）。
+mno_student|下岗的商社工薪族（“Risutora”）（以 1,500 日元债务开始）。
+mno_peddler|前加格亚（陆鲨）强者。
+mno_craftsman|西成建筑工人。
+mno_poacher|自由职业债务追收员。
+menu_start_character_4|{s12}^^现在是 1993 年，经济衰退变得无情。最终是什么促使您在大阪组建自己的团队？
+mno_revenge|城市银行的止赎和背叛。
+mno_death|从梅田办公楼跳下的朋友。
+mno_wanderlust|淹没在泡沫时代的抵押贷款和暗金债务中（从 1,500 日元债务开始）。
+mno_disown|拒绝公司掩盖肮脏行为后被列入黑名单。
+mno_greed|以日元换取日元购买大阪的野心已经破灭。
+menu_choose_skill|{s13}
+mno_begin_adventuring|进军大阪吧！
+menu_past_life_explanation|{s3}
+mno_view_next|{s5}
+menu_morale_report|{s1}
+menu_courtship_relations|{s1}
+menu_lord_relations|{s1}
+menu_companion_report|{s7}{s1}
+menu_character_report|{s9}
+menu_party_size_report|{s1}
+menu_faction_relations_report|{s1}
+menu_camp|你扎营了。你想让我做什么？
+mno_camp_action|采取行动。
+mno_camp_wait_here|在这里等一段时间吧。
+mno_camp_cheat|作弊菜单！
+menu_camp_cheat|选择作弊：
+mno_camp_cheat_find_item|查 找 一 件 物 品 … … 
+menu_camp_action|选择一个动作：
+mno_camp_recruit_prisoners|强迫囚犯加入你的帮派。
+mno_action_read_book|选择一本书来读（就像一个该死的学生一样）。
+mno_action_rename_kingdom|重 命 名 你 的 王 国 
+mno_action_retire|退出当一个混蛋。
+mno_camp_action_4|Back to camp menu.
+menu_camp_recruit_prisoners|如果囚犯同意让你稍微修饰一下，你就可以给他们一些大阪清酒。{s18}
+mno_camp_recruit_prisoners_accept|带走他们。
+mno_camp_recruit_prisoners_reject|拒绝他们。
+menu_camp_no_prisoners|你没有可供招募的囚犯。
+menu_camp_action_read_book|选择一本书来阅读：
+mno_action_read_book_1|{s1}.
+mno_action_read_book_2|{s1}.
+mno_action_read_book_3|{s1}.
+mno_action_read_book_4|{s1}.
+mno_action_read_book_5|{s1}.
+mno_action_read_book_6|{s1}.
+mno_action_read_book_7|{s1}.
+menu_camp_action_read_book_start|{s1}
+menu_retirement_verify|您现在处于第{reg0}天。你目前的运气是{reg1}。您确定要退休吗？
+mno_retire_yes|是的。
+mno_retire_no|不。
+menu_end_game|决定已经做出，你决心放弃荒谬的生活方式并与民事伴侣安定下来。你卖掉你的武器和毒品，收集你剩下的养老基金，然后骑进疗养院......
+mno_end_game_bye|告别。
+menu_cattle_herd|你在外面遇到一群姑娘。
+mno_cattle_drive_away|跟着姑娘们，希望能搭便车。
+mno_cattle_stop|告诉姑娘们等一下。
+mno_cattle_kill|操你的一些毛。
+mno_leave|离开。
+menu_cattle_herd_kill|你想和多少个家伙上床？
+mno_cattle_kill_1|一。
+mno_cattle_kill_2|二。
+mno_cattle_kill_3|三。
+mno_cattle_kill_4|四。
+mno_cattle_kill_5|五。
+menu_arena_duel_fight|你和你的对手准备为荣誉而战。
+menu_simple_encounter|{s2}你有{reg10}适合与他们的{reg11}作战的小伙子。  真是太好了，伙计。
+mno_encounter_attack|得到intae thum。
+mno_encounter_order_attack|命令你的手下在没有你的情况下进攻。告诉他们你的背部不好。
+mno_encounter_leave|不，伙计。我是越野滑雪。
+mno_encounter_retreat|逃跑，让你的伙伴们陷入困境。
+mno_encounter_surrender|投降。
+menu_encounter_retreat_confirm|作为最没有良心的党员（{reg2}），{reg3?you devise:{s3}制定了一个计划，让你和你的孩子们逃命，留下{reg4}小伙子们被踢掉。
+mno_leave_behind|继续。这会很有趣。
+mno_dont_leave_behind|不，伙计。我没有告诉维·戴维的妈妈我会照顾他。
+menu_encounter_retreat|你告诉{reg4}你的小伙子们进攻，你很清楚他们会被送上门。
+menu_order_attack_begin|你们的小伙子们已经做好了战斗的准备。
+mno_order_attack_begin|踢他妈的哦！
+mno_call_back|给他们回电话。
+menu_order_attack_2|{s4}^^我方伤亡：{s8}^^敌方伤亡：{s9}
+mno_order_attack_continue|命令你的小伙子们继续战斗。
+mno_order_retreat|告诉他们赶紧跑。
+menu_battle_debrief|{s11}^^我方伤亡：{s8}{s10}^^敌方伤亡：{s9}
+menu_total_victory|你不应该读这个...{s9}
+menu_enemy_slipped_away|{s17}
+menu_permanent_damage|{s0}
+mno_s0|{s0}
+menu_pre_join|您在{s2}和{s1}之间遇到了一只大公羊。你决定...
+mno_pre_join_help_attackers|被困在{s2}旁边。
+mno_pre_join_help_defenders|帮助{s1}。
+mno_pre_join_leave|观察一会儿，然后在猪出现之前逃跑。
+menu_join_battle|你正在帮助{s2}对抗{s1}。你有{reg10}人适合与他们的{reg11}作战。
+mno_join_attack|攻击拇指！
+mno_join_order_attack|命令你的小伙子们与你的盟友一起攻击，而你则在一旁观看并大笑。
+mno_join_leave|逃跑，就像一个彻底的毒牙。
+menu_join_order_attack|{s4}^^我方伤亡：{s8}^^友方伤亡：{s9}^^敌方伤亡：{s10}
+menu_zendar|你进入人民宫。
+mno_zendar_enter|
+mno_zendar_enter_door|去 镇 广 场 。 
+mno_zendar_tavern|前往居酒屋
+mno_zendar_tavern_door|进 入 酒 馆 。 
+mno_zendar_merchant|前往商店
+mno_zendar_merchant_door|进 入 商 店 。 
+mno_zendar_arena|前往格斗场
+mno_zendar_arena_door|进 入 竞 技 场 。 
+mno_town_1_leave|离开街区
+menu_salt_mine|当你深入树林时，树木开始稀疏，风也变得空洞而悲伤。您正在接近一个现在很少有人冒险探索的地方 - 曾经为大大阪地区服务的发电站，由于一场可怕的火灾导致许多人死亡而被遗弃。你的小伙子不会跟着你进去的。他们正在用砖砌它。  注意：如果您由于自己的愚蠢和无用而陷入此场景，请按 Tab 退出。
+mno_enter|进入。
+menu_four_ways_inn|您到达四路旅馆。
+menu_test_scene|您进入测试场景。
+menu_dhorak_keep|多拉克要塞是强盗的据点，俯瞰着贫瘠的荒野。
+menu_join_siege_outside|{s1}受到{s2}的攻击。
+mno_approach_besiegers|接近攻城营地。
+mno_pass_through_siege|穿过围攻线并进入{s1}。
+menu_cut_siege_without_fight|你通过一条没人知道的捷径潜入。
+menu_besiegers_camp_with_allies|{s1}仍然受到攻击。{s2}的男人们正在卡拉 OK 休息，欢迎您和您的男人们。
+mno_talk_to_siege_commander|要求见领导。
+mno_join_siege_with_allies|加入下一次攻击。
+mno_join_siege_stay_back|在你喝醉的时候命令你的小伙子们加入下一次袭击。
+menu_castle_outside|你在外面{s2}。{s11}{s3}{s4}
+mno_approach_gates|走近这些街道。
+mno_town_sneak|将自己伪装成一个有价值的社会成员并尝试潜入。
+mno_castle_start_siege|攻击{reg6?town:castle}。
+mno_castle_leave|离开。
+menu_castle_guard|您接近该区域。你在这里感到不安。
+mno_request_shelter|走进该地区。
+mno_request_meeting_commander|请求与该地区的老板会面。
+mno_guard_leave|离开。
+menu_castle_entry_granted|您设法进入该区域而没有任何人打扰您。
+menu_castle_entry_denied|你的一个 ASBO 禁止你接近这个区域，如果你再靠近的话就会遇到严重的麻烦。
+menu_castle_meeting|你想和谁说话？
+mno_guard_meet_s5|{s5}.
+mno_forget_it|算了。
+menu_castle_meeting_selected|你要求与这些街道的Boss会面的请求通过酒吧转达，最终{s6}同意在中立区域与你会面。
+menu_castle_besiege|你正在攻击{s1}。{s2}{s3}
+mno_siege_request_meeting|要求与这些街道的老板会面。
+mno_wait_24_hours|等到明天。
+mno_castle_lead_attack|让骚乱开始吧。
+mno_attack_stay_back|命令你的小伙子们进攻，而你则留在后面......
+mno_build_ladders|喝醉了就可以无所畏惧地发起攻击。
+mno_build_siege_tower|建造一座攻城塔。
+mno_lift_siege|离开该区域。
+menu_siege_attack_meets_sally|防守者出来与你战斗。
+menu_castle_besiege_inner_battle|{s1}
+menu_construct_ladders|作为酗酒程度最高的队员（{reg2}），{reg3?you estimate:{s3}估计}需要{reg4}小时才能喝得酩酊大醉，才能发挥出最佳状态。
+mno_build_ladders_cont|做吧。
+menu_construct_siege_tower|作为胆怯等级最高（{reg2}）的党员，{reg3?you estimate:{s3}估计}建立足够的勇气需要{reg4}小时。
+mno_build_siege_tower_cont|开始建造。
+menu_castle_attack_walls_simulate|{s4}^^我方伤亡：{s8}^^敌方伤亡：{s9}
+menu_castle_attack_walls_with_allies_simulate|{s4}^^我方伤亡：{s8}^^友方伤亡：{s9}^^敌方伤亡：{s10}
+menu_castle_taken_by_friends|这里没什么可看的。
+menu_castle_taken|{s3}已落入你的部队手中，你现在完全控制了该地区。{reg1? It would seem that there is nothing stopping you from taking these streets for yourself...:}
+menu_castle_taken_2|{s3}已经落入你的军队手中，你现在完全控制了这个地方。是时候向{s9}发送有关您胜利的消息了。{s5}
+mno_castle_taken_claim|请求将{s3}奖励给您。
+mno_castle_taken_claim_2|要 求 他 把 {s3}封 为 你 的 配 偶 。 
+mno_castle_taken_no_claim|不求回报。
+menu_requested_castle_granted_to_player|您收到社会工作者{s3}发来的消息。^^{reg4?She:He}认定你是一个彻头彻尾的损失，浪费了大家的时间和精力，并且放开了你，让你自己去冒险。
+menu_requested_castle_granted_to_player_husband|你 从 你 的 国 王 {s3}那 里 得 到 通 知 。 ^^ {reg4?她 :他 }决 定 将 {s2}{reg3?和 附 近 的 {s4}村 :}封 给 你 的 丈 夫 ， {s7}。 
+menu_requested_castle_granted_to_another|你收到一条来自你的君主{s3}的消息。^^'我很高兴听到你为捕获{s2}所做的英勇努力。你的胜利让我们所有人都感到高兴。你还要求我给予你城堡的所有权，但我担心我不能给予你这个恩惠，因为你已经在我的王国中拥有重要的地产。相反，我已经寄给您{reg6}日元来支付您的竞选费用，但{s2}我给了{s5}。”
+mno_accept_decision|接受这个决定。
+mno_leave_faction|你被冤枉了！放弃对君主的誓言！
+menu_requested_castle_granted_to_another_female|你 从 你 的 国 王 {s3}那 里 得 到 通 知 。 ^^ 我 听 说 你 很 英 勇 地 战 斗 并 把 {s2}给 攻 下 来 了 。 你 的 胜 利 极 大 的 鼓 舞 了 我 们 。 你 说 过 你 想 要 我 把 这 个 地 方 封 给 你 的 丈 夫 ， 但 恐 怕 我 并 不 能 同 意 你 的 要 求 ， 因 为 在 我 统 治 的 范 围 内 ， 他 已 经 有 了 封 地 。 所 以 我 送 你 {reg6}第 纳 尔 作 为 你 的 军 费 开 支 ， 而 {s2}， 我 把 它 封 给 {s5}了 。 
+menu_leave_faction|放弃誓言是一种严重的行为。你的主人可能会谴责你并没收你的土地和财产。然而，如果你自愿归还它们，他可能会不战而屈人之兵。
+mno_leave_faction_give_back|放弃你的誓言并放弃你的财产。
+mno_leave_faction_hold|放弃你的誓言并保留你的土地，包括{s2}。
+mno_leave_faction_cancel|保持忠诚并接受决定。
+menu_give_center_to_player|你的领主提议扩大你的封地！{s1}发送消息，表示他愿意授予{s2}作为对你忠诚服务的报酬，并将其添加到你的资产中。你的答案是什么？
+mno_give_center_to_player_accept|接受报价。
+mno_give_center_to_player_reject|拒绝。您没有兴趣持有{s2}。
+menu_give_center_to_player_2|经过一个简短的仪式，您被正式确认为{s2}{reg3? and its bound village {s4}:}的新领主。{reg3?They:It}将成为你领地的重要组成部分。现在，您可以从那里的个人庄园中索取租金和收入，从民众中征召士兵，并按照您认为合适的方式管理土地。然而，您还应该保护您的封地和人民免受伤害，并维护法治和秩序。
+menu_oath_fulfilled|你与{s1}签订了合同，在一定期限内为他服务。你的合同现在已经到期了。你会怎么做？
+mno_renew_oath|与{s1}续签一个月。
+mno_dont_renew_oath|摆脱束缚。
+menu_siege_started_defender|{s1}正在向{s2}发起攻击。您有{reg10}部队适合与敌人的{reg11}作战。你决定...
+mno_siege_defender_join_battle|加入战斗吧。
+mno_siege_defender_troops_join_battle|告诉你的小伙子们要陷入困境，而你则要放松。
+menu_siege_join_defense|{s4}^^我方伤亡：{s8}^^友方伤亡：{s9}^^敌方伤亡：{s10}
+menu_enter_your_own_castle|当您走近时，当地人会发现您，他们欢迎您，并为他们的{lord/lady}喝酒。
+menu_village|{s10}{s11}{s6}{s7}
+mno_village_manage|:).
+mno_recruit_volunteers|招募一些小伙子。
+mno_village_center|去酒吧停车场。
+mno_village_center_door|村 庄 中 心 的 大 门 。 
+mno_village_buy_food|从酒吧女招待处购买 scran。
+mno_village_attack_bandits|攻击巴斯特！
+mno_village_wait|来这家酒吧喝一杯吧。
+mno_collect_taxes_qst|{reg5?Continue collecting taxes:Collect taxes}由于{s1}。
+mno_train_peasants_against_bandits_qst|培训农民。
+mno_village_hostile_action|表现得像个贱人。
+mno_village_leave|离开...
+menu_village_hostile_action|你到底想做什么卑鄙的举动？
+mno_village_take_food|强迫酒保给你免费的食物和饮料。
+mno_village_steal_cattle|与当地男人的妻子和女朋友聊天。
+mno_village_loot|掠夺酒吧，然后烧毁它。
+menu_recruit_volunteers|{s18}
+mno_continue_not_enough_gold|我 没 有 足 够 的 钱 … … 
+mno_recruit_them|招募他们（{reg6}日元）。
+menu_village_hunt_down_fugitive_defeated|逃亡者的重击将你击倒在地，你的视线旋转并变暗。时间流逝。当你再次睁开眼睛时，你发现自己遍体鳞伤，血迹斑斑，但幸运的是，所有伤口似乎都不是致命的。
+menu_village_infest_bandits_result|{s9}
+menu_village_infestation_removed|在一场值得歌颂的酒吧斗殴中，你和你的伙伴们将这些混蛋赶出了休息室，让老家伙们再次安全地玩多米诺骨牌。全球金融崩溃后，房东的财富所剩无几，但他为您提供了他能找到的一切。
+mno_village_bandits_defeated_accept|吃点牛排和威士忌。
+mno_village_bandits_defeated_cont|拒绝，说明你是白骑士类型的混蛋。
+menu_center_manage|{s19}^{reg6?^^You are currently building {s7}。该建筑将于{reg8}天{reg9?s:}后竣工.:}
+mno_center_build_manor|建造一座庄园。
+mno_center_build_fish_pond|建造一座磨坊。
+mno_center_build_watch_tower|建造一座瞭望塔。
+mno_center_build_school|建一所学校。
+mno_center_build_messenger_post|建立一个信使帖子。
+mno_center_build_prisoner_tower|建造一座囚犯塔。
+menu_center_improve|{s19}作为拥有砌砖 GNVQ 资格 ({reg2}) 的党员，{reg3?you reckon:{s3}估计} 建造{s4}将花费您{reg5}日元，并且需要{reg6}天。
+mno_improve_cont|继续。
+mno_improve_not_enough_gold|我没有足够的钱来做这个。
+menu_town_bandits_failed|{s4} {s5}
+menu_town_bandits_succeeded|这些混蛋就像醉酒的混蛋一样倒在你面前！很快你就独自站在街上，而大多数攻击者都处于无意识、半意识状态，或者由于厄西斯而处于高度意识状态。搜查他们的运动服，你会发现现金，这些现金肯定属于这些刺伤的前一个受害者。或者，也许是有人给你的，想要给你的夜晚安排一个合适的结局？
+menu_village_steal_cattle_confirm|作为面部疤痕最少的党员（{reg2}），{reg3?you reckon:{s1}估计}你最多可以偷走{reg4}个家伙的胡子。
+mno_village_steal_cattle_confirm|继续。
+menu_village_steal_cattle|{s1}
+menu_village_take_food_confirm|强迫和威胁这些混蛋放弃他们珍贵的肉馅饼和碳酸啤酒是很困难的。您认为至少需要一小时。
+mno_village_take_food_confirm|继续吧。
+menu_village_take_food|居酒屋老板不情愿地端出了热腾腾的章鱼烧和大阪清酒。
+mno_take_supplies|全部拿走。
+mno_let_them_keep_it|让他们保留吧。
+menu_village_start_attack|一些愤怒的人们拿起他们的工具，准备抵抗你邪恶的胡言乱语。看起来他们最近去过 Homebase。
+mno_village_raid_attack|给他们充电。
+mno_village_raid_leave|别管这家酒吧了。
+menu_village_loot_no_resist|这里的混蛋数量很少，而且很害怕，他们很快就会拉屎并跑到你面前。酒吧任由你摆布。
+menu_village_loot_complete|根据您的命令，您的部队攻击酒吧，破坏所有有价值的东西，然后将建筑物付之一炬。从找到的硬币和贵重物品中，您可以获得{reg1}日元的份额。
+menu_village_loot_defeat|酒吧里的人们凭借勇气和决心，成功团结起来并赶走了你的小队。
+menu_village_loot_continue|你想继续让这家酒吧热闹起来吗？
+mno_disembark_yes|是的。
+mno_disembark_no|不。
+menu_close|没有什么。
+menu_town|{s10}{s11}{s12}{s13}
+mno_castle_castle|前往主门厅。
+mno_castle_castle_door|城 堡 大 门 。 
+mno_join_tournament|参加地下格斗大赛
+mno_town_castle|拜访老板。
+mno_town_castle_door|城 堡 大 门 。 
+mno_town_center|在街区里四处逛逛
+mno_town_center_door|去 镇 广 场 。 
+mno_town_tavern|前往居酒屋
+mno_town_tavern_door|进 入 酒 馆 。 
+mno_town_merchant|:).
+mno_town_merchant_door|进 入 商 店 。 
+mno_town_arena|前往地下格斗场
+mno_town_arena_door|进 入 竞 技 场 。 
+mno_town_dungeon|进入拘留所
+mno_town_dungeon_door|地 牢 大 门 。 
+mno_castle_inspect|巡视据点周边
+mno_castle_inspect_door|去 城 堡 内 部 。 
+mno_town_enterprise|访 问 你 的 {s3}。 
+mno_town_enterprise_door|你 的 工 厂 大 门 。 
+mno_visit_lady|尝 试 拜 访 一 位 女 士 。 
+mno_visit_lady_door|花 园 大 门 。 
+mno_trade_with_merchants|前往商店街交易
+mno_walled_center_manage|:).
+mno_walled_center_move_court|移 都 到 这 里 。 
+mno_castle_station_troops|把一些小伙子留在这里，以防猪出现……
+mno_castle_wait|在这里稍等一下{s1}。
+mno_town_leave|离开...
+mno_town_leave_door|离 开 此 地 。 
+menu_cannot_enter_court|领 主 的 大 厅 里 正 在 举 行 一 场 宴 会 ， 但 是 你 还 没 有 足 够 资 格 进 入 。 或 者 想 办 法 增 加 声 望 来 赢 得 入 场 劵 ， 或 者 在 竞 技 大 会 上 胜 出 也 是 个 捷 径 。 
+menu_lady_visit|你 想 要 拜 访 谁 呢 ？ 
+mno_visit_lady_1|拜 访 {s12}
+mno_visit_lady_2|拜 访 {s12}
+mno_visit_lady_3|拜 访 {s12}
+mno_visit_lady_3_door|花 园 大 门 。 
+mno_visit_lady_4|拜 访 {s12}
+mno_visit_lady_5|拜 访 {s12}
+mno_visit_lady_6|拜 访 {s12}
+mno_visit_lady_7|拜 访 {s12}
+mno_visit_lady_8|拜 访 {s12}
+menu_town_tournament_lost|您已被淘汰出锦标赛。
+menu_town_tournament_won|您赢得了{s3}的比赛！当人群欢呼你的名字时，你充满了自豪。除了荣誉、名誉和荣耀之外，您还可以获得{reg9}日元的奖励。{s8}
+menu_town_tournament_won_by_another|作为今天唯一保持不败的{reg3?fighter:man}，{s1}赢得了本次比赛的榜单和荣耀。
+menu_town_tournament|{s1}您处于锦标赛的第{reg0}级，还剩{reg1}名参赛者。下一轮将有{reg2}队，每队{reg3}{reg4?fighters:fighter}。
+mno_tournament_view_participants|查看参与者。
+mno_tournament_bet|给自己下个赌注。
+mno_tournament_join_next_fight|进行下一轮的战斗。
+mno_leave_tournament|退出比赛。
+menu_tournament_withdraw_verify|您确定要退出锦标赛吗？
+mno_tournament_withdraw_yes|是的。这是毫无意义的矫揉造作。
+mno_tournament_withdraw_no|不，只要还有胜利的机会就不会！
+menu_tournament_bet|你的胜算是{reg5}到{reg6}。自己赚{reg1? You have already bet {reg1}日元，如果赢了，你将获得{reg2}日元。:} 你想下注多少？
+mno_bet_100_denars|100日元。
+mno_bet_50_denars|50 yen.
+mno_bet_20_denars|20日元。
+mno_bet_10_denars|10日元。
+mno_bet_5_denars|5 yen.
+menu_tournament_bet_confirm|如果您下注{reg1}日元，如果您赢得比赛，您将获得{reg2}日元。这样可以吗？
+mno_tournament_bet_accept|继续吧。
+mno_tournament_bet_cancel|算了。
+menu_tournament_participants|您向其中一位叫喊者询问锦标赛参与者的姓名。他们是：^{s11}
+menu_collect_taxes|作为贸易技能最高的党员（{reg2}），{reg3?you expect:{s1}预计}从这里收税需要{reg4}天......
+mno_start_collecting|开始收集。
+mno_collect_later|把它推迟到以后再说吧。
+menu_collect_taxes_complete|您已从{s3}收取了{reg3}日元税款。{s19}会期待你把钱拿给他。
+menu_collect_taxes_rebels_killed|你们的迅速行动和有力的臂膀成功地平息了叛乱。当然，任何想反抗你的人，在这之后都会想得更好。
+menu_collect_taxes_failed|叛乱爆发前，从{s3}开始，你只能收取{reg3}日元的税。{s1}不会高兴，但有一些银子总比什么都没有安抚他好……
+menu_collect_taxes_revolt_warning|{s3}的人民对你的要求感到愤怒，并谴责这只不过是敲诈勒索。他们变得非常焦躁，如果你继续压迫他们，他们可能会做出很糟糕的反应。
+mno_continue_collecting_taxes|忽略它们并继续。
+mno_halve_taxes|同意将您的收藏减少一半。 （{s1}可能会不高兴）
+menu_collect_taxes_revolt|您在{s3}收税时被打扰。一大群愤怒的{reg9?peasants:townsmen}正在逼近，高喊着过高的税收，挥舞着火把和武器。看来他们是想跟你打架啊！
+menu_train_peasants_against_bandits|作为名声最坏的党员（{reg2}），{reg3?you expect:{s1}预计}准备一些混蛋进行练习需要{reg4}小时。
+mno_make_preparation|向他们展示它是如何完成的。
+mno_train_later|把它推迟到以后再说吧。
+menu_train_peasants_against_bandits_ready|你让这些懒惰的混蛋学会了刺伤、砍伤和践踏人行道的基本知识。您认为{reg0}{reg1?have:has}足够一瓶，并且{reg1?are:is}已准备好与您一较高下。
+mno_peasant_start_practice|开始实战练习。
+menu_train_peasants_against_bandits_training_result|{s0}
+menu_train_peasants_against_bandits_attack|当你准备殴打另一个可怜的笨蛋时，酒吧里的一个家伙跑向你，像个笨蛋一样大喊大叫。麻烦制造者又回到了{s3)，并正在威胁沼泽中的 Wee Tam。保镖恳求你进去，帮助他和新训练的酒吧常客踢掉他们。
+mno_peasants_against_bandits_attack_resist|准备战斗吧！
+menu_train_peasants_against_bandits_attack_result|{s9}
+menu_train_peasants_against_bandits_success|钦比拉人惊慌失措，四散奔向小巷，因为他们害怕居酒屋的新冠军。业主已经没什么可提供的了，但邻居不会忘记你所做的一切。新发现的冠军。地主在经历了磨难之后，财富已所剩无几，但他却为你提供了所有的吃的喝的，以表达他的感激之情。
+menu_disembark|您想下船吗？
+menu_ship_reembark|你想登船吗？
+mno_reembark_yes|是的。
+mno_reembark_no|不。
+menu_center_reports|城镇名称：{s1}^租金收入：{reg1}日元^关税收入：{reg2}日元^粮食库存：{reg3}天
+mno_to_price_and_productions|显示价格和作品。
+menu_price_and_production|产量为：^{s1}^^价格因素为：^{s2}
+menu_town_trade|你走向市场。
+mno_assess_prices|评估当地价格。
+mno_trade_with_arms_merchant|与军火商人进行贸易。
+mno_trade_with_armor_merchant|与盔甲商人进行交易。
+mno_trade_with_horse_merchant|与马商进行贸易。
+mno_trade_with_goods_merchant|与货物商人进行贸易。
+mno_back_to_town_menu|回头吧。
+menu_town_trade_assessment_begin|您无意中听到一些关于当地贸易商品价格的讨论。你仔细聆听，试图找出最好的交易。
+menu_town_trade_assessment|作为贸易技能最高的党员 ({reg2})，{reg3?you try to figure out:{s1}尝试找出}最适合交易的商品。{s2}
+menu_sneak_into_town_suceeded|你伪装成码头工人连身裤，溜过大阪警察局，进入该地区。
+menu_sneak_into_town_caught|当您试图潜入时，其中一位当地人认出了您并记住了您的脸！你必须在该地区的每个疯子袭击你之前逃跑！
+mno_sneak_caught_fight|为你的出路而奋斗！
+mno_sneak_caught_surrender|让步。
+menu_sneak_into_town_caught_dispersed_guards|你赶走袭击者并遮住脸然后逃跑，很容易在迷宫般的街道中迷失追捕者。
+menu_sneak_into_town_caught_ran_away|你已经死里逃生了。
+menu_enemy_offer_ransom_for_prisoner|如果你愿意卖掉他{s1}，{s2}可以给你{reg12}日元的白银。
+mno_ransom_accept|接受报价。
+mno_ransom_reject|拒绝该提议。
+menu_training_ground|你通过栅栏上的一个洞潜入肯尼的花园。你一定是个傻子，儿子。
+mno_camp_trainer|与大师交谈。
+mno_camp_train_melee|陪练练习。
+mno_camp_train_archery|远程武器练习（在此模组中不起作用）。
+mno_camp_train_mounted|马背练习（在此模组中不起作用）。
+menu_training_ground_selection_details_melee_1|你会对抗多少个对手？
+mno_camp_train_melee_num_men_1|一。
+mno_camp_train_melee_num_men_2|二。
+mno_camp_train_melee_num_men_3|三。
+mno_camp_train_melee_num_men_4|四。
+menu_training_ground_selection_details_melee_2|选择你的对手#{reg1}：
+mno_training_ground_selection_details_melee_random|随机选择。
+menu_training_ground_selection_details_mounted|你想用什么武器来训练？
+mno_camp_train_mounted_details_1|一只手的武器。
+mno_camp_train_mounted_details_2|长柄武器。
+mno_camp_train_mounted_details_3|弓。
+mno_camp_train_mounted_details_4|投掷武器。
+menu_training_ground_selection_details_ranged_1|您想使用哪种远程武器进行训练？
+mno_camp_train_ranged_weapon_bow|弓和箭。
+mno_camp_train_ranged_weapon_crossbow|弩。
+mno_camp_train_ranged_weapon_thrown|飞刀。
+menu_training_ground_selection_details_ranged_2|你想练习什么范围？
+mno_camp_train_ranged_details_1|10 码。
+mno_camp_train_ranged_details_2|20码。
+mno_camp_train_ranged_details_3|30 yards.
+mno_camp_train_ranged_details_4|40 yards.
+mno_camp_train_ranged_details_5|50 码。
+mno_camp_train_ranged_details_6|60 yards.
+mno_camp_train_ranged_details_7|70 yards.
+menu_training_ground_description|{s0}
+menu_training_ground_training_result|{s7}{s2}
+menu_marshall_selection_candidate_ask|{s15}很快就会为{s23}选出新的元帅。一些领主建议你作为可能的候选人。
+mno_marshall_candidate_accept|让{s15}知道你愿意担任元帅。
+mno_marshall_candidate_reject|告诉大家这几天你太忙了。
+menu_captivity_avoid_wilderness|突然间，你周围的世界都变黑了。几个小时后，你恢复了意识，发现自己在跌倒的地方。你的敌人一定认为你已经死了，然后把你留在那里。然而，你的伤口似乎都没有致命，虽然你感觉很糟糕，但你发现还能走路。你站起来并尝试寻找队伍中的其他幸存者。
+menu_captivity_start_wilderness|存根
+menu_captivity_start_wilderness_surrender|存根
+menu_captivity_start_wilderness_defeat|你刚刚被驼背了。
+menu_captivity_start_castle_surrender|存根
+menu_captivity_start_castle_defeat|存根
+menu_captivity_start_under_siege_defeat|你的敌人俘虏了你。
+menu_captivity_wilderness_taken_prisoner|你的敌人俘虏了你。
+menu_captivity_wilderness_check|存根
+menu_captivity_end_wilderness_escape|在经历了因手机拍照视频而在网络上广为流传的痛苦日子后，你找到了机会并逃离了绑架者！
+menu_captivity_castle_taken_prisoner|你很快就会被城邦包围，他们拿走了你的武器。他们用咒骂和脚踢的方式把你扔进牢房，你必须在那里睡觉，然后他们才会再次放你走。
+menu_captivity_rescue_lord_taken_prisoner|在暴露自己之前，你会尽可能长时间地保持伪装状态。狱警很愤怒，对你进行了野蛮的殴打，然后又把你扔回牢房，天知道要等多久......
+menu_captivity_castle_check|存根
+menu_captivity_end_exchanged_with_prisoner|幸运的是，今天有一场老牌比赛，警察需要他们能得到的所有牢房空间。他们用屁股踢你，把你赶出去。
+menu_captivity_end_propose_ransom|在没有阳光、潮湿的牢房里，你要花很长时间高声唱着可恶的宗派圣歌。突然，一名车站警卫走进你的牢房，提出了一个提议；他提议只要你闭嘴并规矩点就可以释放你。你决定...
+mno_captivity_end_ransom_accept|接受报价。
+mno_captivity_end_ransom_deny|拒绝，大声唱歌。
+menu_captivity_castle_remain|在牢房的黑暗中又过了很多天。你尽你所能地度过难关，忍受看守的踢打和其他囚犯的性挑逗，看着你营养不良的身体因缺乏补品酒而越来越虚弱......
+menu_kingdom_army_quest_report_to_army|{s8}发来消息说他希望你加入他的新军事行动。你需要带至少{reg13}的士兵到军队，如果你没有足够的士兵，我们会指示你尽快招募更多的士兵。
+menu_kingdom_army_quest_messenger|{s8}发送消息，表示他希望与您讨论他需要执行的任务。他请求你尽快来看他。
+menu_kingdom_army_quest_join_siege_order|{s8}发出消息，你将加入围攻{s9}，准备全面进攻。你的部队将不惜一切代价夺取{s9}。
+menu_kingdom_army_follow_failed|你违抗了命令，没有遵守{s8}。他一怒之下将你从军队中解散，并发出严厉警告，你的行为不会被忘记。
+menu_invite_player_to_faction_without_center|您收到了一份友谊的邀请！{s9}的^^{s8}派了信使给你带来一封他亲手写的信。如果你能读书就好了！你的朋友告诉你，信中说你将有幸成为{lord/lady}的{s9}朋友，而作为回报{s8}你必须与他会面，并帮助他对抗他的敌人，尽管他没有为你提供 Boss 的职位。如果你让他推它，他会很生气...
+mno_faction_accept|接受！
+mno_faction_reject|拒绝邀请。
+menu_invite_player_to_faction|您收到了一份友谊的邀请！{s9}的^^{s8}派了信使给你带来一封他亲手写的信。如果你能读书就好了！你的朋友告诉你，信中说你将有幸成为{lord/lady}的{s9}朋友，而作为回报{s8}你必须与他会面，并帮助他对抗他的敌人，尽管他没有为你提供 Boss 的职位。如果你让他推它，他会很生气...
+menu_invite_player_to_faction_accepted|为了成为他的伴侣，你必须和{s3}喝一杯。你必须先找到他。{s5}
+menu_question_peace_offer|您收到和平提议^^{s1}为您提供和平协议。你的答案是什么？
+mno_peace_offer_accept|接受
+mno_peace_offer_reject|拒绝
+menu_notification_truce_expired|停 战 协 定 到 期 ^^{s1}和 {s2}之 间 的 停 战 协 定 已 经 到 期 。 
+menu_notification_feast_quest_expired|{s10}
+menu_notification_sortie_possible|敌 报 ： 已 经 在 {s4}的 城 墙 外 发 现 敌 人 。 {s5}和 其 他 领 主 正 准 备 出 击 。 如 果 愿 意 的 话 你 可 以 加 入 他 们 。 
+menu_notification_casus_belli_expired|王 国 没 有 回 应 ^^{s1}没 有 回 应 {s2}的 挑 衅 ， 这 导 致 {s3}在 {reg4?她 :他 }手 下 的 好 战 派 中 威 信 扫 地 … … ^
+menu_notification_lord_defects|背 叛 ： {s4}已 经 抛 弃 了 {s5}并 且 加 入 了 {s7}， 带 着 {reg4?她 :他 }的 封 地 一 起 
+menu_notification_treason_indictment|叛 国 控 告 ^^{s9}
+menu_notification_border_incident|边 界 冲 突 ^^ 有 消 息 传 来 ， {s9}。 虽 然 传 言 真 假 未 知 ， 但 有 件 事 是 确 定 的 — — 这 件 看 来 很 小 的 事 件 在 {s4}内 部 已 经 掀 起 轩 然 大 波 ， 使 得 与 {s3}的 战 争 一 触 即 发 … … 
+menu_notification_player_faction_active|现在，你以暴民的名义拥有了一块地区，而不忠于任何其他人，就像一个一无所知的疯狂暴发户混蛋。尽情享受吧，但请记住，这片土地的老板会千方百计地除掉你。如果没有城邦的保护，你可能会发现生活非常困难。
+mno_appoint_spouse|任 命 你 的 夫 人 ， {s10}… … 
+mno_appoint_npc1|任 命 {s10}
+mno_appoint_npc2|任 命 {s10}
+mno_appoint_npc3|任 命 {s10}
+mno_appoint_npc4|任 命 {s10}
+mno_appoint_npc5|任 命 {s10}
+mno_appoint_npc6|任 命 {s10}
+mno_appoint_npc7|任 命 {s10}
+mno_appoint_npc8|任 命 {s10}
+mno_appoint_npc9|任 命 {s10}
+mno_appoint_npc10|任 命 {s10}
+mno_appoint_npc11|任 命 {s10}
+mno_appoint_npc12|任 命 {s10}
+mno_appoint_npc13|任 命 {s10}
+mno_appoint_npc14|任 命 {s10}
+mno_appoint_npc15|任 命 {s10}
+mno_appoint_npc16|任 命 {s10}
+mno_appoint_default|任 命 当 地 的 杰 出 人 才 … … 
+menu_minister_confirm|{s9}正 在 你 {s12}的 大 厅 里 。 你 要 时 时 考 虑 避 免 一 些 未 确 定 的 ， 会 削 弱 你 的 权 力 的 争 议 。 
+menu_notification_court_lost|{s12}
+menu_notification_player_faction_deactive|你不再拥有任何土地。
+menu_notification_player_wedding_day|{s8}想 告 诉 你 ， 将 于 {s10}举 行 的 你 的 婚 礼 ， 已 经 准 备 就 绪 ， 期 待 你 尽 快 出 席 。 
+menu_notification_player_kingdom_holds_feast|{s11}
+menu_notification_center_under_siege|{s1}被{s3}的{s2}围攻！
+menu_notification_village_raided|敌人摧毁了封地^^{s1}已被{s2}或{s3}袭击！
+menu_notification_village_raid_started|你的村庄受到攻击！{s3}的^^{s2}正在浪费{s1}。
+menu_notification_one_faction_left|一派征服大阪^^{s1}击败了所有对手，成为唯一的王国。
+menu_notification_oath_renounced_faction_defeated|你的旧派系被击败了^^你赢得了对{s1}的战斗！这结束了你在放弃对他们的誓言后开始的斗争。
+menu_notification_center_lost|失去了遗产^^您失去了{s1}至{s2}。
+menu_notification_troop_left_players_faction|背叛！^^{s1}已离开{s2}并加入{s3}。
+menu_notification_troop_joined_players_faction|好消息！^^{s1}已离开{s2}并加入{s3}。
+menu_notification_war_declared|宣战^^{s1}已向{s2}宣战！
+menu_notification_peace_declared|和平协议^^{s1}和{s2}已经和平了！
+menu_notification_faction_defeated|派系已被消灭^^{s1}不再存在！
+menu_notification_rebels_switched_to_faction|叛乱成功^^你的叛乱胜利了！您的派系现在拥有{s11}头衔的唯一所有权，{s12}是唯一的统治者。
+menu_notification_player_should_consult|你 的 首 席 大 臣 传 话 来 说 ， 王 国 内 部 有 些 问 题 正 在 酝 酿 ， 如 果 不 处 理 的 话 会 逐 渐 威 胁 到 你 的 王 权 。 你 必 须 尽 早 与 他 磋 商 一 下 。 
+menu_notification_player_feast_in_progress|筹 备 宴 会 ^^ 你 的 夫 人 正 在 {s11}的 大 厅 里 筹 备 宴 会 。 
+menu_notification_lady_requests_visit|一 位 老 妇 人 找 到 了 你 的 部 队 ， 给 了 你 手 下 一 封 纯 蜡 密 封 着 的 信 。 地 址 是 写 给 你 的 。 当 你 打 这 封 信 时 ， 发 现 是 {s15}写 来 的 。 上 面 说 ：“ 上 次 来 访 ， 相 聚 甚 欢 。 {s14}。 我 现 在 {s10}， {s12}。” 
+menu_garden|{s12}
+mno_nurse|在 泉 水 边 等 待 
+menu_kill_local_merchant_begin|你发现了受害者并跟随他，观察他拐过一个拐角进入一条黑暗的小巷。这肯定是你攻击他的最佳机会。
+menu_debug_alert_from_s65|调 试 警 报 ： {s65}
+menu_auto_return_to_map|存根
+menu_bandit_lair|{s3}
+mno_continue_1|进 攻 贼 巢 … … 
+mno_leave_no_attack|离 开 … … 
+mno_leave_victory|继 续 … … 
+mno_leave_defeat|继 续 … … 
+menu_notification_player_faction_political_issue_resolved|经 过 和 王 国 贵 族 们 的 商 议 ， {s10}已 经 决 定 授 予 {s12}{s11}。 
+menu_notification_player_faction_political_issue_resolved_for_player|经 过 和 王 国 贵 族 们 的 商 议 ， {s10}已 经 决 定 授 予 你 {s11}。 你 可 以 拒 绝 这 项 任 命 ， 但 是 这 也 许 意 味 着 短 时 间 内 你 不 会 再 收 到 其 它 任 何 授 予 。 {s12}
+mno_accept|接 受 任 命 
+mno_decline|拒 绝 任 命 
+menu_start_phase_3|{s16}^^ 当 来 到 {s1}的 旅 馆 的 时 候 ， 你 已 经 疲 惫 不 堪 ， 很 快 就 睡 着 了 。 然 而 ， 在 黎 明 来 临 之 前 你 就 醒 来 了 ， 迫 不 及 待 地 打 量 着 四 周 的 环 境 。 你 大 胆 地 走 上 了 无 人 的 街 头 。 突 然 ， 你 听 到 了 一 个 声 音 ， 脖 子 上 的 汗 毛 不 由 得 全 竖 了 起 来 — — 那 是 刀 剑 出 鞘 的 刺 耳 的 声 音 … … 
+menu_start_phase_4|{s11}
+menu_lost_tavern_duel|{s11}
+menu_establish_court|要 将 {s4}建 为 你 的 都 城 需 要 重 新 翻 修 一 番 。 具 体 来 说 ， 你 需 要 一 套 工 具 以 及 一 卷 天 鹅 绒 。 也 许 还 需 要 花 点 时 间 来 让 你 的 一 些 部 下 重 新 部 署 一 下 这 里 。 你 要 继 续 … … 吗 ？ 
+mno_establish|将 {s4}建 为 你 的 都 城 
+menu_notification_relieved_as_marshal|{s4}想 要 通 知 你 不 再 需 要 你 继 续 … … 担 当 元 帅 之 职 了 。 不 过 ， 在 过 去 的 {reg4} 天 里 你 为 了 国 家 的 利 益 表 现 英 勇 ， 为 了 表 示 对 你 的 敬 意 ， {reg8?她 :他 } 赏 赐 给 你 {reg5}第 纳 尔 。 
+mno_tutorial_cheat|欺骗！
+mno_cb_cycle_player_fac|改变你的阵营 ({s1})
+mno_cb_cycle_enemy_fac|改变敌方阵营 ({s2})
+mno_cb_cycle_size|改变战斗规模 ({s3})
+mno_cb_cycle_scene|改变战场 ({s4})
+mno_cb_start_battle|大阪风俗之战开始！
+mno_choose_scene|场景选择器
+mno_tutorial_1|教程#1：基本动作和武器选择。{s1}
+mno_tutorial_2|教程#2：用盾牌战斗。{s2}
+mno_tutorial_3|教程#3：没有盾牌的战斗。{s3}
+mno_tutorial_3b|教程 3b
+mno_tutorial_5|教程#5：指挥一队士兵。{s5}
+mno_cheat_faction_orders|作弊：派系命令。
+menu_custom_battle_2|{s16}
+mno_custom_battle_go|开始战斗！
+mno_leave_custom_battle_2|Back to Setup
+menu_auto_return|该菜单自动返回给呼叫者。
+menu_faction_orders|{s9}
+mno_faction_orders_next_faction|选择下一个派系。
+mno_faction_orders_defend|强行防守。
+mno_faction_orders_gather|强行集结军队。
+mno_faction_orders_increase_time|最后进攻时间增加24小时。
+mno_faction_orders_rethink|强制重新思考。
+mno_faction_orders_rethink_all|迫使所有派别重新思考。
+mno_camp_action_1|作弊：四处走走。
+mno_camp_cheat_1|提高玩家的声望。
+mno_action_modify_banner|作弊：修改你的横幅。
+menu_pay_day|{s1}.
+menu_cattle_herd_kill_end|你不应该读这篇文章。
+menu_total_defeat|你不应该读这篇文章...
+menu_battlefields|选择一个字段...
+mno_enter_f1|场1
+mno_enter_f2|场2
+mno_enter_f3|场3
+mno_enter_f4|场4
+mno_enter_f5|场 5
+mno_cheat_castle_start_siege|作弊：围攻{reg6?town:castle}...
+mno_castle_cheat_interior|欺骗！内部的。
+mno_castle_cheat_exterior|欺骗！外部的。
+mno_castle_cheat_town_walls|欺骗！城墙。
+mno_cheat_castle_lead_attack|作弊：即时构建设备。
+mno_village_reports|欺骗！显示报告。
+menu_center_tax|你的救济金到了，再加上一笔危机贷款，金额为{reg1}日元。
+mno_town_talk_tavernkeeper|与酒吧老板（酒馆老板）交谈。
+mno_town_yamikin|参观后巷暗金（高利贷者）。
+mno_town_alley|作弊：去小巷。
+mno_castle_cheat_town_exterior|欺骗！外部的。
+mno_castle_cheat_dungeon|欺骗！监狱。
+mno_cheat_town_start_siege|作弊：围攻{reg6?town:castle}...
+mno_center_reports|欺骗！显示报告。
+mno_sail_from_port|从港口起航。
+mno_go_to_track|作弊：去跟踪。
+mno_go_to_range|作弊：进入范围。
+menu_choose_scenes_0|选择场景：（第 1 页，共 33 页）
+mno_back|回去。
+mno_next|接下来...
+mno_choose_scene_0|营地场景：生成 自动入口点
+mno_choose_scene_1|营地场景赛马场：生成 自动入口点
+mno_choose_scene_2|城堡 10 外观：生成
+mno_choose_scene_3|城堡 10 内部： 室内
+mno_choose_scene_4|城堡 10 监狱：室内
+mno_choose_scene_5|城堡 11 外观：生成
+mno_choose_scene_6|城堡 11 内部：室内
+mno_choose_scene_7|城堡 11 监狱：室内
+mno_choose_scene_8|城堡 12 外观：生成
+mno_choose_scene_9|城堡 12 内部：室内
+mno_choose_scene_10|城堡 12 监狱：室内
+mno_choose_scene_11|城堡 13 外观：生成
+mno_choose_scene_12|城堡 13 内部：室内
+menu_choose_scenes_13|选择场景：（第 2 页，共 33 页）
+mno_previous|上一页...
+mno_choose_scene_13|城堡 13 监狱：室内
+mno_choose_scene_14|城堡 14 外观：生成
+mno_choose_scene_15|城堡 14 内部： 室内
+mno_choose_scene_16|城堡 14 监狱：室内
+mno_choose_scene_17|城堡 15 外观：生成
+mno_choose_scene_18|城堡 15 内部： 室内
+mno_choose_scene_19|城堡 15 监狱：室内
+mno_choose_scene_20|城堡 16 外观：生成
+mno_choose_scene_21|城堡 16 内部： 室内
+mno_choose_scene_22|城堡 16 监狱：室内
+mno_choose_scene_23|城堡 17 外观：生成
+mno_choose_scene_24|城堡 17 内部：室内
+mno_choose_scene_25|城堡 17 监狱：室内
+menu_choose_scenes_26|选择场景：（第 3 页，共 33 页）
+mno_choose_scene_26|城堡 18 外观：生成
+mno_choose_scene_27|城堡 18 内部： 室内
+mno_choose_scene_28|城堡 18 监狱：室内
+mno_choose_scene_29|城堡 19 外观：生成
+mno_choose_scene_30|城堡 19 内部： 室内
+mno_choose_scene_31|城堡 19 监狱：室内
+mno_choose_scene_32|城堡 1 外观：生成
+mno_choose_scene_33|城堡 1 内部：室内
+mno_choose_scene_34|城堡 1 监狱：室内
+mno_choose_scene_35|城堡 20 外观：生成
+mno_choose_scene_36|城堡 20 内部： 室内
+mno_choose_scene_37|城堡 20 监狱：室内
+mno_choose_scene_38|城堡 21 外观：生成
+menu_choose_scenes_39|选择场景：（第 4 页，共 33 页）
+mno_choose_scene_39|21 号城堡内部：室内
+mno_choose_scene_40|城堡 21 监狱：室内
+mno_choose_scene_41|城堡 22 外观：生成
+mno_choose_scene_42|城堡 22 内部： 室内
+mno_choose_scene_43|城堡 22 监狱：室内
+mno_choose_scene_44|城堡 23 外观：生成
+mno_choose_scene_45|城堡 23 内部： 室内
+mno_choose_scene_46|城堡 23 监狱：室内
+mno_choose_scene_47|城堡 24 外观：生成
+mno_choose_scene_48|城堡 24 内部： 室内
+mno_choose_scene_49|Castle 24 监狱：室内
+mno_choose_scene_50|城堡 25 外观：生成
+mno_choose_scene_51|城堡 25 内部： 室内
+menu_choose_scenes_52|选择场景：（第 5 页，共 33 页）
+mno_choose_scene_52|城堡 25 监狱：室内
+mno_choose_scene_53|城堡 26 外观：生成
+mno_choose_scene_54|城堡 26 内部： 室内
+mno_choose_scene_55|城堡 26 监狱：室内
+mno_choose_scene_56|城堡 27 外观：生成
+mno_choose_scene_57|城堡 27 内部：室内
+mno_choose_scene_58|城堡 27 监狱：室内
+mno_choose_scene_59|城堡 28 外观：生成
+mno_choose_scene_60|城堡 28 内部：室内
+mno_choose_scene_61|Castle 28 监狱：室内
+mno_choose_scene_62|城堡 29 外观：生成
+mno_choose_scene_63|城堡 29 内部：室内
+mno_choose_scene_64|城堡 29 监狱：室内
+menu_choose_scenes_65|选择场景：（第 6 页，共 33 页）
+mno_choose_scene_65|城堡 2 外观：生成
+mno_choose_scene_66|城堡 2 内部：室内
+mno_choose_scene_67|城堡 2 监狱：室内
+mno_choose_scene_68|城堡 30 外观：生成
+mno_choose_scene_69|城堡 30 内部： 室内
+mno_choose_scene_70|城堡 30 监狱：室内
+mno_choose_scene_71|城堡 31 外观：生成
+mno_choose_scene_72|城堡 31 内部：室内
+mno_choose_scene_73|城堡 31 监狱：室内
+mno_choose_scene_74|城堡 32 外观：生成
+mno_choose_scene_75|城堡 32 内部： 室内
+mno_choose_scene_76|城堡 32 监狱：室内
+mno_choose_scene_77|城堡 33 外观：生成
+menu_choose_scenes_78|选择场景：（第 7 页，共 33 页）
+mno_choose_scene_78|城堡 33 内部：室内
+mno_choose_scene_79|城堡 33 监狱：室内
+mno_choose_scene_80|城堡 34 外观：生成
+mno_choose_scene_81|城堡 34 内部： 室内
+mno_choose_scene_82|城堡 34 监狱：室内
+mno_choose_scene_83|城堡 35 外观：生成
+mno_choose_scene_84|城堡 35 内部： 室内
+mno_choose_scene_85|城堡 35 监狱：室内
+mno_choose_scene_86|城堡 36 外观：生成
+mno_choose_scene_87|城堡 36 内部： 室内
+mno_choose_scene_88|城堡 36 监狱：室内
+mno_choose_scene_89|城堡 37 外观：生成
+mno_choose_scene_90|城堡 37 内部：室内
+menu_choose_scenes_91|选择场景：（第 8 页，共 33 页）
+mno_choose_scene_91|城堡 37 监狱：室内
+mno_choose_scene_92|城堡 38 外观：生成
+mno_choose_scene_93|城堡 38 内部：生成
+mno_choose_scene_94|城堡 38 监狱：室内
+mno_choose_scene_95|城堡 39 外观：生成
+mno_choose_scene_96|城堡 39 内部：室内
+mno_choose_scene_97|城堡 39 监狱：室内
+mno_choose_scene_98|城堡 3 外观：生成
+mno_choose_scene_99|城堡 3 内部：室内
+mno_choose_scene_100|城堡 3 监狱：室内
+mno_choose_scene_101|城堡 40 外观：生成
+mno_choose_scene_102|城堡 40 内部： 室内
+mno_choose_scene_103|castle 40 监狱：室内
+menu_choose_scenes_104|选择场景：（第 9 页，共 33 页）
+mno_choose_scene_104|城堡 4 外观：生成
+mno_choose_scene_105|城堡 4 内部：室内
+mno_choose_scene_106|城堡 4 监狱：室内
+mno_choose_scene_107|城堡 5 外观：生成
+mno_choose_scene_108|城堡 5 内部：室内
+mno_choose_scene_109|城堡 5 监狱：室内
+mno_choose_scene_110|城堡 6 外观：生成
+mno_choose_scene_111|城堡 6 内部： 室内
+mno_choose_scene_112|城堡 6 监狱：室内
+mno_choose_scene_113|城堡 7 外观：生成
+mno_choose_scene_114|城堡 7 内部：室内
+mno_choose_scene_115|城堡 7 监狱：室内
+mno_choose_scene_116|城堡 8 外观：生成
+menu_choose_scenes_117|选择场景：（第 10 页，共 33 页）
+mno_choose_scene_117|城堡 8 内部：室内
+mno_choose_scene_118|城堡 8 监狱：室内
+mno_choose_scene_119|城堡 9 外观：生成
+mno_choose_scene_120|城堡 9 内部：室内
+mno_choose_scene_121|城堡 9 监狱：室内
+mno_choose_scene_122|谈话场景
+mno_choose_scene_123|多拉克要塞：生成
+mno_choose_scene_124|字段 1：生成
+mno_choose_scene_125|字段 2：生成
+mno_choose_scene_126|字段 3：生成
+mno_choose_scene_127|字段 4：生成
+mno_choose_scene_128|字段 5：生成
+mno_choose_scene_129|四路客栈：生成
+menu_choose_scenes_130|选择场景：（第 11 页，共 33 页）
+mno_choose_scene_130|新手场地：室内
+mno_choose_scene_131|快速战斗1：生成
+mno_choose_scene_132|快速战斗2：生成
+mno_choose_scene_133|快战3：生成
+mno_choose_scene_134|快战4：生成
+mno_choose_scene_135|快战5：生成
+mno_choose_scene_136|快战6：生成
+mno_choose_scene_137|快战7：生成
+mno_choose_scene_138|随机场景：生成 自动入口点
+mno_choose_scene_139|随机场景沙漠：生成 自动入口点
+mno_choose_scene_140|随机场景沙漠森林：生成 自动入口点
+mno_choose_scene_141|随机场景普通：生成 自动入口点
+mno_choose_scene_142|随机场景平原森林：生成 自动入口点
+menu_choose_scenes_143|选择场景：（第 12 页，共 33 页）
+mno_choose_scene_143|随机场景雪：生成 自动入口点
+mno_choose_scene_144|随机场景雪林：生成 自动入口点
+mno_choose_scene_145|随机场景草原：生成
+mno_choose_scene_146|随机场景草原森林：生成 自动入口点
+mno_choose_scene_147|reserved10
+mno_choose_scene_148|reserved11
+mno_choose_scene_149|保留12：室内
+mno_choose_scene_150|保留4：生成
+mno_choose_scene_151|保留5：生成
+mno_choose_scene_152|保留6：生成
+mno_choose_scene_153|保留7：生成
+mno_choose_scene_154|保留8：生成
+mno_choose_scene_155|保留9：室内
+menu_choose_scenes_156|选择场景：（第 13 页，共 33 页）
+mno_choose_scene_156|盐矿：生成
+mno_choose_scene_157|测试场景：生成
+mno_choose_scene_158|快乐的野猪：室内
+mno_choose_scene_159|镇10胡同：生成
+mno_choose_scene_160|城镇 10 竞技场：生成
+mno_choose_scene_161|城镇 10 城堡：生成
+mno_choose_scene_162|城镇 10 中心：生成
+mno_choose_scene_163|镇 10 监狱：室内
+mno_choose_scene_164|镇 10 商店：室内
+mno_choose_scene_165|镇 10 酒馆：室内
+mno_choose_scene_166|城镇 10 墙：生成
+mno_choose_scene_167|镇11胡同：生成
+mno_choose_scene_168|城镇 11 竞技场：生成
+menu_choose_scenes_169|选择场景：（第 14 页，共 33 页）
+mno_choose_scene_169|第11镇城堡：室内
+mno_choose_scene_170|镇11中心：生成
+mno_choose_scene_171|第11镇监狱：室内
+mno_choose_scene_172|镇 11 商店：室内
+mno_choose_scene_173|镇 11 酒馆：室内
+mno_choose_scene_174|城镇 11 墙：生成
+mno_choose_scene_175|镇12胡同：生成
+mno_choose_scene_176|城镇 12 竞技场：生成
+mno_choose_scene_177|镇12城堡：室内
+mno_choose_scene_178|镇12中心：生成
+mno_choose_scene_179|镇12监狱：室内
+mno_choose_scene_180|镇12店：室内
+mno_choose_scene_181|镇12酒馆：室内
+menu_choose_scenes_182|选择场景：（第 15 页，共 33 页）
+mno_choose_scene_182|城镇12墙：生成
+mno_choose_scene_183|镇13胡同：生成
+mno_choose_scene_184|城镇 13 竞技场：生成
+mno_choose_scene_185|镇13城堡：室内
+mno_choose_scene_186|镇13中心：生成
+mno_choose_scene_187|镇13监狱：室内
+mno_choose_scene_188|镇13店：室内
+mno_choose_scene_189|镇13酒馆：室内
+mno_choose_scene_190|城镇 13 堵墙：生成
+mno_choose_scene_191|镇14胡同：生成
+mno_choose_scene_192|城镇 14 竞技场：生成
+mno_choose_scene_193|镇 14 城堡：室内
+mno_choose_scene_194|城镇 14 中心：生成
+menu_choose_scenes_195|选择场景：（第 16 页，共 33 页）
+mno_choose_scene_195|镇14监狱：室内
+mno_choose_scene_196|镇14店：室内
+mno_choose_scene_197|镇 14 酒馆：室内
+mno_choose_scene_198|城镇 14 墙：生成
+mno_choose_scene_199|镇15胡同：生成
+mno_choose_scene_200|城镇 15 竞技场：生成
+mno_choose_scene_201|镇 15 城堡：室内
+mno_choose_scene_202|城镇 15 中心：生成
+mno_choose_scene_203|镇15监狱：室内
+mno_choose_scene_204|镇 15 商店：室内
+mno_choose_scene_205|镇 15 酒馆：室内
+mno_choose_scene_206|城镇 15 墙：生成
+mno_choose_scene_207|镇16胡同：生成
+menu_choose_scenes_208|选择场景：（第 17 页，共 33 页）
+mno_choose_scene_208|城镇 16 竞技场：生成
+mno_choose_scene_209|镇16城堡：室内
+mno_choose_scene_210|城镇 16 中心：生成
+mno_choose_scene_211|镇16监狱：室内
+mno_choose_scene_212|镇16店：室内
+mno_choose_scene_213|镇16酒馆：室内
+mno_choose_scene_214|城镇 16 墙：生成
+mno_choose_scene_215|镇17胡同：生成
+mno_choose_scene_216|城镇 17 竞技场：生成
+mno_choose_scene_217|镇 17 城堡：室内
+mno_choose_scene_218|城镇 17 中心：生成
+mno_choose_scene_219|第 17 镇监狱：室内
+mno_choose_scene_220|镇 17 商店：室内
+menu_choose_scenes_221|选择场景：（第 18 页，共 33 页）
+mno_choose_scene_221|镇 17 酒馆：室内
+mno_choose_scene_222|城镇 17 墙：生成
+mno_choose_scene_223|镇18胡同：生成
+mno_choose_scene_224|城镇 18 竞技场：生成
+mno_choose_scene_225|城镇 18 城堡：生成
+mno_choose_scene_226|城镇 18 中心：生成
+mno_choose_scene_227|镇18监狱：室内
+mno_choose_scene_228|镇 18 商店：室内
+mno_choose_scene_229|镇 18 酒馆：室内
+mno_choose_scene_230|城镇 18 墙：生成
+mno_choose_scene_231|镇19胡同：生成
+mno_choose_scene_232|城镇 19 中心：生成
+mno_choose_scene_233|镇 19 商店：室内
+menu_choose_scenes_234|选择场景：（第 19 页，共 33 页）
+mno_choose_scene_234|19号镇酒馆：室内
+mno_choose_scene_235|城镇 19 墙：生成
+mno_choose_scene_236|城镇 1 巷子：生成
+mno_choose_scene_237|城镇 1 竞技场：生成
+mno_choose_scene_238|城镇 1 城堡：室内
+mno_choose_scene_239|城镇 1 中心：生成
+mno_choose_scene_240|镇 1 监狱：室内
+mno_choose_scene_241|镇 1 商店：室内
+mno_choose_scene_242|镇 1 酒馆：室内
+mno_choose_scene_243|城镇 1 城墙：生成
+mno_choose_scene_244|城镇 2 小巷：生成
+mno_choose_scene_245|城镇 2 竞技场：生成
+mno_choose_scene_246|城镇 2 城堡：室内
+menu_choose_scenes_247|选择场景：（第 20 页，共 33 页）
+mno_choose_scene_247|城镇2中心：生成
+mno_choose_scene_248|镇 2 监狱：室内
+mno_choose_scene_249|镇 2 商店：室内
+mno_choose_scene_250|镇 2 酒馆：室内
+mno_choose_scene_251|城镇 2 墙：生成
+mno_choose_scene_252|城镇 3 胡同：生成
+mno_choose_scene_253|城镇 3 竞技场：生成
+mno_choose_scene_254|城镇 3 城堡：室内
+mno_choose_scene_255|城镇 3 中心：生成
+mno_choose_scene_256|镇 3 监狱：室内
+mno_choose_scene_257|镇 3 商店：室内
+mno_choose_scene_258|镇 3 酒馆：室内
+mno_choose_scene_259|城镇 3 墙：生成
+menu_choose_scenes_260|选择场景：（第 21 页，共 33 页）
+mno_choose_scene_260|城镇4胡同：生成
+mno_choose_scene_261|城镇 4 竞技场：生成
+mno_choose_scene_262|镇 4 城堡：室内
+mno_choose_scene_263|城镇4中心：生成
+mno_choose_scene_264|镇 4 监狱：室内
+mno_choose_scene_265|镇 4 商店：室内
+mno_choose_scene_266|镇 4 酒馆：室内
+mno_choose_scene_267|城镇 4 墙：生成
+mno_choose_scene_268|城镇 5 胡同：生成
+mno_choose_scene_269|城镇 5 竞技场：生成
+mno_choose_scene_270|镇 5 城堡：室内
+mno_choose_scene_271|城镇 5 中心：生成
+mno_choose_scene_272|镇 5 监狱：室内
+menu_choose_scenes_273|选择场景：（第 22 页，共 33 页）
+mno_choose_scene_273|镇 5 商店：室内
+mno_choose_scene_274|镇 5 酒馆：室内
+mno_choose_scene_275|城镇 5 墙：生成
+mno_choose_scene_276|城镇 6 巷：生成
+mno_choose_scene_277|城镇 6 竞技场：生成
+mno_choose_scene_278|镇 6 城堡：室内
+mno_choose_scene_279|镇6中心：生成
+mno_choose_scene_280|镇 6 监狱：室内
+mno_choose_scene_281|镇 6 商店：室内
+mno_choose_scene_282|镇 6 酒馆：室内
+mno_choose_scene_283|城镇 6 墙：生成
+mno_choose_scene_284|镇 7 胡同：生成
+mno_choose_scene_285|城镇 7 竞技场：生成
+menu_choose_scenes_286|选择场景：（第 23 页，共 33 页）
+mno_choose_scene_286|镇 7 城堡：室内
+mno_choose_scene_287|镇7中心：生成
+mno_choose_scene_288|镇 7 监狱：室内
+mno_choose_scene_289|镇 7 商店：室内
+mno_choose_scene_290|镇 7 酒馆：室内
+mno_choose_scene_291|城镇 7 墙：生成
+mno_choose_scene_292|镇8胡同：生成
+mno_choose_scene_293|城镇 8 竞技场：生成
+mno_choose_scene_294|镇 8 城堡：室内
+mno_choose_scene_295|镇8中心：生成
+mno_choose_scene_296|镇 8 监狱：室内
+mno_choose_scene_297|镇 8 商店：室内
+mno_choose_scene_298|镇 8 酒馆：室内
+menu_choose_scenes_299|选择场景：（第 24 页，共 33 页）
+mno_choose_scene_299|城镇 8 墙：生成
+mno_choose_scene_300|镇9胡同：生成
+mno_choose_scene_301|城镇 9 竞技场：生成
+mno_choose_scene_302|镇 9 城堡：室内
+mno_choose_scene_303|镇9中心：生成
+mno_choose_scene_304|第 9 镇监狱：室内
+mno_choose_scene_305|镇 9 商店：室内
+mno_choose_scene_306|9号镇酒馆：室内
+mno_choose_scene_307|城镇 9 墙：生成
+mno_choose_scene_308|训练场：生成
+mno_choose_scene_309|训练场马场1：生成
+mno_choose_scene_310|训练场马场2：生成
+mno_choose_scene_311|训练场马场 3：生成
+menu_choose_scenes_312|选择场景：（第 25 页，共 33 页）
+mno_choose_scene_312|训练场马场4：生成
+mno_choose_scene_313|训练场马场5：生成
+mno_choose_scene_314|训练场远程近战1：生成
+mno_choose_scene_315|训练场远程近战2：生成
+mno_choose_scene_316|训练场远程近战3：生成
+mno_choose_scene_317|训练场远程近战4：生成
+mno_choose_scene_318|训练场远程近战5：生成
+mno_choose_scene_319|教程1：室内
+mno_choose_scene_320|教程2：室内
+mno_choose_scene_321|教程3：室内
+mno_choose_scene_322|教程4：生成
+mno_choose_scene_323|教程 5：生成
+mno_choose_scene_324|村庄1：生成
+menu_choose_scenes_325|选择场景：（第 26 页，共 33 页）
+mno_choose_scene_325|村庄 10：生成
+mno_choose_scene_326|村庄 11：生成
+mno_choose_scene_327|村庄 12：生成
+mno_choose_scene_328|村庄 13：生成
+mno_choose_scene_329|村庄 14：生成
+mno_choose_scene_330|村庄 15：生成
+mno_choose_scene_331|村庄 16：生成
+mno_choose_scene_332|村庄 17: 生成
+mno_choose_scene_333|村庄 18：生成
+mno_choose_scene_334|村庄 19: 生成
+mno_choose_scene_335|村庄2：生成
+mno_choose_scene_336|村庄 20：生成
+mno_choose_scene_337|21号村：生成
+menu_choose_scenes_338|选择场景：（第 27 页，共 33 页）
+mno_choose_scene_338|22号村：生成
+mno_choose_scene_339|23号村：生成
+mno_choose_scene_340|24号村：生成
+mno_choose_scene_341|25号村：生成
+mno_choose_scene_342|26号村：生成
+mno_choose_scene_343|27号村：生成
+mno_choose_scene_344|28号村：生成
+mno_choose_scene_345|村庄 29: 生成
+mno_choose_scene_346|村庄 3：生成
+mno_choose_scene_347|村庄 30：生成
+mno_choose_scene_348|31号村：生成
+mno_choose_scene_349|村庄 32：生成
+mno_choose_scene_350|村庄 33：生成
+menu_choose_scenes_351|选择场景：（第 28 页，共 33 页）
+mno_choose_scene_351|村庄 34：生成
+mno_choose_scene_352|村庄 35: 生成
+mno_choose_scene_353|村庄 36: 生成
+mno_choose_scene_354|37号村：生成
+mno_choose_scene_355|村庄 38：生成
+mno_choose_scene_356|村庄 39: 生成
+mno_choose_scene_357|村庄 4：生成
+mno_choose_scene_358|村庄 40: 生成
+mno_choose_scene_359|41号村：生成
+mno_choose_scene_360|42号村：生成
+mno_choose_scene_361|43号村：生成
+mno_choose_scene_362|44号村：生成
+mno_choose_scene_363|45号村：生成
+menu_choose_scenes_364|选择场景：（第 29 页，共 33 页）
+mno_choose_scene_364|46号村：生成
+mno_choose_scene_365|47号村：生成
+mno_choose_scene_366|48号村：生成
+mno_choose_scene_367|49号村：生成
+mno_choose_scene_368|村庄 5：生成
+mno_choose_scene_369|村庄 50: 生成
+mno_choose_scene_370|51号村：生成
+mno_choose_scene_371|52号村：生成
+mno_choose_scene_372|53号村：生成
+mno_choose_scene_373|54号村：生成
+mno_choose_scene_374|55号村：生成
+mno_choose_scene_375|56号村：生成
+mno_choose_scene_376|57号村：生成
+menu_choose_scenes_377|选择场景：（第 30 页，共 33 页）
+mno_choose_scene_377|58号村：生成
+mno_choose_scene_378|59号村：生成
+mno_choose_scene_379|村庄 6：生成
+mno_choose_scene_380|村庄 60: 生成
+mno_choose_scene_381|61号村：生成
+mno_choose_scene_382|62号村：生成
+mno_choose_scene_383|63号村：生成
+mno_choose_scene_384|64号村：生成
+mno_choose_scene_385|65号村：生成
+mno_choose_scene_386|66号村：生成
+mno_choose_scene_387|67号村：生成
+mno_choose_scene_388|68号村：生成
+mno_choose_scene_389|69号村：生成
+menu_choose_scenes_390|选择场景：（第 31 页，共 33 页）
+mno_choose_scene_390|村庄 7：生成
+mno_choose_scene_391|70号村：生成
+mno_choose_scene_392|71号村：生成
+mno_choose_scene_393|72号村：生成
+mno_choose_scene_394|73号村：生成
+mno_choose_scene_395|74号村：生成
+mno_choose_scene_396|75号村：生成
+mno_choose_scene_397|76号村：生成
+mno_choose_scene_398|77号村：生成
+mno_choose_scene_399|78号村：生成
+mno_choose_scene_400|79号村：生成
+mno_choose_scene_401|村庄 8：生成
+mno_choose_scene_402|80号村：生成
+menu_choose_scenes_403|选择场景：（第 32 页，共 33 页）
+mno_choose_scene_403|81号村：生成
+mno_choose_scene_404|82号村：生成
+mno_choose_scene_405|83号村：生成
+mno_choose_scene_406|84号村：生成
+mno_choose_scene_407|85号村：生成
+mno_choose_scene_408|86号村：生成
+mno_choose_scene_409|87号村：生成
+mno_choose_scene_410|88号村：生成
+mno_choose_scene_411|89号村：生成
+mno_choose_scene_412|村庄 9：生成
+mno_choose_scene_413|90号村：生成
+mno_choose_scene_414|zendar 竞技场：生成
+mno_choose_scene_415|zendar中心：生成
+menu_choose_scenes_416|选择场景：（第 33 页，共 33 页）
+mno_choose_scene_416|赞达尔商人：室内
+menu_yamikin_office|弹珠机游戏厅上方的一间昏暗的混凝土办公室。外面的霓虹灯在嗡嗡作响，身穿宽肩西装的贷款人敲着算盘。^^当前暗金债务：{reg1}日元^距下一个十一贷（+10％）利息的天数：{reg2}^逾期周期：{reg3}^^街道规则：十一贷（十天一成利）每10天增加10％。错过一个周期，暗金收债员就会在大阪各地追捕你。
+mno_yamikin_borrow_1000|借1,000日元（东一：每10天+10%）。
+mno_yamikin_borrow_5000|借5,000日元（东一：每10天+10%）。
+mno_yamikin_repay_1000|偿还债务 1,000 日元。
+mno_yamikin_repay_all|偿还全部债务（{reg4}日元）并洗清你的罪名。
+mno_yamikin_leave|离开暗金办公室。
+mno_village_talk_elder|直接与当地老大（町内会长）对话
+mno_tutorial_4|教程 #4：机车与骑乘训练 {s4}
+mno_town_talk_mayor|直接与地区老大（街区代表）对话

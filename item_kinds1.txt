@@ -1,0 +1,4227 @@
+itemsfile version 3
+969
+ itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 0 103 0 90 0 522 528
+ 0
+0
+
+ itm_horse_meat Basashi_(Horse_Sashimi) Basashi_(Horse_Sashimi) 1  raw_meat 0  34078731 0 12 0 40.000000 100 30 0 0 0 0 0 0 0 40 0 0
+ 0
+0
+
+ itm_tutorial_dagger Dagger Dagger 2  dagger_b 0  dagger_b_scabbard 3458764513820540928  12664834 9223372072044986383 3 0 1.500000 100 0 0 0 0 0 103 0 40 0 526 528
+ 0
+0
+
+ itm_practice_sword Practice_Sword Practice_Sword 1  practice_sword 0  12976130 9223388529554358287 3 0 1.500000 100 0 0 0 0 0 103 0 90 0 532 534
+ 0
+0
+
+ itm_heavy_practice_sword Heavy_Suburi_Bokuto Heavy_Suburi_Bokuto 1  heavy_practicesword 0  6684675 9223635919737716976 21 0 6.250000 100 0 0 0 0 0 94 0 128 0 536 542
+ 0
+0
+
+ itm_practice_dagger Practice_Dagger Practice_Dagger 1  practice_dagger 0  12730370 9223372037685248015 2 0 0.500000 100 0 0 0 0 0 110 0 47 0 526 528
+ 0
+0
+
+ itm_practice_axe Practice_Axe Practice_Axe 1  hatchet 0  79953922 9223388530091229198 24 262164 2.000000 100 0 0 0 0 0 95 0 75 0 256 536
+ 0
+0
+
+ itm_arena_axe Street_Hatchet Street_Hatchet 1  arena_axe 0  79953922 9223388530091229198 137 262164 1.500000 100 0 0 0 0 0 100 0 69 0 256 536
+ 0
+0
+
+ itm_arena_sword Sparring_Bokuto Sparring_Bokuto 2  arena_sword_one_handed 0  sword_medieval_b_scabbard 3458764513820540928  4194306 9223388564182532111 243 155668 1.500000 100 0 0 0 0 0 99 0 95 0 532 534
+ 0
+0
+
+ itm_arena_sword_two_handed Two-Handed_Kendo_Shinai Two-Handed_Kendo_Shinai 1  arena_sword_two_handed 0  6291459 9223635924301119728 670 155668 2.750000 100 0 0 0 0 0 93 0 110 0 536 542
+ 0
+0
+
+ itm_arena_lance Scaffold_Pole Scaffold_Pole 1  arena_lance 0  11259002428325892 31243728790228224 90 8202 2.500000 100 0 0 0 0 0 96 0 150 0 537 532
+ 0
+0
+
+ itm_practice_staff Practice_Staff Practice_Staff 1  wooden_staff_swup 0  1212547076 4222129415393024 9 0 2.500000 100 0 0 0 0 0 103 0 128 0 530 530
+ 0
+0
+
+ itm_practice_lance Practice_Lance Practice_Lance 1  joust_of_peace_swup 0  2286288900 201326848 18 0 4.250000 100 0 0 0 0 0 58 0 240 0 534 512
+ 0
+0
+
+ itm_practice_shield Practice_Shield Practice_Shield 1  shield_round_a 0  262151 5100273664 20 0 3.500000 100 0 1 0 0 200 100 0 50 0 0 0
+ 0
+0
+
+ itm_practice_bow Practice_Bow Practice_Bow 2  hunting_bow 0  hunting_bow_carry 3458764513820540928  6291464 5905584128 0 655370 1.500000 100 0 0 0 0 0 90 40 0 0 533 0
+ 0
+0
+
+ itm_practice_crossbow Practice_Crossbow Practice_Crossbow 1  crossbow_a 0  6291465 5637160960 0 131082 3.000000 100 0 0 0 0 0 42 68 0 1 544 0
+ 0
+0
+
+ itm_practice_javelin Practice_Javelins Practice_Javelins 2  javelin_new 0  javelins_quiver_new 3458764513820540928  541065226 36507484160 0 4398046781448 5.000000 100 0 0 0 0 0 91 28 75 50 539 0
+ 0
+0
+
+ itm_practice_javelin_melee practice_javelin_melee practice_javelin_melee 1  javelin_new 0  138674180 31243722616212736 0 8202 1.000000 100 0 0 0 0 0 91 0 75 0 526 524
+ 0
+0
+
+ itm_practice_throwing_daggers Throwing_Daggers Throwing_Daggers 1  throwing_dagger_new 0  4194314 131072 0 4398046781448 3.500000 100 0 0 0 0 0 102 25 0 10 528 0
+ 0
+0
+
+ itm_practice_throwing_daggers_100_amount Throwing_Daggers Throwing_Daggers 1  throwing_dagger_new 0  4194314 131072 0 4398046781448 3.500000 100 0 0 0 0 0 102 25 0 100 528 0
+ 0
+0
+
+ itm_practice_horse Practice_Horse Practice_Horse 1  saddle_horse 0  1 0 37 0 0.000000 100 0 10 0 0 0 37 40 0 0 526 0
+ 0
+0
+
+ itm_practice_arrows Practice_Arrows Practice_Arrows 3  arena_arrow 0  flying_arena_arrow 2305843009213693952  quiver 3458764513820540928  5 2147483648 0 4398046511112 1.500000 100 0 0 0 0 0 0 0 95 80 0 0
+ 0
+0
+
+ itm_practice_bolts Practice_Bolts Practice_Bolts 4  bolt 0  flying_bolt 2305843009213693952  bolt_bag 3458764513820540928  bolt_bag_b 3458768911867052032  6 1879048192 0 4398046511112 2.250000 100 0 0 0 0 0 0 0 55 49 0 0
+ 0
+0
+
+ itm_practice_arrows_10_amount Practice_Arrows Practice_Arrows 3  arrow 0  flying_arrow 2305843009213693952  quiver 3458764513820540928  5 2147483648 0 4398046511112 1.500000 100 0 0 0 0 0 0 0 95 10 0 0
+ 0
+0
+
+ itm_practice_arrows_100_amount Practice_Arrows Practice_Arrows 3  arrow 0  flying_arrow 2305843009213693952  quiver 3458764513820540928  5 2147483648 0 4398046511112 1.500000 100 0 0 0 0 0 0 0 95 100 0 0
+ 0
+0
+
+ itm_practice_bolts_9_amount Practice_Bolts Practice_Bolts 4  bolt 0  flying_bolt 2305843009213693952  bolt_bag 3458764513820540928  bolt_bag_b 3458768911867052032  6 1879048192 0 4398046511112 2.250000 100 0 0 0 0 0 0 0 55 9 0 0
+ 0
+0
+
+ itm_practice_boots Practice_Boots Practice_Boots 1  boot_nomad_a 0  536874766 0 11 123731968 1.000000 100 0 0 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_red_tourney_armor Red_Fight-Club_Vest Red_Fight-Club_Vest 1  tourn_armor_a 0  16777229 0 152 0 15.000000 100 0 20 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_tourney_armor Blue_Fight-Club_Vest Blue_Fight-Club_Vest 1  mail_shirt 0  16777229 0 152 0 15.000000 100 0 20 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_green_tourney_armor Green_Fight-Club_Vest Green_Fight-Club_Vest 1  leather_vest 0  16777229 0 152 0 15.000000 100 0 20 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gold_tourney_armor Gold_Fight-Club_Vest Gold_Fight-Club_Vest 1  padded_armor 0  16777229 0 152 0 15.000000 100 0 20 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_red_tourney_helmet Red_Sparring_Headgear Red_Sparring_Headgear 1  flattop_helmet 0  12 0 126 0 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_tourney_helmet Blue_Sparring_Headgear Blue_Sparring_Headgear 1  segmented_helm 0  12 0 126 0 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_green_tourney_helmet Green_Sparring_Headgear Green_Sparring_Headgear 1  hood_c 0  12 0 126 0 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gold_tourney_helmet Gold_Sparring_Headgear Gold_Sparring_Headgear 1  hood_a 0  12 0 126 0 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_shield_red Red_Riot_Buckler Red_Riot_Buckler 1  arena_shield_red 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_arena_shield_blue Blue_Riot_Buckler Blue_Riot_Buckler 1  arena_shield_blue 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_arena_shield_green Green_Riot_Buckler Green_Riot_Buckler 1  arena_shield_green 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_arena_shield_yellow Yellow_Riot_Buckler Yellow_Riot_Buckler 1  arena_shield_yellow 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_arena_armor_white Firearms_Uniform Firearms_Uniform 1  arena_armorW 0  16777229 0 650 704643236 16.000000 100 0 29 13 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_armor_red Long_Shirt Long_Shirt 1  arena_armorR 0  16777229 0 650 704643236 16.000000 100 0 29 13 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_armor_blue Kidotai_Riot_Armor Kidotai_Riot_Armor 1  arena_armorB 0  16777229 0 650 704643236 16.000000 100 0 29 13 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_armor_green Commissioner_Uniform Commissioner_Uniform 1  arena_armorG 0  16777229 0 650 704643236 16.000000 100 0 29 13 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_armor_yellow Puffa_Jacket Puffa_Jacket 1  arena_armorY 0  16777229 0 650 704643236 16.000000 100 0 29 13 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_tunic_white White_Dojo_Gi White_Dojo_Gi 1  arena_tunicW 0  16777229 0 47 123731968 2.000000 100 0 16 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_tunic_red Workman_Overalls Workman_Overalls 1  arena_tunicR 0  16777229 0 27 123731968 2.000000 100 0 16 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_tunic_blue 1990s_Osaka_Police_Uniform 1990s_Osaka_Police_Uniform 1  arena_tunicB 0  16777229 0 27 123731968 2.000000 100 0 16 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_tunic_green Community_Officer_Jacket Community_Officer_Jacket 1  arena_tunicG 0  16777229 0 27 123731968 2.000000 100 0 16 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_tunic_yellow Koban_Patrol_Uniform Koban_Patrol_Uniform 1  arena_tunicY 0  16777229 0 27 123731968 2.000000 100 0 16 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_helmet_red Red_Biker_Helmet Red_Biker_Helmet 1  arena_helmetR 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_helmet_blue Blue_Biker_Helmet Blue_Biker_Helmet 1  arena_helmetB 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_helmet_green Green_Biker_Helmet Green_Biker_Helmet 1  arena_helmetG 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_helmet_yellow Yellow_Biker_Helmet Yellow_Biker_Helmet 1  arena_helmetY 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_steppe_helmet_white White_Hardhat White_Hardhat 1  steppe_helmetW 0  1073741836 0 187 704643238 1.250000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_steppe_helmet_red Red_Hardhat Red_Hardhat 1  steppe_helmetR 0  1073741836 0 187 704643238 1.250000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_steppe_helmet_blue Blue_Hardhat Blue_Hardhat 1  steppe_helmetB 0  1073741836 0 187 704643238 1.250000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_steppe_helmet_green Green_Hardhat Green_Hardhat 1  steppe_helmetG 0  1073741836 0 187 704643238 1.250000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_steppe_helmet_yellow Yellow_Hardhat Yellow_Hardhat 1  steppe_helmetY 0  1073741836 0 187 704643238 1.250000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tourney_helm_white White_Full-Face_Helmet White_Full-Face_Helmet 1  tourney_helmW 0  2147483660 0 760 704643238 2.750000 100 30 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tourney_helm_red Red_Full-Face_Helmet Red_Full-Face_Helmet 1  tourney_helmR 0  2147483660 0 760 704643238 2.750000 100 30 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tourney_helm_blue Blue_Full-Face_Helmet Blue_Full-Face_Helmet 1  tourney_helmB 0  2147483660 0 760 704643238 2.750000 100 30 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tourney_helm_green Green_Full-Face_Helmet Green_Full-Face_Helmet 1  tourney_helmG 0  2147483660 0 760 704643238 2.750000 100 30 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tourney_helm_yellow Yellow_Full-Face_Helmet Yellow_Full-Face_Helmet 1  tourney_helmY 0  2147483660 0 760 704643238 2.750000 100 30 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_turban_red Arena_Turban Arena_Turban 1  tuareg_open 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_turban_blue Arena_Turban Arena_Turban 1  tuareg_open 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_turban_green Arena_Turban Arena_Turban 1  tuareg_open 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arena_turban_yellow Arena_Turban Arena_Turban 1  tuareg_open 0  1073741836 0 187 704643238 1.250000 100 26 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_tactics The_Art_Of_War,_by_Sun_Tzu The_Art_Of_War,_by_Sun_Tzu 1  book_a 0  20 0 4000 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_persuasion The_Game,_by_Neil_Strauss The_Game,_by_Neil_Strauss 1  book_b 0  20 0 5000 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_leadership The_Aftermath,_by_Winston_Churchill The_Aftermath,_by_Winston_Churchill 1  book_d 0  20 0 4200 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_intelligence I_Am_Immensely_Clever,_by_Stephen_Fry I_Am_Immensely_Clever,_by_Stephen_Fry 1  book_e 0  20 0 2900 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_trade My_Life_by_Jodie_Marsh My_Life_by_Jodie_Marsh 1  book_f 0  20 0 3100 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_weapon_mastery Bravo_2_Zero,_by_Andy_McNab Bravo_2_Zero,_by_Andy_McNab 1  book_d 0  20 0 4200 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_engineering Method_of_Mechanical_Theorems Method_of_Mechanical_Theorems 1  book_open 0  20 0 4000 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_wound_treatment_reference Extreme_Body_Modification_(with_pictures) Extreme_Body_Modification_(with_pictures) 1  book_c 0  20 0 3500 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_training_reference How_to_Kick_Fuck_Oot_Folk,_by_Kenny How_to_Kick_Fuck_Oot_Folk,_by_Kenny 1  book_open 0  20 0 3500 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_book_surgery_reference Coolest_Looking_Groin_Injuries,_Vol._12 Coolest_Looking_Groin_Injuries,_Vol._12 1  book_c 0  20 0 3500 0 2.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_spice Speculative_Rolex_&_Art Speculative_Rolex_&_Art 1  spice_sack 0  33619979 0 880 0 40.000000 25 0 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_salt Smuggled_Stimulants_(Shabu) Smuggled_Stimulants_(Shabu) 1  salt_sack 0  65547 0 255 0 50.000000 120 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_oil Kerosene_&_Generator_Fuel Kerosene_&_Generator_Fuel 1  oil 0  33619979 0 450 0 50.000000 60 0 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_pottery Pachinko_Prize_Tokens Pachinko_Prize_Tokens 1  jug 0  65547 0 100 0 50.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_raw_flax Flax_Bundle Flax_Bundle 1  raw_flax 0  65547 0 150 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_linen Secondhand_Office_Suits Secondhand_Office_Suits 1  linen 0  65547 0 250 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wool Import_Cashmere_Fabric Import_Cashmere_Fabric 1  wool_sack 0  65547 0 130 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wool_cloth Wool_Cloth Wool_Cloth 1  wool_cloth 0  65547 0 250 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_raw_silk Raw_Silk Raw_Silk 1  raw_silk_bundle 0  65547 0 600 0 30.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_raw_dyes Dyes Dyes 1  dyes 0  65547 0 200 0 10.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_velvet Golf_Club_Memberships Golf_Club_Memberships 1  velvet 0  65547 0 1025 0 40.000000 30 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_iron Stalled-Tower_Scrap_Rebar Stalled-Tower_Scrap_Rebar 1  iron 0  65547 0 264 0 60.000000 60 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tools Demolition_&_Lockpick_Tools Demolition_&_Lockpick_Tools 1  iron_hammer 0  65547 0 410 0 50.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_raw_leather Hides Hides 1  leatherwork_inventory 0  65547 0 120 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_leatherwork Leatherwork Leatherwork 1  leatherwork_frame 0  65547 0 220 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_raw_date_fruit Date_Fruit Date_Fruit 1  date_inventory 0  34144267 0 120 0 40.000000 100 10 0 0 0 0 0 0 0 10 0 0
+ 0
+0
+
+ itm_furs Seized_Bubble_Fur_Coats Seized_Bubble_Fur_Coats 1  fur_pack 0  65547 0 391 0 40.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wine Bubble-Era_Suntory_Whisky Bubble-Era_Suntory_Whisky 1  amphora_slim 0  33619979 0 220 0 30.000000 60 0 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_ale Asahi_Draft_Beer Asahi_Draft_Beer 1  ale_barrel 0  33619979 0 120 0 30.000000 70 0 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_smoked_fish One_Cup_Ozeki_(Cup_Sake) One_Cup_Ozeki_(Cup_Sake) 1  smoked_fish 0  34144267 0 65 0 15.000000 110 50 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_cheese Cup_Noodles_(Instant_Ramen) Cup_Noodles_(Instant_Ramen) 1  cheese_b 0  34144267 0 75 0 6.000000 110 40 0 0 0 0 0 0 0 30 0 0
+ 0
+0
+
+ itm_honey Seven_Stars_Cigarettes Seven_Stars_Cigarettes 1  honey_pot 0  34144267 0 220 0 5.000000 110 40 0 0 0 0 0 0 0 30 0 0
+ 0
+0
+
+ itm_sausages Alleyway_Yakitori Alleyway_Yakitori 1  sausages 0  34144267 0 85 0 10.000000 110 40 0 0 0 0 0 0 0 40 0 0
+ 0
+0
+
+ itm_cabbages Cabbage Cabbage 1  cabbage 0  34144267 0 30 0 15.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_dried_meat Shinsekai_Kushikatsu Shinsekai_Kushikatsu 1  smoked_meat 0  34144267 0 85 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_apples Lipovitan_D_(Energy_Tonic) Lipovitan_D_(Energy_Tonic) 1  apple_basket 0  34144267 0 44 0 20.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_raw_grapes Grapes Grapes 1  grapes_inventory 0  33619979 0 75 0 40.000000 90 10 0 0 0 0 0 0 0 10 0 0
+ 0
+0
+
+ itm_raw_olives Olives Olives 1  olive_inventory 0  33619979 0 100 0 40.000000 90 10 0 0 0 0 0 0 0 10 0 0
+ 0
+0
+
+ itm_grain Koshihikari_Rice Koshihikari_Rice 1  wheat_sack 0  33619979 0 30 0 30.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_cattle_meat Kobe_Wagyu_Beef Kobe_Wagyu_Beef 1  raw_meat 0  34144267 0 80 0 20.000000 100 80 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_bread Dotonbori_Takoyaki Dotonbori_Takoyaki 1  bread_a 0  34144267 0 50 0 30.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_chicken Glove_Of_Manpunching Glove_Of_Manpunching 1  chicken 0  34144267 0 95 0 10.000000 110 40 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_pork Osaka_Pork_Buns_(551) Osaka_Pork_Buns_(551) 1  pork 0  34144267 0 75 0 15.000000 100 70 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_butter Convenience_Store_Bento Convenience_Store_Bento 1  butter_pot 0  34144267 0 150 0 6.000000 110 40 0 0 0 0 0 0 0 30 0 0
+ 0
+0
+
+ itm_siege_supply Supplies Supplies 1  ale_barrel 0  11 0 96 0 40.000000 70 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_quest_wine Wine Wine 1  amphora_slim 0  11 0 46 0 40.000000 60 0 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_quest_ale Ale Ale 1  ale_barrel 0  11 0 31 0 40.000000 70 0 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_tutorial_sword Sword Sword 2  long_sword 0  scab_longsw_a 3458764513820540928  4194306 9223388564182532111 0 24596 1.500000 100 0 0 0 0 0 100 0 102 0 271 18
+ 0
+0
+
+ itm_tutorial_axe Axe Axe 1  iron_ax 0  73662467 9223635923965575392 0 262164 4.000000 100 0 0 0 0 0 91 0 108 0 256 19
+ 0
+0
+
+ itm_tutorial_spear Spear Spear 1  spear 0  11258999207100420 31243722616212736 0 8202 4.500000 100 0 0 0 0 0 80 0 158 0 275 11
+ 0
+0
+
+ itm_tutorial_club Club Club 1  club 0  4587522 9223388529554358286 0 0 2.500000 100 0 0 0 0 0 95 0 95 0 256 523
+ 0
+0
+
+ itm_tutorial_battle_axe Battle_Axe Battle_Axe 1  battle_ax 0  73662467 9223635923965575392 0 262164 5.000000 100 0 0 0 0 0 88 0 108 0 256 27
+ 0
+0
+
+ itm_tutorial_arrows Arrows Arrows 3  arrow 0  flying_missile 2305843009213693952  quiver 3458764513820540928  5 2147483648 0 4398046511112 3.000000 160 0 0 0 0 0 0 0 95 20 256 0
+ 0
+0
+
+ itm_tutorial_bolts Bolts Bolts 4  bolt 0  flying_missile 2305843009213693952  bolt_bag 3458764513820540928  bolt_bag_b 3458768911867052032  6 1879048192 0 4398046511112 2.250000 90 0 0 0 0 0 0 0 63 18 256 0
+ 0
+0
+
+ itm_tutorial_short_bow Short_Bow Short_Bow 2  short_bow 0  short_bow_carry 3458764513820540928  6291464 5905584128 0 655370 1.000000 100 0 0 0 0 0 98 49 0 0 268 0
+ 0
+0
+
+ itm_tutorial_crossbow Crossbow Crossbow 1  crossbow_a 0  7340041 5637160960 0 131082 3.000000 100 0 0 0 0 0 42 68 0 1 288 0
+ 0
+0
+
+ itm_tutorial_throwing_daggers Throwing_Daggers Throwing_Daggers 1  throwing_dagger 0  4194314 131072 0 4398046511112 3.500000 100 0 0 0 0 0 102 25 0 14 16 0
+ 0
+0
+
+ itm_tutorial_saddle_horse Saddle_Horse Saddle_Horse 1  saddle_horse 0  1 0 0 41876193280 0.000000 90 0 3 0 0 0 38 40 0 0 520 0
+ 0
+0
+
+ itm_tutorial_shield Kite_Shield Kite_Shield 1  shield_kite_a 0  262151 4831838208 118 167772194 2.500000 100 0 1 0 0 480 82 0 150 0 0 0
+ 0
+0
+
+ itm_tutorial_staff_no_attack Staff Staff 1  wooden_staff 0  1212547076 4222129214062592 9 0 3.500000 100 0 0 0 0 0 120 0 115 0 512 512
+ 0
+0
+
+ itm_tutorial_staff Staff Staff 1  wooden_staff 0  1212547076 4222129415393024 9 0 3.500000 100 0 0 0 0 0 120 0 115 0 528 528
+ 0
+0
+
+ itm_sumpter_horse Workhorse_(Haul_Mount) Workhorse_(Haul_Mount) 1  sumpter_horse 0  65537 0 134 41876193280 0.000000 90 0 14 0 1 100 39 37 100 0 521 0
+ 0
+0
+
+ itm_saddle_horse Street_Patrol_Mount Street_Patrol_Mount 2  saddle_horse 0  horse_c 34360000512  65537 0 240 41876193280 0.000000 90 0 8 0 1 100 44 45 104 0 522 0
+ 0
+0
+
+ itm_steppe_horse Bay_Runner_Mount Bay_Runner_Mount 1  steppe_horse 0  65537 0 192 41876193280 0.000000 80 0 10 0 2 120 51 40 98 0 520 0
+ 2
+ 16 17
+0
+
+ itm_arabian_horse_a Desert_Horse Desert_Horse 1  arabian_horse_a 0  65537 0 550 110595670016 0.000000 80 0 10 0 2 110 50 42 100 0 524 0
+ 2
+ 17 20
+0
+
+ itm_courser Old_Police_Horse Old_Police_Horse 1  courser 0  65537 0 600 110595670016 0.000000 70 0 12 0 2 110 44 50 106 0 524 0
+ 0
+0
+
+ itm_arabian_horse_b Sarranid_Horse Sarranid_Horse 1  arabian_horse_b 0  65537 0 700 110595670016 0.000000 80 0 10 0 3 120 54 43 100 0 528 0
+ 1
+ 20
+0
+
+ itm_hunter Police_Horse Police_Horse 2  hunting_horse 0  hunting_horse 34360000512  65537 0 810 110595670016 0.000000 60 0 18 0 3 160 44 43 108 0 536 0
+ 0
+0
+
+ itm_warhorse Armored_Riot_Mount Armored_Riot_Mount 1  warhorse_chain 0  65537 0 1224 110595670016 0.000000 50 0 40 0 4 165 41 40 110 0 540 0
+ 0
+0
+
+ itm_tournament_warhorse Tournament_War_Horse Tournament_War_Horse 1  warhorse_chain 0  1 0 1224 110595670016 0.000000 1 0 40 0 1 165 41 40 110 0 540 0
+ 0
+0
+
+ itm_charger Heavy_Kidotai_Charger Heavy_Kidotai_Charger 2  charger_new 0  charger_plate_1 536870912  65537 0 1811 110595670016 0.000000 40 0 58 0 4 165 44 40 112 0 544 0
+ 2
+ 15 19
+0
+
+ itm_arrows Standard_Arrows Standard_Arrows 3  arrow 0  flying_arrow 2305843009213693952  quiver 3458764513820540928  98309 2147483648 72 4398046511112 3.000000 160 0 0 0 0 0 0 0 95 30 257 0
+ 0
+0
+
+ itm_khergit_arrows Weighted_Carbon_Arrows Weighted_Carbon_Arrows 3  arrow_b 0  flying_arrow_b 2305843009213693952  quiver_b 3458764513820540928  65541 1610612736 410 4398046511112 3.500000 30 0 0 0 0 0 0 0 95 30 259 0
+ 1
+ 17
+0
+
+ itm_barbed_arrows Barbed_Street_Arrows Barbed_Street_Arrows 3  barbed_arrow 0  flying_barbed_arrow 2305843009213693952  quiver_d 3458764513820540928  65541 1610612736 124 4398046511112 3.000000 70 0 0 0 0 0 0 0 95 30 258 0
+ 0
+0
+
+ itm_bodkin_arrows Steel-Tipped_Arrows Steel-Tipped_Arrows 3  piercing_arrow 0  flying_piercing_arrow 2305843009213693952  quiver_c 3458764513820540928  65541 1610612736 350 4398046511112 3.000000 50 0 0 0 0 0 0 0 91 28 259 0
+ 0
+0
+
+ itm_bolts Crossbow_Bolts Crossbow_Bolts 4  bolt 0  flying_bolt 2305843009213693952  bolt_bag 3458764513820540928  bolt_bag_b 3458768911867052032  16875526 1879048192 64 4398046511112 2.250000 90 0 0 0 0 0 0 0 63 29 257 0
+ 0
+0
+
+ itm_steel_bolts Heavy_Steel_Bolts Heavy_Steel_Bolts 3  bolt 0  flying_bolt 2305843009213693952  bolt_bag_c 3458764513820540928  16842758 1879048192 210 4398046511112 2.500000 20 0 0 0 0 0 0 0 63 29 258 0
+ 0
+0
+
+ itm_cartridges Projectiles Projectiles 1  cartridge_a 0  16875538 0 41 4398046511112 2.250000 160 0 0 0 0 0 0 0 3 50 257 0
+ 0
+0
+
+ itm_pilgrim_disguise Dockworker_Disguise Dockworker_Disguise 1  pilgrim_outfit 0  553648141 0 25 123731968 2.000000 100 0 19 8 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_pilgrim_hood Hoodie Hoodie 1  pilgrim_hood 0  536870924 0 35 123731968 1.250000 100 14 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_leather_gloves Black_Leather_Driving_Gloves Black_Leather_Driving_Gloves 1  leather_gloves_L 0  65551 0 90 123731968 0.250000 120 0 2 0 0 0 0 0 0 0 0 0
+ 6
+ 15 16 17 18 19 20
+0
+
+ itm_mail_mittens Steel-Mesh_Work_Gloves Steel-Mesh_Work_Gloves 1  mail_mittens_L 0  65551 0 350 704643236 0.500000 100 0 4 0 0 0 0 0 0 0 0 0
+ 6
+ 15 16 17 18 19 20
+0
+
+ itm_scale_gauntlets Weighted_Knuckle_Gloves Weighted_Knuckle_Gloves 1  scale_gauntlets_b_L 0  65551 0 710 704643236 0.750000 100 0 5 0 0 0 0 0 0 0 0 0
+ 5
+ 16 17 18 20 15
+0
+
+ itm_lamellar_gauntlets Lamellar_Gauntlets Lamellar_Gauntlets 1  scale_gauntlets_a_L 0  65551 0 910 704643236 0.900000 100 0 6 0 0 0 0 0 0 0 0 0
+ 3
+ 16 17 20
+0
+
+ itm_gauntlets Riot_Gloves Riot_Gloves 2  gauntlet_a_L 0  gauntlet_b_L 134217728  65551 0 1040 704643236 1.000000 100 0 7 0 0 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+0
+
+ itm_wrapping_boots Jikatabi_(Split-Toe_Boots) Jikatabi_(Split-Toe_Boots) 1  wrapping_boots_a 0  536940302 0 3 123731968 1.000000 100 0 0 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woolen_hose Work_Socks_&_Sneakers Work_Socks_&_Sneakers 1  woolen_hose_a 0  536940302 0 6 123731968 1.000000 100 0 0 4 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_hose Blue_Canvas_Sneakers Blue_Canvas_Sneakers 1  blue_leggings 0  536940302 0 11 123731968 1.000000 100 0 0 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hunter_boots Rubber_Work_Boots Rubber_Work_Boots 1  hunter_boots_a 0  536940302 0 19 123731968 1.250000 100 0 0 9 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hide_boots Normal_Shoes Normal_Shoes 1  hide_boots_a 0  536940302 0 34 123731968 1.000000 100 0 0 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ankle_boots Steel-Toe_Safety_Shoes Steel-Toe_Safety_Shoes 1  ankle_boots_a 0  536940302 0 75 123731968 1.000000 100 0 0 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nomad_boots Police_Boots Police_Boots 1  nomad_boots_a 0  536940302 0 90 123731968 1.250000 100 0 0 14 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_leather_boots Polished_Dress_Shoes Polished_Dress_Shoes 1  leather_boots_a 0  536940302 0 174 123731968 1.250000 100 0 0 16 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_splinted_leather_greaves Shin-Guard_Biker_Boots Shin-Guard_Biker_Boots 1  leather_greaves_a 0  69390 0 310 704643236 2.000000 100 0 0 21 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mail_chausses Reinforced_Biker_Boots Reinforced_Biker_Boots 1  mail_chausses_a 0  69390 0 530 704643236 3.000000 100 0 0 24 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_splinted_greaves Steel-Shin_Riot_Boots Steel-Shin_Riot_Boots 1  splinted_greaves_a 0  69390 0 853 704643236 2.750000 100 0 0 28 7 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mail_boots Heavy_Industrial_Boots Heavy_Industrial_Boots 1  mail_boots_a 0  69390 0 1250 704643236 3.000000 100 0 0 31 8 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_iron_greaves Heavy_Police_Boots Heavy_Police_Boots 1  iron_greaves_a 0  69390 0 1770 704643236 3.500000 100 0 0 33 9 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_black_greaves Riot_Boots Riot_Boots 1  black_greaves 0  536874766 0 2361 704643236 3.500000 100 0 0 35 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_khergit_leather_boots Khergit_Leather_Boots Khergit_Leather_Boots 1  khergit_leather_boots_dthun 0  536940302 0 120 123731968 1.000000 100 0 0 18 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_sarranid_boots_a Sarranid_Shoes Sarranid_Shoes 1  sarranid_shoes 0  536874766 0 30 123731968 1.000000 100 0 0 8 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_boots_b Sarranid_Leather_Boots Sarranid_Leather_Boots 1  sarranid_boots 0  536940302 0 120 123731968 2.000000 100 0 0 16 0 0 0 0 0 0 0 0
+ 2
+ 20 15
+0
+
+ itm_sarranid_boots_c Plated_Boots Plated_Boots 1  sarranid_camel_boots 0  536940302 0 280 704643238 3.000000 100 0 0 20 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_boots_d Sarranid_Mail_Boots Sarranid_Mail_Boots 1  sarranid_mail_chausses 0  536940302 0 920 704643236 3.000000 100 0 0 30 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_head_cloth Lady_Head_Cloth Lady_Head_Cloth 1  tulbent 0  553651980 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_head_cloth_b Lady_Head_Cloth Lady_Head_Cloth 1  tulbent_b 0  553651980 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sarranid_felt_head_cloth Head_Cloth Head_Cloth 1  common_tulbent 0  536874764 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sarranid_felt_head_cloth_b Head_Cloth Head_Cloth 1  common_tulbent_b 0  536874764 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_lady_dress_ruby Red_Bodycon_Club_Dress Red_Bodycon_Club_Dress 1  lady_dress_r 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_lady_dress_green Emerald_Hostess_Dress Emerald_Hostess_Dress 1  lady_dress_g 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 2
+ 19 15
+0
+
+ itm_lady_dress_blue Sapphire_Bubble-Era_Dress Sapphire_Bubble-Era_Dress 1  lady_dress_b 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_red_dress Red_Dress Red_Dress 1  red_dress 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_brown_dress Brown_Dress Brown_Dress 1  brown_dress 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_green_dress Green_Dress Green_Dress 1  green_dress 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 2
+ 16 17
+0
+
+ itm_khergit_lady_dress Khergit_Lady_Dress Khergit_Lady_Dress 1  khergit_lady_dress 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_khergit_lady_dress_b Khergit_Leather_Lady_Dress Khergit_Leather_Lady_Dress 1  khergit_lady_dress_b 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sarranid_lady_dress Sarranid_Lady_Dress Sarranid_Lady_Dress 1  sarranid_lady_dress 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_lady_dress_b Sarranid_Lady_Dress Sarranid_Lady_Dress 1  sarranid_lady_dress_b 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_common_dress Sarranid_Dress Sarranid_Dress 1  sarranid_common_dress 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_sarranid_common_dress_b Sarranid_Dress Sarranid_Dress 1  sarranid_common_dress_b 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_courtly_outfit Luxury_Double-Breasted_Suit Luxury_Double-Breasted_Suit 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+0
+
+ itm_nobleman_outfit Executive_Pinstripe_Suit Executive_Pinstripe_Suit 1  nobleman_outfit_b 0  553648141 0 348 123731968 4.000000 100 0 15 12 0 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_nomad_armor Street_Tracksuit Street_Tracksuit 1  armor_nomad 0  16842765 0 350 123731968 2.000000 100 0 24 0 0 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_khergit_armor Bosozoku_Biker_Jacket Bosozoku_Biker_Jacket 1  khergit_armor_new 0  16842765 0 338 123731968 2.000000 100 0 24 0 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_leather_jacket Leather_Jacket Leather_Jacket 1  leather_jacket 0  553713677 0 220 123731968 3.000000 100 0 20 0 0 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+0
+
+ itm_rawhide_coat Kamagasaki_Work_Bomber Kamagasaki_Work_Bomber 1  coat_of_plates_b 0  553713677 0 12 123731968 5.000000 100 0 10 0 0 0 0 0 0 0 0 0
+ 2
+ 16 18
+0
+
+ itm_leather_armor School_Uniform School_Uniform 1  tattered_leather_armor_a 0  16842765 0 165 123731968 7.000000 100 0 18 0 0 0 0 0 0 0 0 0
+ 2
+ 19 15
+0
+
+ itm_fur_coat Bubble-Era_Mink_Coat Bubble-Era_Mink_Coat 1  fur_coat 0  553713677 0 117 704643236 6.000000 100 0 13 6 0 0 0 0 0 0 0 0
+ 3
+ 16 18 15
+0
+
+ itm_coat Coat Coat 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_leather_coat Leather_Coat Leather_Coat 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mail_coat Concealed_Kevlar_Trench Concealed_Kevlar_Trench 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_long_mail_coat Long_Kevlar_Overcoat Long_Kevlar_Overcoat 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mail_with_tunic_red Mail_with_Tunic Mail_with_Tunic 1  arena_armorR_new 0  553648141 0 830 704643236 16.000000 100 0 39 8 7 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_mail_with_tunic_green Mail_with_Tunic Mail_with_Tunic 1  arena_armorG_new 0  553648141 0 830 704643236 16.000000 100 0 39 8 7 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_hide_coat Heavy_Leather_Trenchcoat Heavy_Leather_Trenchcoat 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_merchant_outfit Merchant_Outfit Merchant_Outfit 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_homespun_dress Showa_Housewife_Apron_Dress Showa_Housewife_Apron_Dress 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_thick_coat Thick_Coat Thick_Coat 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_coat_with_cape Long_Raincoat Long_Raincoat 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_steppe_outfit Nishinari_Work_Coveralls Nishinari_Work_Coveralls 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nordic_outfit Dockyard_Rain_Slicker Dockyard_Rain_Slicker 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nordic_armor Reinforced_Dockyard_Vest Reinforced_Dockyard_Vest 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hide_armor Thick_Biker_Leather_Vest Thick_Biker_Leather_Vest 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cloaked_tunic Rainproof_Poncho_Jacket Rainproof_Poncho_Jacket 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sleeveless_tunic Workman's_Utility_Vest Workman's_Utility_Vest 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sleeveless_leather_tunic Sleeveless_Biker_Jacket Sleeveless_Biker_Jacket 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_linen_shirt Pleated_Skirt Pleated_Skirt 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wool_coat Wool_Coat Wool_Coat 1  nobleman_outf 0  553648141 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_dress Casual_1990s_One-Piece Casual_1990s_One-Piece 1  dress 0  553713677 0 6 123731968 1.000000 100 0 6 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_dress Office_Lady_Uniform Office_Lady_Uniform 1  blue_dress 0  553713677 0 6 123731968 1.000000 100 0 6 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_peasant_dress Snack-Bar_Hostess_Apron Snack-Bar_Hostess_Apron 1  peasant_dress_b 0  553713677 0 6 123731968 1.000000 100 0 6 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woolen_dress Wooly_Jacket Wooly_Jacket 1  woolen_dress 0  553713677 0 10 123731968 1.750000 100 0 8 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt Bubble-Era_Yakuza_Suit Bubble-Era_Yakuza_Suit 1  shirt 0  553713677 0 3 123731968 1.000000 100 0 5 0 0 0 0 0 0 0 0 0
+ 2
+ 19 15
+0
+
+ itm_linen_tunic Aloha_Shirt_&_Slacks Aloha_Shirt_&_Slacks 1  linen_tunic 0  553713677 0 6 123731968 1.000000 100 0 6 1 0 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_short_tunic Jeans_and_Top Jeans_and_Top 1  rich_tunic_a 0  553648141 0 10 123731968 1.000000 100 0 7 1 0 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+0
+
+ itm_red_shirt Red_Shirt Red_Shirt 1  rich_tunic_a 0  553713677 0 10 123731968 1.000000 100 0 7 1 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_red_tunic Red_Tunic Red_Tunic 1  arena_tunicR_new 0  553713677 0 10 123731968 1.000000 100 0 7 1 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_green_tunic Green_Tunic Green_Tunic 1  arena_tunicG_new 0  553713677 0 10 123731968 1.000000 100 0 7 1 0 0 0 0 0 0 0 0
+ 2
+ 16 19
+0
+
+ itm_blue_tunic Blue_Tunic Blue_Tunic 1  arena_tunicB_new 0  553713677 0 10 123731968 1.000000 100 0 7 1 0 0 0 0 0 0 0 0
+ 1
+ 18
+0
+
+ itm_robe Yukata_Lounge_Robe Yukata_Lounge_Robe 1  robe 0  553713677 0 31 123731968 1.500000 100 0 8 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_coarse_tunic Denim_Coat Denim_Coat 1  coarse_tunic 0  553713677 0 47 123731968 2.000000 100 0 11 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_leather_apron Leather_Apron Leather_Apron 1  leather_apron 0  553713677 0 61 123731968 3.000000 100 0 12 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tabard Neighborhood_Patrol_Vest Neighborhood_Patrol_Vest 1  tabard_a 0  553713677 0 107 123731968 3.000000 100 0 14 6 0 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_leather_vest Worn_Salaryman_Suit Worn_Salaryman_Suit 1  leather_vest 0  553713677 0 146 123731968 4.000000 100 0 15 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_steppe_armor Padded_Construction_Parka Padded_Construction_Parka 1  lamellar_leather 0  16842765 0 195 123731968 5.000000 100 0 16 8 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_gambeson Quilted_Winter_Dokajan Quilted_Winter_Dokajan 1  white_gambeson 0  553713677 0 260 123731968 5.000000 100 0 20 5 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_blue_gambeson Navy_Security_Windbreaker Navy_Security_Windbreaker 1  blue_gambeson 0  553713677 0 270 123731968 5.000000 100 0 21 5 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_red_gambeson Crimson_Bosozoku_Jumper Crimson_Bosozoku_Jumper 1  red_gambeson_a 0  553713677 0 275 123731968 5.000000 100 0 21 5 0 0 0 0 0 0 0 0
+ 3
+ 16 19 15
+0
+
+ itm_padded_cloth Padded_Cotton_Work_Jacket Padded_Cotton_Work_Jacket 1  aketon_a 0  16842765 0 297 123731968 11.000000 100 0 22 6 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_aketon_green Padded_Cloth Padded_Cloth 1  padded_cloth_b 0  16842765 0 297 123731968 11.000000 100 0 22 6 0 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_leather_jerkin Vintage_1990s_Rider_Jacket Vintage_1990s_Rider_Jacket 1  ragged_leather_jerkin 0  553713677 0 321 123731968 6.000000 100 0 23 6 0 0 0 0 0 0 0 0
+ 4
+ 16 17 18 15
+0
+
+ itm_nomad_vest Dark_Corporate_Suit Dark_Corporate_Suit 1  nomad_vest_a 0  553713677 0 360 123731968 7.000000 50 0 22 8 0 0 0 0 0 0 0 0
+ 3
+ 16 17 18
+0
+
+ itm_ragged_outfit Ragged_Outfit Ragged_Outfit 1  ragged_outfit_a_new 0  553713677 0 390 123731968 7.000000 100 0 23 9 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_padded_leather Armored_Biker_Leather_Jacket Armored_Biker_Leather_Jacket 1  padded_leather 0  553713677 0 454 123731968 12.000000 100 0 27 10 0 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+0
+
+ itm_tribal_warrior_outfit Kamagasaki_Reinforced_Jacket Kamagasaki_Reinforced_Jacket 1  tribal_warrior_outfit_a 0  553713677 0 520 123731968 14.000000 100 0 30 10 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_nomad_robe Long_Bosozoku_Coat Long_Bosozoku_Coat 1  nomad_robe_a 0  553713677 0 610 123731968 15.000000 100 0 32 10 0 0 0 0 0 0 0 0
+ 3
+ 16 17 18
+0
+
+ itm_studded_leather_coat Studded_Punk_Leather_Coat Studded_Punk_Leather_Coat 1  leather_armor_a 0  16842765 0 690 704643236 14.000000 100 0 36 10 7 0 0 0 0 0 0 0
+ 4
+ 16 17 18 15
+0
+
+ itm_byrnie Light_Stab-Proof_Vest Light_Stab-Proof_Vest 1  byrnie_a 0  16842765 0 795 704643236 17.000000 100 0 39 6 7 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_haubergeon Haubergeon Haubergeon 1  haubergeon_c 0  16842765 0 863 704643236 18.000000 100 0 41 6 6 0 0 0 0 0 0 0
+ 3
+ 16 18 15
+0
+
+ itm_lamellar_vest Tactical_Plate_Carrier Tactical_Plate_Carrier 1  lamellar_vest_a 0  553713677 0 970 123731968 18.000000 100 0 40 8 7 0 0 0 0 0 0 0
+ 3
+ 16 17 15
+0
+
+ itm_lamellar_vest_khergit Khergit_Lamellar_Vest Khergit_Lamellar_Vest 1  lamellar_vest_b 0  553713677 0 970 123731968 18.000000 100 0 40 8 7 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_mail_shirt Under-Shirt_Kevlar_Mesh Under-Shirt_Kevlar_Mesh 1  mail_shirt_a 0  16842765 0 1040 704643236 19.000000 100 0 37 12 7 0 0 0 0 0 0 0
+ 2
+ 18 15
+0
+
+ itm_mail_hauberk Heavy_Stab-Proof_Jacket Heavy_Stab-Proof_Jacket 1  hauberk_a_new 0  16842765 0 1320 704643236 19.000000 100 0 40 12 7 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+0
+
+ itm_mail_with_surcoat Security_Kevlar_Overcoat Security_Kevlar_Overcoat 1  mail_long_surcoat_new 0  16842765 0 1544 704643236 22.000000 100 0 42 14 7 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_surcoat_over_mail Suit_over_Concealed_Kevlar Suit_over_Concealed_Kevlar 1  surcoat_over_mail_new 0  16842765 0 1720 704643236 22.000000 100 0 43 14 7 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_brigandine_red Brigandine Brigandine 1  brigandine_b 0  16842765 0 1830 704643236 19.000000 100 0 46 12 0 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_lamellar_armor Heavy_Riot_Torso_Armor Heavy_Riot_Torso_Armor 1  lamellar_armor_b 0  16842765 0 2410 704643236 25.000000 100 0 48 13 0 0 0 0 0 0 0 0
+ 2
+ 16 17
+0
+
+ itm_scale_armor Scale_Armor Scale_Armor 1  lamellar_armor_e 0  16842765 0 2558 704643236 25.000000 100 0 52 13 8 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_banded_armor Scrap-Plated_Street_Armor Scrap-Plated_Street_Armor 1  reinf_jerkin 0  16842765 0 2710 704643236 23.000000 100 0 49 14 8 0 0 0 0 0 0 0
+ 2
+ 16 18
+0
+
+ itm_cuir_bouilli Cuir_Bouilli Cuir_Bouilli 1  cuir_bouilli_a 0  16842765 0 3100 704643236 24.000000 100 0 50 15 8 0 0 0 0 0 0 0
+ 2
+ 18 15
+0
+
+ itm_coat_of_plates Ceramic_Ballistic_Vest Ceramic_Ballistic_Vest 1  coat_of_plates 0  16842765 0 3828 704643236 25.000000 100 0 52 16 8 0 0 0 0 0 0 0
+ 2
+ 18 15
+0
+
+ itm_coat_of_plates_red Coat_of_Plates Coat_of_Plates 1  coat_of_plates_red 0  16842765 0 3828 704643236 25.000000 100 0 52 16 8 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_plate_armor Full_Kidotai_Tactical_Suit Full_Kidotai_Tactical_Suit 1  full_plate_armor 0  16842765 0 6553 704643238 27.000000 100 0 55 17 9 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_black_armor Black_Armor Black_Armor 1  black_armor 0  553648141 0 9496 704643238 28.000000 100 0 57 18 10 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_pelt_coat Pelt_Coat Pelt_Coat 1  thick_coat_a 0  16842765 0 14 123731968 2.000000 100 0 9 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_khergit_elite_armor Khergit_Elite_Armor Khergit_Elite_Armor 1  lamellar_armor_d 0  16842765 0 3828 704643236 25.000000 100 0 52 16 8 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_vaegir_elite_armor Vaegir_Elite_Armor Vaegir_Elite_Armor 1  lamellar_armor_c 0  16842765 0 3828 704643236 25.000000 100 0 52 16 8 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_sarranid_elite_armor Sarranid_Elite_Armor Sarranid_Elite_Armor 1  tunic_armor_a 0  553713677 0 3828 704643236 25.000000 100 0 52 16 8 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_dress_a Dress Dress 1  woolen_dress 0  16842765 0 33 123731968 1.000000 100 0 9 9 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sarranid_dress_b Dress Dress 1  woolen_dress 0  16842765 0 33 123731968 1.000000 100 0 9 9 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sarranid_cloth_robe Worn_Robe Worn_Robe 1  sar_robe 0  16842765 0 33 123731968 1.000000 100 0 9 9 0 0 0 0 0 0 0 0
+ 2
+ 17 20
+0
+
+ itm_sarranid_cloth_robe_b Worn_Robe Worn_Robe 1  sar_robe_b 0  16842765 0 33 123731968 1.000000 100 0 9 9 0 0 0 0 0 0 0 0
+ 2
+ 17 20
+0
+
+ itm_skirmisher_armor Skirmisher_Armor Skirmisher_Armor 1  skirmisher_armor 0  16842765 0 74 123731968 3.000000 100 0 15 9 0 0 0 0 0 0 0 0
+ 2
+ 20 15
+0
+
+ itm_archers_vest Archer's_Padded_Vest Archer's_Padded_Vest 1  archers_vest 0  16842765 0 260 123731968 6.000000 100 0 23 12 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_leather_armor Sarranid_Leather_Armor Sarranid_Leather_Armor 1  sarranid_leather_armor 0  16842765 0 650 704643236 9.000000 100 0 32 12 0 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_cavalry_robe Cavalry_Robe Cavalry_Robe 1  arabian_armor_a 0  553713677 0 990 704643236 15.000000 100 0 36 8 7 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_arabian_armor_b Sarranid_Guard_Armor Sarranid_Guard_Armor 1  arabian_armor_b 0  16842765 0 1670 704643236 19.000000 100 0 45 8 8 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_mail_shirt Sarranid_Mail_Shirt Sarranid_Mail_Shirt 1  sarranian_mail_shirt 0  553713677 0 1400 704643236 19.000000 100 0 40 14 7 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_mamluke_mail Mamluke_Mail Mamluke_Mail 1  sarranid_elite_cavalary 0  553713677 0 2900 704643236 24.000000 100 0 48 16 8 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_burlap_tunic Burlap_Tunic Burlap_Tunic 1  shirt 0  16777229 0 5 704643236 1.000000 100 0 3 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_heraldic_mail_with_surcoat Syndicate_Armored_Coat Syndicate_Armored_Coat 1  heraldic_armor_new_a 0  16842765 0 3454 704643236 22.000000 100 0 49 17 7 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 21 1224979098644774912 1224979098644774913 
+
+ itm_heraldic_mail_with_tunic Heraldic_Mail Heraldic_Mail 1  heraldic_armor_new_b 0  16842765 0 3520 704643236 22.000000 100 0 50 16 7 0 0 0 0 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 22 1224979098644774912 1224979098644774913 
+
+ itm_heraldic_mail_with_tunic_b Heraldic_Mail Heraldic_Mail 1  heraldic_armor_new_c 0  16842765 0 3610 704643236 22.000000 100 0 50 16 7 0 0 0 0 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 23 1224979098644774912 1224979098644774913 
+
+ itm_heraldic_mail_with_tabard Faction_Tactical_Vest Faction_Tactical_Vest 1  heraldic_armor_new_d 0  16842765 0 3654 704643236 21.000000 100 0 51 15 7 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 24 1224979098644774912 1224979098644774913 
+
+ itm_turret_hat_ruby Red_1990s_Pillbox_Hat Red_1990s_Pillbox_Hat 1  turret_hat_r 0  1610612748 0 70 123731968 0.500000 100 8 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_turret_hat_blue Blue_1990s_Pillbox_Hat Blue_1990s_Pillbox_Hat 1  turret_hat_b 0  1610612748 0 80 123731968 0.500000 100 8 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_turret_hat_green Barbette Barbette 1  barbette_new 0  1610678284 0 70 123731968 0.500000 100 6 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_head_wrappings head_wrapping head_wrapping 1  head_wrapping_nc 0  1073741836 0 16 56623104 0.250000 100 3 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_court_hat Bubble-Era_Designer_Hat Bubble-Era_Designer_Hat 1  court_hat 0  1610612748 0 80 123731968 0.500000 100 8 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wimple_a Wimple Wimple 1  wimple_a_new 0  1610678284 0 10 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wimple_with_veil Wimple_with_Veil Wimple_with_Veil 1  wimple_b_new 0  1610678284 0 10 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_straw_hat Summer_Straw_Hat Summer_Straw_Hat 1  straw_hat_new 0  536936460 0 9 123731968 1.000000 100 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_common_hood Rain_Hood Rain_Hood 4  hood_a 0  hood_b 0  hood_c 0  hood_d 0  536936460 0 9 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hood_b Hood Hood 1  hood_b 0  536936460 0 9 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hood_c Hood Hood 1  hood_c 0  536936460 0 9 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hood_d Hood Hood 1  hood_d 0  536936460 0 9 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_headcloth Headcloth Headcloth 1  headcloth_a_new 0  536936460 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woolen_hood Knit_Balaclava_Hood Knit_Balaclava_Hood 1  woolen_hood 0  536936460 0 4 123731968 1.000000 100 8 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_arming_cap Helmet_Under-Cap Helmet_Under-Cap 1  arming_cap_a_new 0  536936460 0 5 123731968 1.000000 100 7 0 0 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_fur_hat Winter_Fur_Ushanka Winter_Fur_Ushanka 1  fur_hat_a_new 0  536936460 0 4 123731968 0.500000 100 8 0 0 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_nomad_cap Canvas_Work_Cap Canvas_Work_Cap 1  nomad_cap_a_new 0  536936460 0 6 123731968 0.750000 100 10 0 0 0 0 0 0 0 0 0 0
+ 2
+ 16 17
+0
+
+ itm_nomad_cap_b Nomad_Cap Nomad_Cap 1  nomad_cap_b_new 0  536936460 0 6 123731968 0.750000 100 13 0 0 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_steppe_cap Faded_Baseball_Cap Faded_Baseball_Cap 1  steppe_cap_a_new 0  536936460 0 14 123731968 1.000000 100 14 0 0 0 0 0 0 0 0 0 0
+ 2
+ 16 17
+0
+
+ itm_padded_coif Padded_Liner_Cap Padded_Liner_Cap 1  padded_coif_a_new 0  65548 0 6 123731968 1.000000 100 11 0 0 0 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_woolen_cap Nishinari_Knit_Beanie Nishinari_Knit_Beanie 1  woolen_cap_new 0  536936460 0 2 123731968 1.000000 100 6 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_felt_hat 1990s_Detective_Fedora 1990s_Detective_Fedora 2  felt_hat_a 0  felt_hat_b 251658240  536936460 0 4 123731968 1.000000 100 8 0 0 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_felt_hat_b Felt_Hat Felt_Hat 1  felt_hat_b_new_nc 0  536936460 0 4 123731968 1.000000 100 8 0 0 0 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_leather_cap Leather_Flat_Cap Leather_Flat_Cap 1  leather_cap_a_new 0  536936460 0 8 123731968 1.000000 100 18 0 0 0 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_female_hood Rain_Scarf Rain_Scarf 1  ladys_hood_new 0  536936460 0 9 123731968 1.000000 100 10 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_leather_steppe_cap_a Biker_Leather_Cap Biker_Leather_Cap 1  leather_steppe_cap_a_new 0  65548 0 24 123731968 1.000000 100 15 0 0 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_leather_steppe_cap_b Studded_Biker_Cap Studded_Biker_Cap 1  tattered_steppe_cap_b_new 0  65548 0 36 123731968 1.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_leather_steppe_cap_c Vintage_Moto_Cap Vintage_Moto_Cap 1  steppe_cap_a_new 0  65548 0 51 123731968 1.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_leather_warrior_cap Reinforced_Street_Cap Reinforced_Street_Cap 1  skull_cap_new_b 0  536936460 0 14 123731968 1.000000 100 18 0 0 0 0 0 0 0 0 0 0
+ 2
+ 17 15
+0
+
+ itm_skullcap Steel-Lined_Beanie Steel-Lined_Beanie 1  skull_cap_new_a_nc 0  65548 0 60 704643238 1.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 3
+ 17 18 19
+0
+
+ itm_mail_coif Kevlar_Neck_Hood Kevlar_Neck_Hood 1  mail_coif_new 0  65548 0 71 704643236 1.250000 100 22 0 0 7 0 0 0 0 0 0 0
+ 2
+ 19 15
+0
+
+ itm_footman_helmet Construction_Hardhat Construction_Hardhat 1  skull_cap_new 0  65548 0 95 704643238 1.500000 100 24 0 0 0 0 0 0 0 0 0 0
+ 2
+ 19 15
+0
+
+ itm_nasal_helmet Half-Shell_Scooter_Helmet Half-Shell_Scooter_Helmet 1  nasal_helmet_b 0  65548 0 121 704643238 1.250000 100 26 0 0 7 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_norman_helmet Vintage_Jet_Helmet Vintage_Jet_Helmet 1  norman_helmet_a 0  1073807372 0 147 704643238 1.250000 100 28 0 0 7 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_segmented_helmet Reinforced_Work_Helmet Reinforced_Work_Helmet 1  segmented_helm_new 0  65548 0 174 704643238 1.250000 100 31 0 0 7 0 0 0 0 0 0 0
+ 3
+ 17 18 15
+0
+
+ itm_helmet_with_neckguard Riot_Helmet_with_Neckflap Riot_Helmet_with_Neckflap 1  neckguard_helm_new_nc 0  65548 0 190 704643238 1.500000 100 32 0 0 7 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_flat_topped_helmet Welder's_Steel_Mask Welder's_Steel_Mask 1  flattop_helmet_new_nc 0  65548 0 203 704643238 1.750000 100 33 0 0 7 0 0 0 0 0 0 0
+ 3
+ 16 19 15
+0
+
+ itm_kettle_hat Steel_Civil-Defense_Helmet Steel_Civil-Defense_Helmet 1  kettle_hat_new 0  65548 0 240 704643238 1.750000 100 35 0 0 7 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_spiked_helmet Customized_Bosozoku_Helmet Customized_Bosozoku_Helmet 1  spiked_helmet_new_nc 0  65548 0 278 704643238 2.000000 100 38 0 0 7 0 0 0 0 0 0 0
+ 4
+ 16 17 18 19
+0
+
+ itm_nordic_helmet Dockyard_Safety_Helmet Dockyard_Safety_Helmet 1  helmet_w_eyeguard_new_nc 0  65548 0 340 704643238 2.000000 100 40 0 0 7 0 0 0 0 0 0 0
+ 2
+ 16 18
+0
+
+ itm_khergit_lady_hat Khergit_Lady_Hat Khergit_Lady_Hat 1  khergit_lady_hat 0  1627389964 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_khergit_lady_hat_b Khergit_Lady_Leather_Hat Khergit_Lady_Leather_Hat 1  khergit_lady_hat_b 0  1627389964 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sarranid_felt_hat Sarranid_Felt_Hat Sarranid_Felt_Hat 1  sar_helmet3 0  65548 0 16 123731968 2.000000 100 5 0 0 0 0 0 0 0 0 0 0
+ 2
+ 17 20
+0
+
+ itm_turban Turban Turban 1  tuareg_open 0  65548 0 28 123731968 1.000000 100 11 0 0 0 0 0 0 0 0 0 0
+ 2
+ 17 20
+0
+
+ itm_desert_turban Desert_Turban Desert_Turban 1  tuareg 0  68719542284 0 38 123731968 1.500000 100 14 0 0 0 0 0 0 0 0 0 0
+ 2
+ 20 15
+0
+
+ itm_sarranid_warrior_cap Sarranid_Warrior_Cap Sarranid_Warrior_Cap 1  tuareg_helmet 0  68719542284 0 90 704643238 2.000000 100 19 0 0 7 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_horseman_helmet Horseman_Helmet Horseman_Helmet 1  sar_helmet2 0  65548 0 180 704643238 2.750000 100 25 0 0 7 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_helmet1 Sarranid_Keffiyeh_Helmet Sarranid_Keffiyeh_Helmet 1  sar_helmet1 0  65548 0 290 704643238 2.500000 100 35 0 0 7 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_mail_coif Sarranid_Mail_Coif Sarranid_Mail_Coif 1  tuareg_helmet2 0  65548 0 430 704643238 3.000000 100 41 0 0 7 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_sarranid_veiled_helmet Sarranid_Veiled_Helmet Sarranid_Veiled_Helmet 1  sar_helmet4 0  68719542284 0 810 704643238 3.500000 100 47 0 0 7 0 0 0 0 0 0 0
+ 1
+ 20
+0
+
+ itm_nordic_archer_helmet Nordic_Leather_Helmet Nordic_Leather_Helmet 1  Helmet_A_vs2 0  65548 0 40 704643238 1.250000 100 14 0 0 7 0 0 0 0 0 0 0
+ 1
+ 18
+0
+
+ itm_nordic_veteran_archer_helmet Nordic_Leather_Helmet Nordic_Leather_Helmet 1  Helmet_A 0  65548 0 70 704643238 1.500000 100 20 0 0 7 0 0 0 0 0 0 0
+ 1
+ 18
+0
+
+ itm_nordic_footman_helmet Nordic_Footman_Helmet Nordic_Footman_Helmet 1  Helmet_B_vs2 0  1073807372 0 150 704643238 1.750000 100 30 0 0 7 0 0 0 0 0 0 0
+ 1
+ 18
+0
+
+ itm_nordic_fighter_helmet Nordic_Fighter_Helmet Nordic_Fighter_Helmet 1  Helmet_B 0  1073807372 0 240 704643238 2.000000 100 34 0 0 7 0 0 0 0 0 0 0
+ 2
+ 18 15
+0
+
+ itm_nordic_huscarl_helmet Nordic_Huscarl's_Helmet Nordic_Huscarl's_Helmet 1  Helmet_C_vs2 0  65548 0 390 704643238 2.000000 100 40 0 0 7 0 0 0 0 0 0 0
+ 1
+ 18
+0
+
+ itm_nordic_warlord_helmet Nordic_Warlord_Helmet Nordic_Warlord_Helmet 1  Helmet_C 0  65548 0 880 704643238 2.250000 100 48 0 0 7 0 0 0 0 0 0 0
+ 1
+ 18
+0
+
+ itm_vaegir_fur_cap Cap_with_Fur Cap_with_Fur 1  vaeg_helmet3 0  65548 0 50 704643238 1.000000 100 15 0 0 7 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_vaegir_fur_helmet Vaegir_Helmet Vaegir_Helmet 1  vaeg_helmet2 0  65548 0 110 704643238 2.000000 100 21 0 0 7 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_vaegir_spiked_helmet Spiked_Cap Spiked_Cap 1  vaeg_helmet1 0  65548 0 230 704643238 2.500000 100 32 0 0 7 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_vaegir_lamellar_helmet Helmet_with_Lamellar_Guard Helmet_with_Lamellar_Guard 1  vaeg_helmet4 0  65548 0 360 704643238 2.750000 100 38 0 0 7 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_vaegir_noble_helmet Vaegir_Nobleman_Helmet Vaegir_Nobleman_Helmet 1  vaeg_helmet7 0  65548 0 710 704643238 2.750000 100 45 0 0 7 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_vaegir_war_helmet Vaegir_War_Helmet Vaegir_War_Helmet 1  vaeg_helmet6 0  65548 0 820 704643238 3.000000 100 47 0 0 7 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_vaegir_mask Vaegir_War_Mask Vaegir_War_Mask 1  vaeg_helmet9 0  68719542284 0 950 704643238 3.500000 100 52 0 0 7 0 0 0 0 0 0 0
+ 1
+ 16
+0
+
+ itm_bascinet Visored_Riot_Helmet Visored_Riot_Helmet 3  bascinet_avt_new 0  bascinet_avt_new1 132  bascinet_avt_new2 251658240  65548 0 479 704643238 2.250000 100 45 0 0 8 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_bascinet_2 Bascinet_with_Aventail Bascinet_with_Aventail 1  bascinet_new_a 0  65548 0 479 704643238 2.250000 100 45 0 0 8 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_bascinet_3 Bascinet_with_Nose_Guard Bascinet_with_Nose_Guard 1  bascinet_new_b 0  65548 0 479 704643238 2.250000 100 45 0 0 8 0 0 0 0 0 0 0
+ 2
+ 19 15
+0
+
+ itm_guard_helmet Security_Tactical_Helmet Security_Tactical_Helmet 1  reinf_helmet_new_nc 0  65548 0 555 704643238 2.500000 100 47 0 0 9 0 0 0 0 0 0 0
+ 4
+ 17 18 19 15
+0
+
+ itm_black_helmet Black_SWAT_Helmet Black_SWAT_Helmet 1  black_helm 0  536870924 0 638 704643238 2.750000 100 50 0 0 9 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_full_helm Full_Helm Full_Helm 1  great_helmet_new_b 0  2147549196 0 811 704643238 2.500000 100 51 0 0 10 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_great_helmet Heavy_Ballistic_Helmet Heavy_Ballistic_Helmet 1  great_helmet_new 0  2147549196 0 980 704643238 2.750000 100 53 0 0 10 0 0 0 0 0 0 0
+ 2
+ 19 15
+0
+
+ itm_winged_great_helmet Custom_Painted_Full-Face Custom_Painted_Full-Face 1  maciejowski_helmet_new 0  2147549196 0 1240 704643238 2.750000 100 55 0 0 10 0 0 0 0 0 0 0
+ 3
+ 18 19 15
+0
+
+ itm_wooden_stick Big_Stick Big_Stick 1  wooden_stick 0  4653058 9223388529554358286 4 0 2.500000 100 0 0 0 0 0 99 0 63 0 256 525
+ 0
+0
+
+ itm_cudgel Cudgel Cudgel 1  club_swup 0  4653058 9223388529554358286 4 0 2.500000 100 0 0 0 0 0 99 0 70 0 256 525
+ 0
+0
+
+ itm_hammer Claw_Hammer Claw_Hammer 1  iron_hammer_new 0  274882428930 9223388529554358286 7 262164 2.000000 100 0 0 0 0 0 100 0 55 0 256 536
+ 0
+0
+
+ itm_club Kendo_Bokuto_(Wooden_Sword) Kendo_Bokuto_(Wooden_Sword) 1  club 0  274882560002 9223388529554358286 11 0 2.500000 100 0 0 0 0 0 98 0 70 0 256 532
+ 0
+0
+
+ itm_winged_mace Heavy_Pipe_Wrench Heavy_Pipe_Wrench 1  flanged_mace 0  274882428930 9223388532775583758 122 262164 3.500000 100 0 0 0 0 0 103 0 70 0 256 536
+ 0
+0
+
+ itm_spiked_mace Nailed_Baseball_Bat Nailed_Baseball_Bat 1  spiked_mace_new 0  274882428930 9223388532775583758 180 270356 3.500000 100 0 0 0 0 0 98 0 70 0 256 540
+ 3
+ 16 17 18
+0
+
+ itm_military_hammer Military_Hammer Military_Hammer 1  czekan_b 0  274882428930 9223388532775583758 317 262164 2.000000 100 0 0 0 0 0 95 0 70 0 256 543
+ 1
+ 19
+0
+
+ itm_maul Metal_Sledgehammer Metal_Sledgehammer 1  maul_b 0  313539362819 9223635925844623584 97 262164 6.000000 100 0 0 0 11 0 83 0 69 0 256 548
+ 1
+ 19
+0
+
+ itm_sledgehammer Wooden_Sledgehammer Wooden_Sledgehammer 1  maul_c 0  313539362819 9223635925844623584 101 262164 7.000000 100 0 0 0 12 0 81 0 73 0 256 551
+ 1
+ 19
+0
+
+ itm_warhammer Warhammer Warhammer 1  maul_d 0  313539362819 9223635925844623584 290 262164 9.000000 100 0 0 0 14 0 79 0 68 0 256 557
+ 0
+0
+
+ itm_pickaxe Construction_Pickaxe Construction_Pickaxe 1  rusty_pick_swup 0  4521986 9223388532775583758 27 270356 3.000000 100 0 0 0 0 0 99 0 70 0 256 279
+ 0
+0
+
+ itm_spiked_club Barbed-Wire_Bat Barbed-Wire_Bat 1  spiked_club_swup 0  4456450 9223388532775583758 83 262164 3.000000 100 0 0 0 0 0 97 0 70 0 256 280
+ 0
+0
+
+ itm_fighting_pick Fighting_Pick Fighting_Pick 1  czekan_a 0  4521986 9223388532775583758 108 270356 1.000000 100 0 0 0 0 0 98 0 70 0 256 283
+ 6
+ 15 16 17 18 19 20
+0
+
+ itm_military_pick Military_Pick Military_Pick 1  steel_pick_swup 0  4521986 9223388532775583758 280 270356 1.500000 100 0 0 0 0 0 97 0 70 0 256 287
+ 3
+ 16 19 20
+0
+
+ itm_morningstar Heavy_Chain_&_Spiked_Pipe Heavy_Chain_&_Spiked_Pipe 1  mace_morningstar_new 0  38659227651 9223635922891833582 305 262164 4.500000 100 0 0 0 13 0 95 0 85 0 256 294
+ 1
+ 15
+0
+
+ itm_sickle Gardening_Sickle Gardening_Sickle 1  sickle_swup 0  12926978 9223372036879941646 9 0 1.500000 100 0 0 0 0 0 99 0 47 0 256 20
+ 0
+0
+
+ itm_cleaver Butcher's_Meat_Cleaver Butcher's_Meat_Cleaver 1  cleaver_swup 0  12926978 9223372036879941646 14 0 1.500000 100 0 0 0 0 0 103 0 35 0 256 24
+ 0
+0
+
+ itm_knife Knife Knife 1  peasant_knife_swup 0  12664834 9223372037685248015 18 24596 0.500000 100 0 0 0 0 0 110 0 46 0 269 21
+ 0
+0
+
+ itm_butchering_knife Military_Knife Military_Knife 1  khyber_knife_new 0  12664834 9223372037953683471 23 24596 0.750000 100 0 0 0 0 0 108 0 60 0 273 24
+ 0
+0
+
+ itm_dagger Switchblade_Knife Switchblade_Knife 4  dagger 0  scab_dagger 3458764513820540928  dagger_b 251658240  dagger_b_scabbard 3458764514072199168  12664834 9223372072044986383 37 155668 0.750000 100 0 0 0 0 0 109 0 48 0 275 22
+ 0
+0
+
+ itm_falchion Machete Machete 1  medieval_falchion_b 0  4259842 9223388529822793742 105 24596 2.500000 100 0 0 0 8 0 98 0 73 0 256 30
+ 1
+ 19
+0
+
+ itm_scimitar Curved_Sashimi_Yanagiba Curved_Sashimi_Yanagiba 2  scimitar_a 0  scab_scimeter_a 3458764513820540928  4259842 9223388564182532110 210 155668 1.500000 100 0 0 0 0 0 101 0 97 0 256 30
+ 0
+0
+
+ itm_scimitar_b Elite_Scimitar Elite_Scimitar 2  scimitar_b 0  scab_scimeter_b 3458764513820540928  4259842 9223388564182532110 290 155668 1.500000 100 0 0 0 0 0 100 0 100 0 256 32
+ 2
+ 20 15
+0
+
+ itm_arabian_sword_a Sarranid_Sword Sarranid_Sword 2  arabian_sword_a 0  scab_arabian_sword_a 3458764513820540928  4259842 9223388564182532111 108 155668 1.500000 100 0 0 0 0 0 99 0 100 0 275 26
+ 1
+ 20
+0
+
+ itm_arabian_sword_b Sarranid_Arming_Sword Sarranid_Arming_Sword 2  arabian_sword_b 0  scab_arabian_sword_b 3458764513820540928  4259842 9223388564182532111 218 155668 1.700000 100 0 0 0 0 0 99 0 100 0 275 28
+ 1
+ 20
+0
+
+ itm_sarranid_cavalry_sword Sarranid_Cavalry_Sword Sarranid_Cavalry_Sword 2  arabian_sword_c 0  scab_arabian_sword_c 3458764513820540928  4259842 9223388564182532111 310 155668 1.500000 100 0 0 0 0 0 98 0 106 0 275 28
+ 2
+ 20 15
+0
+
+ itm_arabian_sword_d Sarranid_Guard_Sword Sarranid_Guard_Sword 2  arabian_sword_d 0  scab_arabian_sword_d 3458764513820540928  4259842 9223388564182532111 420 155668 1.700000 100 0 0 0 0 0 99 0 100 0 276 30
+ 1
+ 20
+0
+
+ itm_great_sword Nodachi_(Long_Display_Katana) Nodachi_(Long_Display_Katana) 2  b_bastard_sword_swup 0  scab_bastardsw_b_swup 3458764513820540928  6356995 9223635958660858096 423 155668 2.750000 100 0 0 0 10 0 95 0 125 0 287 39
+ 1
+ 15
+0
+
+ itm_sword_of_war Custom_Yakuza_Odachi Custom_Yakuza_Odachi 2  b_bastard_sword_swup 0  scab_bastardsw_b_swup 3458764513820540928  6356995 9223635958660858096 524 155668 3.000000 100 0 0 0 11 0 94 0 130 0 287 40
+ 0
+0
+
+ itm_hatchet Carpentry_Hatchet Carpentry_Hatchet 1  hatchet_swup 0  80019458 9223388530091229198 13 262164 2.000000 100 0 0 0 0 0 97 0 48 0 256 26
+ 0
+0
+
+ itm_hand_axe Camping_Hand_Axe Camping_Hand_Axe 1  hatchet_swup 0  80019458 9223388530091229198 24 262164 2.000000 100 0 0 0 7 0 95 0 48 0 256 30
+ 0
+0
+
+ itm_fighting_axe Firefighter's_Axe Firefighter's_Axe 1  fighting_ax_new 0  80019458 9223388530091229198 77 262164 2.500000 100 0 0 0 9 0 92 0 84 0 256 31
+ 3
+ 16 18 19
+0
+
+ itm_axe Demolition_Axe Demolition_Axe 1  medieval_battle_axe_b 0  73728003 9223635923965575392 65 262164 4.000000 100 0 0 0 8 0 91 0 92 0 256 32
+ 0
+0
+
+ itm_voulge Long_Concrete_Chopper Long_Concrete_Chopper 1  voulge_new 0  73728003 9223635923965575392 129 262164 4.500000 100 0 0 0 8 0 87 0 124 0 256 35
+ 2
+ 16 15
+0
+
+ itm_battle_axe Heavy_Lumber_Axe Heavy_Lumber_Axe 1  tveirhendr_hedmarkox 0  73728003 9223635923965575392 240 262164 5.000000 100 0 0 0 9 0 88 0 95 0 256 41
+ 3
+ 16 18 19
+0
+
+ itm_war_axe Two-Handed_Fire_Axe Two-Handed_Fire_Axe 1  tveirhendr_danox 0  73728003 9223635923965575392 264 262164 5.000000 100 0 0 0 10 0 86 0 94 0 256 43
+ 3
+ 16 17 18
+0
+
+ itm_sword_two_handed_b Two-Handed_Katana Two-Handed_Katana 1  sword_two_handed_b 0  6356995 9223635924301119728 670 155668 2.750000 100 0 0 0 10 0 97 0 110 0 284 40
+ 0
+0
+
+ itm_sword_two_handed_a Masterwork_Long_Katana Masterwork_Long_Katana 1  sword_two_handed_a 0  6356995 9223635924301119728 1123 155668 2.750000 100 0 0 0 10 0 96 0 120 0 285 42
+ 6
+ 15 16 17 18 19 20
+0
+
+ itm_khergit_sword_two_handed_a Two_Handed_Sabre Two_Handed_Sabre 1  khergit_sword_two_handed_a 0  6356995 9223635924234010848 523 155668 2.750000 100 0 0 0 10 0 96 0 115 0 256 40
+ 1
+ 17
+0
+
+ itm_khergit_sword_two_handed_b Two_Handed_Sabre Two_Handed_Sabre 1  khergit_sword_two_handed_b 0  6356995 9223635924234010848 920 155668 2.750000 100 0 0 0 10 0 96 0 115 0 256 44
+ 1
+ 17
+0
+
+ itm_two_handed_cleaver War_Cleaver War_Cleaver 1  military_cleaver_a 0  6356995 9223635924234010848 640 155668 2.750000 100 0 0 0 10 0 93 0 120 0 0 45
+ 0
+0
+
+ itm_military_cleaver_b Soldier's_Cleaver Soldier's_Cleaver 1  military_cleaver_b 0  4259842 9223388529822793742 193 155668 1.500000 100 0 0 0 0 0 96 0 95 0 256 31
+ 0
+0
+
+ itm_military_cleaver_c Military_Cleaver Military_Cleaver 1  military_cleaver_c 0  4259842 9223388529822793742 263 155668 1.500000 100 0 0 0 0 0 96 0 95 0 256 35
+ 1
+ 19
+0
+
+ itm_military_sickle_a Military_Sickle Military_Sickle 1  military_sickle_a 0  12910594 9223388530091229198 220 262164 1.000000 100 0 0 0 9 0 100 0 75 0 256 282
+ 0
+0
+
+ itm_bastard_sword_a Modified_Iaido_Blade Modified_Iaido_Blade 2  bastard_sword_a 0  bastard_sword_a_scabbard 3458764513820540928  4259843 9223635954298781951 294 155668 2.000000 100 0 0 0 9 0 98 0 101 0 282 35
+ 2
+ 19 15
+0
+
+ itm_bastard_sword_b Heavy_Unregistered_Katana Heavy_Unregistered_Katana 2  bastard_sword_b 0  bastard_sword_b_scabbard 3458764513820540928  4259843 9223635954298781951 526 155668 2.250000 100 0 0 0 9 0 97 0 105 0 283 37
+ 4
+ 16 18 19 15
+0
+
+ itm_one_handed_war_axe_a Steel_Roofers_Hatchet Steel_Roofers_Hatchet 1  one_handed_war_axe_a 0  80019458 9223388530091229198 87 262164 1.500000 100 0 0 0 9 0 98 0 71 0 256 32
+ 2
+ 17 18
+0
+
+ itm_one_handed_battle_axe_a Industrial_Cleaving_Axe Industrial_Cleaving_Axe 1  one_handed_battle_axe_a 0  80019458 9223388530091229198 142 262164 1.500000 100 0 0 0 9 0 98 0 73 0 256 34
+ 1
+ 18
+0
+
+ itm_one_handed_war_axe_b Heavy_Demolition_Hatchet Heavy_Demolition_Hatchet 1  one_handed_war_axe_b 0  80019458 9223388530091229198 190 262164 1.500000 100 0 0 0 9 0 98 0 76 0 256 34
+ 2
+ 17 18
+0
+
+ itm_one_handed_battle_axe_b Reinforced_Fire_Hatchet Reinforced_Fire_Hatchet 1  one_handed_battle_axe_b 0  80019458 9223388530091229198 230 262164 1.750000 100 0 0 0 9 0 98 0 72 0 256 36
+ 1
+ 18
+0
+
+ itm_one_handed_battle_axe_c Forged_Street_Hatchet Forged_Street_Hatchet 1  one_handed_battle_axe_c 0  80019458 9223388530091229198 550 262164 2.000000 100 0 0 0 9 0 98 0 76 0 256 37
+ 1
+ 18
+0
+
+ itm_two_handed_axe Heavy_Demolition_Axe Heavy_Demolition_Axe 1  two_handed_battle_axe_a 0  34433466371 9223635923965575392 90 262164 4.500000 100 0 0 0 10 0 96 0 90 0 256 38
+ 2
+ 16 18
+0
+
+ itm_two_handed_battle_axe_2 Long-Handle_Wrecking_Axe Long-Handle_Wrecking_Axe 1  two_handed_battle_axe_b 0  34433466371 9223635923965575392 152 262164 4.500000 100 0 0 0 10 0 96 0 92 0 256 44
+ 1
+ 16
+0
+
+ itm_shortened_voulge Shortened_Voulge Shortened_Voulge 1  two_handed_battle_axe_c 0  34433466371 9223635923965575392 228 262164 4.500000 100 0 0 0 10 0 92 0 100 0 256 45
+ 1
+ 15
+0
+
+ itm_great_axe Giant_Wrecking_Axe Giant_Wrecking_Axe 1  two_handed_battle_axe_e 0  34433466371 9223635923965575392 316 262164 4.500000 100 0 0 0 10 0 94 0 96 0 256 47
+ 0
+0
+
+ itm_long_axe Long_Axe Long_Axe 1  long_axe_a 0  34970337284 4222129146957568 390 262164 4.750000 100 0 0 0 10 0 93 0 120 0 531 46
+ 0
+0
+
+ itm_long_axe_alt Long_Axe Long_Axe 1  long_axe_a 0  34433400835 9223635923965575392 390 262164 4.750000 100 0 0 0 10 0 88 0 120 0 256 46
+ 0
+0
+
+ itm_long_axe_b Long_War_Axe Long_War_Axe 1  long_axe_b 0  34970337284 4222129146957568 510 262164 5.000000 100 0 0 0 10 0 92 0 125 0 530 50
+ 0
+0
+
+ itm_long_axe_b_alt Long_War_Axe Long_War_Axe 1  long_axe_b 0  34433400835 9223635923965575392 510 262164 5.000000 100 0 0 0 10 0 87 0 125 0 256 50
+ 0
+0
+
+ itm_long_axe_c Great_Long_Axe Great_Long_Axe 1  long_axe_c 0  34970337284 4222129146957568 660 262164 5.500000 100 0 0 0 10 0 91 0 127 0 531 54
+ 0
+0
+
+ itm_long_axe_c_alt Great_Long_Axe Great_Long_Axe 1  long_axe_c 0  34433400835 9223635923965575392 660 262164 5.500000 100 0 0 0 10 0 85 0 127 0 256 54
+ 0
+0
+
+ itm_bardiche Long_Butcher's_Pole-Cleaver Long_Butcher's_Pole-Cleaver 1  two_handed_battle_axe_d 0  34433466371 9223635923965575392 291 262164 4.750000 100 0 0 0 10 0 91 0 102 0 256 47
+ 1
+ 16
+0
+
+ itm_great_bardiche Heavy_Industrial_Pole-Blade Heavy_Industrial_Pole-Blade 1  two_handed_battle_axe_f 0  34433466371 9223635923965575392 617 262164 5.000000 100 0 0 0 10 0 89 0 116 0 256 50
+ 4
+ 16 17 18 19
+0
+
+ itm_long_voulge Long_Voulge Long_Voulge 1  two_handed_battle_long_axe_a 0  562950027149316 4222124851990272 120 262164 3.000000 100 0 0 0 10 0 88 0 175 0 274 40
+ 1
+ 15
+0
+
+ itm_long_bardiche Long_Bardiche Long_Bardiche 1  two_handed_battle_long_axe_b 0  34433466372 4222124851990272 390 262164 4.750000 100 0 0 0 11 0 89 0 140 0 273 48
+ 0
+0
+
+ itm_great_long_bardiche Great_Long_Bardiche Great_Long_Bardiche 1  two_handed_battle_long_axe_c 0  562984386887684 4222124851990272 660 262164 5.000000 100 0 0 0 12 0 88 0 155 0 273 50
+ 0
+0
+
+ itm_hafted_blade_b Hafted_Blade Hafted_Blade 1  khergit_pike_b 0  140836868 8725730477215488 185 8202 2.750000 100 0 0 0 0 0 95 0 135 0 276 37
+ 1
+ 17
+0
+
+ itm_hafted_blade_a Hafted_Blade Hafted_Blade 1  khergit_pike_a 0  140836868 8725730477215488 350 8202 3.250000 100 0 0 0 0 0 93 0 153 0 275 39
+ 1
+ 17
+0
+
+ itm_shortened_military_scythe Modified_Machete Modified_Machete 1  two_handed_battle_scythe_a 0  6356995 9223635924234010848 264 155668 3.000000 100 0 0 0 10 0 90 0 112 0 256 45
+ 5
+ 16 17 18 19 20
+0
+
+ itm_sword_medieval_a Unregistered_Katana Unregistered_Katana 2  sword_medieval_a 0  sword_medieval_a_scabbard 3458764513820540928  4259842 9223388564182532111 163 155668 1.500000 100 0 0 0 0 0 99 0 95 0 278 27
+ 0
+0
+
+ itm_sword_medieval_b Yakuza_Dosu_(Short_Blade) Yakuza_Dosu_(Short_Blade) 4  sword_medieval_b 0  sword_medieval_b_scabbard 3458764513820540928  sword_rusty_a 4  sword_rusty_a_scabbard 3458764513820540932  4259842 9223388564182532111 243 155668 1.500000 100 0 0 0 0 0 99 0 95 0 279 28
+ 0
+0
+
+ itm_sword_medieval_b_small Pocket_Dosu Pocket_Dosu 2  sword_medieval_b_small 0  sword_medieval_b_small_scabbard 3458764513820540928  4259842 9223388564182532111 152 155668 1.000000 100 0 0 0 0 0 102 0 81 0 280 26
+ 0
+0
+
+ itm_sword_medieval_c Forged_Street_Katana Forged_Street_Katana 2  sword_medieval_c 0  sword_medieval_c_scabbard 3458764513820540928  4259842 9223388564182532111 410 155668 1.500000 100 0 0 0 0 0 99 0 95 0 280 29
+ 3
+ 18 19 15
+0
+
+ itm_sword_medieval_c_small Short_Tanto_Blade Short_Tanto_Blade 2  sword_medieval_c_small 0  sword_medieval_c_small_scabbard 3458764513820540928  4259842 9223388564182532111 243 155668 1.000000 100 0 0 0 0 0 103 0 81 0 280 26
+ 1
+ 15
+0
+
+ itm_sword_medieval_c_long Arming_Sword Arming_Sword 2  sword_medieval_c_long 0  sword_medieval_c_long_scabbard 3458764513820540928  4259842 9223388564182532111 480 155668 1.700000 100 0 0 0 0 0 99 0 102 0 284 29
+ 0
+0
+
+ itm_sword_medieval_d_long Long_Arming_Sword Long_Arming_Sword 2  sword_medieval_d_long 0  sword_medieval_d_long_scabbard 3458764513820540928  4259842 9223388564182532111 550 24596 1.800000 100 0 0 0 0 0 96 0 102 0 284 33
+ 1
+ 15
+0
+
+ itm_sword_viking_1 Heavy_Machete Heavy_Machete 2  sword_viking_c 0  sword_viking_c_scabbard  3458764513820540928  4259842 9223388564182532111 147 155668 1.500000 100 0 0 0 0 0 99 0 94 0 276 28
+ 3
+ 16 18 15
+0
+
+ itm_sword_viking_2 Brush-Clearing_Nata Brush-Clearing_Nata 2  sword_viking_b 0  sword_viking_b_scabbard 3458764513820540928  4259842 9223388564182532111 276 155668 1.500000 100 0 0 0 0 0 99 0 95 0 277 29
+ 2
+ 16 18
+0
+
+ itm_sword_viking_2_small Compact_Utility_Nata Compact_Utility_Nata 2  sword_viking_b_small 0  sword_viking_b_small_scabbard 3458764513820540928  4259842 9223388564182532111 162 155668 1.250000 100 0 0 0 0 0 103 0 81 0 277 28
+ 1
+ 18
+0
+
+ itm_sword_viking_3 Forged_Jungle_Machete Forged_Jungle_Machete 2  sword_viking_a 0  sword_viking_a_scabbard 3458764513820540928  4259842 9223388564182532111 394 155668 1.500000 100 0 0 0 0 0 99 0 95 0 277 30
+ 3
+ 16 18 15
+0
+
+ itm_sword_viking_3_small Heavy_Combat_Knife Heavy_Combat_Knife 2  sword_viking_a_small 0  sword_viking_a_small_scabbard 3458764513820540928  4259842 9223388564182532111 280 155668 1.250000 100 0 0 0 0 0 103 0 81 0 277 29
+ 1
+ 18
+0
+
+ itm_sword_khergit_1 Curved_Street_Blade Curved_Street_Blade 2  khergit_sword_b 0  khergit_sword_b_scabbard 3458764513820540928  4259842 9223388564182532110 105 155668 1.250000 100 0 0 0 0 0 103 0 86 0 0 29
+ 2
+ 16 17
+0
+
+ itm_sword_khergit_2 Display_Sabre Display_Sabre 2  khergit_sword_c 0  khergit_sword_c_scabbard 3458764513820540928  4259842 9223388564182532110 191 155668 1.500000 100 0 0 0 0 0 102 0 88 0 0 30
+ 2
+ 16 17
+0
+
+ itm_sword_khergit_3 Antique_Officer's_Gunto Antique_Officer's_Gunto 2  khergit_sword_a 0  khergit_sword_a_scabbard 3458764513820540928  4259842 9223388564182532110 294 155668 1.500000 100 0 0 0 0 0 102 0 87 0 0 31
+ 1
+ 17
+0
+
+ itm_sword_khergit_4 Heavy_Antique_Gunto Heavy_Antique_Gunto 2  khergit_sword_d 0  khergit_sword_d_scabbard 3458764513820540928  4259842 9223388564182532110 384 155668 1.750000 100 0 0 0 0 0 101 0 88 0 0 33
+ 1
+ 17
+0
+
+ itm_mace_1 Bolt-Studded_Pipe Bolt-Studded_Pipe 1  mace_d 0  274882428930 9223388532775583758 45 262164 1.500000 100 0 0 0 0 0 99 0 70 0 256 280
+ 0
+0
+
+ itm_mace_2 Socket-Wrench_Bludgeon Socket-Wrench_Bludgeon 1  mace_a 0  274882428930 9223388532775583758 98 262164 2.500000 100 0 0 0 0 0 98 0 70 0 256 538
+ 0
+0
+
+ itm_mace_3 Spiked_Steel_Bat Spiked_Steel_Bat 1  mace_c 0  274882428930 9223388532775583758 152 262164 2.750000 100 0 0 0 0 0 98 0 70 0 256 540
+ 0
+0
+
+ itm_mace_4 Heavy_Crowbar Heavy_Crowbar 1  mace_b 0  274882428930 9223388532775583758 212 262164 2.750000 100 0 0 0 0 0 98 0 70 0 256 541
+ 2
+ 20 15
+0
+
+ itm_club_with_spike_head Nailed_2x4_Timber Nailed_2x4_Timber 1  mace_e 0  274882428931 9223635923965575423 200 262164 2.800000 100 0 0 0 9 0 95 0 117 0 276 536
+ 1
+ 19
+0
+
+ itm_long_spiked_club Long_Spiked_Club Long_Spiked_Club 1  mace_long_c 0  274882428932 4222129146957568 264 262164 3.000000 100 0 0 0 0 0 96 0 126 0 532 283
+ 0
+0
+
+ itm_long_hafted_knobbed_mace Long_Hafted_Knobbed_Mace Long_Hafted_Knobbed_Mace 1  mace_long_a 0  274882363396 4222129146957568 324 262164 3.000000 100 0 0 0 0 0 95 0 133 0 535 542
+ 0
+0
+
+ itm_long_hafted_spiked_mace Long_Hafted_Spiked_Mace Long_Hafted_Spiked_Mace 1  mace_long_b 0  274882428932 4222129146957568 310 262164 3.000000 100 0 0 0 0 0 94 0 140 0 538 544
+ 0
+0
+
+ itm_sarranid_two_handed_mace_1 Iron_Mace Iron_Mace 1  mace_long_d 0  313538969603 9223635924032684272 470 262164 4.500000 100 0 0 0 0 0 90 0 95 0 534 547
+ 1
+ 20
+0
+
+ itm_sarranid_mace_1 Iron_Mace Iron_Mace 1  mace_small_d 0  274882428930 9223388532775583758 45 262164 2.000000 100 0 0 0 0 0 99 0 73 0 256 539
+ 0
+0
+
+ itm_sarranid_axe_a Iron_Battle_Axe Iron_Battle_Axe 1  one_handed_battle_axe_g 0  80019458 9223388530091229198 250 262164 1.650000 100 0 0 0 9 0 97 0 71 0 256 35
+ 1
+ 20
+0
+
+ itm_sarranid_axe_b Iron_War_Axe Iron_War_Axe 1  one_handed_battle_axe_h 0  80019458 9223388530091229198 360 262164 1.750000 100 0 0 0 9 0 97 0 71 0 256 38
+ 0
+0
+
+ itm_sarranid_two_handed_axe_a Sarranid_Battle_Axe Sarranid_Battle_Axe 1  two_handed_battle_axe_g 0  34433138691 9223635923965575392 350 262164 3.000000 100 0 0 0 10 0 89 0 95 0 256 49
+ 1
+ 20
+0
+
+ itm_sarranid_two_handed_axe_b Sarranid_War_Axe Sarranid_War_Axe 1  two_handed_battle_axe_h 0  34433138691 9223635923965575392 280 262164 2.500000 100 0 0 0 10 0 90 0 90 0 256 46
+ 0
+0
+
+ itm_scythe Long_Grass_Scythe Long_Grass_Scythe 1  scythe_new 0  562951165902852 4222131026005760 43 8202 2.000000 100 0 0 0 0 0 97 0 182 0 270 30
+ 0
+0
+
+ itm_pitch_fork Scrapyard_Pitchfork Scrapyard_Pitchfork 1  pitch_fork_swup 0  11259000280907780 31243722616209664 19 8202 1.500000 100 0 0 0 0 0 87 0 154 0 278 528
+ 0
+0
+
+ itm_military_fork Steel_Rebar_Trident Steel_Rebar_Trident 1  military_fork_swup 0  11259000146690052 31243722616209664 153 8202 2.000000 100 0 0 0 0 0 95 0 135 0 286 527
+ 0
+0
+
+ itm_battle_fork Heavy_Industrial_Fork Heavy_Industrial_Fork 1  battle_fork_swup 0  11259000146690052 31243722616209664 282 8202 2.200000 100 0 0 0 0 0 90 0 144 0 291 527
+ 3
+ 16 18 19
+0
+
+ itm_boar_spear Sharpened_Scaffold_Spear Sharpened_Scaffold_Spear 1  german_hunting_spear 0  11821949160587268 31243728790228224 76 8202 1.500000 100 0 0 0 0 0 90 0 157 0 279 26
+ 0
+0
+
+ itm_jousting_lance Long_Aluminum_Pole Long_Aluminum_Pole 1  joust_of_peace_swup 0  562952239644676 201326848 158 8202 5.000000 100 0 0 0 0 0 61 0 240 0 534 0
+ 0
+0
+
+ itm_double_sided_lance Double-Ended_Rebar_Pole Double-Ended_Rebar_Pole 1  lance_dblhead 0  3225747460 31243722616212736 261 8202 4.000000 100 0 0 0 0 0 95 0 128 0 283 25
+ 0
+0
+
+ itm_glaive Taped-Blade_Pole Taped-Blade_Pole 1  glaive_b 0  562951033782276 4222131026005760 352 8202 4.500000 100 0 0 0 0 0 90 0 157 0 277 39
+ 1
+ 19
+0
+
+ itm_poleaxe Long_Demolition_Pry-Bar Long_Demolition_Pry-Bar 1  poleaxe_a 0  562951033782276 4222124851990272 384 8202 4.500000 100 0 0 0 13 0 77 0 156 0 527 50
+ 0
+0
+
+ itm_polehammer Polehammer Polehammer 1  longmaul 0  1080295428 4222124851990272 169 8202 7.000000 100 0 0 0 18 0 50 0 126 0 547 562
+ 0
+0
+
+ itm_staff Broom Broom 1  wooden_staff_swup 0  1212612612 4222129415393024 36 8202 1.500000 100 0 0 0 0 0 100 0 128 0 531 530
+ 0
+0
+
+ itm_quarter_staff Wooden_Pole Wooden_Pole 1  quarter_staff_swup 0  1078394884 4222129415393024 60 8202 2.000000 100 0 0 0 0 0 104 0 137 0 532 532
+ 0
+0
+
+ itm_iron_staff Kamagasaki_Steel_Pipe Kamagasaki_Steel_Pipe 1  iron_staff_swup 0  1078001668 4222129415393024 202 8202 2.000000 100 0 0 0 0 0 97 0 129 0 538 537
+ 0
+0
+
+ itm_shortened_spear Shortened_Rebar_Pike Shortened_Rebar_Pike 1  spear_g_1-9m 0  11259000146690052 31243728790228224 53 8202 2.000000 100 0 0 0 0 0 102 0 120 0 281 531
+ 0
+0
+
+ itm_spear Sharpened_Steel_Pipe Sharpened_Steel_Pipe 1  spear_h_2-15m 0  11259000146690052 31243728790228224 85 8202 2.250000 100 0 0 0 0 0 98 0 135 0 282 532
+ 0
+0
+
+ itm_bamboo_spear Bamboo_Spear Bamboo_Spear 1  arabian_spear_a_3m 0  11821952381812740 31243728790225152 80 8202 2.000000 100 0 0 0 0 0 88 0 200 0 279 527
+ 1
+ 20
+0
+
+ itm_war_spear Reinforced_Scaffold_Pike Reinforced_Scaffold_Pike 1  spear_i_2-3m 0  11259000146690052 31243728790228224 140 8202 2.500000 100 0 0 0 0 0 95 0 150 0 283 532
+ 3
+ 19 20 15
+0
+
+ itm_military_scythe Military_Scythe Military_Scythe 2  spear_e_2-5m 0  spear_c_2-5m 6291486  562951165902852 4222131026005760 155 8202 2.500000 100 0 0 0 0 0 90 0 155 0 281 36
+ 0
+0
+
+ itm_light_lance Long_Conduit_Pipe Long_Conduit_Pipe 1  spear_b_2-75m 0  11821952381812740 31243722616209664 180 8202 2.500000 100 0 0 0 0 0 85 0 175 0 283 528
+ 2
+ 17 19
+0
+
+ itm_lance Heavy_Steel_Scaffold_Pole Heavy_Steel_Scaffold_Pole 1  spear_d_2-8m 0  11821952381812740 31243722616209664 270 8202 2.500000 100 0 0 0 0 0 80 0 180 0 282 528
+ 0
+0
+
+ itm_heavy_lance Reinforced_Iron_Girder_Pole Reinforced_Iron_Girder_Pole 1  spear_f_2-9m 0  11821952381812740 31243722616209664 360 8202 2.750000 100 0 0 0 10 0 75 0 190 0 282 528
+ 3
+ 17 20 15
+0
+
+ itm_great_lance Great_Lance Great_Lance 1  heavy_lance_new 0  562952239644676 201326848 410 8202 5.000000 100 0 0 0 11 0 55 0 240 0 284 0
+ 0
+0
+
+ itm_pike Extra-Long_Scaffold_Pipe Extra-Long_Scaffold_Pipe 1  spear_a_3m 0  11821949431119876 31243722616209664 125 8202 3.000000 100 0 0 0 0 0 81 0 245 0 282 528
+ 0
+0
+
+ itm_ashwood_pike Long_Timber_Beam Long_Timber_Beam 1  pike_new 0  11821950102208516 31243722616209664 205 8202 3.500000 100 0 0 0 9 0 90 0 170 0 285 531
+ 3
+ 16 18 19
+0
+
+ itm_awlpike Pointed_Iron_Rebar Pointed_Iron_Rebar 1  awl_pike_b 0  11821950236426244 31243728790225152 345 8202 2.250000 100 0 0 0 0 0 92 0 165 0 289 532
+ 1
+ 15
+0
+
+ itm_awlpike_long Long_Awlpike Long_Awlpike 1  awl_pike_a 0  11821950236426244 31243728790225152 385 8202 2.250000 100 0 0 0 0 0 89 0 185 0 288 532
+ 1
+ 15
+0
+
+ itm_bec_de_corbin_a War_Hammer War_Hammer 1  bec_de_corbin_a 0  409272324 4222131026005760 125 8202 3.000000 100 0 0 0 0 0 81 0 120 0 294 550
+ 0
+0
+
+ itm_flintlock_pistol Antique_Matchlock_Pistol Antique_Matchlock_Pistol 1  flintlock_pistol 0  4259856 481036795904 230 0 1.500000 80 0 0 65 0 0 38 140 0 1 301 0
+ 4
+ 16 17 18 20
+1
+-51.000000  4 600 1 126 720 2 1 27 721 2 1 36 1969 3 29 1 15 
+
+ itm_flintlock_pistol_1 Flintlock_Pistol Flintlock_Pistol 1  flintlock_pistol_1 0  4259856 481036795904 230 0 1.500000 80 0 0 65 0 0 55 140 0 1 301 0
+ 2
+ 15 19
+1
+-51.000000  4 600 1 126 720 2 1 27 721 2 1 36 1969 3 29 1 15 
+
+ itm_arquebus Arquebus Arquebus 1  arquebus 0  7405584 555930353664 190 0 5.500000 80 0 0 90 0 0 42 140 0 1 316 0
+ 4
+ 16 17 18 20
+1
+-51.000000  4 600 1 126 720 2 1 0 721 2 1 100 1969 3 29 1 15 
+
+ itm_blunderbus Blunderbus Blunderbus 1  blunderbus 0  6357008 555930353664 210 0 4.000000 80 0 0 85 0 0 45 120 0 1 311 0
+ 3
+ 15 18 19
+1
+-51.000000  4 600 1 126 720 2 1 0 721 2 1 72 1969 3 29 1 15 
+
+ itm_matchlock_1 Matchlock_Musket Matchlock_Musket 1  matchlock_1 0  274792464 555930353664 360 0 8.500000 80 0 0 95 0 0 38 160 0 1 341 0
+ 2
+ 16 18
+1
+-51.000000  4 600 1 126 720 2 1 0 721 2 1 107 1969 3 29 1 15 
+
+ itm_matchlock_2 Matchlock_Musket Matchlock_Musket 1  matchlock_2 0  274792464 555930353664 380 0 9.000000 80 0 0 96 0 0 38 160 0 1 341 0
+ 2
+ 15 19
+1
+-51.000000  4 600 1 126 720 2 1 0 721 2 1 112 1969 3 29 1 15 
+
+ itm_flintlock_rifle Flintlock_Rifle Flintlock_Rifle 1  flintlock_rifle_1 0  274792464 555930353664 1240 0 9.000000 75 0 0 99 0 0 28 160 0 1 351 0
+ 2
+ 15 19
+1
+-51.000000  4 600 1 126 720 2 1 0 721 2 1 139 1969 3 29 1 15 
+
+ itm_jezail_rifle Jezail_Rifle Jezail_Rifle 1  jezail 0  274792464 555930353664 1240 0 9.000000 75 0 0 99 0 0 28 160 0 1 351 0
+ 0
+1
+-51.000000  4 600 1 126 720 2 1 0 721 2 1 139 1969 3 29 1 15 
+
+ itm_wooden_shield Plastic_Bucket_Lid Plastic_Bucket_Lid 1  shield_round_a 0  327687 5100273664 42 167772194 2.000000 100 0 1 0 0 360 100 0 50 0 0 0
+ 0
+0
+
+ itm_nordic_shield Nordic_Shield Nordic_Shield 1  shield_round_b 0  327687 5100273664 95 167772194 2.000000 100 0 1 0 0 440 100 0 50 0 0 0
+ 0
+0
+
+ itm_fur_covered_shield Padded_Trash-Can_Lid Padded_Trash-Can_Lid 1  shield_kite_m 0  262151 4831838208 227 123731968 3.500000 100 0 1 0 0 600 76 81 35 0 0 0
+ 0
+0
+
+ itm_steel_shield Metal_Bucket_Lid Metal_Bucket_Lid 1  shield_dragon 0  65543 5100273664 697 167772194 4.000000 100 0 17 0 0 700 61 0 40 0 0 0
+ 0
+0
+
+ itm_plate_covered_round_shield Welded_Manhole_Shield Welded_Manhole_Shield 1  shield_round_e 0  7 5100273664 140 167772194 4.000000 100 0 16 0 0 330 90 0 40 0 0 0
+ 0
+0
+
+ itm_leather_covered_round_shield Warning_Sign Warning_Sign 1  shield_round_d 0  262151 5100273664 80 167772194 2.500000 100 0 8 0 0 310 96 0 40 0 0 0
+ 1
+ 15
+0
+
+ itm_hide_covered_round_shield Tire-Tread_Round_Shield Tire-Tread_Round_Shield 1  shield_round_f 0  262151 5100273664 40 167772194 2.000000 100 0 3 0 0 260 100 0 40 0 0 0
+ 0
+0
+
+ itm_shield_heater_c Bent_Street-Sign_Shield Bent_Street-Sign_Shield 1  shield_heater_c 0  327687 4831838208 277 167772194 2.750000 100 0 12 0 0 310 90 45 30 0 0 0
+ 0
+0
+
+ itm_norman_shield_1 Corrugated_Iron_Shield Corrugated_Iron_Shield 1  norman_shield_1 0  262151 4831838208 118 167772194 3.000000 100 0 15 0 0 350 82 70 35 0 0 0
+ 0
+0
+
+ itm_norman_shield_2 Sheet-Metal_Riot_Shield Sheet-Metal_Riot_Shield 1  norman_shield_2 0  262151 4831838208 118 167772194 2.750000 100 0 10 0 0 325 84 70 35 0 0 0
+ 0
+0
+
+ itm_norman_shield_3 Car-Door_Shield Car-Door_Shield 1  norman_shield_3 0  262151 4831838208 118 167772194 3.000000 100 0 15 0 0 350 82 70 35 0 0 0
+ 0
+0
+
+ itm_norman_shield_4 Reinforced_Sign_Shield Reinforced_Sign_Shield 1  norman_shield_4 0  262151 4831838208 118 167772194 2.750000 100 0 10 0 0 325 84 70 35 0 0 0
+ 0
+0
+
+ itm_norman_shield_5 Painted_Gang_Barricade Painted_Gang_Barricade 1  norman_shield_5 0  262151 4831838208 118 167772194 3.000000 100 0 15 0 0 350 82 70 35 0 0 0
+ 0
+0
+
+ itm_norman_shield_6 Heavy_Steel_Plate_Shield Heavy_Steel_Plate_Shield 1  norman_shield_6 0  262151 4831838208 118 167772194 2.750000 100 0 12 0 0 300 88 70 35 0 0 0
+ 0
+0
+
+ itm_norman_shield_7 Welded_Shutter_Shield Welded_Shutter_Shield 1  norman_shield_7 0  262151 4831838208 118 167772194 2.750000 100 0 12 0 0 300 88 70 35 0 0 0
+ 0
+0
+
+ itm_norman_shield_8 Plywood_Riot_Board Plywood_Riot_Board 1  norman_shield_8 0  262151 4831838208 118 167772194 2.500000 100 0 8 0 0 300 90 70 35 0 0 0
+ 0
+0
+
+ itm_tab_shield_round_a Dented_Trash-Can_Lid Dented_Trash-Can_Lid 1  tableau_shield_round_5 0  327687 5100273664 26 167772194 2.500000 100 0 4 0 0 195 93 0 50 0 0 0
+ 1
+ 18
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 9 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_round_b Steel_Drum_Lid_Shield Steel_Drum_Lid_Shield 1  tableau_shield_round_3 0  327687 5100273664 65 167772194 3.000000 100 0 8 0 0 260 90 0 50 0 0 0
+ 1
+ 18
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 7 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_round_c Welded_Steel_Disc_Shield Welded_Steel_Disc_Shield 1  tableau_shield_round_2 0  327687 5100273664 105 167772194 3.500000 100 0 12 0 0 310 87 0 50 0 0 0
+ 1
+ 18
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 6 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_round_d Heavy_Reinforced_Disc Heavy_Reinforced_Disc 1  tableau_shield_round_1 0  327687 5100273664 210 167772194 4.000000 100 0 15 0 0 350 84 0 50 0 0 0
+ 2
+ 18 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 5 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_round_e Custom_Bosozoku_Round_Shield Custom_Bosozoku_Round_Shield 1  tableau_shield_round_4 0  65543 5100273664 430 167772194 4.500000 100 0 19 0 0 410 81 0 50 0 0 0
+ 1
+ 18
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 8 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_kite_a Cracked_Construction_Sign Cracked_Construction_Sign 1  tableau_shield_kite_1 0  327687 4831838208 33 167772194 2.000000 100 0 5 0 0 165 96 70 36 0 0 0
+ 2
+ 16 20
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 13 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_kite_b Metal_Barricade_Board Metal_Barricade_Board 1  tableau_shield_kite_3 0  327687 4831838208 70 167772194 2.500000 100 0 10 0 0 215 93 70 36 0 0 0
+ 2
+ 16 20
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 15 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_kite_c Reinforced_Barricade_Shield Reinforced_Barricade_Shield 1  tableau_shield_kite_2 0  327687 4831838208 156 167772194 3.000000 100 0 13 0 0 265 90 70 36 0 0 0
+ 2
+ 16 20
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 14 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_kite_d Heavy_Steel_Barricade Heavy_Steel_Barricade 1  tableau_shield_kite_2 0  327687 4831838208 320 167772194 3.500000 100 0 18 0 0 310 87 70 36 0 0 0
+ 3
+ 16 20 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 14 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_kite_cav_a Compact_Sign_Shield Compact_Sign_Shield 1  tableau_shield_kite_4 0  327687 4831838208 205 167772194 2.000000 100 0 14 0 0 165 103 50 30 0 0 0
+ 1
+ 16
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 16 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_kite_cav_b Tactical_Car-Door_Shield Tactical_Car-Door_Shield 1  tableau_shield_kite_4 0  65543 4831838208 360 167772194 2.500000 100 0 23 0 0 225 100 50 30 0 0 0
+ 1
+ 16
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 16 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_heater_a Worn_Plexiglass_Shield Worn_Plexiglass_Shield 1  tableau_shield_heater_1 0  327687 4831838208 36 167772194 2.000000 100 0 6 0 0 160 96 70 36 0 0 0
+ 2
+ 20 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 17 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_heater_b Standard_Plexiglass_Shield Standard_Plexiglass_Shield 1  tableau_shield_heater_1 0  327687 4831838208 74 167772194 2.500000 100 0 11 0 0 210 93 70 36 0 0 0
+ 2
+ 16 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 17 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_heater_c Security_Riot_Shield Security_Riot_Shield 1  tableau_shield_heater_1 0  327687 4831838208 160 167772194 3.000000 100 0 14 0 0 260 90 70 36 0 0 0
+ 2
+ 19 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 17 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_heater_d Heavy_Kidotai_Riot_Shield Heavy_Kidotai_Riot_Shield 1  tableau_shield_heater_1 0  327687 4831838208 332 167772194 3.500000 100 0 19 0 0 305 87 70 36 0 0 0
+ 2
+ 19 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 17 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_heater_cav_a Compact_Security_Shield Compact_Security_Shield 1  tableau_shield_heater_2 0  327687 4831838208 229 167772194 2.000000 100 0 16 0 0 160 103 50 30 0 0 0
+ 3
+ 18 19 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 18 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_heater_cav_b Ballistic_Tactical_Shield Ballistic_Tactical_Shield 1  tableau_shield_heater_2 0  327687 4831838208 390 167772194 2.500000 100 0 23 0 0 220 100 50 30 0 0 0
+ 2
+ 19 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 18 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_pavise_a Plywood_Construction_Board Plywood_Construction_Board 1  tableau_shield_pavise_2 0  268763143 6442450944 60 167772194 3.500000 100 0 4 0 0 280 89 100 43 0 0 0
+ 1
+ 19
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 20 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_pavise_b Reinforced_Shutter_Panel Reinforced_Shutter_Panel 1  tableau_shield_pavise_2 0  268763143 6442450944 114 167772194 4.000000 100 0 8 0 0 360 85 100 43 0 0 0
+ 1
+ 19
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 20 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_pavise_c Full-Body_Riot_Shield Full-Body_Riot_Shield 1  tableau_shield_pavise_1 0  268763143 6442450944 210 167772194 4.500000 100 0 10 0 0 430 81 100 43 0 0 0
+ 2
+ 19 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 19 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_pavise_d Heavy_Ballistic_Breaching_Shield Heavy_Ballistic_Breaching_Shield 1  tableau_shield_pavise_1 0  268763143 6442450944 370 167772194 5.000000 100 0 14 0 0 550 78 100 43 0 0 0
+ 1
+ 19
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 19 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_small_round_a Hubcap_Buckler Hubcap_Buckler 1  tableau_shield_small_round_3 0  327687 5100273664 96 167772194 2.000000 100 0 8 0 0 160 105 0 40 0 0 0
+ 3
+ 17 18 20
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 12 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_small_round_b Steel_Pot-Lid_Buckler Steel_Pot-Lid_Buckler 1  tableau_shield_small_round_1 0  327687 5100273664 195 167772194 2.500000 100 0 14 0 0 200 103 0 40 0 0 0
+ 2
+ 17 20
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 10 1224979098644774912 1224979098644774913 
+
+ itm_tab_shield_small_round_c Tactical_Forearm_Shield Tactical_Forearm_Shield 1  tableau_shield_small_round_2 0  65543 5100273664 370 167772194 3.000000 100 0 22 0 0 250 100 0 40 0 0 0
+ 3
+ 17 20 15
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 11 1224979098644774912 1224979098644774913 
+
+ itm_darts Darts Darts 2  dart_b 0  dart_b_bag 3458764513820540928  4259850 36239048704 155 4398046781448 4.000000 100 0 0 0 1 0 95 28 32 7 278 0
+ 0
+0
+
+ itm_war_darts War_Darts War_Darts 2  dart_a 0  dart_a_bag 3458764513820540928  4259850 36507484160 285 4398046781448 5.000000 100 0 0 0 1 0 93 27 45 7 281 0
+ 0
+0
+
+ itm_javelin Plumbers_Pipes Plumbers_Pipes 2  javelin_new 0  javelins_quiver_new 3458764513820540928  541130762 36507484160 300 4398046781448 4.000000 100 0 0 0 1 0 91 25 75 5 290 0
+ 3
+ 16 17 18
+0
+
+ itm_javelin_melee Javelin Javelin 1  javelin_new 0  11258999072882692 31243722616212736 300 8202 1.000000 100 0 0 0 0 0 95 0 75 0 270 12
+ 0
+0
+
+ itm_throwing_spears Throwing_Spears Throwing_Spears 2  jarid_new_b 0  jarid_new_b_bag 3458764513820540928  541130762 36507484160 525 4398046781448 3.000000 100 0 0 0 2 0 87 22 65 4 300 0
+ 2
+ 18 15
+0
+
+ itm_throwing_spear_melee Throwing_Spear Throwing_Spear 2  jarid_new_b 0  javelins_quiver 3458764513820540928  11258999072882692 31243722616212736 525 4398046781448 1.000000 100 0 0 0 1 0 91 0 75 0 279 18
+ 0
+0
+
+ itm_jarid Sharpened_Throwing_Pipes Sharpened_Throwing_Pipes 2  djerid 0  djerid_quiver 3458764513820540928  541130762 36507484160 560 4398046781448 2.750000 100 0 0 0 2 0 89 24 65 4 301 0
+ 2
+ 17 20
+0
+
+ itm_jarid_melee Jarid Jarid 2  djerid 0  djerid_quiver 3458764513820540928  11258999072882692 31243722616212736 560 4398046781448 1.000000 100 0 0 0 2 0 93 0 65 0 276 16
+ 0
+0
+
+ itm_stones Stones Stones 1  throwing_stone 0  4259850 65536 1 4398046511104 4.000000 100 0 0 0 0 0 97 30 8 18 523 0
+ 0
+0
+
+ itm_throwing_knives Throwing_Knives Throwing_Knives 1  throwing_knife_new 0  4259850 131072 76 4398046781448 2.500000 100 0 0 0 0 0 121 25 0 14 19 0
+ 0
+0
+
+ itm_throwing_daggers Throwing_Daggers Throwing_Daggers 1  throwing_dagger_new 0  4259850 131072 193 4398046781448 2.500000 100 0 0 0 0 0 110 24 0 13 25 0
+ 1
+ 15
+0
+
+ itm_light_throwing_axes Light_Throwing_Axes Light_Throwing_Axes 1  francisca_new 0  541130762 196608 360 4398046519304 5.000000 100 0 0 0 2 0 99 18 53 4 35 0
+ 0
+0
+
+ itm_light_throwing_axes_melee Light_Throwing_Axe Light_Throwing_Axe 1  francisca_new 0  71303170 9223388529554358286 360 4398046519304 1.000000 100 0 0 0 2 0 99 0 53 0 0 26
+ 0
+0
+
+ itm_throwing_axes Throwing_Hatchets Throwing_Hatchets 1  throwing_axe_a 0  541130762 196608 490 4398046519304 5.000000 100 0 0 0 3 0 98 18 53 4 39 0
+ 1
+ 18
+0
+
+ itm_throwing_axes_melee Throwing_Axe Throwing_Axe 1  throwing_axe_a 0  71303170 9223388529554358286 490 4398046519304 1.000000 100 0 0 0 3 0 98 0 53 0 0 29
+ 0
+0
+
+ itm_heavy_throwing_axes Heavy_Throwing_Axes Heavy_Throwing_Axes 1  throwing_axe_b 0  541130762 196608 620 4398046519304 5.000000 100 0 0 0 4 0 97 18 53 4 44 0
+ 1
+ 18
+0
+
+ itm_heavy_throwing_axes_melee Heavy_Throwing_Axe Heavy_Throwing_Axe 1  throwing_axe_b 0  71303170 9223388529554358286 620 4398046519304 1.000000 100 0 0 0 4 0 97 0 53 0 0 32
+ 0
+0
+
+ itm_hunting_bow Sporting_Recurve_Bow Sporting_Recurve_Bow 2  hunting_bow 0  hunting_bow_carry 3458764513820540928  6357000 5905584128 17 655370 1.000000 100 0 0 0 0 0 100 52 0 0 271 0
+ 0
+0
+
+ itm_short_bow Compact_Compound_Bow Compact_Compound_Bow 2  short_bow 0  short_bow_carry 3458764513820540928  6357000 5905584128 58 655370 1.000000 100 0 0 0 1 0 97 55 0 0 274 0
+ 0
+0
+
+ itm_nomad_bow Foldable_Street_Bow Foldable_Street_Bow 2  nomad_bow 0  nomad_bow_case 3458764513820540928  6357000 37312532480 164 655370 1.250000 100 0 0 0 2 0 94 56 0 0 276 0
+ 4
+ 16 17 20 15
+0
+
+ itm_long_bow Traditional_Japanese_Yumi Traditional_Japanese_Yumi 2  long_bow 0  long_bow_carry 3458764513820540928  6357000 5905584128 145 655370 1.750000 100 0 0 0 3 0 79 56 0 0 278 0
+ 1
+ 18
+0
+
+ itm_khergit_bow Tuned_Hunting_Bow Tuned_Hunting_Bow 2  khergit_bow 0  khergit_bow_case 3458764513820540928  6357000 37312532480 269 655370 1.250000 100 0 0 0 3 0 90 57 0 0 277 0
+ 1
+ 17
+0
+
+ itm_strong_bow Heavy_Draw_Compound_Bow Heavy_Draw_Compound_Bow 2  strong_bow 0  strong_bow_case 3458764513820540928  6357000 37312532480 437 131082 1.250000 100 0 0 0 3 0 88 58 0 0 279 0
+ 3
+ 16 20 15
+0
+
+ itm_war_bow Illegal_Heavy_Compound_Bow Illegal_Heavy_Compound_Bow 2  war_bow 0  war_bow_carry 3458764513820540928  6357000 5905584128 728 655370 1.500000 100 0 0 0 4 0 84 59 0 0 281 0
+ 1
+ 16
+0
+
+ itm_hunting_crossbow Mail-Order_Pistol_Crossbow Mail-Order_Pistol_Crossbow 1  light_crossbow 0  6357001 5637160960 22 131082 2.250000 100 0 0 0 0 0 47 50 0 1 293 0
+ 1
+ 15
+0
+
+ itm_light_crossbow Light_Sporting_Crossbow Light_Sporting_Crossbow 1  crossbow_b 0  6357001 5637160960 67 131082 2.500000 100 0 0 0 8 0 45 59 0 1 300 0
+ 2
+ 19 15
+0
+
+ itm_crossbow Illegal_Hunting_Crossbow Illegal_Hunting_Crossbow 1  crossbow_a 0  7405577 5637160960 182 131082 3.000000 100 0 0 0 8 0 43 66 0 1 305 0
+ 2
+ 19 15
+0
+
+ itm_heavy_crossbow Heavy_Steel-Limb_Crossbow Heavy_Steel-Limb_Crossbow 1  heavy_crossbow 0  7405577 5637160960 349 131082 3.500000 100 0 0 0 9 0 41 68 0 1 314 0
+ 2
+ 19 15
+0
+
+ itm_sniper_crossbow Scoped_Tactical_Crossbow Scoped_Tactical_Crossbow 1  crossbow_c 0  7405577 5637160960 683 131082 3.750000 100 0 0 0 10 0 37 70 0 1 319 0
+ 1
+ 19
+0
+
+ itm_handgonne Handgonne Handgonne 1  handgonne_a 0  17592193450001 549756338176 230 0 5.500000 100 0 0 65 0 0 38 160 0 1 331 0
+ 0
+1
+-51.000000  4 600 1 126 720 2 1 27 721 2 1 130 1969 3 29 1 15 
+
+ itm_torch Torch Torch 1  torch_item 0  16647 0 118 0 2.500000 100 0 1 0 0 30 82 0 0 0 0 0
+ 0
+1
+-50.000000  5 1955 3 0 60 0 1965 1 10 1965 1 13 1950 3 150 130 70 1960 2 10 30 
+
+ itm_lyre Lyre Lyre 1  dedal_liraL 0  6597069766671 0 0 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_lute Lute Lute 1  dedal_lutniaL 0  6597069766671 0 0 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_strange_armor Antique_Samurai_Display_Armor Antique_Samurai_Display_Armor 1  samurai_armor 0  16777229 0 1259 704643236 18.000000 100 0 38 19 7 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_strange_boots Antique_Jikatabi_Greaves Antique_Jikatabi_Greaves 1  samurai_boots 0  3854 0 465 123731968 1.000000 100 0 0 21 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_strange_helmet Antique_Samurai_Kabuto Antique_Samurai_Kabuto 1  samurai_helmet 0  12 0 824 704643238 2.000000 100 44 0 0 7 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_strange_sword Katana Katana 2  katana 0  katana_scabbard 3458764513820540928  4194307 9223635962888716543 679 24596 2.000000 100 0 0 0 9 0 108 0 95 0 274 32
+ 0
+0
+
+ itm_strange_great_sword Odachi Odachi 2  no_dachi 0  no_dachi_scabbard 3458764513820540928  6291459 9223635958593749216 920 262164 3.500000 100 0 0 0 11 0 92 0 125 0 256 38
+ 0
+0
+
+ itm_strange_short_sword Wakizashi Wakizashi 2  wakizashi 0  wakizashi_scabbard 3458764513820540928  4194306 9223388573040902159 321 24596 1.250000 100 0 0 0 0 0 108 0 65 0 275 25
+ 0
+0
+
+ itm_court_dress Kitashinchi_Evening_Gown Kitashinchi_Evening_Gown 1  court_dress 0  553648141 0 348 123731968 4.000000 100 0 14 4 0 0 0 0 0 0 0 0
+ 1
+ 18
+0
+
+ itm_rich_outfit Rich_Outfit Rich_Outfit 1  merchant_outf 0  553648141 0 348 123731968 4.000000 100 0 16 4 0 0 0 0 0 0 0 0
+ 4
+ 16 18 19 15
+0
+
+ itm_khergit_guard_armor Syndicate_Chairman_Suit Syndicate_Chairman_Suit 1  lamellar_armor_a 0  553648141 0 3048 704643236 25.000000 100 0 50 18 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_felt_steppe_cap Felt_Newsboy_Cap Felt_Newsboy_Cap 1  noel_helmet 0  12 0 237 123731968 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_khergit_war_helmet Vintage_Biker_Half-Helmet Vintage_Biker_Half-Helmet 1  tattered_steppe_cap_a_new 0  536936460 0 200 123731968 2.000000 100 31 0 0 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_khergit_helmet Open-Face_Biker_Helmet Open-Face_Biker_Helmet 1  khergit_guard_helmet 0  536870924 0 361 123731968 2.000000 100 33 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_khergit_guard_boots Bosozoku_Engineer_Boots Bosozoku_Engineer_Boots 1  lamellar_boots_a 0  536874766 0 254 123731968 1.000000 100 0 0 20 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_khergit_guard_helmet Visored_Biker_Helmet Visored_Biker_Helmet 1  lamellar_helmet_a 0  536936460 0 433 123731968 2.000000 100 40 0 0 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_khergit_cavalry_helmet Racing_Full-Face_Helmet Racing_Full-Face_Helmet 1  lamellar_helmet_b 0  536936460 0 333 123731968 2.000000 100 36 0 0 0 0 0 0 0 0 0 0
+ 1
+ 17
+0
+
+ itm_black_hood Black_Ski_Mask Black_Ski_Mask 1  hood_black 0  65548 0 193 123731968 2.000000 100 18 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_light_leather Light_Leather Light_Leather 1  light_leather 0  16842765 0 352 704643236 5.000000 100 0 26 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_light_leather_boots Casual_Loafers Casual_Loafers 1  light_leather_boots 0  69390 0 91 123731968 1.000000 100 0 0 15 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_mail_and_plate Heavy_Ballistic_Trench Heavy_Ballistic_Trench 1  mail_and_plate 0  553648141 0 593 704643236 16.000000 100 0 34 12 0 0 0 0 0 0 0 0
+ 2
+ 18 19
+0
+
+ itm_light_mail_and_plate Light_Ballistic_Jacket Light_Ballistic_Jacket 1  light_mail_and_plate 0  553648141 0 532 704643236 10.000000 100 0 32 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_byzantion_helmet_a Imported_Riot_Helmet Imported_Riot_Helmet 1  byzantion_helmet_a 0  536870924 0 278 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_magyar_helmet_a Surplus_Steel_Helmet Surplus_Steel_Helmet 1  magyar_helmet_a 0  536870924 0 278 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_rus_helmet_a Surplus_Tactical_Helmet Surplus_Tactical_Helmet 1  rus_helmet_a 0  536870924 0 278 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sipahi_helmet_a Heavy_Visor_Helmet Heavy_Visor_Helmet 1  sipahi_helmet_a 0  536870924 0 278 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shahi Reinforced_Crash_Helmet Reinforced_Crash_Helmet 1  shahi 0  536870924 0 278 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_rabati Masked_Biker_Helmet Masked_Biker_Helmet 1  rabati 0  536870924 0 278 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tunic_with_green_cape Tunic_with_Green_Cape Tunic_with_Green_Cape 1  peasant_man_a 0  553713677 0 6 123731968 1.000000 100 0 6 2 0 0 0 0 0 0 0 0
+ 1
+ 19
+0
+
+ itm_keys Ring_of_Keys Ring_of_Keys 1  throwing_axe_a 0  71303170 9223388529554358286 240 4398046781448 5.000000 100 0 0 0 0 0 98 0 53 5 0 29
+ 0
+0
+
+ itm_bride_dress Bride_Dress Bride_Dress 1  bride_dress 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bride_crown Crown_of_Flowers Crown_of_Flowers 1  bride_crown 0  553651980 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bride_shoes Bride_Shoes Bride_Shoes 1  bride_shoes 0  536874766 0 30 123731968 1.000000 100 0 0 8 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_practice_bow_2 Practice_Bow Practice_Bow 2  hunting_bow 0  hunting_bow_carry 3458764513820540928  6291464 5905584128 0 655370 1.500000 100 0 0 0 0 0 90 40 0 0 533 0
+ 0
+0
+
+ itm_practice_arrows_2 Practice_Arrows Practice_Arrows 3  arena_arrow 0  flying_arena_arrow 2305843009213693952  quiver 3458764513820540928  5 2147483648 0 4398046511112 1.500000 100 0 0 0 0 0 0 0 95 80 0 0
+ 0
+0
+
+ itm_plate_boots Plate_Boots Plate_Boots 1  plate_boots 0  69390 0 1770 704643238 3.500000 100 0 0 33 9 0 0 0 0 0 0 0
+ 2
+ 16 15
+0
+
+ itm_heraldic_mail_with_surcoat_for_tableau {!}Heraldic_Mail_with_Surcoat {!}Heraldic_Mail_with_Surcoat 1  heraldic_armor_new_a 0  16777229 0 1 704643236 22.000000 100 0 1 1 0 0 0 0 0 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 21 1224979098644774912 1224979098644774913 
+
+ itm_mail_boots_for_tableau Mail_Boots Mail_Boots 1  mail_boots_a 0  3854 0 1 704643236 3.000000 100 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_warhorse_sarranid Sarranian_War_Horse Sarranian_War_Horse 1  warhorse_sarranid 0  65537 0 1811 110595670016 0.000000 40 0 58 0 4 165 44 40 112 0 544 0
+ 1
+ 20
+0
+
+ itm_warhorse_steppe Steppe_Charger Steppe_Charger 1  warhorse_steppe 0  65537 0 1400 110595670016 0.000000 45 0 40 0 4 150 50 40 112 0 540 0
+ 2
+ 17 16
+0
+
+ itm_dplmc_coat_of_plates_red_constable Constable_Coat_of_Plates Constable_Coat_of_Plates 1  coat_of_plates_red 0  553652237 0 3828 704643236 25.000000 100 0 52 16 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_dedal_kufel Cup Cup 1  dedal_kufelL 0  6597069766671 0 0 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_strapon Strapon Strapon 1  strapon 0  1099528405005 0 6 123731968 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nothing_body nothing nothing 1  nothing_rig 0  553648141 0 500 123731968 3.000000 100 0 10 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nothing_head nothing nothing 1  nothing_rig 0  2684358412 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nothing_legs nothing nothing 1  nothing_rig 0  536874766 0 30 123731968 1.000000 100 0 0 8 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nothing_hands nothing nothing 1  nothing 0  15 0 0 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shield_kite_g Kite_Shield Kite_Shield 1  shield_kite_g 0  262151 4831838208 118 167772194 3.000000 100 0 15 0 0 350 82 70 35 0 0 0
+ 0
+0
+
+ itm_shield_kite_h Kite_Shield Kite_Shield 1  shield_kite_h 0  262151 4831838208 118 167772194 3.000000 100 0 15 0 0 350 82 70 35 0 0 0
+ 0
+0
+
+ itm_shield_kite_i Kite_Shield_ Kite_Shield_ 1  shield_kite_i 0  262151 4831838208 118 167772194 3.000000 100 0 15 0 0 350 82 70 35 0 0 0
+ 0
+0
+
+ itm_shield_kite_k Kite_Shield Kite_Shield 1  shield_kite_k 0  262151 4831838208 118 167772194 3.000000 100 0 15 0 0 350 82 70 35 0 0 0
+ 0
+0
+
+ itm_shield_heater_d Heater_Shield Heater_Shield 1  shield_heater_d 0  262151 4831838208 277 167772194 2.750000 100 0 12 0 0 310 90 45 30 0 0 0
+ 0
+0
+
+ itm_offhand_dagger Offhand_Dagger Offhand_Dagger 4  dagger_b 0  dagger_b_scabbard 3458764513820540928  dagger_b 251658240  dagger_b_scabbard 3458764514072199168  16647 35165044736 37 155668 2.500000 100 0 1 0 0 480 82 0 90 0 0 0
+ 0
+0
+
+ itm_facial nothing nothing 1  Semen5_mouth 0  553648140 0 1 123731968 0.500000 100 4 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cum nothing nothing 1  cum 0  1100065275917 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_banner_background1 Banner Banner 1  background_banner_01 0  1212547076 4222129214062592 9 0 3.500000 100 0 0 0 0 0 120 0 115 0 512 512
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 43 1224979098644774912 1224979098644774913 
+
+ itm_banner_background2 Banner Banner 1  background_banner_02 0  1212547076 4222129214062592 9 0 3.500000 100 0 0 0 0 0 120 0 115 0 512 512
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 43 1224979098644774912 1224979098644774913 
+
+ itm_warhorse_b Warhorse Warhorse 1  warhorse_chain 0  65537 0 1224 110595670016 0.000000 50 0 40 0 4 165 41 40 110 0 540 0
+ 0
+0
+
+ itm_charger_plate Plated_Charger Plated_Charger 1  charger_plate_1 0  65537 0 1811 110595670016 0.000000 10 0 65 0 4 165 38 37 112 0 552 0
+ 2
+ 15 19
+0
+
+ itm_untitled invishead invishead 1  invisihead 0  71940702220 0 187 704643238 1.250000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_chest_b Random Random 1  chest_b 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_skin_0 No_cover No_cover 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_skin assassin_skin assassin_skin 1  assassin_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_leather_skin leather_skin leather_skin 1  leather_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_bra_0 No_chest_piece No_chest_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_bra sonja_bra sonja_bra 1  sonja_bra 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_loin_top loin_top loin_top 1  loin_top 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_risty_chest risty_chest risty_chest 1  risty_chest 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_panty_0 No_panty No_panty 1  invalid_item 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_morag_thong morag_thong morag_thong 1  morag_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_angela_panty angela_panty angela_panty 1  angela_panty 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_chain_thong chain_thong chain_thong 1  chain_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_risty_thong risty_thong risty_thong 1  risty_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_belt_0 No_belt_piece No_belt_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_belt assassin_belt assassin_belt 1  assassin_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_belt sonja_belt sonja_belt 1  sonja_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_angela_assguard angela_assguard angela_assguard 1  angela_assguard 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_risty_belt risty_belt risty_belt 1  risty_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_ass_0 No_bottom_piece No_bottom_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_cover assassin_cover assassin_cover 1  assassin_cover 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_bottom sonja_bottom sonja_bottom 1  sonja_bottom 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_loin_skirt loin_skirt loin_skirt 1  loin_skirt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_knee_0 No_knee_piece No_knee_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_bootleg assassin_bootleg assassin_bootleg 1  assassin_bootleg 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_legstrap sonja_legstrap sonja_legstrap 1  sonja_legstrap 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_scale_armor_knee scale_armor_knee scale_armor_knee 1  scale_armor_knee 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_pdn_l_0 No_left_pauldron No_left_pauldron 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_plate_armor_pauldron_l plate_armor_pauldron_l plate_armor_pauldron_l 1  plate_armor_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_scale_armor_pauldron_l scale_armor_pauldron_l scale_armor_pauldron_l 1  scale_armor_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_pauldron_l assassin_pauldron_l assassin_pauldron_l 1  assassin_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_armband_l sonja_armband_l sonja_armband_l 1  sonja_armband_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_risty_rerebrace_l risty_rerebrace_l risty_rerebrace_l 1  risty_rerebrace_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_pdn_r_0 No_right_pauldron No_right_pauldron 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_plate_armor_pauldron_r plate_armor_pauldron_r plate_armor_pauldron_r 1  plate_armor_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_scale_armor_pauldron_r scale_armor_pauldron_r scale_armor_pauldron_r 1  scale_armor_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_pauldron_r assassin_pauldron_r assassin_pauldron_r 1  assassin_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_armband_r sonja_armband_r sonja_armband_r 1  sonja_armband_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_risty_rerebrace_r risty_rerebrace_r risty_rerebrace_r 1  risty_rerebrace_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_elb_l_0 No_left_elbow_piece No_left_elbow_piece 1  invalid_item 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_plate_armor_elbow_l plate_armor_elbow_l plate_armor_elbow_l 1  plate_armor_elbow_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_sleeve_l assassin_sleeve_l assassin_sleeve_l 1  assassin_sleeve_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_elb_r_0 No_right_elbow_piece No_right_elbow_piece 1  invalid_item 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_plate_armor_elbow_r plate_armor_elbow_r plate_armor_elbow_r 1  plate_armor_elbow_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_assassin_sleeve_r assassin_sleeve_r assassin_sleeve_r 1  assassin_sleeve_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_brc_l_0 No_left_bracer No_left_bracer 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_plate_bracer_l plate_bracer_l plate_bracer_l 1  plate_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_glove_l sonja_glove_l sonja_glove_l 1  sonja_glove_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_risty_bracer_l risty_bracer_l risty_bracer_l 1  risty_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_brc_r_0 No_right_bracer No_right_bracer 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_plate_bracer_r plate_bracer_r plate_bracer_r 1  plate_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_glove_r sonja_glove_r sonja_glove_r 1  sonja_glove_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_risty_bracer_r risty_bracer_r risty_bracer_r 1  risty_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_neck_0 No_neck_piece No_neck_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_sonja_jewel sonja_jewel sonja_jewel 1  sonja_jewel 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_cape_0 No_cape No_cape 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca1_angela_band angela_band angela_band 1  angela_band 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_skin_0 No_cover No_cover 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_skin assassin_skin assassin_skin 1  assassin_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_chainmail_skin chainmail_skin chainmail_skin 1  chainmail_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_leather_skin leather_skin leather_skin 1  leather_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_bra_0 No_chest_piece No_chest_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_scale_armor_top scale_armor_top scale_armor_top 1  scale_armor_top 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_bra sonja_bra sonja_bra 1  sonja_bra 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_chest angela_chest angela_chest 1  angela_chest 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_loin_top loin_top loin_top 1  loin_top 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_risty_chest risty_chest risty_chest 1  risty_chest 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_panty_0 No_panty No_panty 1  invalid_item 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_morag_thong morag_thong morag_thong 1  morag_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_panty angela_panty angela_panty 1  angela_panty 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_chain_thong chain_thong chain_thong 1  chain_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_risty_thong risty_thong risty_thong 1  risty_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_belt_0 No_belt_piece No_belt_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_belt assassin_belt assassin_belt 1  assassin_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_belt sonja_belt sonja_belt 1  sonja_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_assguard angela_assguard angela_assguard 1  angela_assguard 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_risty_belt risty_belt risty_belt 1  risty_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_ass_0 No_bottom_piece No_bottom_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_cover assassin_cover assassin_cover 1  assassin_cover 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_cover angela_cover angela_cover 1  angela_cover 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_scale_armor_skirt scale_armor_skirt scale_armor_skirt 1  scale_armor_skirt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_bottom sonja_bottom sonja_bottom 1  sonja_bottom 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_loin_skirt loin_skirt loin_skirt 1  loin_skirt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_knee_0 No_knee_piece No_knee_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_knees angela_knees angela_knees 1  angela_knees 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_plated_bootleg assassin_plated_bootleg assassin_plated_bootleg 1  assassin_plated_bootleg 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_bootleg assassin_bootleg assassin_bootleg 1  assassin_bootleg 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_legstrap sonja_legstrap sonja_legstrap 1  sonja_legstrap 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_scale_armor_knee scale_armor_knee scale_armor_knee 1  scale_armor_knee 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_pdn_l_0 No_left_pauldron No_left_pauldron 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_plate_armor_pauldron_l plate_armor_pauldron_l plate_armor_pauldron_l 1  plate_armor_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_scale_armor_pauldron_l scale_armor_pauldron_l scale_armor_pauldron_l 1  scale_armor_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_shoulder_l assassin_shoulder_l assassin_shoulder_l 1  assassin_shoulder_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_pauldron_l angela_pauldron_l angela_pauldron_l 1  angela_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_shoulder_l angela_shoulder_l angela_shoulder_l 1  angela_shoulder_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_pauldron_l assassin_pauldron_l assassin_pauldron_l 1  assassin_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_armband_l sonja_armband_l sonja_armband_l 1  sonja_armband_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_risty_rerebrace_l risty_rerebrace_l risty_rerebrace_l 1  risty_rerebrace_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_pdn_r_0 No_left_pauldron No_left_pauldron 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_plate_armor_pauldron_r plate_armor_pauldron_r plate_armor_pauldron_r 1  plate_armor_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_scale_armor_pauldron_r scale_armor_pauldron_r scale_armor_pauldron_r 1  scale_armor_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_shoulder_r assassin_shoulder_r assassin_shoulder_r 1  assassin_shoulder_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_pauldron_r angela_pauldron_r angela_pauldron_r 1  angela_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_shoulder_r angela_shoulder_r angela_shoulder_r 1  angela_shoulder_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_pauldron_r assassin_pauldron_r assassin_pauldron_r 1  assassin_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_armband_r sonja_armband_r sonja_armband_r 1  sonja_armband_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_risty_rerebrace_r risty_rerebrace_r risty_rerebrace_r 1  risty_rerebrace_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_elb_l_0 No_left_elbow_piece No_left_elbow_piece 1  invalid_item 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_plate_armor_elbow_l plate_armor_elbow_l plate_armor_elbow_l 1  plate_armor_elbow_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_sleeve_l assassin_sleeve_l assassin_sleeve_l 1  assassin_sleeve_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_elbow_l angela_elbow_l angela_elbow_l 1  angela_elbow_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_elb_r_0 No_right_elbow_piece No_right_elbow_piece 1  invalid_item 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_plate_armor_elbow_r plate_armor_elbow_r plate_armor_elbow_r 1  plate_armor_elbow_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_assassin_sleeve_r assassin_sleeve_r assassin_sleeve_r 1  assassin_sleeve_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_elbow_r angela_elbow_r angela_elbow_r 1  angela_elbow_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_brc_l_0 No_left_bracer No_left_bracer 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_plate_bracer_l plate_bracer_l plate_bracer_l 1  plate_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_glove_l sonja_glove_l sonja_glove_l 1  sonja_glove_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_bracer_l angela_bracer_l angela_bracer_l 1  angela_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_risty_bracer_l risty_bracer_l risty_bracer_l 1  risty_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_brc_r_0 No_right_bracer No_right_bracer 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_plate_bracer_r plate_bracer_r plate_bracer_r 1  plate_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_glove_r sonja_glove_r sonja_glove_r 1  sonja_glove_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_bracer_r angela_bracer_r angela_bracer_r 1  angela_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_risty_bracer_r risty_bracer_r risty_bracer_r 1  risty_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_neck_0 No_neck_piece No_neck_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_sonja_jewel sonja_jewel sonja_jewel 1  sonja_jewel 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_cape_0 No_cape No_cape 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca2_angela_band angela_band angela_band 1  angela_band 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_skin_0 No_cover No_cover 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_skin assassin_skin assassin_skin 1  assassin_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_chainmail_skin chainmail_skin chainmail_skin 1  chainmail_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_leather_skin leather_skin leather_skin 1  leather_skin 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_bra_0 No_chest_piece No_chest_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_armor_top plate_armor_top plate_armor_top 1  plate_armor_top 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_scale_armor_top scale_armor_top scale_armor_top 1  scale_armor_top 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_chest angela_chest angela_chest 1  angela_chest 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_bra sonja_bra sonja_bra 1  sonja_bra 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_loin_top loin_top loin_top 1  loin_top 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_risty_chest risty_chest risty_chest 1  risty_chest 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_panty_0 No_panty No_panty 1  invalid_item 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_morag_thong morag_thong morag_thong 1  morag_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_panty angela_panty angela_panty 1  angela_panty 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_chain_thong chain_thong chain_thong 1  chain_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_risty_thong risty_thong risty_thong 1  risty_thong 0  13 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_belt_0 No_belt_piece No_belt_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_belt assassin_belt assassin_belt 1  assassin_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_assguard angela_assguard angela_assguard 1  angela_assguard 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_belt sonja_belt sonja_belt 1  sonja_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_risty_belt risty_belt risty_belt 1  risty_belt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_ass_0 No_bottom_piece No_bottom_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_cover assassin_cover assassin_cover 1  assassin_cover 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_cover angela_cover angela_cover 1  angela_cover 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_scale_armor_skirt scale_armor_skirt scale_armor_skirt 1  scale_armor_skirt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_bottom sonja_bottom sonja_bottom 1  sonja_bottom 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_loin_skirt loin_skirt loin_skirt 1  loin_skirt 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_knee_0 No_knee_piece No_knee_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_armor_bootleg plate_armor_bootleg plate_armor_bootleg 1  plate_armor_bootleg 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_knees angela_knees angela_knees 1  angela_knees 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_plated_bootleg assassin_plated_bootleg assassin_plated_bootleg 1  assassin_plated_bootleg 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_bootleg assassin_bootleg assassin_bootleg 1  assassin_bootleg 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_legstrap sonja_legstrap sonja_legstrap 1  sonja_legstrap 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_scale_armor_knee scale_armor_knee scale_armor_knee 1  scale_armor_knee 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_pdn_l_0 No_left_pauldron No_left_pauldron 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_armor_pauldron_l plate_armor_pauldron_l plate_armor_pauldron_l 1  plate_armor_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_scale_armor_pauldron_l scale_armor_pauldron_l scale_armor_pauldron_l 1  scale_armor_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_shoulder_l assassin_shoulder_l assassin_shoulder_l 1  assassin_shoulder_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_pauldron_l angela_pauldron_l angela_pauldron_l 1  angela_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_shoulder_l angela_shoulder_l angela_shoulder_l 1  angela_shoulder_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_pauldron_l assassin_pauldron_l assassin_pauldron_l 1  assassin_pauldron_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_armband_l sonja_armband_l sonja_armband_l 1  sonja_armband_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_risty_rerebrace_l risty_rerebrace_l risty_rerebrace_l 1  risty_rerebrace_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_pdn_r_0 No_left_pauldron No_left_pauldron 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_armor_pauldron_r plate_armor_pauldron_r plate_armor_pauldron_r 1  plate_armor_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_scale_armor_pauldron_r scale_armor_pauldron_r scale_armor_pauldron_r 1  scale_armor_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_shoulder_r assassin_shoulder_r assassin_shoulder_r 1  assassin_shoulder_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_pauldron_r angela_pauldron_r angela_pauldron_r 1  angela_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_shoulder_r angela_shoulder_r angela_shoulder_r 1  angela_shoulder_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_pauldron_r assassin_pauldron_r assassin_pauldron_r 1  assassin_pauldron_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_armband_r sonja_armband_r sonja_armband_r 1  sonja_armband_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_risty_rerebrace_r risty_rerebrace_r risty_rerebrace_r 1  risty_rerebrace_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_elb_l_0 No_left_elbow_piece No_left_elbow_piece 1  invalid_item 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_armor_elbow_l plate_armor_elbow_l plate_armor_elbow_l 1  plate_armor_elbow_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_elbow_l angela_elbow_l angela_elbow_l 1  angela_elbow_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_sleeve_l assassin_sleeve_l assassin_sleeve_l 1  assassin_sleeve_l 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_elb_r_0 No_right_elbow_piece No_right_elbow_piece 1  invalid_item 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_armor_elbow_r plate_armor_elbow_r plate_armor_elbow_r 1  plate_armor_elbow_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_elbow_r angela_elbow_r angela_elbow_r 1  angela_elbow_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_assassin_sleeve_r assassin_sleeve_r assassin_sleeve_r 1  assassin_sleeve_r 0  11 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_brc_l_0 No_left_bracer No_left_bracer 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_bracer_l plate_bracer_l plate_bracer_l 1  plate_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_glove_l sonja_glove_l sonja_glove_l 1  sonja_glove_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_bracer_l angela_bracer_l angela_bracer_l 1  angela_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_risty_bracer_l risty_bracer_l risty_bracer_l 1  risty_bracer_l 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_brc_r_0 No_right_bracer No_right_bracer 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_plate_bracer_r plate_bracer_r plate_bracer_r 1  plate_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_glove_r sonja_glove_r sonja_glove_r 1  sonja_glove_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_bracer_r angela_bracer_r angela_bracer_r 1  angela_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_risty_bracer_r risty_bracer_r risty_bracer_r 1  risty_bracer_r 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_neck_0 No_neck_piece No_neck_piece 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_sonja_jewel sonja_jewel sonja_jewel 1  sonja_jewel 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_cape_0 No_cape No_cape 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ca3_angela_band angela_band angela_band 1  angela_band 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cph_dec_0 No_decoration No_decoration 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cph_plate_helm_wings plate_helm_wings plate_helm_wings 1  plate_helm_wings 0  12 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cph_angela_helm_wings_up angela_helm_wings_up angela_helm_wings_up 1  angela_helm_wings_up 0  12 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cah_face_0 No_upward_wings No_upward_wings 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cah_angela_helm_face angela_helm_face angela_helm_face 1  angela_helm_face 0  12 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cah_wings_up_0 No_upward_wings No_upward_wings 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cah_angela_helm_wings_up angela_helm_wings_up angela_helm_wings_up 1  angela_helm_wings_up 0  12 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cah_wings_down_0 No_downward_wings No_downward_wings 1  invalid_item 0  14 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cah_angela_helm_wings_down angela_helm_wings_down angela_helm_wings_down 1  angela_helm_wings_down 0  12 0 96 0 1.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_gauntlets01 Placeholder Placeholder 1  scale_gauntlets_b_L 0  15 0 710 704643236 0.750000 100 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_gauntlets02 Placeholder Placeholder 1  scale_gauntlets_b_L 0  15 0 710 704643236 0.750000 100 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_gauntlets03 Placeholder Placeholder 1  scale_gauntlets_b_L 0  15 0 710 704643236 0.750000 100 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_gauntlets04 Placeholder Placeholder 1  scale_gauntlets_b_L 0  15 0 710 704643236 0.750000 100 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_gauntlets05 Placeholder Placeholder 1  scale_gauntlets_b_L 0  15 0 710 704643236 0.750000 100 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_plate_boots_dthun Plate_Boots Plate_Boots 1  plate_boots_dthun 0  69390 0 2770 704643238 3.500000 100 0 0 33 6 0 0 0 0 0 0 0
+ 1
+ 29
+0
+
+ itm_diabassa_boots Assassin_Boots Assassin_Boots 1  diabassa_boots 0  69390 0 1666 704643236 1.500000 100 0 0 28 0 0 0 0 0 0 0 0
+ 1
+ 29
+0
+
+ itm_angela_boots Angelic_Boots Angelic_Boots 1  angela_boots 0  69390 0 1982 704643238 3.000000 100 0 0 30 5 0 0 0 0 0 0 0
+ 1
+ 29
+0
+
+ itm_body_fem Clothing Clothing 1  custom_armor1 0  1099528409101 0 0 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+1
+-50.000000  8 2072 1 1224979098644774912 1964 1 1585267068834415782 520 3 1224979098644774913 1224979098644774912 158 32 2 1224979098644774913 0 2319 1 1 2105 2 1224979098644774913 216172782113787439 2320 2 1 1224979098644774913 1978 2 1 1 
+
+ itm_loin_skirt Leather_Skirt Leather_Skirt 1  custom_armor1 0  1099528409101 0 0 123731968 0.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+1
+-50.000000  21 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 30 2147483680 2 1224979098644774914 0 1964 1 1585267068834415783 1964 1 1585267068834415784 3 0 5 0 1964 1 1585267068834415783 1964 1 1585267068834415784 3 0 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_loin_top Leather_Top Leather_Top 1  custom_armor1 0  1099528409101 0 0 123731968 0.000000 50 0 0 0 0 0 0 0 0 0 0 0
+ 0
+1
+-50.000000  19 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 29 2147483680 2 1224979098644774914 0 1964 1 1585267068834415785 3 0 5 0 1964 1 1585267068834415785 3 0 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_loincloth Loincloth Loincloth 1  custom_armor1 0  1099528409101 0 0 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+1
+-50.000000  27 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 29 2147483680 2 1224979098644774914 0 1964 1 1585267068834415785 3 0 4 0 525 3 1224979098644774914 1224979098644774912 30 2147483680 2 1224979098644774914 0 1964 1 1585267068834415783 1964 1 1585267068834415784 3 0 5 0 1964 1 1585267068834415785 1964 1 1585267068834415783 1964 1 1585267068834415784 3 0 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_scale_armor_dthun Scale_Armor Scale_Armor 1  custom_armor1 0  1099528470541 0 2500 704643236 25.000000 100 0 42 12 6 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  29 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 29 2147483680 2 1224979098644774914 0 1964 1 1585267068834415786 3 0 4 0 525 3 1224979098644774914 1224979098644774912 30 2147483680 2 1224979098644774914 0 1964 1 1585267068834415787 3 0 5 0 1964 1 1585267068834415786 1964 1 1585267068834415787 3 0 1964 1 1585267068834415788 1964 1 1585267068834415789 1964 1 1585267068834415790 1964 1 1585267068834415791 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_risty_armor Risty's_Armor Risty's_Armor 1  custom_armor1 0  1099528470541 0 1700 704643236 12.000000 100 0 36 8 6 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  32 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 29 2147483680 2 1224979098644774914 0 1964 1 1585267068834415792 3 0 4 0 525 3 1224979098644774914 1224979098644774912 30 2147483680 2 1224979098644774914 1 1964 1 1585267068834415793 2147483680 2 1224979098644774914 0 1964 1 1585267068834415794 3 0 5 0 1964 1 1585267068834415792 1964 1 1585267068834415793 1964 1 1585267068834415794 3 0 1964 1 1585267068834415795 1964 1 1585267068834415796 1964 1 1585267068834415797 1964 1 1585267068834415798 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_custom_armor1 Light_Custom_Armor Light_Custom_Armor 1  custom_armor1 0  1099528470541 0 1000 123731968 14.000000 100 0 30 10 0 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  51 1964 1 1585267068834415782 2071 1 1224979098644774912 2072 1 1224979098644774913 2133 2 1224979098644774914 534 2133 2 72057594037927937 159 2133 2 72057594037927938 32 2133 2 1224979098644774915 0 2133 2 1224979098644774916 0 2133 2 1224979098644774917 0 4 0 2147483679 2 1224979098644774912 -1 525 3 1224979098644774915 1224979098644774912 31 505 3 1224979098644774912 31 1 4 0 525 3 1224979098644774916 1224979098644774912 29 3 0 4 0 525 3 1224979098644774917 1224979098644774912 30 3 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 0 0 3 0 4 0 2147483678 2 1224979098644774916 1 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 1 1 3 0 3 0 4 0 2147483678 2 1224979098644774917 2 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 2 1 5 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 3 0 4 0 4 0 2147483678 2 1224979098644774917 1 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 4 0 5 1 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 5 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 6 0 5 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 7 0 5 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 8 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 9 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 10 0 4 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 11 0 4 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 12 0 1 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 13 0 1 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 12 0 1 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 13 0 1 0 520 3 1224979098644774918 1224979098644774913 158 32 2 1224979098644774918 0 2319 1 1 2105 2 1224979098644774918 216172782113787439 2320 2 1 1224979098644774918 1978 2 1 1 
+
+ itm_custom_armor2 Medium_Custom_Armor Medium_Custom_Armor 1  custom_armor1 0  1099528470541 0 3000 704643238 18.000000 100 0 42 12 6 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  49 1964 1 1585267068834415782 2071 1 1224979098644774912 2072 1 1224979098644774913 2133 2 1224979098644774914 535 2133 2 72057594037927937 159 2133 2 72057594037927938 32 2133 2 1224979098644774915 0 2133 2 1224979098644774916 0 2133 2 1224979098644774917 0 4 0 2147483679 2 1224979098644774912 -1 525 3 1224979098644774915 1224979098644774912 31 505 3 1224979098644774912 31 1 4 0 525 3 1224979098644774916 1224979098644774912 29 3 0 4 0 525 3 1224979098644774917 1224979098644774912 30 3 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 0 0 4 0 4 0 2147483678 2 1224979098644774916 1 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 1 1 4 0 3 0 4 0 2147483678 2 1224979098644774917 2 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 2 1 5 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 3 0 4 0 4 0 2147483678 2 1224979098644774917 1 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 4 0 5 1 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 5 0 5 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 6 0 8 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 7 0 8 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 8 0 4 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 9 0 4 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 10 0 5 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 11 0 5 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 12 0 1 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 13 0 1 0 520 3 1224979098644774918 1224979098644774913 158 32 2 1224979098644774918 0 2319 1 1 2105 2 1224979098644774918 216172782113787439 2320 2 1 1224979098644774918 1978 2 1 1 
+
+ itm_custom_armor3 Heavy_Custom_Armor Heavy_Custom_Armor 1  custom_armor3 0  1099528470541 0 9000 704643238 27.000000 100 0 55 17 8 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  49 1964 1 1585267068834415782 2071 1 1224979098644774912 2072 1 1224979098644774913 2133 2 1224979098644774914 536 2133 2 72057594037927937 159 2133 2 72057594037927938 32 2133 2 1224979098644774915 0 2133 2 1224979098644774916 0 2133 2 1224979098644774917 0 4 0 2147483679 2 1224979098644774912 -1 525 3 1224979098644774915 1224979098644774912 31 505 3 1224979098644774912 31 1 4 0 525 3 1224979098644774916 1224979098644774912 29 3 0 4 0 525 3 1224979098644774917 1224979098644774912 30 3 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 0 0 4 0 4 0 2147483678 2 1224979098644774916 1 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 1 1 4 0 3 0 4 0 2147483678 2 1224979098644774917 2 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 2 1 5 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 3 0 4 0 4 0 2147483678 2 1224979098644774917 1 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 4 0 5 1 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 5 1 6 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 6 1 6 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 7 1 4 2 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 8 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 9 0 3 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 10 1 5 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 11 1 5 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 12 0 1 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 13 0 1 0 520 3 1224979098644774918 1224979098644774913 158 32 2 1224979098644774918 0 2319 1 1 2105 2 1224979098644774918 216172782113787439 2320 2 1 1224979098644774918 1978 2 1 1 
+
+ itm_plate_armor_dthun Plate_Armor Plate_Armor 1  custom_armor1 0  1099528470541 0 6900 704643236 27.000000 100 0 55 17 8 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  31 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 29 2147483680 2 1224979098644774914 0 1964 1 1585267068834415799 3 0 4 0 525 3 1224979098644774914 1224979098644774912 30 2147483680 2 1224979098644774914 0 1964 1 1585267068834415800 3 0 5 0 1964 1 1585267068834415799 1964 1 1585267068834415800 3 0 1964 1 1585267068834415801 1964 1 1585267068834415802 1964 1 1585267068834415803 1964 1 1585267068834415804 1964 1 1585267068834415805 1964 1 1585267068834415806 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_diabassa_armor Assassin's_dress Assassin's_dress 1  custom_armor1 0  1099528470541 0 3000 704643236 12.000000 100 0 40 12 6 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  36 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 29 2147483680 2 1224979098644774914 0 1964 1 1585267068834415807 3 0 4 0 525 3 1224979098644774914 1224979098644774912 30 2147483680 2 1224979098644774914 1 1964 1 1585267068834415808 2147483680 2 1224979098644774914 0 1964 1 1585267068834415809 3 0 5 0 1964 1 1585267068834415807 1964 1 1585267068834415809 1964 1 1585267068834415808 3 0 1964 1 1585267068834415810 1964 1 1585267068834415811 1964 1 1585267068834415812 1964 1 1585267068834415813 1964 1 1585267068834415814 1964 1 1585267068834415815 1964 1 1585267068834415816 1964 1 1585267068834415817 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_sonja_armor Hyrcanian_Armor Hyrcanian_Armor 1  custom_armor1 0  1099528470541 0 696 704643236 14.000000 100 0 30 10 0 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  32 2071 1 1224979098644774912 2072 1 1224979098644774913 1964 1 1585267068834415782 4 0 2147483679 2 1224979098644774912 -1 4 0 525 3 1224979098644774914 1224979098644774912 29 2147483680 2 1224979098644774914 0 1964 1 1585267068834415818 3 0 4 0 525 3 1224979098644774914 1224979098644774912 30 2147483680 2 1224979098644774914 0 1964 1 1585267068834415819 1964 1 1585267068834415784 3 0 5 0 1964 1 1585267068834415818 1964 1 1585267068834415819 1964 1 1585267068834415784 3 0 1964 1 1585267068834415820 1964 1 1585267068834415821 1964 1 1585267068834415822 1964 1 1585267068834415823 1964 1 1585267068834415824 520 3 1224979098644774915 1224979098644774913 158 32 2 1224979098644774915 0 2319 1 1 2105 2 1224979098644774915 216172782113787439 2320 2 1 1224979098644774915 1978 2 1 1 
+
+ itm_future_armor10 Placeholder Placeholder 1  custom_armor1 0  1099528405005 0 2558 704643236 25.000000 100 0 52 13 8 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_armor11 Placeholder Placeholder 1  custom_armor1 0  1099528405005 0 2558 704643236 25.000000 100 0 52 13 8 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_armor07 Placeholder Placeholder 1  custom_armor1 0  1099528405005 0 2558 704643236 25.000000 100 0 52 13 8 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_armor12 Placeholder Placeholder 1  custom_armor1 0  1099528405005 0 2558 704643236 25.000000 100 0 52 13 8 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_armor13 Placeholder Placeholder 1  custom_armor1 0  1099528405005 0 2558 704643236 25.000000 100 0 52 13 8 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_armor14 Placeholder Placeholder 1  custom_armor1 0  1099528405005 0 2558 704643236 25.000000 100 0 52 13 8 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_plate_helm_dthun Plate_Helm Plate_Helm 1  plate_helm_dthun 0  65548 0 811 704643238 2.500000 100 51 0 0 6 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  6 2071 1 1224979098644774912 2072 1 1224979098644774913 2133 2 1224979098644774914 541 2133 2 72057594037927937 173 2133 2 1224979098644774915 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 0 0 3 0 
+
+ itm_angela_helm Angelic_diadem Angelic_diadem 1  angela_helm_band 0  16842764 0 666 704643238 1.500000 100 42 0 0 0 0 0 0 0 0 0 0
+ 1
+ 29
+1
+-50.000000  8 2071 1 1224979098644774912 2072 1 1224979098644774913 2133 2 1224979098644774914 533 2133 2 72057594037927937 173 2133 2 1224979098644774915 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 0 1 2 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 1 0 2 0 1 9 218 1224979098644774912 1224979098644774913 1224979098644774915 1224979098644774914 2 0 2 0 
+
+ itm_future_helm02 Placeholder Placeholder 1  great_helmet_new_b 0  2147483660 0 811 704643238 2.500000 100 51 0 0 10 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_helm03 Placeholder Placeholder 1  great_helmet_new_b 0  2147483660 0 811 704643238 2.500000 100 51 0 0 10 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_helm04 Placeholder Placeholder 1  great_helmet_new_b 0  2147483660 0 811 704643238 2.500000 100 51 0 0 10 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_future_helm05 Placeholder Placeholder 1  great_helmet_new_b 0  2147483660 0 811 704643238 2.500000 100 51 0 0 10 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sonja_sword Sword Sword 1  sonja_sword 0  4259843 9223635919939043583 696 155668 2.000000 100 0 0 0 7 0 112 0 95 0 283 37
+ 0
+0
+
+ itm_angela_sword Angelic_Sword Angelic_Sword 2  angela_sword 0  angela_sword_scabbard 3458764513820540928  4259843 9223635954298781951 696 155668 2.000000 100 0 0 0 7 0 102 0 95 0 289 50
+ 0
+0
+
+ itm_future_weapon03 Placeholder Placeholder 1  mace_morningstar_new 0  38659162115 9223635922891833582 305 262164 4.500000 100 0 0 0 13 0 95 0 85 0 256 294
+ 0
+0
+
+ itm_future_weapon04 Placeholder Placeholder 1  mace_morningstar_new 0  38659162115 9223635922891833582 305 262164 4.500000 100 0 0 0 13 0 95 0 85 0 256 294
+ 0
+0
+
+ itm_future_weapon05 Placeholder Placeholder 1  mace_morningstar_new 0  38659162115 9223635922891833582 305 262164 4.500000 100 0 0 0 13 0 95 0 85 0 256 294
+ 0
+0
+
+ itm_future_shield01 Placeholder Placeholder 1  tableau_shield_kite_1 0  262151 4831838208 33 167772194 2.000000 100 0 5 0 0 165 96 70 36 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 13 1224979098644774912 1224979098644774913 
+
+ itm_future_shield02 Placeholder Placeholder 1  tableau_shield_kite_1 0  262151 4831838208 33 167772194 2.000000 100 0 5 0 0 165 96 70 36 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 13 1224979098644774912 1224979098644774913 
+
+ itm_future_shield03 Placeholder Placeholder 1  tableau_shield_kite_1 0  262151 4831838208 33 167772194 2.000000 100 0 5 0 0 165 96 70 36 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 13 1224979098644774912 1224979098644774913 
+
+ itm_future_shield04 Placeholder Placeholder 1  tableau_shield_kite_1 0  262151 4831838208 33 167772194 2.000000 100 0 5 0 0 165 96 70 36 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 13 1224979098644774912 1224979098644774913 
+
+ itm_future_shield05 Placeholder Placeholder 1  tableau_shield_kite_1 0  262151 4831838208 33 167772194 2.000000 100 0 5 0 0 165 96 70 36 0 0 0
+ 0
+1
+-50.000000  3 2071 1 1224979098644774912 2072 1 1224979098644774913 1 4 758 13 1224979098644774912 1224979098644774913 
+
+ itm_future_ranged01 Placeholder Placeholder 1  throwing_knife 0  4194314 131072 76 4398046781448 2.500000 100 0 0 0 0 0 121 25 0 14 19 0
+ 0
+0
+
+ itm_future_ranged02 Placeholder Placeholder 1  throwing_knife 0  4194314 131072 76 4398046781448 2.500000 100 0 0 0 0 0 121 25 0 14 19 0
+ 0
+0
+
+ itm_future_ranged03 Placeholder Placeholder 1  throwing_knife 0  4194314 131072 76 4398046781448 2.500000 100 0 0 0 0 0 121 25 0 14 19 0
+ 0
+0
+
+ itm_future_ranged04 Placeholder Placeholder 1  throwing_knife 0  4194314 131072 76 4398046781448 2.500000 100 0 0 0 0 0 121 25 0 14 19 0
+ 0
+0
+
+ itm_future_ranged05 Placeholder Placeholder 1  throwing_knife 0  4194314 131072 76 4398046781448 2.500000 100 0 0 0 0 0 121 25 0 14 19 0
+ 0
+0
+
+ itm_red_tpe_tunic Tournament_Tunic Tournament_Tunic 1  arena_tunic_red 0  16777229 0 1720 704643238 10.000000 55 0 15 8 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_blue_tpe_tunic Tournament_Tunic Tournament_Tunic 1  arena_tunic_blue 0  16777229 0 1544 704643236 10.000000 55 0 15 8 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_green_tpe_tunic Tournament_Tunic Tournament_Tunic 1  arena_tunic_green 0  16777229 0 1544 704643236 10.000000 55 0 15 8 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_gold_tpe_tunic Tournament_Tunic Tournament_Tunic 1  arena_tunic_yellow 0  16777229 0 1544 704643236 10.000000 55 0 15 8 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_red_tpe_armor Tournament_Armor Tournament_Armor 1  arena_armor_red 0  16777229 0 1720 704643238 22.000000 55 0 30 15 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_blue_tpe_armor Tournament_Armor Tournament_Armor 1  arena_armor_blue 0  16777229 0 1544 704643236 22.000000 55 0 30 15 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_green_tpe_armor Tournament_Armor Tournament_Armor 1  arena_armor_green 0  16777229 0 1544 704643236 22.000000 55 0 30 15 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_gold_tpe_armor Tournament_Armor Tournament_Armor 1  arena_armor_yellow 0  16777229 0 1544 704643236 22.000000 55 0 30 15 0 0 0 0 0 0 0 0
+ 1
+ 15
+0
+
+ itm_tpe_enhanced_shield_red Tournament_Shield Tournament_Shield 1  arena_shield_red 0  262151 4831838208 42 167772194 2.000000 100 0 15 0 0 600 100 0 60 0 0 0
+ 0
+0
+
+ itm_tpe_enhanced_shield_blue Tournament_Shield Tournament_Shield 1  arena_shield_blue 0  262151 4831838208 42 167772194 2.000000 100 0 15 0 0 600 100 0 60 0 0 0
+ 0
+0
+
+ itm_tpe_enhanced_shield_green Tournament_Shield Tournament_Shield 1  arena_shield_green 0  262151 4831838208 42 167772194 2.000000 100 0 15 0 0 600 100 0 60 0 0 0
+ 0
+0
+
+ itm_tpe_enhanced_shield_yellow Tournament_Shield Tournament_Shield 1  arena_shield_yellow 0  262151 4831838208 42 167772194 2.000000 100 0 15 0 0 600 100 0 60 0 0 0
+ 0
+0
+
+ itm_tpe_normal_boots Tournament_Greaves Tournament_Greaves 1  spl_greaves 0  536874766 0 34 123731968 1.000000 100 0 0 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tpe_enhanced_boots Tournament_Greaves Tournament_Greaves 1  lthr_greaves 0  536874766 0 34 123731968 1.000000 100 0 0 20 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tpe_normal_spear Tournament_Spear Tournament_Spear 1  spear 0  138674180 31243722616213248 0 8202 4.500000 100 0 0 0 0 0 85 0 120 0 530 524
+ 0
+0
+
+ itm_tpe_enhanced_spear Tournament_Spear Tournament_Spear 1  spear 0  138674180 31243722616213248 0 8202 4.500000 100 0 0 0 0 0 85 0 140 0 539 530
+ 0
+0
+
+ itm_tpe_normal_bow Tournament_Bow Tournament_Bow 2  hunting_bow 0  hunting_bow_carry 3458764513820540928  6291464 5905584128 0 655370 1.500000 100 0 0 0 0 0 90 40 0 0 536 0
+ 0
+0
+
+ itm_tpe_enhanced_bow Tournament_Bow Tournament_Bow 2  hunting_bow 0  hunting_bow_carry 3458764513820540928  6291464 5905584128 0 655370 1.500000 100 0 0 0 0 0 95 40 0 0 548 0
+ 0
+0
+
+ itm_tpe_normal_crossbow Tournament_Crossbow Tournament_Crossbow 1  crossbow_a 0  6291465 5637160960 0 131082 3.000000 100 0 0 0 0 0 50 68 0 1 542 0
+ 0
+0
+
+ itm_tpe_enhanced_crossbow Tournament_Crossbow Tournament_Crossbow 1  crossbow_a 0  6291465 5637160960 0 131082 3.000000 100 0 0 0 0 0 60 68 0 1 557 0
+ 0
+0
+
+ itm_tpe_normal_javelin Tournament_Javelins Tournament_Javelins 2  javelin 0  javelins_quiver_new 3458764513820540928  541065226 36507484160 0 4398046781448 5.000000 100 0 0 0 0 0 100 28 75 50 539 0
+ 0
+0
+
+ itm_tpe_normal_javelin_melee practice_javelin_melee practice_javelin_melee 1  javelin 0  138674180 4222124851990272 0 8202 1.000000 100 0 0 0 0 0 90 0 75 0 528 524
+ 0
+0
+
+ itm_tpe_enhanced_javelin Tournament_Javelins Tournament_Javelins 2  javelin 0  javelins_quiver_new 3458764513820540928  541065226 36507484160 0 4398046781448 5.000000 100 0 0 0 0 0 100 28 75 50 552 0
+ 0
+0
+
+ itm_tpe_enhanced_javelin_melee Tournament_Javelin_Melee Tournament_Javelin_Melee 1  javelin 0  138674180 4222124851990272 0 8202 1.000000 100 0 0 0 0 0 95 0 90 0 534 524
+ 0
+0
+
+ itm_tpe_normal_sword Tournament_Sword Tournament_Sword 1  practice_sword 0  12976130 9223388529554358287 3 0 1.500000 100 0 0 0 0 0 95 0 90 0 528 530
+ 0
+0
+
+ itm_tpe_enhanced_sword Tournament_Sword Tournament_Sword 1  practice_sword 0  12976130 9223388529554358287 243 0 1.500000 100 0 0 0 0 0 105 0 100 0 534 539
+ 0
+0
+
+ itm_tpe_normal_greatsword Tournament_Greatsword Tournament_Greatsword 1  heavy_practicesword 0  6684675 9223635919737716976 21 0 6.250000 100 0 0 0 0 0 80 0 110 0 534 539
+ 0
+0
+
+ itm_tpe_enhanced_greatsword Tournament_Greatsword Tournament_Greatsword 1  heavy_practicesword 0  6291459 9223635924301119728 670 155668 2.750000 100 0 0 0 0 0 90 0 120 0 539 552
+ 0
+0
+
+ itm_tpe_normal_lance Tournament_Lance Tournament_Lance 1  joust_of_peace 0  2286288900 201326848 18 0 4.250000 100 0 0 0 0 0 70 0 200 0 527 522
+ 0
+0
+
+ itm_tpe_enhanced_lance Tournament_Lance Tournament_Lance 1  joust_of_peace 0  2286288900 201326848 90 0 4.250000 100 0 0 0 0 0 75 0 240 0 535 527
+ 0
+0
+
+ itm_tpe_normal_horse_red Tournament_Horse Tournament_Horse 1  ho_vae_long_royalred 0  1 0 1224 41876193280 0.000000 50 0 15 0 0 100 41 45 110 0 522 0
+ 0
+0
+
+ itm_tpe_normal_horse_blue Tournament_Horse Tournament_Horse 1  ho_nor_war_bluebarded 0  1 0 1224 41876193280 0.000000 50 0 15 0 0 100 41 45 110 0 522 0
+ 0
+0
+
+ itm_tpe_normal_horse_green Tournament_Horse Tournament_Horse 1  ho_rho_war_deergreen 0  1 0 1224 41876193280 0.000000 50 0 15 0 0 100 41 45 110 0 522 0
+ 0
+0
+
+ itm_tpe_normal_horse_yellow Tournament_Horse Tournament_Horse 1  ho_sar_war_yellowroyal 0  1 0 1224 41876193280 0.000000 50 0 15 0 0 100 41 45 110 0 522 0
+ 0
+0
+
+ itm_tpe_enhanced_horse_red Tournament_Warhorse Tournament_Warhorse 1  ho_vae_long_royalred 0  1 0 1224 110595670016 0.000000 50 0 40 0 0 165 41 40 110 0 540 0
+ 0
+0
+
+ itm_tpe_enhanced_horse_blue Tournament_Warhorse Tournament_Warhorse 1  ho_nor_war_bluebarded 0  1 0 1224 110595670016 0.000000 50 0 40 0 0 165 41 40 110 0 540 0
+ 0
+0
+
+ itm_tpe_enhanced_horse_green Tournament_Warhorse Tournament_Warhorse 1  ho_rho_war_deergreen 0  1 0 1224 110595670016 0.000000 50 0 40 0 0 165 41 40 110 0 540 0
+ 0
+0
+
+ itm_tpe_enhanced_horse_yellow Tournament_Warhorse Tournament_Warhorse 1  ho_sar_war_yellowroyal 0  1 0 1224 110595670016 0.000000 50 0 40 0 0 165 41 40 110 0 540 0
+ 0
+0
+
+ itm_tpe_normal_axe Tournament_Axe Tournament_Axe 1  we_sar_axe_onehanded 0  79953922 9223388530091229198 24 262164 2.000000 100 0 0 0 0 0 90 0 70 0 256 532
+ 0
+0
+
+ itm_tpe_enhanced_axe Tournament_Axe Tournament_Axe 1  we_sar_axe_onehanded 0  79953922 9223388530091229198 24 262164 2.000000 100 0 0 0 0 0 95 0 75 0 256 540
+ 0
+0
+
+ itm_tpe_normal_quarterstaff Tournament_Staff Tournament_Staff 1  we_sar_spear_staff 0  1212547076 4222129415393024 9 0 2.500000 100 0 0 0 0 0 110 0 118 0 530 534
+ 0
+0
+
+ itm_tpe_enhanced_quarterstaff Tournament_Staff Tournament_Staff 1  we_sar_spear_staff 0  1212547076 4222129415393024 9 0 2.500000 100 0 0 0 0 0 115 0 118 0 537 543
+ 0
+0
+
+ itm_tpe_normal_greataxe Tournament_Greataxe Tournament_Greataxe 1  tutorial_battle_axe 0  73662467 9223635923965575392 0 262164 5.000000 100 0 0 0 0 0 85 0 108 0 512 539
+ 0
+0
+
+ itm_tpe_enhanced_greataxe Tournament_Greataxe Tournament_Greataxe 1  tutorial_battle_axe 0  73662467 9223635923965575392 0 262164 5.000000 100 0 0 0 0 0 90 0 108 0 512 550
+ 0
+0
+
+ itm_tpe_normal_scimitar Tournament_Scimitar Tournament_Scimitar 2  we_sar_sword_scimitar 0  we_sar_scabbard_scimitar 3458764513820540928  4194306 9223388564182532110 411 155668 1.500000 60 0 0 0 8 0 100 0 97 0 512 528
+ 0
+0
+
+ itm_tpe_enhanced_scimitar Tournament_Scimitar Tournament_Scimitar 2  we_sar_sword_scimitar 0  we_sar_scabbard_scimitar 3458764513820540928  4194306 9223388564182532110 411 155668 1.500000 60 0 0 0 8 0 108 0 97 0 512 534
+ 0
+0
+
+ itm_tpe_normal_throwing_axe Tournament_Throwing_Axes Tournament_Throwing_Axes 1  we_nor_axe_throw_light 0  541065226 196608 100 4398046519304 5.000000 100 0 0 0 0 0 85 18 53 4 542 0
+ 0
+0
+
+ itm_tpe_normal_throwing_axe_melee Tournament_Throwing_Axe Tournament_Throwing_Axe 1  we_nor_axe_throw_light 0  71303170 9223388529554358286 100 4398046519304 1.000000 100 0 0 0 0 0 90 0 53 0 0 539
+ 0
+0
+
+ itm_tpe_enhanced_throwing_axe Tournament_Throwing_Axes Tournament_Throwing_Axes 1  we_nor_axe_throw_light 0  541065226 196608 100 4398046519304 5.000000 100 0 0 0 0 0 85 18 53 4 554 0
+ 0
+0
+
+ itm_tpe_enhanced_throwing_axe_melee Tournament_Throwing_Axe Tournament_Throwing_Axe 1  we_nor_axe_throw_light 0  71303170 9223388529554358286 100 4398046519304 1.000000 100 0 0 0 0 0 95 0 63 0 0 550
+ 0
+0
+
+ itm_tpe_normal_throwing_daggers Tournament_Daggers Tournament_Daggers 1  practice_dagger 0  541065226 131072 0 4398046511112 3.500000 100 0 0 0 0 0 100 25 0 25 528 0
+ 0
+0
+
+ itm_tpe_normal_throwing_daggers_melee Practice_Dagger Practice_Dagger 1  practice_dagger 0  12730370 9223372037685248015 2 0 0.500000 100 0 0 0 0 0 110 0 47 0 526 526
+ 0
+0
+
+ itm_tpe_enhanced_throwing_daggers Tournament_Daggers Tournament_Daggers 1  practice_dagger 0  541065226 131072 0 4398046511112 3.500000 100 0 0 0 0 0 110 25 0 25 534 0
+ 0
+0
+
+ itm_tpe_enhanced_throwing_daggers_melee Practice_Dagger Practice_Dagger 1  practice_dagger 0  12730370 9223372037685248015 2 0 0.500000 100 0 0 0 0 0 115 0 47 0 532 532
+ 0
+0
+
+ itm_flour Forged_Promissory_Notes Forged_Promissory_Notes 1  salt_sack 0  33619979 0 91 0 50.000000 100 194 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_sleeveless_mail_coat Concealed_Kevlar_Vest Concealed_Kevlar_Vest 1  nobleman_outf 0  553713677 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sleeveless_coat Sleeveless_Coat Sleeveless_Coat 1  nobleman_outf 0  553713677 0 348 123731968 4.000000 100 0 14 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_brigandine_a Reinforced_Riot_Jacket Reinforced_Riot_Jacket 1  brigandine_a 0  16842765 0 1830 704643236 19.000000 100 0 46 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_rock_hammer Rock_Hammer Rock_Hammer 1  iron_hammer 0  4521986 9223388529554358286 7 270356 2.000000 100 0 0 0 0 0 100 0 55 0 256 526
+ 0
+0
+
+ itm_two_handed_battle_axe_3 Heavy_Scrap_Chopper Heavy_Scrap_Chopper 1  two_handed_battle_axe_c 0  73728003 9223635923965575392 258 270356 4.500000 100 0 0 0 10 0 87 0 100 0 256 48
+ 0
+0
+
+ itm_spear_e_2_5m Long_Brush-Cutter_Blade Long_Brush-Cutter_Blade 2  spear_e_2-5m 0  spear_c_2-5m 6291486  138772484 4222131026002688 145 8202 2.500000 100 0 0 0 10 0 93 0 155 0 281 36
+ 0
+0
+
+ itm_riot_shield Kidotai_Duralumin_Shield Kidotai_Duralumin_Shield 1  riot_shield 0  268763143 6442450944 210 167772194 4.500000 100 0 2 0 0 760 81 0 84 0 0 0
+ 0
+0
+
+ itm_plank Plank Plank 1  plank 0  6750211 9223635925844623584 101 270356 7.000000 100 0 0 0 0 0 82 0 75 0 256 534
+ 0
+0
+
+ itm_brick Bricks Bricks 1  brick 0  4259850 65536 60 4398046511104 6.000000 100 0 0 0 0 0 110 20 8 8 543 0
+ 0
+0
+
+ itm_buckie_bottle Molotov_Sake_Bottles Molotov_Sake_Bottles 1  buckie_bottle 0  71368714 196608 241 4398046781448 5.000000 100 0 0 0 0 0 90 20 15 4 28 0
+ 0
+0
+
+ itm_riot_helmet Kidotai_Riot_Helmet Kidotai_Riot_Helmet 1  riot_helmet 0  65548 0 980 704643238 2.750000 100 45 2 0 10 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mini_baseball_bat Aluminum_Baseball_Bat Aluminum_Baseball_Bat 1  base_bat 0  4653058 9223388529554358286 170 0 2.500000 100 0 0 0 0 0 99 0 70 0 256 531
+ 0
+0
+
+ itm_steel_bat Weighted_Steel_Bat Weighted_Steel_Bat 1  steel_bat 0  6750211 9223635925844623584 290 270356 7.000000 100 0 0 0 12 0 82 0 70 0 256 545
+ 0
+0
+
+ itm_police_hat 1990s_Osaka_Police_Cap 1990s_Osaka_Police_Cap 1  police_hat 0  65548 0 240 704643238 2.750000 100 25 0 0 10 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ziggyhammer Jiageya_Demolition_Sledge Jiageya_Demolition_Sledge 1  appthammer 0  6750211 9223635925844623584 3090 270356 9.000000 100 0 0 0 14 0 75 0 82 0 256 552
+ 0
+0
+
+ itm_madhat Satanic_Mask Satanic_Mask 1  madhat 0  65548 0 980 704643238 2.750000 100 25 2 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_workmanhelmet Bosozoku_Vintage_Helmet Bosozoku_Vintage_Helmet 1  workmanhelmet 0  65548 0 680 704643238 2.750000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_balaclava Padded_Balaclava Padded_Balaclava 1  balaclava 0  65548 0 480 704643238 2.750000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gang_shield Rusted_Construction_Sign Rusted_Construction_Sign 1  gang_shield 0  268763143 6442450944 310 167772194 4.500000 100 0 2 0 0 660 81 0 84 0 0 0
+ 0
+0
+
+ itm_deadmensboots Dead_Mens_Pointy_Boots Dead_Mens_Pointy_Boots 1  deadmensboots 0  71303178 196608 241 4398046781448 5.000000 100 0 0 0 0 0 99 20 15 6 48 0
+ 0
+0
+
+ itm_pistol New_Nambu_M60_(.38_Revolver) New_Nambu_M60_(.38_Revolver) 1  pistol 0  4259856 481036795904 310 0 1.500000 100 0 0 68 0 0 62 85 0 5 284 0
+ 0
+1
+-51.000000  4 600 1 195 720 2 1 27 721 2 1 36 1969 3 10 1 15 
+
+ itm_walther Tokarev_TT-33 Tokarev_TT-33 1  walther 0  4259856 481036795904 380 0 1.500000 100 0 0 84 0 0 76 95 0 8 291 0
+ 0
+1
+-51.000000  4 600 1 196 720 2 1 27 721 2 1 36 1969 3 29 1 15 
+
+ itm_sniperrifle Kidotai_Riot_Shotgun Kidotai_Riot_Shotgun 1  sniperrifle 0  6357009 555930353664 1000 0 1.500000 100 0 0 80 0 0 68 120 0 6 307 0
+ 0
+1
+-51.000000  4 600 1 197 720 2 1 27 721 2 1 36 1969 3 37 1 15 
+
+ itm_sawshot Sawed-Off_Trench_Shotgun Sawed-Off_Trench_Shotgun 1  sawshot 0  6357009 555930353664 390 0 1.500000 100 0 0 60 0 0 99 70 0 2 287 0
+ 0
+1
+-51.000000  4 600 1 197 720 2 1 27 721 2 1 36 1969 3 29 1 15 
+
+ itm_rifle Type_89_Police_Tactical_Rifle Type_89_Police_Tactical_Rifle 1  rifle 0  6357009 555930353664 2800 0 1.500000 100 0 0 96 0 0 82 250 0 20 327 0
+ 0
+1
+-51.000000  4 600 1 198 720 2 1 27 721 2 1 36 1969 3 29 1 15 
+
+ itm_ak47 Smuggled_Type_56_Assault_Rifle Smuggled_Type_56_Assault_Rifle 1  ak47 0  6357009 555930353664 2000 0 1.500000 100 0 0 92 0 0 85 200 0 30 317 0
+ 0
+1
+-51.000000  4 600 1 196 720 2 1 27 721 2 1 36 1969 3 29 1 15 
+
+ itm_sawblade Circular_Saw_Blades Circular_Saw_Blades 1  sawblade 0  4259850 131072 190 4398046781448 3.500000 100 0 0 0 0 0 80 34 0 8 27 0
+ 0
+0
+
+ itm_bigsawblade Large_Circular_Saw_Blades Large_Circular_Saw_Blades 1  bigsawblade 0  4259850 131072 290 4398046781448 3.500000 100 0 0 0 0 0 70 34 0 8 34 0
+ 0
+0
+
+ itm_nailgun Nail_Gun Nail_Gun 1  nailgun 0  4259856 481036795904 350 0 1.500000 100 0 0 60 0 0 99 70 0 10 287 0
+ 0
+1
+-51.000000  4 600 1 199 720 2 1 27 721 2 1 36 1969 3 29 1 15 
+
+ itm_shovel Shovel Shovel 1  shovel 0  6750211 9223635925844623584 350 270356 7.000000 100 0 0 0 0 0 89 0 80 0 278 38
+ 0
+0
+
+ itm_shoulder_phone Bubble-Era_Shoulder_Phone Bubble-Era_Shoulder_Phone 1  brick 0  4653058 9223388529554358286 480 0 3.000000 80 0 0 0 0 0 96 0 55 0 256 537
+ 0
+0
+
+ itm_shikomizue Shikomizue_(Cane_Sword) Shikomizue_(Cane_Sword) 2  wakizashi 0  wakizashi_scabbard 3458764513820540928  4259842 9223388573040902159 540 24596 1.250000 65 0 0 0 0 0 110 0 78 0 278 31
+ 0
+0
+
+ itm_koban_baton Police_Telescopic_Baton Police_Telescopic_Baton 1  club 0  4653058 9223388529554358286 180 0 1.000000 100 0 0 0 0 0 106 0 68 0 256 543
+ 0
+0
+
+ itm_bubble_double_suit Bubble-Era_Double-Breasted_Suit Bubble-Era_Double-Breasted_Suit 1  shirt 0  553713677 0 720 123731968 4.000000 90 0 34 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_dokajan_jacket Nishinari_Dokajan_(Work_Jacket) Nishinari_Dokajan_(Work_Jacket) 1  tunic_fur 0  553713677 0 260 123731968 4.500000 100 0 24 8 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tokko_fuku Heisei_Tokko-fuku_(Bosozoku_Coat) Heisei_Tokko-fuku_(Bosozoku_Coat) 1  armor_nomad_b 0  553713677 0 520 123731968 3.500000 85 0 28 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_armani_fixer_suit Armani_Liquidator_Suit Armani_Liquidator_Suit 1  nomad_vest_a 0  553713677 0 960 123731968 4.500000 75 0 38 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_marubo_trench Marubo_Detective_Trenchcoat Marubo_Detective_Trenchcoat 1  nobleman_outf 0  553713677 0 640 123731968 5.000000 85 0 32 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_items_end Items_End Items_End 1  shield_round_a 0  0 0 1 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+

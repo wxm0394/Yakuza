@@ -1,0 +1,84 @@
+skl_trade|贸易
+skl_trade_desc|此技能每升一级，您的交易惩罚就会减少 5%%。 （队伍技能）
+skl_leadership|领导力
+skl_leadership_desc|每一点都会使你可以指挥的最大部队数量增加 5，提高你的队伍士气并减少部队工资 5%%。 （领袖技能）
+skl_prisoner_management|囚犯管理
+skl_prisoner_management_desc|该技能每升一级，囚犯的最大数量就会增加%d。 （领袖技能）
+skl_reserved_1|保留技能1
+skl_reserved_1_desc|这是一个保留技能。
+skl_reserved_2|保留技能2
+skl_reserved_2_desc|这是一个保留技能。
+skl_reserved_3|保留技能3
+skl_reserved_3_desc|这是一个保留技能。
+skl_reserved_4|保留技能4
+skl_reserved_4_desc|这是一个保留技能。
+skl_persuasion|说服
+skl_persuasion_desc|这项技能可以帮助您让其他人接受您的观点。 （个人能力）
+skl_engineer|工程师
+skl_engineer_desc|这项技能可以让你更有效地建造攻城装备和封地改进。 （队伍技能）
+skl_first_aid|急救
+skl_first_aid_desc|英雄在任务期间每损失一点技能等级，就能恢复 5%% 的生命值。 （队伍技能）
+skl_surgery|手术
+skl_surgery_desc|该技能每点都会有 4%% 的几率让遭受致命打击的队员受伤而不是死亡。 （队伍技能）
+skl_wound_treatment|伤口治疗
+skl_wound_treatment_desc|该技能每升一级，队伍治疗速度提高 20%%。 （队伍技能）
+skl_inventory_management|库存管理
+skl_inventory_management_desc|每升一级，库存容量增加+6。 （领袖技能）
+skl_spotting|发现
+skl_spotting_desc|每升一级，队伍视野范围增加 10%%。 （队伍技能）
+skl_pathfinding|寻路
+skl_pathfinding_desc|每升一级，队伍地图速度提高 3%%。 （队伍技能）
+skl_tactics|战术
+skl_tactics_desc|该技能每升两级，起始战斗优势增加1。（队伍技能）
+skl_tracking|追踪
+skl_tracking_desc|曲目变得更加丰富。 （队伍技能）
+skl_trainer|训练师
+skl_trainer_desc|每天，每个拥有此技能的英雄都会为队伍中等级低于他/她的其他成员增加一些经验。获得的经验为：{0,4,10,16,23,30,38,46,55,65,80}。 （个人能力）
+skl_reserved_5|保留技能5
+skl_reserved_5_desc|这是一个保留技能。
+skl_reserved_6|保留技能6
+skl_reserved_6_desc|这是一个保留技能。
+skl_reserved_7|保留技能7
+skl_reserved_7_desc|这是一个保留技能。
+skl_reserved_8|保留技能8
+skl_reserved_8_desc|这是一个保留技能。
+skl_looting|抢劫
+skl_looting_desc|该技能每升一级，获得的战利品数量就会增加 10%%。 （队伍技能）
+skl_horse_archery|骑马射箭
+skl_horse_archery_desc|减少射箭和骑马投掷的伤害和准确性惩罚。 （个人能力）
+skl_riding|骑马
+skl_riding_desc|使您能够骑马更高难度级别的马匹，并提高您的骑行速度和机动性。 （个人能力）
+skl_athletics|田径
+skl_athletics_desc|提高你的跑步速度。 （个人能力）
+skl_shield|盾牌
+skl_shield_desc|减少对护盾的伤害（每升一级减少 8%）并提高护盾速度和覆盖范围。 （个人能力）
+skl_weapon_master|武器大师
+skl_weapon_master_desc|使学习武器熟练度变得更容易并提高熟练度限制。限制为：60、100、140、180、220、260、300、340、380、420。（个人技能）
+skl_reserved_9|保留技能9
+skl_reserved_9_desc|这是一个保留技能。
+skl_reserved_10|保留技能10
+skl_reserved_10_desc|这是一个保留技能。
+skl_reserved_11|保留技能11
+skl_reserved_11_desc|这是一个保留技能。
+skl_reserved_12|保留技能12
+skl_reserved_12_desc|这是一个保留技能。
+skl_reserved_13|保留技能13
+skl_reserved_13_desc|这是一个保留技能。
+skl_power_draw|功耗
+skl_power_draw_desc|让角色使用更强大的弓。此技能每点（最多 4 点加上弓的拉力要求）都会使弓伤害提高 14%%。 （个人能力）
+skl_power_throw|强力投掷
+skl_power_throw_desc|该技能每点都会增加 10%% 的投掷伤害。 （个人能力）
+skl_power_strike|强力打击
+skl_power_strike_desc|该技能每点都会增加 8%% 的近战伤害。 （个人能力）
+skl_ironflesh|铁肉
+skl_ironflesh_desc|此技能每点都会使生命值增加+2。 （个人能力）
+skl_reserved_14|保留技能14
+skl_reserved_14_desc|这是一个保留技能。
+skl_reserved_15|保留技能15
+skl_reserved_15_desc|这是一个保留技能。
+skl_reserved_16|保留技能16
+skl_reserved_16_desc|这是一个保留技能。
+skl_reserved_17|保留技能17
+skl_reserved_17_desc|这是一个保留技能。
+skl_reserved_18|保留技能18
+skl_reserved_18_desc|这是一个保留技能。

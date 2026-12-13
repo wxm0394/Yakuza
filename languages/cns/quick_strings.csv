@@ -1,0 +1,674 @@
+qstr_Next_Page|下一页
+qstr_Game_Rules:^|游 戏 规 则 ： ^
+qstr_0|0 
+qstr_Show_game_rules|显 示 游 戏 规 则 
+qstr_Continue...|继续...
+qstr_Candidate_#1:_{s1}|候选人#1：{s1}
+qstr_Candidate_#2:_{s1}|候选人#2：{s1}
+qstr_{s3}_of_{s4}_wishes_|{s4}的{s3}希望选出新的元帅，并邀请他的诸侯商议。{s1}和{s2}是可能的候选者。
+qstr_Who_do_you_wish_to_s|你想支持谁？
+qstr_{s1}_gives_his_suppo|{s1}支持{s2}。
+qstr_Number_of_Supporters|支持人数：{reg0}
+qstr_{s2}_has_heard_his_v|{s2}听取了他的封臣的忠告。他选择{s1}作为{s3}的元帅。
+qstr_Action|行动
+qstr_Mount|坐骑
+qstr_Attack_Type|攻击类型
+qstr_Stand_Ground|坚守阵地
+qstr_Charge|充电
+qstr_Follow_Me|跟我来
+qstr_Hold_This_Position|保持这个位置
+qstr_Spread_Out|展开
+qstr_Stand_Closer|站近一点
+qstr_Fall_Back|后退
+qstr_Advance|提前
+qstr_Dismount|下马
+qstr_Fire_At_Will|随意开火
+qstr_Hold_Your_Fire|保持火力
+qstr_Use_Blunt_Weapons|使用钝器
+qstr_Use_Any_Weapon|使用任何武器
+qstr_Ready|准备好
+qstr_Wounded|受伤
+qstr_Dead|死了
+qstr_Number_of_men_knocke|被击倒人数：{reg1}
+qstr_Number_of_men_left:_|剩余人数：{reg1}
+qstr_Opponents_Beaten:_{r|击败对手：{reg1}
+qstr_Opponents_Remaining:|剩余对手：{reg1}
+qstr_Remain_in_retirement|继续退休。
+qstr_Go_back_to_the_adven|回到冒险吧。
+qstr_You_have_retired_at_|经过{reg5}天的冒险后，您已在{reg4}级退休。
+qstr_Effect_on_Score|对分数的影响
+qstr_Settlements_owned_by|您拥有的定居点：{reg0}
+qstr_Friendly_Settlements|友好聚居地：{reg0}
+qstr_Hostile_Settlements:|敌对定居点：{reg0}
+qstr_Friendly_Lords:_{reg|友好领主：{reg0}
+qstr_Enemy_Lords:_{reg0}|敌方领主：{reg0}
+qstr_Victories:_{reg0}|胜利次数：{reg0}
+qstr_Defeats:_{reg0}|失败次数：{reg0}
+qstr_Quests_Completed:_{r|已完成任务：{reg0}
+qstr_Companions_Found:_{r|找到同伴：{reg0}
+qstr_Companions_Lost/Depa|同伴失踪/离开：{reg0}
+qstr_Wealth:_{reg0}_denar|财 富 ： {reg0}第 纳 尔 
+qstr_Inventory:_{reg0}_de|物 品 栏 中 的 财 富 ： {reg0}第 纳 尔 
+qstr_Renown:_{reg0}|声望：{reg0}
+qstr_Experience:_{reg0}|经验：{reg0}
+qstr_Days_Passed:_{reg0}|过去的天数：{reg0}
+qstr_Difficulty:_{reg0}%|难度：{reg0}%
+qstr_TOTAL_SCORE:_{reg0}|总分：{reg0}
+qstr_None|无
+qstr_{s1}_of_{s3}_was_def|{s3}的{s1}在战斗中被击败，但成功逃脱。
+qstr_{s54}_is_a_claimant_|{s54}是{s56}的王位继承者。
+qstr_nowhere|无处可去
+qstr_{s57}_and_{s58}|{s57}和{s58}
+qstr_{reg3?She:He}|{reg3?She:He}
+qstr_The_town_of_{s50}|{s50}镇
+qstr_The_village_of_{s50}|{s52}附近的{s50}村
+qstr_{s51}_belongs_to_{s1|{s51}属于{s2}的{s1}。^
+qstr_{s7}_and_{s8}|{s7}和{s8}
+qstr_{s2}It_has_no_villag|{s2}它没有村庄。^
+qstr_{s2}{reg0?Its_villag|{s2}{reg0?Its villages are:Its village is} {s8}.^
+qstr_{s2}Its_prosperity_i|{s2}其繁荣度为：{s50}
+qstr_noone|无人
+qstr_{s9}_and_{s10}|{s9}和{s10}
+qstr_{s5}_has_been_defeat|{s5}被击败了！
+qstr_{s7}_opened_the_gate|{s7}打 开 大 门 
+qstr_{s7}_closed_the_gate|{s7}关 闭 大 门 
+qstr_+{reg1}_to_party_mor|+{reg1}提高党的士气
+qstr_Requires_{reg1}_inte|需要{reg1}智力才能阅读
+qstr_Reading_Progress:_{r|阅读进度：{reg1}%
+qstr_wound_treament|伤口处理
+qstr_trainer|教练员
+qstr_surgery|手术
+qstr_+1_to_{s1}_while_in_|库存中时 +1 至{s1}
+qstr_Move_here|搬到这里
+qstr_View_notes|查看笔记
+qstr_Accompany|同 伴 
+qstr_killed|被杀
+qstr_wounded|受伤的
+qstr_{s0}^TOTAL:_{reg3}__|{s0}^总计：{reg3}({s2})
+qstr_^None|^无
+qstr_nothing|什么都没有
+qstr_{reg0}_village{reg1?|{reg0}村庄{reg1?s:}
+qstr_{reg0}_castle{reg1?s|{reg0}城堡{reg1?s:}
+qstr_{reg0}_castle{reg1?s:|{reg0}城堡{reg1?s:}和{s0}
+qstr_{reg0}_town{reg1?s:}|{reg0}城镇{reg1?s:}
+qstr_{reg0}_town{reg1?s:}_|{reg0}镇{reg1?s:}和{s0}
+qstr_{reg0}_town{reg1?s:}_{|{reg0}镇{reg1?s:}、{s0}
+qstr_Your_opponents_are_r|你的对手已经准备好战斗了。
+qstr_Try_to_destroy_as_ma|尝试摧毁尽可能多的目标。您有两分半钟的时间清理赛道。
+qstr_Stay_behind_the_line|留在地面线后面并射击目标。尽量不要浪费任何镜头。
+qstr_Battle_Advantage_=_{|战斗优势={reg0}。
+qstr_{s9}_wants_you_to_re|{s9}希望你继续跟随他的军队，直至另行通知。
+qstr__Being_Raided_|（被突袭）
+qstr__Looted_|(Looted)
+qstr__Under_Siege_|(Under Siege)
+qstr_The_village_of_{s1}_|{s1}的村庄已被{s2}洗劫一空。
+qstr_{s3}_is_no_longer_un|{s3}不再被围攻。
+qstr_Small_bands_of_enemi|{s1}附 近 发 现 小 股 敌 军 。 
+qstr_Enemy_patrols_spotte|{s1}附 近 发 现 敌 军 巡 逻 。 
+qstr_Medium_sized_group_o|{s1}附 近 发 现 敌 军 中 等 规 模 部 队 。 
+qstr_Significant_group_of|{s1}附 近 发 现 敌 军 大 部 队 。 
+qstr_Army_of_enemies_spot|{s1}附 近 发 现 敌 军 集 团 。 
+qstr_Large_army_of_enemie|{s1}附 近 发 现 大 规 模 敌 军 集 团 。 
+qstr_Great_host_of_enemie|{s1}附 近 发 现 超 大 规 模 敌 军 集 团 。 
+qstr_{s1}_has_been_besieg|{s1}被{s3}的{s2}围攻。
+qstr__{s1}__{s11}:_{s14}|（ {s1}） {s11}： {s14}
+qstr_{s14}__{s21}_|{s14}（ {s21}） 
+qstr_{s1}_is_the_new_mars|{s1}是{s2}的新元帅。
+qstr_You_gained_{reg12}_r|您获得了{reg12}声望。
+qstr_You_lose_{reg12}_ren|你失去了{reg12}名誉。
+qstr_Your_relation_with_{|你和{s1}的关系有所改善。
+qstr_Your_relation_with_{s|你和{s1}的关系已经恶化。
+qstr_You_gain_honour.|你获得荣誉。
+qstr_You_lose_honour.|你会失去荣誉。
+qstr_{s1}_has_declared_wa|{s1}已向{s2}宣战。
+qstr_{s1}_and_{s2}_have_m|{s1}和{s2}已经和解了。
+qstr_{s2}_{reg3?was:is_cu|{s2}{reg3?was:is currently}在{s3}。
+qstr_{s2}_{reg3?was:is}_t|{s2}{reg3?was:is}前往{s3}和{reg4?she:he}{reg3?was:should be}接近{s4}{reg3?: at the moment}。
+qstr_{s2}_{reg3?was:is}_i|{s2}{reg3?was:is}在荒野中，{reg4?she:he}{reg3?was:should be}靠近{s3}{reg3?: at the moment}。
+qstr_{s2}_{reg3?was:is}_b|{s2}{reg3?was:is}被囚禁在{s3}。
+qstr_{s2}_{reg3?was:has_b|{s2}{reg3?was:has been}被{reg4?her:his}敌人俘虏。
+qstr_{reg3?{s2}_s_locatio|{reg3?{s2}的位置未知：我不知道{s2}在哪里}。
+qstr_{s6}_has_joined_your|{s6}已加入你的队伍
+qstr_You_now_owe_{reg2}_d|你 欠 {s1}{reg2}第 纳 尔 。 
+qstr_Renown_value_for_thi|这场战斗的声望值为{reg8}。
+qstr_You_have_run_into_a_|你陷入了陷阱！
+qstr_You_are_attacked_by_|你遭到一群强盗的袭击！
+qstr_Holding|控股
+qstr_Following|正在关注
+qstr_Charging|充电
+qstr_Advancing|前进
+qstr_Falling_Back|后退
+qstr_Standing_Closer|站得更近
+qstr_Spreading_Out|展开
+qstr_Standing|常设
+qstr_N/A|不适用
+qstr_Free|免费
+qstr_Any_Weapon|任何武器
+qstr_Blunt_Weapons|钝器
+qstr_{s1}_Rebels|{s1}叛军
+qstr_Given_by:_{s62}|给出者：{s62}
+qstr_Given_on:_{s60}|给出于：{s60}
+qstr_You_have_{reg0}_days|您有{reg0}天的时间来完成此任务。
+qstr_This_quest_has_been_|这个任务已经结束了。与{s59}对话即可完成。
+qstr_This_quest_has_been_s|此任务已成功完成。与{s59}交谈即可领取奖励。
+qstr_This_quest_has_faile|这次任务失败了。与{s59}交谈，说明情况。
+qstr_At_the_time_quest_wa|当时给出的任务：^{s1}
+qstr_{s5}_has_a_strength_|{s5}总共有{reg1}人的力量。
+qstr_The_last_time_you_sa|上次看到{reg1?her:him},{s1}时
+qstr_The_last_time_you_he|您上次听说{reg1?her:him}、{s1}时
+qstr_Current_garrison_con|目前的驻军由{reg5}人组成。^有{reg6}天的粮食库存。
+qstr_Very_Poor|非常差
+qstr_Poor|可怜
+qstr_Average|平均
+qstr_Rich|丰富
+qstr_Very_Rich|非常富有
+qstr_Manor|庄园
+qstr_A_manor_lets_you_res|庄园可以让你在村庄里休息，并在休息期间向你的部队支付一半的工资。
+qstr_Mill|磨坊
+qstr_A_mill_increases_vil|磨坊使村庄的繁荣度提高了 5%。
+qstr_Watch_Tower|守望台
+qstr_A_watch_tower_lets_t|瞭望塔可以让村民提前发出警报。敌人洗劫村庄所需的时间增加 25%。
+qstr_School|学校
+qstr_A_shool_increases_th|学校每月会让村民对你的忠诚度+1。
+qstr_Messenger_Post|信使邮报
+qstr_A_messenger_post_let|每当敌人在附近时，即使您距离这里很远，信使站也可以让居民向您发送消息。
+qstr_Prison_Tower|监狱塔
+qstr_A_prison_tower_reduc|监狱塔楼减少了被关押在这里的俘虏成功逃跑的机会。
+qstr_Prosperity_of_{s2}_h|{s2}的繁荣度从{s3}变成了{s4}。
+qstr_{s4}_looks_upset.|{s4}看起来很沮丧。
+qstr_your_party|你的聚会
+qstr_{reg0?One_of_your_pr|{s3}的{reg0?One of your prisoners, :}{s1}逃脱了！
+qstr_You_brought_{reg3}_h|您将{reg3}头牛带到{s1}。
+qstr_I_heard_that_there_w|听说{s62}马上就要举办比赛了。
+qstr_I_heard_that_one_can|听说可以用{s63}很便宜的买到{s62}。
+qstr_I_heard_that_they_pa|我听说他们在{s63}为{s62}付出了很高的价格。
+qstr_two_days_ago|两 天 之 前 
+qstr_Best_threat_of_{s4}_|最 有 威 胁 的 {s4}价 值 等 级 为 {reg1}
+qstr_No_center_found_to_d|没 发 现 防 守 地 点 
+qstr_You_gain_right_to_ru|你 获 得 统 治 权 。 
+qstr_You_lose_right_to_ru|你 失 去 统 治 权 。 
+qstr_Added_money_for_your|为 了 你 的 老 马 增 加 的 钱 
+qstr_You_got_keys_of_dung|你 得 到 了 地 牢 钥 匙 。 
+qstr_You_must_stay_behind|你必须留在地面上的线后面！积分不计算在内。
+qstr_Tutorial|教程
+qstr_Calculating_value_of|正 在 计 算 原 有 物 品 的 价 格 ！ 
+qstr_You_came_into_the_wo|你 作 为 一 个 没 落 贵 族 家 庭 中 的 {reg3?女 儿 :儿 子 }降 生 在 这 个 世 界 上 ， 家 中 只 剩 下 了 一 幢 房 子 还 矗 立 着 ， 记 录 着 已 经 散 去 的 往 日 荣 光 。 不 过 ， 即 使 生 活 困 苦 ， 家 里 依 然 给 予 了 你 很 好 的 教 育 ， 并 从 孩 童 时 期 就 对 你 进 行 严 格 的 行 为 举 止 方 面 的 训 练 。 
+qstr_You_were_born_the_{r|你出生于{reg3?daughter:son}，是一位雄心勃勃的大阪房地产董事。整个 20 世纪 80 年代末，您的家人在北新地交易高尔夫俱乐部会员资格和香槟，直到土地神话一夜之间崩溃，银行夺取了一切。
+qstr_As_a_child_your_fami|在 孩 童 时 期 ， 依 靠 着 父 亲 在 城 中 做 护 卫 的 一 点 微 薄 工 资 ， 你 和 家 人 过 着 艰 苦 而 清 贫 的 生 活 ， 并 且 你 也 支 付 不 起 学 费 ， 所 以 你 主 要 学 习 的 是 如 何 在 不 论 手 中 是 否 握 有 武 器 的 各 种 情 况 下 尽 量 保 护 自 己 。 
+qstr_{reg3?daughter:son}|{reg3?女 儿 :儿 子 }
+qstr_You_were_the_{reg3?d|你 是 一 个 居 住 在 森 林 中 的 家 庭 里 面 的 {reg3?女 儿 :儿 子 }在 这 里 你 们 过 着 自 给 自 足 的 生 活 。 对 于 你 家 里 来 说 冬 天 并 不 能 称 之 为 一 个 好 的 季 节 ， 它 带 走 的 不 仅 是 牲 畜 ， 还 有 人 的 性 命 。 不 过 每 天 你 依 然 期 盼 着 下 一 个 黎 明 ， 即 使 你 的 兄 弟 姐 妹 可 能 已 经 看 不 到 那 些 了 。 
+qstr_You_were_a_child_of_|你 是 一 个 草 原 之 子 ， 生 活 在 一 个 不 断 迁 徙 着 的 游 牧 部 落 之 中 。 象 部 落 中 其 他 人 一 样 ， 你 们 将 马 看 得 比 任 何 事 物 都 重 要 ， 在 你 学 会 走 路 之 前 ， 你 就 已 经 学 会 了 骑 马 。 
+qstr_As_the_{reg3?daughte|作 为 盗 贼 的 {reg3?女 儿 :儿 子 }， 你 已 懂 得 很 少 “ 正 规 ” 的 教 育 。 你 从 小 就 在 大 街 上 乞 讨 ， 直 到 学 会 如 何 割 钱 包 ； 之 后 一 直 割 包 ， 直 到 学 会 如 何 解 锁 ， 整 个 童 年 就 是 在 这 样 的 过 程 中 度 过 的 。 经 过 这 些 漫 长 的 岁 月 ， 你 学 会 了 盗 贼 的 生 存 方 式 ， 隐 入 了 城 市 的 阴 暗 巷 道 之 中 。 
+qstr_As_a_{reg3?girl:boy}|你 被 送 到 本 地 中 的 一 个 贵 族 家 庭 中 寄 养 。 渐 渐 如 同 其 他 {reg3?女 孩 :男 孩 }一 样 长 大 。 在 那 里 ， 你 在 等 侯 家 主 和 夫 人 的 过 程 中 ， 学 会 第 一 堂 名 为 “ 谦 卑 ” 的 课 程 。 此 外 ， 在 和 他 们 的 对 弈 、 闲 谈 、 甚 至 是 对 伟 大 功 绩 或 高 尚 爱 情 的 诗 赞 中 ， 你 迅 速 地 学 会 了 成 人 世 界 的 争 斗 和 竞 争 。 你 也 会 从 其 他 孩 子 的 野 蛮 游 戏 中 ， 在 他 们 以 木 棒 代 剑 的 对 打 中 ， 学 会 他 们 大 人 的 用 剑 方 法 。 
+qstr_As_a_{reg3?girl:boy}_|你 作 为 一 名 本 地 工 匠 的 学 徒 学 会 了 如 何 进 行 买 卖 ， 并 渐 渐 像 其 他 {reg3?女 孩 :男 孩 }一 样 长 大 。 在 数 年 的 努 力 工 作 和 学 习 后 ， 他 升 你 为 正 式 工 匠 ， 付 你 全 薪 直 到 你 决 定 离 开 。 
+qstr_As_a_{reg3?girl:boy}_g|你 作 为 一 名 有 钱 的 商 人 的 学 徒 ， 在 多 年 的 交 易 和 行 商 中 挖 掘 出 买 卖 才 能 ， 渐 渐 像 其 他 {reg3?女 孩 :男 孩 }一 样 长 大 。 你 很 快 就 学 会 了 低 入 高 出 ， 并 标 出 让 顾 客 满 意 价 格 的 技 巧 。 
+qstr_As_a_{reg3?girl:boy}_gr|你 被 遗 弃 在 大 街 上 为 了 生 存 而 无 所 不 为 ， 却 像 其 他 {reg3?女 孩 :男 孩 }一 样 逐 渐 成 长 。 从 最 初 的 偷 盗 ， 到 仅 仅 只 是 为 了 获 得 一 块 面 包 而 为 那 些 歹 徒 工 作 。 你 每 天 都 在 这 种 残 酷 的 世 界 中 挣 扎 ， 并 总 在 执 法 者 和 病 魔 到 来 之 前 藏 好 自 己 。 
+qstr_As_a_{reg3?girl:boy}_gro|在 和 其 他 {reg3?女 孩 :男 孩 }一 样 的 成 长 过 程 中 ， 你 曾 在 大 草 原 上 骑 着 自 己 的 马 匹 ， 学 习 着 从 草 原 或 沙 漠 之 中 寻 找 方 向 。 在 无 痕 的 大 地 上 虽 然 不 时 挨 饿 ， 你 还 是 成 了 一 名 熟 练 的 猎 人 和 探 险 者 ， 你 的 身 体 也 开 始 布 满 了 结 实 的 肌 肉 —— 这 ， 就 是 作 为 游 牧 之 {reg3?女 :民 }的 生 活 方 式 。 
+qstr_{reg3?daughter:man}|{reg3?daughter:man}
+qstr_Though_the_distincti|尽 管 阶 级 高 下 如 此 悬 殊 ， 你 仍 然 在 某 种 力 量 的 指 引 下 成 为 一 个 {reg3?女 人 :男 人 }， 整 个 世 界 将 因 你 而 改 变 。 作 为 一 个 上 层 贵 族 的 指 定 护 卫 ， 你 长 时 间 的 练 习 各 种 武 器 ， 学 习 如 何 出 击 和 招 架 。 被 教 导 要 对 主 人 效 忠 ， 以 及 对 那 些 将 来 可 能 成 为 你 属 下 的 人 负 责 。 在 学 习 骑 士 理 想 的 时 候 ， 从 那 些 老 兵 的 故 事 你 也 知 道 了 不 怎 么 光 彩 的 一 面 —— 残 忍 的 强 权 政 治 ， 背 叛 和 篡 夺 ， 以 及 为 了 目 的 不 择 手 段 。 
+qstr_{reg3?woman:man}|{reg3?woman:man}
+qstr_Though_the_distinctio|尽 管 你 突 然 领 悟 到 阶 级 差 别 ， 你 仍 然 在 某 种 力 量 的 指 引 下 成 为 一 名 {s13}， 你 身 边 的 整 个 世 界 似 乎 都 变 了 。 你 进 入 了 上 层 女 士 的 紧 密 圈 子 ， 她 们 全 是 真 正 的 淑 女 ， 妇 人 们 、 贵 族 夫 人 们 ， 以 及 一 些 未 婚 千 金 们 。 不 论 如 何 ， 你 总 是 在 女 士 们 在 大 厅 里 穿 着 为 求 显 赫 和 争 红 斗 艳 的 吸 引 男 子 眼 球 的 潮 流 妆 扮 中 嗅 到 政 治 的 味 道 。 你 很 快 学 习 到 将 这 些 情 景 和 举 动 变 为 自 己 优 势 的 方 法 。 这 将 让 令 你 重 新 认 识 自 己 ， 并 让 你 了 解 ， 假 如 你 在 这 方 面 花 些 功 夫 的 话 ， 将 会 对 世 界 产 生 巨 大 的 影 响 。 
+qstr_Though_the_distinction|尽 管 你 突 然 领 悟 到 阶 级 差 别 ， 你 仍 然 在 某 种 力 量 的 指 引 下 成 为 一 名 {s13}， 你 身 边 的 整 个 世 界 似 乎 都 变 了 。 仅 仅 带 着 背 上 的 乐 器 和 自 己 的 嗓 音 你 就 出 发 了 。 那 是 一 段 穷 苦 的 生 活 ， 因 为 人 们 不 赏 识 你 的 演 奏 而 在 许 许 多 多 的 夜 里 挨 饿 ， 不 过 你 设 法 靠 音 乐 维 持 生 存 。 多 年 以 后 你 在 酒 馆 里 为 醉 鬼 们 熟 练 的 演 奏 ， 甚 至 还 能 让 任 何 人 说 出 你 想 要 的 的 东 西 。 
+qstr_Though_the_distinction_|你 在 某 种 力 量 的 指 引 下 成 为 一 个 {reg3?女 人 :男 人 }， 当 你 突 然 领 悟 了 荣 誉 时 ， 你 身 边 的 整 个 世 界 似 乎 都 变 了 。 作 为 一 个 大 城 市 里 的 学 生 ， 你 在 学 院 里 学 习 神 学 、 哲 学 和 医 学 ， 不 过 不 是 所 有 的 课 程 都 在 讲 堂 上 学 的 。 你 有 时 也 和 朋 友 们 在 小 巷 里 闲 逛 ， 喝 酒 ， 找 女 人 ， 打 架 。 不 管 怎 么 说 ， 你 能 观 察 到 如 何 接 上 脱 臼 的 下 巴 ， 或 者 如 何 说 服 一 个 怒 火 中 烧 的 市 民 放 下 大 棒 ， 为 他 被 砸 烂 的 店 铺 接 受 现 金 赔 偿 。 
+qstr_Though_the_distinction_f|尽 管 你 突 然 领 悟 到 阶 级 差 别 ， 你 仍 然 在 某 种 力 量 的 指 引 下 成 为 一 名 {s13}， 你 身 边 的 整 个 世 界 似 乎 都 变 了 。 你 走 村 串 巷 ， 沿 街 叫 卖 自 己 贩 来 的 货 物 。 那 一 段 并 不 富 裕 的 生 活 ， 让 你 逐 渐 成 长 为 讲 价 的 能 手 ， 即 使 最 吝 啬 的 老 前 辈 也 能 给 你 一 个 好 价 钱 。 你 知 道 ， 不 久 你 将 开 始 发 展 自 己 的 贸 易 帝 国 … … 
+qstr_Though_the_distinction_fe|尽 管 你 突 然 领 悟 到 阶 级 差 别 ， 你 仍 然 在 某 种 力 量 的 指 引 下 成 为 一 名 {s13}， 你 身 边 的 整 个 世 界 似 乎 都 变 了 。 你 从 事 铁 匠 职 业 ， 用 手 打 造 出 各 种 各 样 的 工 具 。 你 逐 渐 掌 握 了 技 巧 ， 努 力 的 工 作 也 换 来 了 金 钱 、 食 物 和 火 上 的 铁 料 。 你 以 自 己 的 工 作 为 傲 ， 并 且 不 久 就 会 获 得 工 匠 大 师 的 称 号 。 
+qstr_Though_the_distinction_fel|尽 管 你 突 然 领 悟 到 阶 级 差 别 ， 你 仍 然 在 某 种 力 量 的 指 引 下 成 为 一 名 {s13}， 你 身 边 的 整 个 世 界 似 乎 都 变 了 。 不 满 于 普 通 人 对 于 金 钱 的 拼 死 争 夺 ， 你 潜 入 领 主 的 森 林 ， 在 该 死 的 法 律 之 外 自 己 来 一 点 慷 慨 。 你 猎 杀 野 鹿 、 野 猪 和 野 鹅 ， 偷 偷 卖 出 这 些 美 味 的 干 肉 。 你 在 看 守 的 鼻 子 底 下 砍 树 并 劈 成 木 柴 ， 在 冬 夜 温 暖 许 多 冰 冷 的 家 庭 。 当 然 ， 只 收 一 点 点 银 子 。 
+qstr_Only_you_know_exactl|只 有 你 确 切 知 道 自 己 为 何 放 弃 以 前 的 生 活 ， 来 做 一 个 冒 险 者 。 因 为 心 中 的 熊 熊 燃 烧 的 怒 火 ， 决 定 离 开 并 不 艰 难 。 你 要 复 仇 ， 你 要 审 判 ， 对 你 所 作 的 一 切 都 不 能 饶 恕 ， 所 有 的 债 只 能 用 鲜 血 来 偿 还 … … 
+qstr_Only_you_know_exactly|只 有 你 确 切 知 道 自 己 为 何 放 弃 以 前 的 生 活 ， 来 做 一 个 冒 险 者 。 你 只 想 说 的 就 是 不 能 再 忍 受 下 去 ， 带 着 那 些 让 你 爱 得 如 此 甜 蜜 又 如 此 痛 苦 的 记 忆 。 也 许 新 的 生 活 会 让 你 忘 掉 ， 或 者 给 你 再 也 忍 不 住 要 说 的 那 个 名 字 带 去 荣 誉 … … 
+qstr_Only_you_know_exactly_|只 有 你 确 切 知 道 自 己 为 何 放 弃 以 前 的 生 活 ， 来 做 一 个 冒 险 者 。 你 不 确 定 从 何 时 起 ， 家 园 变 成 了 监 狱 ， 亲 人 也 变 得 陌 生 ， 只 有 流 浪 占 据 了 你 的 世 界 。 不 管 是 向 往 遥 远 的 乐 土 还 是 仅 仅 路 上 的 自 由 ， 你 再 不 愿 呆 在 同 样 的 地 方 ， 只 是 再 不 回 头 地 走 下 去 … … 
+qstr_Only_you_know_exactly_w|只 有 你 确 切 知 道 自 己 为 何 放 弃 以 前 的 生 活 ， 来 做 一 个 冒 险 者 。 你 知 道 再 也 不 能 回 去 ， 也 没 有 地 方 可 回 。 曾 经 的 家 园 已 经 烟 消 云 散 ， 你 必 须 面 对 现 实 ， 在 大 千 世 界 上 ， 沉 浮 全 靠 自 己 一 人 … … 
+qstr_Only_you_know_exactly_wh|只 有 你 确 切 知 道 自 己 为 何 放 弃 以 前 的 生 活 ， 来 做 一 个 冒 险 者 。 每 个 人 都 知 道 ， 很 明 显 你 是 单 纯 为 钱 财 而 来 。 你 想 富 有 、 强 大 、 受 人 尊 敬 、 令 人 畏 惧 、 让 人 顺 从 。 你 想 让 人 们 都 知 道 你 的 名 字 ， 并 且 无 论 何 时 听 到 它 就 发 抖 。 你 想 要 每 一 样 东 西 ， 并 且 不 会 让 任 何 人 阻 止 你 得 到 它 … … 
+qstr_Back_to_the_beginnin|Back to the beginning...
+qstr_View_next_segment...|查看下一段...
+qstr_^No_food:___{reg7}|^没有食物：-{reg7}
+qstr_^Wage_debt:___{reg6}|^工资债务：-{reg6}
+qstr_On_loan|暂 借 ， 
+qstr_Appoint_next_marshal|委 任 下 一 任 元 帅 
+qstr_Award_{s12}_as_fief|把 {s12}作 为 封 地 授 予 
+qstr_No_one|没有人
+qstr_Selected_faction_is:|选择的阵营是：{s10}^^{s9}
+qstr_You_are_currently_re|您当前正在阅读{s8}。
+qstr_You_are_not_reading_|你没有读任何书。
+qstr_none|none
+qstr_{s5}_and_{s6}|{s5}和{s6}
+qstr_Your_estates_are:_{s|您的财产是：{s8}。^{s9}
+qstr_Current_party_size_l|当前派对规模限制为{reg5}。^当前队伍规模修正为：^^基本规模：+10^领导力：{s2}{reg1}^魅力：{s3}{reg2}^声望：{s4}{reg3}^总计：{reg5}
+qstr_Loyal|忠诚
+qstr_Devoted|虔诚
+qstr_Fond|喜欢
+qstr_Gracious|亲切的
+qstr_Friendly|友善
+qstr_Supportive|支持
+qstr_Favorable|有利
+qstr_Cooperative|合作社
+qstr_Accepting|接受
+qstr_Indifferent|冷漠
+qstr_Suspicious|可疑
+qstr_Grumbling|发牢骚
+qstr_Hostile|敌对的
+qstr_Resentful|怨恨的
+qstr_Angry|生气
+qstr_Hateful|可恨的
+qstr_Revengeful|复仇的
+qstr_Vengeful|复仇心强
+qstr_Your_relation_with_t|你与派系的关系是：^{s2}
+qstr_Player_renown_is_inc|玩家声望增加 100。
+qstr_Player_honor_is_incr|玩 家 荣 誉 值 增 加 一 点 现 在 是 {reg7}。 
+qstr_{reg1}_{s1}_{reg2?ac|{reg1}{s1}{reg2?accept:accepts}优惠。
+qstr_No_one_accepts_the_o|没有人接受这一提议。
+qstr_You_start_reading_{s|你开始阅读{s2}。读了几页后，你感觉你可以从这本书中学到很多东西。你决定把它放在身边，一有时间就读。
+qstr_You_flip_through_the|你翻阅了{s2}的页面，但你发现文本令人困惑且难以理解。尽管你尽了最大的努力，但很快你就会感到头疼，并且被迫放弃尝试。
+qstr_Villagers|村民
+qstr_You_have_encountered|你遇到了{s1}。
+qstr_You_have_engaged_{s1|当他们袭击{s3}时，您已与{s1}交战。
+qstr_You_were_caught_by_{|当你的小伙子们正在袭击{s3}时，你被{s1}抓住了。
+qstr_You_were_victorious!|你赢了！
+qstr_Battle_was_lost._You|战斗失败了。你真是狗屎。
+qstr_Your_companions_carr|你 的 同 伴 把 你 从 战 场 上 运 了 出 来 。 
+qstr_You_have_defeated_th|你 击 败 了 敌 人 。 
+qstr_You_have_retreated_f|你 撤 离 了 战 场 。 
+qstr_^^Ally_Casualties:{s|^^盟友伤亡：{s0}
+qstr_{s1}_of_{s3}_managed|{s3}的{s1}成功逃脱。
+qstr_Some_of_your_tendons|你 的 一 些 肌 腱 在 战 斗 中 受 伤 了 ， 你 失 去 1点 力 量 。 
+qstr_You_took_a_nasty_wou|你 遭 受 了 一 次 很 讨 厌 的 创 伤 导 致 你 即 使 痊 愈 了 还 是 有 些 跛 足 。 你 失 去 了 一 点 敏 捷 值 。 
+qstr_You_have_trouble_thi|这 场 战 斗 结 束 以 后 ， 你 发 现 你 思 考 问 题 的 时 候 有 些 困 难 ， 也 许 是 因 为 战 斗 中 你 的 头 部 挨 了 特 别 重 的 一 击 。 而 且 现 在 你 频 繁 地 感 到 头 痛 。 你 的 智 力 下 降 1点 。 
+qstr_Perhaps_I_m_getting_|也 许 我 的 运 气 在 变 差 … … 
+qstr_Retirement_is_starti|撤 退 听 起 来 变 得 越 来 越 动 听 。 
+qstr_No_matter!_I_will_pe|没 关 系 ！ 我 将 继 续 坚 持 ！ 
+qstr_What_did_I_do_to_des|我做了什么值得这样？
+qstr_I_suppose_it_ll_make|我想这会是一个好故事，至少……
+qstr_{s9}_wants_you_to_fo|{s9}希望您关注他的团队，直至另行通知。
+qstr_{s8}_of_{s9}|{s8}/{s9}
+qstr__Your_own_banner_fli|你 自 己 的 旗 帜 飘 扬 在 城 堡 大 门 上 。 
+qstr__You_see_the_banner_|你 看 到 {s7}的 旗 帜 挂 在 城 堡 大 门 上 。 
+qstr__Your_own_banner_flie|你 自 己 的 旗 帜 飘 扬 在 城 镇 大 门 上 。 
+qstr__You_see_the_banner_o|你 看 到 {s7}的 旗 帜 挂 在 城 镇 大 门 上 。 
+qstr_The_{reg6?town_s:cas|好 像 {reg6?城 镇 里 :城 堡 里 }食 品 仓 库 中 的 存 粮 能 够 支 持 {reg3}天 ({reg7}/{reg8})。 
+qstr_The_{reg6?town_s:cast|{reg6?城 镇 里 :城 堡 里 }食 品 仓 库 中 已 经 没 有 存 粮 了 ， 守 城 人 员 快 要 饿 死 了 。 
+qstr_You_re_preparing_to_|你正准备攻击这些街道，你应该在{reg9}小时内做好准备。
+qstr_Your_forces_are_buil|你的部队正在增强勇气。他们估计还需要{reg9}小时才能完成必要的酗酒。
+qstr_You_are_ready_to_att|你随时准备进攻。
+qstr_The_siege_tower_is_b|攻 城 塔 造 好 了 ， 现 正 等 待 进 攻 命 令 。 
+qstr_As_a_last_defensive_|你 撤 退 到 城 堡 的 大 厅 里 进 行 最 后 的 防 御 。 你 和 你 手 下 残 余 的 士 兵 将 准 备 在 这 里 接 受 一 场 恶 战 。 如 果 你 战 败 了 ， 你 就 无 路 可 退 了 。 
+qstr_You_ve_been_driven_a|你已经被赶离了围墙。现在，袭击者正涌入该地区。如果你能阻止他们，你也许就能控制这些街道。
+qstr_You_ve_breached_the_|你已经突破了第一道防线，但顽固的混蛋们仍在继续战斗。你必须先解决掉他们，然后才能攻击他们的行动基地。
+qstr_The_town_centre_is_y|这 个 城 镇 的 镇 广 场 是 你 的 了 ， 但 是 剩 下 的 守 卫 者 撤 退 到 城 堡 里 了 。 你 要 完 全 消 灭 他 们 才 能 取 得 完 全 的 胜 利 。 
+qstr_The_remaining_defend|剩下的守军已经尽可能地后退了。杀掉他们！  把他们全部杀掉！
+qstr_However_since_you_ar|然而，由于你不是{s9}的宣誓{man/follower}，他不可能认出你是这个{reg8?town:castle}的{lord/lady}。
+qstr_The_enemy_has_been_f|敌人已被迫撤退。攻击已经结束，但围攻仍在继续。
+qstr_As_you_approach_you_|当 你 走 近 城 堡 ， 你 被 守 卫 发 现 了 ， 他 们 打 开 了 大 门 欢 迎 他 们 的 {国 王 /女 王 }。 
+qstr_As_you_approach_you_a|当 你 走 近 城 堡 ， 你 被 守 卫 发 现 了 ， 他 们 打 开 了 大 门 欢 迎 他 们 的 {领 主 /夫 人 }。 
+qstr__This_village_and_th|这 个 村 子 及 周 围 的 土 地 属 于 你 。 
+qstr__You_remember_that_t|你记得这家酒吧和周围的街道是由{s7}经营的。
+qstr__These_lands_belong_|这 些 土 地 不 属 于 任 何 人 。 
+qstr__The_village_is_infe|这 个 村 子 受 到 {reg8}个 {s35}侵 扰 。 
+qstr__The_village_has_bee|这 个 村 庄 受 到 了 掠 夺 ， 当 你 经 过 那 些 烧 毁 的 房 屋 时 ， 无 数 冤 魂 四 散 而 去 。 
+qstr__The_village_is_bein|村 庄 已 遭 到 袭 击 。 
+qstr_No_one_here_seems_to|这里似乎没有人愿意加入你们的队伍。他们认为你是个笨蛋。
+qstr_One_{s3}_volunteers_|一名{s3}自愿跟随您。
+qstr_{reg5}_{s3}_voluntee|{reg5}{s3}自愿跟随您。
+qstr_Try_as_you_might_you|不管你怎么努力，你都无法将这群混蛋赶出酒吧。事实上，你被狠狠地踢了一脚，他们还烧毁了酒吧。  混蛋，是吗？他们让你倒在自己的血和尿里，然后笑着跑开。
+qstr_village|村庄
+qstr_town|镇
+qstr_castle|城堡
+qstr_The_{s17}_has_no_imp|{s17}没有任何改进。
+qstr_The_{s17}_has_the_fo|{s17}有以下改进：{s18}。
+qstr_The_assasins_beat_yo|刺客们将你打倒，然后让你自生自灭。 。
+qstr_You_have_fallen._The|你已经堕落了。这些混蛋很快就会在你的身上搜寻他们能找到的每一枚硬币，然后消失在夜色中。他们让你活着，哪怕只是勉强活着。
+qstr_Luckily_some_of_your|幸运的是，当你没有回来时，你的一些同伴来寻找你，发现你躺在路边。他们催促你前往安全地带并包扎你的伤口。
+qstr_Luckily_some_passing|幸运的是，一些路过的镇民发现你躺在路边，并认识到你不仅仅是喝醉了。
+qstr_You_fail_to_steal_an|你 没 能 偷 到 一 头 牛 。 
+qstr_You_drive_away_{reg1|你 从 村 子 的 牛 栏 里 赶 走 了 {reg17}{reg12?头 :头 }牛 。 
+qstr_You_are_at_{s2}.|你现在在{s2}。
+qstr__This_castle_has_no_|这 座 城 堡 没 有 驻 军 。 
+qstr__This_town_has_no_ga|这 座 城 镇 没 有 驻 军 。 
+qstr__You_have_successful|你 成 功 潜 入 了 。 
+qstr_{s13}_A_tournament_w|{s13}一 场 比 赛 马 上 要 开 始 了 。 
+qstr___{reg1}_denars_per_|（ 每 晚 {reg1}第 纳 尔 ） 
+qstr_Moreover_you_earn_{r|此外，您还可以从自己的聪明赌注中赚取{reg8}日元......
+qstr_Victory_is_yours!_Yo|胜利是你的！你已经赢得了这场混战，但现在你必须为下一轮做好准备。
+qstr_You_have_been_bested|你在这场混战中被击败，但主持人宣布对你的技能和勇敢的认可，允许你参加下一轮。
+qstr_You_were_beaten._The|你被殴打了。酒吧里的人都会嘲笑你，这也不足为奇......
+qstr_After_beating_your_l|在把你的最后一个对手打得稀烂之后，你向酒吧里的常客解释说，如果他们给你任何的攻击，你就会受到很大的打击。
+qstr_The_bandits_are_brok|这 些 强 盗 被 打 败 了 ！ 那 些 还 活 着 的 和 意 识 还 清 醒 的 都 夹 着 尾 巴 逃 跑 了 ， 他 们 惧 怕 这 些 农 民 和 他 们 的 新 教 官 。 
+qstr_{s1}_s_Ship|{s1}的船
+qstr_However_{reg3?You_ar|然而，{reg3?You are:{s1}}却找不到任何可以带来利润的贸易商品。
+qstr_^Buying_{s4}_here_an|在这里购买{s4}，然后以{s5}的价格出售，每件^可以带来{reg6}日元的利润。{s3}
+qstr_{reg3?You_find:{s1}_|{reg3?You find:{s1}找出}以下内容：^{s3}
+qstr_{s2}^{reg1}_{s1}_ear|{s2}^{reg1}{s1}获得{reg0}经验。
+qstr_{s2}^{s1}_earned_an_|{s2}^{s1}额外获得了{reg0}经验。
+qstr_^You_earned_{reg0}_e|^您获得了{reg0}经验。{s2}
+qstr_The_training_didn_t_|训练的过程一点也不顺利。
+qstr_The_training_didn_t_g|训练进行得不太顺利。
+qstr_The_training_went_qu|训练进行得很顺利。
+qstr_The_training_went_ve|培训进行得很顺利。
+qstr_The_training_went_pe|训练进行得很顺利。
+qstr_{s13}_asked_you_to_r|{s13}要求你至少带{reg13}兵力向他报到。
+qstr_{s13}_ordered_you_to|{s13}命令你加入对{s14}的攻击。
+qstr_Find_and_speak_with_|找到并与{s4}的{s3}交谈，向他宣誓效忠。
+qstr_There_has_been_an_al|有 涉 嫌 边 境 事 件 ： {s9}
+qstr_^^Note_that_so_long_|^^注 意 只 要 你 还 在 做 元 帅 ， 这 个 国 家 的 领 主 们 都 会 等 着 让 你 率 领 他 们 进 行 战 役 。 所 以 ， 如 果 你 正 在 准 备 一 场 宴 会 ， 或 者 是 婚 礼 以 及 其 它 活 动 ， 你 也 许 要 去 和 你 的 领 主 谈 谈 来 辞 去 元 帅 的 职 务 。 
+qstr_Breaking_camp...|破营...
+qstr_Your_party_is_spotte|{s1}发现了你的队伍。
+qstr_Party_has_nothing_to|党没啥吃的！
+qstr_{reg1}_{s1}_{reg2?ha|{reg1}{s1}{reg2?have:has}在夜间逃离了你的队伍。
+qstr_{s1}_of_{s3}_has_bee|{s3}的{s1}已被释放。
+qstr_Building_of_{s0}_in_|{s4}{s0}大楼已竣工。
+qstr_{s1}_has_won_the_tou|{s1}赢得了{s2}的比赛。
+qstr_{s1}_is_no_longer_in|{s1}不再被强盗出没（夜间）。
+qstr_You_pay_for_accommod|你支付住宿费。
+qstr_Betrothal_to_{s5}_ex|和 {s5}的 婚 约 过 期 
+qstr__Your_tactics_skill_|你的战术技能提高了 1 点。
+qstr__Your_persuasion_ski|你的说服能力提高了 1 点。
+qstr__Your_leadership_ski|你的领导能力提高了 1 点。
+qstr__Your_intelligence_h|你的智力增加了1。
+qstr__Your_trade_skill_ha|你的贸易技能提高了 1 点。
+qstr__Your_weapon_master_|你的武器大师技能增加了1点。
+qstr__Your_engineer_skill|你的工程师技能提高了 1。
+qstr_You_have_finished_re|您已阅读完{s1}。{s2}
+qstr_Book_Read|读过的书
+qstr_{s1}_is_scouted.|{s1}被侦察。
+qstr_{s1}_has_switched_fr|{s1}已从{s2}切换为{s3}。
+qstr_{reg65?my_Lady:my_Lo|{reg65?my Lady:my Lord}
+qstr_{reg65?My_Lady:My_Lo|{reg65?My Lady:My Lord}
+qstr_{reg65?madame:sir}|{reg65?madame:sir}
+qstr_{reg65?Madame:Sir}|{reg65?Madame:Sir}
+qstr__no_fiefs_|(no fiefs)
+qstr__fiefs:_{s0}_|（封地：{s0}）
+qstr_It_s_your_money_or_y|要 钱 还 是 要 命 ， {小 伙 子 /小 姑 娘 }。 不 快 跑 的 话 ， 我 将 折 磨 死 你 。 
+qstr_Lucky_for_you_you_ca|你很幸运，你让我心情很好。啊，你走完之后，我不会跳到你的头上。
+qstr_This_a_robbery_eh?_I|这 是 一 次 抢 劫 ， 明 白 不 ？ 我 给 你 一 个 机 会 交 出 你 所 有 的 东 西 ， 否 则 我 和 我 的 兄 弟 们 将 杀 了 你 ， 明 白 不 ？ 
+qstr_we_have_made_very_li|到目前为止我们进展甚微
+qstr_we_have_suceeded_in_|我们已经取得了一些进展，但我们还有很长的路要走
+qstr_we_have_become_a_sig|我们已经成为一支重要的力量，我们获胜的机会是均等的
+qstr_we_are_winning_the_w|我们正在赢得战争，但我们的敌人仍在坚持。
+qstr_we_are_on_the_verge_|我们正处于胜利的边缘。剩下的敌人不会造成任何威胁，但我们仍然需要追捕他们。
+qstr_{playername}_when_we|{playername}，当我们开始长途跋涉时，很少有人有勇气支持我。愿意为我的事业冒生命危险的人就更少了。但你却毫不犹豫地向我的敌人扑去。我们一起经历了很多，有几次我几乎失去了所有希望。但在上帝的帮助下，我们取得了胜利。现在是我离开你们公司并拿走本该属于我的东西的时候了。从现在开始，我将履行执政{s3}的重大责任。前面仍然存在许多挑战，我指望您的帮助来克服这些挑战。当然，你将永远是我最重要的臣属。
+qstr__We_will_of_course_n|我 们 当 然 得 等 到 国 家 不 再 进 行 战 役 了 。 
+qstr_I_am_{s4}_the_ruler_|我 是 {s4}， {s6}的 统 治 者 。 
+qstr_I_am_{s4}_a_vassal_o|我 是 {s4}， {s6}的 一 个 封 臣 。 
+qstr_{s9}{reg5?_and_the_l|{s9}{reg5? and the lord of {s8}.:.
+qstr_{s13}_asked_you_to_g|{s13}让你收集{reg3}头牛并把它们还给他。
+qstr_{s9}_asked_you_to_sc|{s9}让你侦察{s13}、{s14}和{s15}，然后汇报。
+qstr_you|你
+qstr_You_are_challenging_|你 准 备 向 我 发 起 决 斗 ？ 开 什 么 玩 笑 ！ 如 你 所 愿 ， {playername}， 打 暴 你 的 头 将 会 是 非 常 有 意 思 的 事 情 。 
+qstr_{s16}_and_{s17}|{s16}和{s17}
+qstr_Very_well_I_will_acc|很好，如果你准备好再次宣誓，我会接受你回到我的队伍中。
+qstr_A_pardon_will_only_b|只有你愿意将{s17}让给我，才有可能获得赦免。你同意我的条件吗？
+qstr_No._There_is_no_chan|不，我们之间没有和平的机会，我不感兴趣。
+qstr_Our_marshal_{s1}|我 们 的 元 帅 ， {s1}
+qstr_{s11}_and_{s12}|{s11}和{s12}
+qstr_We_are_not_at_war_wi|我们没有与任何人交战。
+qstr_We_are_at_war_with_{|我们正在与{s12}交战。
+qstr_go_on_the_offensive_|马 上 去 进 攻 。 
+qstr_act_to_defend_our_la|进 行 领 土 保 卫 。 
+qstr_take_more_time_to_ga|多 花 点 时 间 来 集 结 军 队 。 
+qstr_You_promised_to_help|你答应帮助{s13}夺取{s14}的王位。
+qstr_What_do_you_say_to_e|什 么 你 说 要 投 靠 {s9}当 一 名 雇 佣 军 队 长 ？ 我 觉 得 毫 无 疑 问 你 将 胜 任 这 个 工 作 。 
+qstr_{s9}_asked_you_to_ta|{s9}让你给{s13}留言。  当你接到这个任务时，{s13}被认为是在{s4}。
+qstr_{s9}_asked_you_to_tak|{s9}让你给{s15}的{s13}留言。  当你接到这个任务时，{s13}被认为是在{s4}。
+qstr_{s11}_asked_you_to_e|{s11}让你护送他的{s17}{s13}去{s14}。
+qstr_{s13}_asked_you_to_d|{s13}让你去解决占领{s15}村的土匪，然后向他汇报。
+qstr_{s9}_asked_you_to_ra|{s9}让你筹集{reg1}{s14}并把它们带给他。
+qstr_{s9}_asked_you_to_co|{s9}要求你向{s3}收税。他提出把你在那里收集到的钱的五分之一留给你。
+qstr_{s9}_asked_you_to_hu|{s9}让你追捕一个名叫{s4}的逃犯。据信他目前处于{s3}状态。
+qstr_{s9}_asked_you_to_as|{s9}要求你刺杀{s3}当地的商人。
+qstr_{s9}_has_asked_you_t|{s9}要求你去见{s13}的间谍。
+qstr_{s11}_asked_you_to_f|{s11}让你跟踪即将离开{s12}的间谍。路上小心不要让间谍看到你，否则他可能会起疑而回头。一旦间谍与他的同伙见面，你就要抓住他们并将他们带回{s11}。
+qstr_{s11}_asked_you_to_c|{s11}要求你从{s13}捕获一名领主，任何领主，然后将你的受害者拖回{s11}妥善保管。
+qstr_{s9}_asked_you_to_le|{s9}让你把你的同伴{s3}借给他一周。
+qstr_{s9}_asked_you_to_col|{s9} asked you to collect the debt of {reg4} yen {s3} owes to him. {s3} was at {s4} when you were given this quest.
+qstr_{s11}_gave_you_a_fak|{s11}给了你一封假信来愚弄{s13}放逐他的封臣{s16}。你要靠近{s14}，把这封信交给你的一个{s15}，并派他作为信使进城，相信他的命令是真实的。
+qstr_{s9}_has_requested_y|{s9}要求你将他{reg1}{s3}作为囚犯。
+qstr_Lend_your_experience|借给您经验丰富的外科医生{s3}至{s1}。
+qstr_Then_take_it_with_my|然后接受它，并表达我永远的感谢。你是一个贵族{man/woman}。我永远不会忘记你在我需要的时候帮助了我。
+qstr_Forgive_me_{playerna|请原谅我，{playername}，但我必须坚持让你接受。钱对我来说意义不大，而我欠你的却太多了。给你，拿着吧，我们不再谈这个了。
+qstr_{playername}_what_a_|{playername}，你是多么亲爱的{man/woman}，但我不会允许你拒绝这一点。我欠你的远远超过我能说的，我相信你能比我更好地利用这笔钱。
+qstr_{s11}_asked_you_to_r|{s11}让你从{s17}、{s13}、{s14}救出她{s17}、{s13}，换衣服并代替他入狱。
+qstr_{s11}_asked_you_to_re|{s11}要 你 从 {s14}救 出 她 的 {s17}， {s13}。 
+qstr_{s11}_asked_you_to_d|{s11}请你给被关押在{s14}的{s13}传递消息。
+qstr_You_agreed_to_challe|你同意挑战{s13}以捍卫{s11}的荣誉。
+qstr_{s5}__Persuasion_str|{s5}（说服力：{reg5}）
+qstr_Persuasion_Attempt|说服尝试
+qstr_A_villager_from_{s7}|一位来自{s7}的村民恳求你从避难的强盗手中拯救他们的村庄。
+qstr_You_chose_well_{sir/|你选得好，{sir/madam}。我的小伙子们知道如何信守诺言并赚取报酬。
+qstr_Well_done_{sir/madam|干得好，{sir/madam}。让金钱和酒源源不断地流向我们，大阪就没有你需要恐惧的敌人了。
+qstr_We_are_at_your_servi|我们竭诚为您服务，{sir/madam}。为我们指明那些需要伤害的人的方向，剩下的就由我们来完成。
+qstr_The_Guildmaster_of_{|{s14}的公会会长要求你对付一群在{s14}街道上制造恐怖的强盗。它们只在晚上出来，并且只攻击街上孤独的旅行者。
+qstr_{s9}_of_{s3}_asked_y|{s3}的{s9}要求您在7天内将{reg5}份{s6}送到{s4}的酒馆。
+qstr_Escort_the_merchant_|护送商队前往{s8}镇。
+qstr_Merchant_{s9}_of_{s4|{s4}的商人{s9}要求你追捕城镇附近的麻烦强盗。
+qstr_Guildmaster_of_{s4}_|{s4}的公会长给了你{reg12}日元来支付被强盗绑架的女孩的赎金。你要在{s3}附近遇见强盗并向他们支付赎金。之后你要把女孩带回{s4}。
+qstr_Guildmaster_of_{s4}_p|如果你能确保{s12}和{s13}不再对{s15}和{s14}之间的和平解决构成威胁，{s4}的公会长向你承诺{reg12}日元。为了做到这一点，你必须说服他们，或者确保他们被俘虏并保持这种状态直到达成和平协议。
+qstr_The_Guildmaster_of_{s|{s14}的 镇 长 要 你 解 决 一 群 游 荡 在 {s14}街 道 上 的 强 盗 。 他 们 只 在 晚 上 出 来 ， 并 且 袭 击 街 上 单 身 的 旅 行 者 。 
+qstr_Guildmaster_of_{s10}|{s10}的会长要求你将牛群转移到{s13}。您将获得{reg8}日元作为回报。
+qstr_He_is_not_commanding|他目前没有指挥任何人。
+qstr_He_currently_command|他目前指挥{reg0}人{reg1?, of which around {reg1}受伤：}。
+qstr_The_elder_of_the_vil|{s3}村的长辈让你给他们带来{reg5}包小麦。
+qstr_The_elder_of_the_vill|{s13}村的长老让你训练{reg5}农民对抗当地土匪。
+qstr_The_elder_of_the_villa|{s3}村的长辈要你给他们带来{reg5}头牛。
+qstr_{s16}_and_{s15}|{s16}和{s15}
+qstr_I_can_smell_a_fat_pu|我 在 一 英 里 外 就 嗅 到 了 一 个 鼓 鼓 的 钱 包 。 我 想 你 想 让 它 变 轻 些 ， 不 是 吗 ？ 
+qstr_Why_it_be_another_tr|啊 ！ 这 又 是 一 个 旅 行 者 ， 让 我 给 撞 上 了 。 我 应 该 警 告 你 ， 这 里 的 郊 外 对 于 像 你 这 样 的 一 个 好 {人 /人 }是 有 点 危 险 的 。 但 是 你 要 是 给 我 们 一 点 钱 ， 我 和 我 的 兄 弟 们 就 可 以 保 证 你 安 全 到 达 你 的 目 的 地 ， 怎 么 样 ？ 
+qstr_Well_well_look_at_th|来 来 来 ， 看 看 这 个 ！ 你 最 好 乖 乖 交 出 一 些 银 币 ， 不 然 我 和 我 的 同 伴 就 将 好 好 招 待 你 。 
+qstr_There_s_a_toll_for_p|穿过这条街要收费的，伙计。是的，我们市议会的工作人员，就像。  所以交给它吧。
+qstr_Another_fool_come_to|又一个傻子来把{him/her}自己扔到我的武器上，嗯？弗纳尔弗纳尔！
+qstr_We_re_not_afraid_of_|我们不怕你。是时候采取一些行动了！
+qstr_That_was_a_mistake._|那是一个错误。现在我要把你按在地上，对着你的头放屁。
+qstr_Brave_words._Let_s_s|豪 言 壮 语 ， 让 我 看 看 你 怎 么 用 行 动 来 支 持 它 ， 坏 蛋 ！ 
+qstr_A_{s5}?_Well..._Yes_|{s5}？嗯...是的，我想是的。这是多么奇怪的问题啊。
+qstr_Eh?_No_it_most_certa|呃？不，它肯定不是{s5}。如果我是你，我会开始质疑自己的视力。
+qstr_This_is_the_{reg4?to|这 里 是 {s5}{reg4?镇 :村 }， {先 生 /夫 人 }。 
+qstr_{s6}_Our_{reg4?town:|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 属 于 你 ， 我 的 {大 人 /夫 人 }。 
+qstr_{s6}_Our_{reg4?town:v|{s6}我 们 {reg4?镇 :村 }及 周 围 的 土 地 属 于 {s8}的 {s7}。 
+qstr_{s3}_and_{s5}|{s3}和{s5}
+qstr_{reg20?We_mostly_pro|{reg20?我 们 这 里 主 要 是 出 产 {s5}:这 些 天 我 们 这 里 几 乎 什 么 都 没 有 出 产 }。 如 果 你 想 了 解 更 多 的 情 况 ， 你 可 以 去 问 我 们 的 {reg4?镇 长 :村 长 }。 他 就 在 附 近 ， 看 ， 就 在 那 边 。 
+qstr_{s1}|{s1}
+qstr_Us|我们
+qstr_Enemies|敌人
+qstr_Allies|盟友
+qstr_{reg0?+:}{reg0}|{reg0?+:}{reg0}
+qstr_{reg0}|{reg0}
+qstr_Wealth:_{reg0}_yen|财富：{reg0}日元
+qstr_Inventory:_{reg0}_ye|库存：{reg0}日元
+qstr_{reg3?+:}{reg0}|{reg3?+:}{reg0}
+qstr_DEBUG:_{s1}_no_longe|调试：{s1}不再领导队伍。
+qstr_DEBUG:_{s1}_is_no_lo|调试：{s1}不再是囚犯。
+qstr_DEBUG:_{s1}_is_now_a|调试：{s1}现在是玩家的俘虏。
+qstr_DEBUG:_{s1}_is_now_a_|调试：{s1}现在是{s2}的囚徒。
+qstr__{s61}|{s61}
+qstr_ERROR:_More_than_15_|错误：为{s1}提供了超过 15 条贸易路线。
+qstr_{reg4}_killed_{reg5}|{reg4}阵亡，{reg5}受伤
+qstr_{reg3?{reg3}:}_{s1}_|{reg3?{reg3}:} {s1} ({s2})
+qstr_{s0}_{reg3?{reg3}:}_|{s0}, {reg3?{reg3}:} {s1} ({s2})
+qstr_{s0}^{reg3?{reg3}:}_|{s0}^{reg3?{reg3}:} {s1} ({s2})
+qstr_Enemies_spotted_near|在{s1}附近发现敌人。
+qstr_{s1}_is_chosen_as_th|{s1}被选为{s2}的元帅。
+qstr_{s1}_decided_to_do_n|{s1}决定什么也不做。
+qstr_{s1}_decided_to_gath|{s1}决定集结军队。
+qstr_{s1}_decided_to_besi|{s1}决定围攻{s2}。
+qstr_{s1}_decided_to_raid|{s1}决定突袭{s2}。
+qstr_{s1}_decided_to_atta|{s1}决定攻击{s2}。
+qstr_{s1}_decided_to_attac|{s1}决定攻击{s2}周围的敌人。
+qstr_You_now_owe_{reg2}_y|您现在欠{s1}{reg2}日元。
+qstr_Infantry__{reg1}_|步兵 ({reg1})
+qstr_Archers__{reg2}_|弓箭手 ({reg2})
+qstr_Cavalry__{reg3}_|骑兵 ({reg3})
+qstr_{reg4}|{reg4}
+qstr_{reg5}|{reg5}
+qstr_{reg6}|{reg6}
+qstr_{reg7}|{reg7}
+qstr_{reg8}|{reg8}
+qstr_{reg9}|{reg9}
+qstr_{reg10}|{reg10}
+qstr_{reg11}|{reg11}
+qstr_{reg12}|{reg12}
+qstr_{s4}_is_in_{s5}|{s4}在{s5}
+qstr_{s1}_is_infested_by_|{s1}土匪出没。
+qstr_{s7}_{s8}|{s7}, {s8}
+qstr_{s9}_{s10}|{s9}, {s10}
+qstr_{s11}_{s12}|{s11}, {s12}
+qstr_{s5}_is_ruled_by_{s6|{s5}由{s6}统治。^占据{s8}。^它的封臣是{s10}。^{s5}正在与{s12}交战。
+qstr_{s57}_{s58}|{s57}, {s58}
+qstr_^{s59}|^{s59}
+qstr_{reg6?:{reg4?{s54}_i|{reg6?:{reg4?{s54}是{s56}的统治者。^：{s54}是{s56}的{s55}的附庸。^}}声望：{reg5}.^{reg9?{reg3?She:He}是{s58}的{reg3?lady:lord}.:{reg3?She:He}没有封地。}{s59}
+qstr_{s50}|{s50}
+qstr_Log_entry_{reg3}:_ty|日志条目{reg3}：类型{reg4}
+qstr_Center:_{s4}|中心：{s4}
+qstr_Troop:_{s4}|部队：{s4}
+qstr_Lord:_{s4}|主：{s4}
+qstr_Ally_party_is_presen|盟友在场
+qstr_{s4}_is_present_at_e|{s4}出席活动
+qstr_Event_#{reg5}_type_{|事件#{reg5}，类型{reg6}，时间{reg8}：玩家王国与部队对象的关系={reg7}
+qstr_Event_#{reg5}_type_{r|事件#{reg5}，类型{reg6}，时间{reg8}：玩家王国与中心对象派系的关系={reg7}
+qstr_Event_#{reg5}_type_{re|事件#{reg5}，类型{reg6}，时间{reg8}：玩家王国与派系对象的关系={reg7}
+qstr_Event_#{reg5}_type_{reg|事件#{reg5}，类型{reg6}，时间{reg8}。无相关王国关系
+qstr_Event_#{reg5}_type_{reg6|事件#{reg5}，类型{reg6}，时间{reg8}。玩家无隶属关系
+qstr_Elapsed_hours:_{reg7|已用时间：{reg7}
+qstr_Reputation_type:_{s1|声誉类型：{s15}
+qstr_Entries_up_to_#{reg5|已跳过 #{reg5}之前的条目
+qstr_You_raid_the_chest_f|你搜查了箱子，发现了大量不同货币的现金，以及一些假护照。为什么邪教徒会有这些东西？  他妈的知道，伙计。
+qstr_The_chest_contains_n|箱子里只有一本似乎是用另一种语言或密码写成的书。  某种撒旦圣经？  很难说。  也许你遇到的人会知道...
+qstr_You_find_a_note._It_|你找到一张纸条。它说：我们的时间临近。当懒惰的酒神法兰德苏醒时，他最终会完成这个模式……你会对他的傲慢和懒惰感到厌恶。
+qstr_Cannot_leave_now.|现在还不能离开。
+qstr_You_have_been_knocke|你已经被淘汰了！战斗继续——WASD/箭头：移动镜头，Q/E：下/上，Shift：快速，TAB：撤退。
+qstr_BUBBLE_CRASH_DEBT:_Y|泡沫崩溃债务：一开始你欠一个后巷暗金的 1,500 日元（十一贷（十天一成利）：每 10 天+10%）。前往各区亚美金办事处还款。
+qstr_Street_Outlaws__Hang|街头歹徒（半灰道 和 小混混）
+qstr_Small__20_vs_20_|小号（20 对 20）
+qstr_Medium__40_vs_40_|中（40 对 40）
+qstr_Large__70_vs_70_|大号（70 vs 70）
+qstr_Massive__100_vs_100_|大量（100 对 100）
+qstr_Umeda_Street|梅田街
+qstr_Nishinari_Backstreet|西成后街
+qstr_Juso_Stronghold_Sieg|十三要塞攻城战
+qstr_Osaka_Port_Docks|大阪港码头
+qstr_Namba_All_Out_Riot|难波全面骚乱
+qstr_{s4}:_M{reg3}_2M{reg|{s4}: 男{reg3}, 2M{reg4}, PC{reg5}, 2PC{reg6}, 下午{reg7}
+qstr_Ready_to_deploy:_{s1|准备部署：{s1}与{s2}({s3}) 在{s4}。^所有部队均使用大阪战役中的实弹武器、枪械和盔甲。
+qstr_You_grew_up_behind_t|您是在大阪有顶拱廊内一家家庭商店的柜台后面长大的。泡沫时期，你的父母抵押了商店以扩张；当崩盘发生时，城市银行毫不留情地收回了贷款。
+qstr_Your_father_worked_t|你的父亲在大阪府警察的有组织犯罪部门工作。你从小就知道新的反暴力团法的条文，以及防止守卫被烧毁的不言而喻的幕后交易。
+qstr_You_were_raised_near|你是在西成镰崎的劳务雇佣大厅附近长大的。每一个黎明都会告诉你，当建筑起重机停止转动、现金枯竭时，一个人的身体会消耗得有多快。
+qstr_Your_father_ran_a_gr|你父亲在阪神高速公路坡道下方经营着一个油腻的后厂车库。你是在训练有素的二冲程赛车手、午夜环线赛车手和不听话的废金属骗子中间长大的。
+qstr_Your_father_operated|你父亲在难波弹珠机店上方经营着一个无证收银台。在你学会开车之前，你就知道东一的复利如何在三十天内吞噬一个工薪族的生命。
+qstr_In_the_trading_rooms|在北滨的交易室里，你可以看到数十亿日元在传真机和砖头大小的手机上易手。当日经指数暴跌时，您就会了解到企业忠诚度消失得有多快。
+qstr_You_spent_your_teens|你十几岁的时候是在荧光灯下度过的，在钢珠的轰鸣声和香烟烟雾中度过，学习如何读懂绝望的顾客、发现被操纵的机器以及与辛迪加收藏家打交道。
+qstr_Standing_outside_sna|站在道顿堀运河沿岸的小吃店和女招待俱乐部外面，你掌握了快速交谈、街头定价以及如何将醉酒的高管与他们的费用账户分开。
+qstr_Running_envelopes_an|在通天阁下处理信封和违禁品，您将了解大阪南部的每条捷径、死胡同和肮脏的秘密。
+qstr_Out_on_the_reclaimed|在大阪湾的填海码头上，你调整噪音很大的自行车，拖运夜间货物，并学会用触手可及的任何铁管进行战斗。
+qstr_You_wore_the_badge_i|你曾在大阪反暴力团小队中佩戴过徽章，直到你与政客的房地产行贿基金走得太近。虽然被无限期停职，但你仍保持着街头直觉和人脉。
+qstr_You_fought_your_way_|你奋力进入大阪有组织犯罪部门，却因拒绝埋葬不良贷款贿赂档案而被边缘化。脱掉制服，你仍然知道每个辖区的弱点。
+qstr_Your_cozy_Showa_era_|舒适的昭和时代小吃店靠公司账单生存，直到公司停止付款。为了让霓虹灯亮起来，你向后巷的暗金借了钱——现在十一贷的利息时钟正在滴答作响。
+qstr_Lifetime_employment_|终身雇佣最终被证明是一个童话。你被大阪一家大型贸易公司缩小了规模，带着臃肿的住房贷款和一张亚美金桥票据，你用你的公文包换取了街头的生存。
+qstr_During_the_boom_you_|在繁荣时期，你恐吓顽固的租户，这样开发商就可以将旧街区夷为平地，建造玻璃塔。当你的老板带着公司现金消失时，你除了一套双排扣西装和坏名声之外一无所有。
+qstr_You_poured_concrete_|你为大阪闪闪发光的泡沫塔浇筑混凝土，直到开发商一夜之间破产。随着全市各地的站点被关闭，你学会了在镰崎的粗暴团结中生存。
+qstr_You_tracked_down_ski|您追踪到了逃票追踪器、退回的本票以及为可疑的金融机构隐藏的豪华汽车。你知道尸体和不良贷款埋在关西的哪里。
+qstr_The_banks_lent_reckl|银行在泡沫时期肆无忌惮地放贷，在潮流逆转的那一刻压垮了普通民众。你不再在红木桌子前乞讨了——你会拿回从你身上偷走的东西，一日元一日元。
+qstr_After_a_merciless_de|在一名无情的收债人将你最亲密的朋友从一座半空的梅田塔楼上赶下来后，警方将其列为常规自杀。除非你自己制作，否则没有人愿意为此付钱。
+qstr_Your_pager_buzzes_ev|你的寻呼机每小时都会嗡嗡作响，充满来自后巷贷款人的威胁。遵守规则只会把你埋得更深——摆脱平成债务陷阱的唯一出路就是在街上攫取真金白银和权力。
+qstr_When_the_bad_loan_sc|当不良贷款丑闻爆发时，高管们需要一个替罪羊，于是选择了你。你被驱逐出受人尊敬的社会，决定建立自己的权力基础，让任何董事会都无法触及你。
+qstr_A_crash_is_just_a_fi|对于任何冷血的人来说，车祸只是一次甩卖，足以穿过烟雾。当老老板和银行因坏账而流血时，你打算接管大阪的街道和现金流。
+qstr___|-
+qstr__|
+qstr__+|+
+qstr_Current_party_morale|目前党的士气是{reg5}。^当前队伍士气修正值包括：^^基础士气：+50^队伍规模：{s2}{reg1}^领导力：{s3}{reg2}^食物种类：{s4}{reg3}{s5}{s6}^最近活动：{s7}{reg4}^总计：{reg5}
+qstr_Defending|防守
+qstr_Gathering_army|集结军队
+qstr_Besieging_{s11}|围攻{s11}
+qstr_Raiding_{s11}|突袭{s11}
+qstr_Attacking_enemies_ar|攻击{s11}周围的敌人
+qstr_{s9}{s10}^Current_st|{s9}{s10}^当前状态：{s11}^马歇尔：{s12}^自上次进攻以来：{reg1}小时^进攻最大追随者：{reg2}^^
+qstr_{s5}_{s6}|{s5}, {s6}
+qstr_Renown:_{reg2}.^Hono|声望：{reg2}。^荣誉评分：{reg3}。^朋友：{s8}。^敌人：{s6}。^{s9}
+qstr_You_are_a_lord_of_{s|你是{s8}的领主。^{s9}
+qstr_{s2}^{s4}:_{reg1}__{|{s2}^{s4}: {reg1} ({s3})
+qstr_You_paid_{reg3}_of_y|您向小伙子们支付了{reg4}救济金中的{reg3}。您还剩{reg5}日元。
+qstr_Your_debt_to_the_lad|你欠小伙子们的债是{reg3}日元，但你只有{reg4}。未付金额{reg5}日元将添加到您的信用卡债务中。你的朋友对你很生气。
+qstr_This_week_s_wages:_{|本周工资：{reg6}日元^前期欠款：{reg2}日元^总付款：{reg3}日元^当前财富：{reg4}日元^^{s1}
+qstr_Your_pals_carry_you_|你的朋友带你远离战斗。你得了二等奖，伙计。
+qstr_You_have_trounced_th|你已经打败了那些混蛋。
+qstr_You_have_run_away_li|你像个小姑娘一样逃跑了。
+qstr_{s17}|{s17}
+qstr_Victory_comment._Pla|胜利评论。玩家独自一人
+qstr_Ordinary_victory_com|普通胜利评论。玩家至少提供了百分之四十的兵力。
+qstr_Player_participation|玩家参与评论。敌人的起始兵力至少有1k。
+qstr_No_victory_comment._|没有胜利评论。战斗规模较小，玩家提供的盟军兵力不足40%
+qstr_Your_knuckles_got_cr|你的指关节在战斗中被压碎了。你失去 1 点力量。
+qstr_You_took_a_nasty_boo|你的鸡巴被狠狠地踢了一顿，这会让你的鸡巴一辈子都软弱无力。你失去了所有的自尊。
+qstr_A_knock_on_the_head_|头部受到撞击，你的大脑就被敲坏了，让你变得比以前更愚蠢。你的智力降低1。
+qstr_My_luck_is_fucked...|我的运气真是完蛋了...
+qstr_I_ve_started_thinkin|我开始考虑我的养老金计划，并开始观看莫尔斯电码。
+qstr_No_matter!_I_m_insan|不管！我疯了！
+qstr_Player_retreats_from|玩家退出战斗
+qstr__You_feel_at_home_he|你在这里有宾至如归的感觉。
+qstr__You_see_the_tags_of|您会在附近的墙上看到{s7}的标签。
+qstr__This_place_seems_to|这个地方似乎荒无人烟。
+qstr__You_see_the_marking|您会在附近的墙壁上看到{s7}的标记。
+qstr__The_people_here_are|这里的人们厌倦了所有的战斗，并把这些帮派赶了出去。
+qstr_The_area_s_food_stor|该地区的食品店应该还能维持{reg3}天。
+qstr_The_area_s_food_store|该地区的食品店已经卖完了，守军们正渴望吃一顿美味的大烤肉串。
+qstr_Your_men_have_now_dr|你的手下现在已经喝得够多了，开始感到刺痛了。
+qstr_As_a_last_resort_you|作为最后的手段，你只能后退，直到背靠在墙上。你和你剩下的小伙子们将在这里进行一场殊死的战斗。如果你现在输了，他们就会撕掉你的爪子。
+qstr_The_streets_are_your|街道是你的了，但剩下的防御者已经撤退到室内了。你必须追捕他们。
+qstr__This_pub_and_the_su|这家酒吧和周围的街道都被你们的帮派控制着。
+qstr__This_pub_is_indepen|这家酒吧是独立的。房东既讨厌警察又讨厌帮派。
+qstr__{s3}__{reg9}_.|{s3} ({reg9}).
+qstr__The_pub_is_infested|酒吧里充斥着{reg8}{s35}。
+qstr__The_pub_has_been_fi|酒吧遭到燃烧弹袭击。当你经过烧毁的哈巴狗机器之间时，一些老前辈四散开来。
+qstr__The_pub_is_being_at|酒吧遭到袭击。
+qstr_{s0}|{s0}
+qstr_{s18}_{s0}|{s18}, {s0}
+qstr_You_fail_to_pull_any|像往常一样，你拔不出任何芽。整个酒吧都在暗暗嘲笑你的可怜。
+qstr_Your_persistent_hara|你持续不断的骚扰让{reg17}的家伙都离开了酒吧的休息室。
+qstr__You_feel_at_home_her|你在这里有宾至如归的感觉。这是你的地方。  你控制着这些街道。
+qstr__You_see_the_markings|您会在附近的一些墙壁上看到{s7}的标记。
+qstr__You_feel_safe_here.|你在这里感到安全。
+qstr__You_see_the_uniform|你看到周围潜伏着{s7}的制服。
+qstr__The_townsfolk_here_|这里的镇民已经赶走了钦皮拉人，帮派也消失了。
+qstr__You_successfully_sn|你成功潜入了。
+qstr_{s13}_There_is_a_str|{s13}这里有一股浓浓的鱼腥味。
+qstr___{reg1}_yen_per_nig|（每晚{reg1}日元）
+qstr_{s11}^{s12}|{s11}^{s12}
+qstr_The_Chinpira_are_bro|小混混 坏了！你已经让他们跑回巷子里了。
+qstr_Try_as_you_might_you_|无论你如何努力，你都无法击败 小混混。他们笑着破坏居酒屋来惩罚主人，然后消失在霓虹灯夜里。
+qstr_^{s3}_=_{reg1}{s1}|^{s3} = {reg1}{s1}
+qstr_^{s3}_=_{reg1}{s2}|^{s3} = {reg1}{s2}
+qstr_You_signed_a_promiss|您签署了一张 1,000 日元的期票。观看 10 天的东市时钟。
+qstr_You_took_5000_yen_in|你拿了5000日元的暗金现金。错过付款，收款人就会来找你。
+qstr_Your_Yami_kin_debt_i|你的亚美金债务已经全部还清了。贷方撕毁了您的期票。
+qstr_You_paid_down_your_Y|您还清了暗金余额并重置了 10 天十一贷计时器。
+qstr_Debt_settled_in_full|债务已全部清偿。任何暗金收藏家都被取消了。
+qstr_Current_wealth:_{reg|目前财富：{reg1}
+qstr_{s1}_is_infested_by_b|{s1}强盗出没（夜间）。
+qstr_{s1}_is_holding_a_to|{s1}正在举办锦标赛。
+qstr_You_must_follow_{s1}|你一定要关注{s1}！
+qstr_You_must_follow_{s1}!|你一定要关注{s1}！这是你最后一次警告！
+qstr_YAMI_KIN_TOICHI_NOTI|YAMI-KIN TOICHI通知：+{reg1}日元利息增加！债务总额：{reg2}日元（逾期周期：{reg3}）。
+qstr_WARNING:_Yami_kin_De|警告：暗金收债员已经追踪到你的传呼机并正在追捕你！
+qstr_Fuck_you_lookin__it_|他妈的你看着它，{mate/girlie}。拍张照片吧，这样可以保存更久。
+qstr_You_startin_oan_me_y|你开始爱我了吗？想要做点什么吗？方走！ Haud ma jaiket！
+qstr_{s6}_has_joined_your_|{s6}已加入你的队伍。
+qstr_I_am_{s4}_the_Boss_o|我是{s4}，{s6}的老大
+qstr_I_am_{s4}_a_member_o|我是{s4}，{s6}的成员
+qstr_Your_mission_is_comp|你的任务已经完成，{s9}希望你继续跟随他的军队，直到另行通知。
+qstr_{s9}_wants_you_to_fol|{s9}希望你跟随他的军队，直至另行通知。
+qstr_{s16}_{s17}|{s16}, {s17}
+qstr_Prior_argument_effec|先验效果：{reg6}，叛逆几率：{reg7}
+qstr_Rebellion_chance__30|来自对手的叛乱机会-30 ={reg7}
+qstr_Consistency_check:_{|一致性检查：{reg10}/{reg11}
+qstr_Current_argument_eff|当前争论效果：{reg6}，叛乱几率：{reg7}
+qstr_Persuasion_effect:_{|说服效果：{reg6}，叛逆几率：{reg7}
+qstr_Personal_relation_ef|人际关系效果：{reg6}，叛逆几率：{reg7}
+qstr_Rebellion_check:_{re|叛乱检查：{reg6}
+qstr_{s9}_asked_you_to_ca|{s9}让你捕获并掠夺{reg13}商队，以挑起与{s13}的战争。
+qstr_{s9}_asked_you_to_cat|{s9}让你抓住那三批逃跑的农奴，并把他们活着带回{s4}。他说所有三个群体都朝着{s3}前进。
+qstr_You_will_not_be_diss|你不会失望的{sir/madam}。在整个大阪你找不到更好的战士。
+qstr_The_bouncer_of_{s13}|{s13}的保镖要求你对付周边地区的抢劫者。
+qstr_{s16}_{s15}|{s16}, {s15}
+qstr_I_can_smell_a_fat_po|一英里外我都能闻到一股肥肉的味道。我想你该踢点屁股了，是吗？
+qstr_Gie_s_money_for_a_te|吉的钱可以买十袋，不然我就撕破你的下巴。
+qstr_Where_ye_fae?_Whit_t|你们在哪里？你支持哪支球队？啊，尼维尔，无论如何，我要踢他妈的你。
+qstr_You_re_fyckin__dead!|你他妈死定了！
+qstr_You_might_be_polis.|你可能是城邦。
+qstr_Sweet.|甜甜的。
+qstr_{s3}_{s5}|{s3}, {s5}
+qstr_Fuck.__All.|他妈的。  全部。

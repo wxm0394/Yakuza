@@ -1,0 +1,30 @@
+strings = [
+  ("imod_plain_label", "Plain"),
+  ("attribute_str", "Strength"),
+  ("attribute_agi", "Agility"),
+  ("attribute_int", "Intelligence"),
+  ("attribute_cha", "Charisma"),
+  ("proficiency_one_handed_weapons", "One Handed Weapons"),
+  ("proficiency_two_handed_weapons", "Two Handed Weapons"),
+  ("proficiency_polearms", "Polearms"),
+  ("proficiency_archery", "Archery"),
+  ("proficiency_crossbows", "Crossbows"),
+  ("proficiency_throwing", "Throwing"),
+  ("proficiency_firearms", "Firearms"),
+  ("kct_tip_strength", "Increases health and melee damage."),
+  ("kct_tip_agility", "Increases movement speed and weapon proficiency."),
+  ("kct_tip_intelligence", "Increases how quickly skills are learned."),
+  ("kct_tip_power_draw", "Increases damage with bows."),
+  ("kct_tip_power_throw", "Increases damage with throwing weapons."),
+  ("kct_tip_power_strike", "Increases damage with one/two handed weapons and polearms."),
+  ("kct_tip_ironflesh", "Increases your hit points."),
+  ("kct_tip_horse_archery", "Allows shooting a bow while riding a horse."),
+  ("kct_tip_riding", "Allows riding faster and better horses."),
+  ("kct_tip_athletics", "Increases your movement speed on foot."),
+  ("kct_tip_shield", "Improves shield use and blocking."),
+  ("kct_tip_weapon_master", "Increases weapon proficiency and the proficiency point limit."),
+  ("kct_tip_looting", "Increases the amount of loot obtained."),
+]
+
+def modmerge(var_set):
+    var_set["strings"].extend(strings)

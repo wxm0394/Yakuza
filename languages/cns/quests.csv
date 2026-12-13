@@ -1,0 +1,65 @@
+qst_deliver_message|发送消息至{s13}
+qst_deliver_message_to_enemy_lord|发送消息至{s13}
+qst_raise_troops|提高{reg1}{s14}
+qst_escort_lady|护送{s13}到{s14}
+qst_deal_with_bandits_at_lords_village|从强盗手中拯救{s15}村庄
+qst_collect_taxes|从{s3}收税
+qst_hunt_down_fugitive|追捕{s4}
+qst_kill_local_merchant|在{s3}刺杀当地商人
+qst_bring_back_runaway_serfs|带回逃跑的农奴
+qst_follow_spy|跟踪间谍去开会
+qst_capture_enemy_hero|从{s13}夺取领主
+qst_lend_companion|借给你的同伴{s3}到{s9}
+qst_collect_debt|追讨{s3}欠{s9}的债务
+qst_incriminate_loyal_commander|连累{s13}、{s16}的忠诚指挥官
+qst_meet_spy_in_enemy_town|在{s13}遇见间谍
+qst_capture_prisoners|带{reg1}{s3}囚犯
+qst_lend_surgeon|借出您的外科医生{s3}至{s1}
+qst_follow_army|跟随{s9}的军队
+qst_report_to_army|向马歇尔{s13}报告
+qst_deliver_cattle_to_army|将{reg3}牛头送到{s13}
+qst_join_siege_with_army|加入围攻{s14}
+qst_screen_army|掩 护 {s13}的 军 队 前 进 
+qst_scout_waypoints|侦察兵{s13}、{s14}和{s15}
+qst_rescue_lord_by_replace|从{s14}救出{s13}
+qst_deliver_message_to_prisoner_lord|将消息发送至{s14}的{s13}
+qst_duel_for_lady|挑战{s13}武力试炼
+qst_duel_courtship_rival|与 {s13}决 斗 （ 可 选 择 ） 
+qst_duel_avenge_insult|与 {s13}决 斗 
+qst_move_cattle_herd|将牛群移至{s13}
+qst_escort_merchant_caravan|护送商队至{s8}
+qst_deliver_wine|交付{reg5}{s6}至{s4}单位
+qst_troublesome_bandits|追捕麻烦的强盗
+qst_kidnapped_girl|强盗的赎金女孩
+qst_persuade_lords_to_make_peace|确保两位勋爵不反对和平
+qst_deal_with_looters|对付掠夺者
+qst_deal_with_night_bandits|对付夜间强盗
+qst_deliver_grain|将小麦带到{s3}
+qst_deliver_cattle|将{reg5}牛头送到{s3}
+qst_train_peasants_against_bandits|训练{s13}的农民对抗土匪。
+qst_eliminate_bandits_infesting_village|从强盗手中拯救{s7}村庄
+qst_visit_lady|拜 访 女 士 
+qst_formal_marriage_proposal|正 式 求 婚 提 案 
+qst_obtain_liege_blessing|正 式 求 婚 提 案 
+qst_wed_betrothed|和 你 的 未 婚 妻 成 婚 
+qst_wed_betrothed_female|和 你 的 未 婚 妻 成 婚 
+qst_join_faction|向{s1}宣誓效忠
+qst_rebel_against_kingdom|帮助{s13}夺取{s14}的王位
+qst_consult_with_minister|和 首 席 大 臣 商 议 
+qst_organize_feast|组 织 宴 会 
+qst_resolve_dispute|解 决 争 端 
+qst_offer_gift|获 取 礼 物 
+qst_denounce_lord|指 控 领 主 
+qst_intrigue_against_lord|密 谋 反 对 领 主 
+qst_track_down_bandits|追 捕 强 盗 
+qst_track_down_provocateurs|追 捕 奸 细 
+qst_retaliate_for_border_incident|报 复 边 境 事 件 
+qst_raid_caravan_to_start_war|突袭{reg13}{s13}商队
+qst_cause_provocation|挑 拔 一 个 国 家 攻 打 别 的 国 家 
+qst_rescue_prisoner|营 救 或 赎 回 一 名 俘 虏 
+qst_destroy_bandit_lair|摧 毁 强 盗 老 巢 
+qst_collect_men|召 集 五 名 手 下 
+qst_learn_where_merchant_brother_is|打 听 人 质 被 藏 在 哪 里 了 
+qst_save_relative_of_merchant|攻 打 强 盗 老 巢 
+qst_save_town_from_bandits|从 强 盗 手 中 拯 救 城 镇 
+qst_quests_end|任务结束
