@@ -2780,3 +2780,6 @@ dlga_yamikin_collector_paid:close_window|聪明的举动。一切清零——下
 dlga_yamikin_collector_meet:yamikin_collector_stall|拿500日元来付利息，再给我十天！
 dlga_yamikin_collector_stall:close_window|十天，一分钟都不能再多了。不要让我们再次追踪您的寻呼机。
 dlga_yamikin_collector_meet:bandit_attack|你们这些放高利贷的狗，自己去收集吧！
+dlga_start:osaka_hit_squad_meet|总算逮到你了，{playername}！黑金金融向你问好。你老爹的铁工厂倒闭了，今天就在大阪拿你的命抵债吧！
+dlga_osaka_hit_squad_meet:bandit_attack|让黑金那帮吸血鬼自己吞下十日一割账本吧——今天老子要从你们尸体上把账本拿走！
+dlga_osaka_hit_squad_meet:bandit_attack.1|今天谁死还不一定——兄弟们，抄家伙！

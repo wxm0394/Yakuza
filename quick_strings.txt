@@ -1,4 +1,4 @@
-4654
+4663
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4653,3 +4653,12 @@ qstr_You_took_5000_yen_i You_took_5,000_yen_in_Yami-kin_cash._Miss_a_payment_and
 qstr_Your_Yami_kin_debt_i Your_Yami-kin_debt_is_fully_cleared._The_lender_tears_up_your_promissory_note.
 qstr_You_paid_down_your_Y You_paid_down_your_Yami-kin_balance_and_reset_the_10-day_Toichi_timer.
 qstr_Debt_settled_in_full Debt_settled_in_full._Any_Yami-kin_collectors_have_been_called_off.
+qstr_OSAKA_1993:_Received OSAKA_1993:_Received_M1911_Colt,_ammo,_baseball_bat,_and_500_yen._Kurogane_Toichi_debt:_3,000_yen.
+qstr_OBJECTIVE:_Recruit_a OBJECTIVE:_Recruit_at_least_8_street_hands_into_your_crew_before_Kurogane's_hit_squad_arrives!
+qstr_You_pocket_your_page You_pocket_your_pager_and_step_into_the_Osaka_rain._Pure_Sandbox_mode_active.
+qstr_STORYLINE_COMPLETE:_ STORYLINE_COMPLETE:_Yami-kin_debt_cleared!_+5,000_yen,_+15_Renown,_Yakuza_Katana,_Bubble_Double-Breasted_Suit,_+10_Naniwa-kai_relation.
+qstr_STORYLINE_COMPLETE:_Y STORYLINE_COMPLETE:_Yami-kin_debt_cleared!_+5,000_yen,_+15_Renown,_Glock_22_+_ammo,_Gangster_Coat,_+10_Kobe_Port_Syndicate_relation.
+qstr_STORYLINE_COMPLETE:_Ya STORYLINE_COMPLETE:_Yami-kin_debt_cleared!_+5,000_yen,_+15_Renown,_SIG_P229_+_ammo,_Marubo_Trenchcoat,_+10_Osaka_Police_relation.
+qstr_STORYLINE_COMPLETE:_Yam STORYLINE_COMPLETE:_Yami-kin_debt_cleared!_+5,000_yen,_+15_Renown,_Mossberg_930_+_ammo,_Dokajan_Jacket,_+10_Nishinari_Union_relation.
+qstr_OSAKA_1993:_Crew_ass OSAKA_1993:_Crew_assembled!_(+800_XP,_+1,000_yen)._ALERT:_Kurogane_Finance_Hit_Squad_has_spotted_you_on_the_road!
+qstr_OSAKA_1993:_Kurogane OSAKA_1993:_Kurogane_Hit_Squad_eliminated!_(+2,000_XP)._You_seized_the_Toichi_Debt_Ledger_--_enter_any_town_to_meet_Aniki_Kenji!

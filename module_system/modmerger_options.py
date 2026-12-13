@@ -42,6 +42,8 @@ mods_active = [
 	"hotd",
 	"gf",
 	"rvr",
+	"yakuza_troops",
+	"yakuza_story",
 	"yakuza_text"
 ]
 

@@ -1,0 +1,59 @@
+# -*- coding: utf-8 -*-
+"""1993 Post-Bubble Osaka Opening Storyline: 4-step progression simple triggers."""
+from header_common import *
+from header_operations import *
+from header_parties import *
+from module_constants import *
+
+yakuza_story_simple_triggers = [
+    # Step 0 -> Trigger 1993 Osaka Bubble Crash Opening Event on first map tick
+    (0.5, [
+        (eq, "$g_osaka_story_stage", 0),
+        (jump_to_menu, "mnu_osaka_1993_opening"),
+    ]),
+
+    # Step 1 -> Step 2 -> Step 3 progression check every 1 hour
+    (1.0, [
+        (try_begin),
+            # Stage 1: Recruit at least 8 street hands (total companions/soldiers in party >= 8)
+            (eq, "$g_osaka_story_stage", 1),
+            (party_get_num_companions, ":num_men", "p_main_party"),
+            (ge, ":num_men", 8),
+            (assign, "$g_osaka_story_stage", 2),
+            (complete_quest, "qst_osaka_recruit_crew"),
+            (add_xp_to_troop, 800, "trp_player"),
+            (troop_add_gold, "trp_player", 1000),
+            # Spawn Kurogane Finance Hit Squad around player
+            (set_spawn_radius, 3),
+            (spawn_around_party, "p_main_party", "pt_kurogane_hit_squad"),
+            (assign, "$g_osaka_hit_squad_party", reg0),
+            (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
+            (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
+            (setup_quest_text, "qst_osaka_hit_squad"),
+            (start_quest, "qst_osaka_hit_squad"),
+            (display_message, "@OSAKA 1993: Crew assembled! (+800 XP, +1,000 yen). ALERT: Kurogane Finance Hit Squad has spotted you on the road!", 0xFFFF5555),
+        (else_try),
+            # Stage 2: Keep hit squad hunting player; once wiped out, advance to Stage 3 (Report to Aniki Kenji)
+            (eq, "$g_osaka_story_stage", 2),
+            (try_begin),
+                (gt, "$g_osaka_hit_squad_party", 0),
+                (party_is_active, "$g_osaka_hit_squad_party"),
+                (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
+                (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
+            (else_try),
+                (assign, "$g_osaka_story_stage", 3),
+                (assign, "$g_osaka_hit_squad_party", 0),
+                (complete_quest, "qst_osaka_hit_squad"),
+                (add_xp_to_troop, 2000, "trp_player"),
+                (setup_quest_text, "qst_osaka_report_aniki"),
+                (start_quest, "qst_osaka_report_aniki"),
+                (display_message, "@OSAKA 1993: Kurogane Hit Squad eliminated! (+2,000 XP). You seized the Toichi Debt Ledger -- enter any town to meet Aniki Kenji!", 0xFF66FF66),
+            (try_end),
+        (try_end),
+    ]),
+]
+
+
+def modmerge(var_set):
+    orig = var_set["simple_triggers"]
+    orig.extend(yakuza_story_simple_triggers)
