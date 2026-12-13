@@ -38,7 +38,9 @@ mods_active = [
         "c3",
 	"d2026",
 	"recruit",
-	"gog"
+	"gog",
+	"hotd",
+	"gf"
 ]
 
 

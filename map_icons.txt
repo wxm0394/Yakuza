@@ -1,5 +1,5 @@
 map_icons_file version 1
-227
+257
 player 0 player 0.150000 17 0.150000 0.173000 0.000000 0
 
 
@@ -683,5 +683,95 @@ dhow 1 boat_d_sail_on 0.230000 0 0.000000 0.050000 0.000000 0
 
 
 dhow_on_land 1 boat_d_sail_off 0.230000 0 0.000000 0.000000 0.000000 0
+
+
+thugicon 0 thugsmapicon 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+crohighicon 0 crohighmapicon 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+protestericon 0 protestersmapicon 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+schoolzoms1 0 schoolzombies 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+policedepartment 1 policedepartment 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+policekoban 1 koban 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+citybridgemapicon 1 citybridgemapicon 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+largeflatscenemapicon 1 large_flat_scene_map_icon 0.250000 0 0.000000 0.000000 0.000000 0
+
+
+gas_station_map_icon 1 gas_station_scene_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+blockaded_street_map_icon 1 blockaded_street_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+city_subway_map_icon 1 city_subway_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+survivour_camp_map_icon 1 survivour_camp_map_icon 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+glass_high_rise_map_icon 1 glass_high_rise_map_icon 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+green_high_rise_map_icon 1 green_high_rise_map_icon 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+grey_high_rise_map_icon 1 grey_high_rise_map_icon 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+windowed_high_rise_map_icon 1 windowed_high_rise_map_icon 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+takagi_mansion_map_icon 1 takagi_mansion_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+bus_map_icon 1 prop_bus_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+car_map_icon 0 prop_car_map_icon 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+high_school_map_icon 1 high_school_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+three_zombies 0 three_zombies 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+protesters 0 protesters 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+survivalists 0 survivalists 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+takagi_men 0 takagi_men 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+school_boys 0 school_boys 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+police_men 0 police_men 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+army_force 0 army_force 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+storehouse_map_icon 1 storehouse_map_icon 0.450000 0 0.000000 0.000000 0.000000 0
+
+
+new_player_model 0 new_player_model 0.150000 0 0.150000 0.173000 0.000000 0
+
+
+stronghold_map_icon 1 stronghold_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
 
 

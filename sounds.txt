@@ -1,5 +1,5 @@
 soundsfile version 3
-414
+440
  drum_3.ogg 769
  tutorial_1.ogg 1793
  tutorial_2.ogg 1793
@@ -414,7 +414,33 @@ soundsfile version 3
  gog_shotgun.ogg 2720
  gog_rifle.ogg 2720
  gog_nailgun.ogg 2720
-200
+ new_ar10_sound.ogg 2720
+ new_glock_sound.ogg 2720
+ new_m16_sound.ogg 2720
+ new_mp5_sound.ogg 2720
+ new_shotgun_sound.ogg 2720
+ new_sniper_sound.ogg 2720
+ new_smith_and_wesson_sound.ogg 2720
+ new_colt_1911_sound.ogg 2720
+ new_beretta_sound.ogg 2720
+ new_sig_sauer_sound.ogg 2720
+ new_usp_sound.ogg 2720
+ nail_gun_shot.ogg 2720
+ thugsaudiosound.ogg 2561
+ protesteraudiosound.ogg 2561
+ freezer-hum-1.ogg 2179
+ cityhunterGoGoHeaven.ogg 2177
+ zombie_breath.ogg 2560
+ zombie_death_moan_adult.ogg 2560
+ zombie_male_moan_school.ogg 2560
+ zombie_moan_at_fast_food_place.ogg 2560
+ zombie_moans.ogg 2560
+ zombie_male_moan_yawn.ogg 2560
+ zombie_moans_school.ogg 2560
+ zombie_teacher_yawns.ogg 2560
+ zombie_teacher_moans.ogg 2560
+ zombies_moaning_at_gas_station.ogg 2560
+223
 snd_click 769 1 0 0 
 snd_tutorial_1 1793 1 1 0 
 snd_tutorial_2 1793 1 2 0 
@@ -615,3 +641,26 @@ snd_gog_ak47 2720 1 410 0
 snd_gog_shotgun 2720 1 411 0 
 snd_gog_rifle 2720 1 412 0 
 snd_gog_nailgun 2720 1 413 0 
+snd_ar10sound 2720 1 414 0 
+snd_glocksound 2720 1 415 0 
+snd_m16sound 2720 1 416 0 
+snd_mp5sound 2720 1 417 0 
+snd_mossberg930sound 2720 1 418 0 
+snd_browningcynergysound 2720 1 418 0 
+snd_mk12sprsound 2720 1 419 0 
+snd_smithandwessonsound 2720 1 420 0 
+snd_clotpistolsound 2720 1 421 0 
+snd_berettasound 2720 1 422 0 
+snd_sigsauersound 2720 1 423 0 
+snd_uspsound 2720 1 424 0 
+snd_nail_gun_sound 2720 1 425 0 
+snd_thugsaudiosound 2561 1 426 0 
+snd_protesteraudiosound 2561 1 427 0 
+snd_fridge_humming 2179 1 428 0 
+snd_go_go_heaven 2177 1 429 0 
+snd_zombie_sounds 2560 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
+snd_zombie_hit 2672 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
+snd_zombie_grunt 1120 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
+snd_zombie_grunt_long 2128 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
+snd_zombie_yell 2144 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
+snd_zombie_victory 2640 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 

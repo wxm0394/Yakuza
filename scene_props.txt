@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 1088
+ 1342
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -3366,5 +3366,767 @@ spr_apptplatform 42041344 40 apptplatform bo_ramp_12m 2
 
 spr_appt_sound 0 0 appt_sound 0 1
 -40.000000  6 1955 3 65 0 -7 1965 1 36 1955 3 70 0 -5 1965 1 11 1968 2 11 9000000 600 2 170 0 
+
+
+spr_doublebookshelf 0 0 doublebookshelf bo_doublebookshelf 0
+
+
+spr_framedmapofjapan 0 0 framedmapofjapan 0 0
+
+
+spr_safe 0 0 safe bo_safe 0
+
+
+spr_airvent 0 0 airvent 0 0
+
+
+spr_minifridge 0 0 minifridge bo_minifridge 0
+
+
+spr_policenoticeboard 0 0 policenoticeboard 0 0
+
+
+spr_coathangerstand 0 0 coathangerstand bo_coathangerstand 0
+
+
+spr_wastebininvert 0 0 wastebininvert bo_wastebininvert 0
+
+
+spr_radiatornow 0 0 radiatornow bo_radiatornow 0
+
+
+spr_cardboardbox 0 0 cardboardbox bo_cardboardbox 0
+
+
+spr_policenoticeboardnew2 0 0 policenoticeboardnew2 0 0
+
+
+spr_yellowwoodenchair 0 0 yellowwoodenchair bo_yellowwoodenchair 0
+
+
+spr_walltable 0 0 walltable bo_walltable 0
+
+
+spr_largebrowntable 0 0 largebrowntable bo_largebrowntable 0
+
+
+spr_fullsidedtable 0 0 fullsidedtable bo_fullsidedtable 0
+
+
+spr_brownwoodenchair 0 0 brownwoodenchair bo_brownwoodenchair 0
+
+
+spr_commanddesktable 0 0 commanddesktable bo_commanddesktable 0
+
+
+spr_desklampdone 0 0 desklampdone bo_desklampdone 0
+
+
+spr_ceiling_fan_turning 73732 0 ceiling_fan_turning bo_ceiling_fan_turning 0
+
+
+spr_zfilefoldersdone 0 0 filefoldersdone bo_filefoldersdone 0
+
+
+spr_zfilefoldersgreen 0 0 filefoldersgreen bo_filefoldersgreen 0
+
+
+spr_zlargestackofbooksdarkgreen 0 0 largestackofbooksdarkgreen bo_largestackofbooksdarkgreen 0
+
+
+spr_zsmallstack 0 0 smallstack bo_smallstack 0
+
+
+spr_zfileblockholder 0 0 fileblockholder bo_fileblockholder 0
+
+
+spr_zfileblocksingle 0 0 fileblocksingle bo_fileblocksingle 0
+
+
+spr_ztablewithdrawers 0 0 tablewithdrawers bo_tablewithdrawers 0
+
+
+spr_zcrtmonitor2xp 0 0 crtmonitor2xp bo_crtmonitor2xp 0
+
+
+spr_zcrtmonitorwin7 0 0 crtmonitorwin7 bo_crtmonitorwin7 0
+
+
+spr_zkeyboard 0 0 keyboard bo_keyboard 0
+
+
+spr_zdeskphone 0 0 deskphone bo_deskphone 0
+
+
+spr_zsinglefilefolderblue 0 0 singlefilefolderblue bo_singlefilefolderblue 0
+
+
+spr_zsinglefilefoldergreen 0 0 singlefilefoldergreen bo_singlefilefoldergreen 0
+
+
+spr_zenvelope 0 0 envelope bo_envelope 0
+
+
+spr_zfaxmachine1 0 0 faxmachine1 bo_faxmachine1 0
+
+
+spr_zfaxmachine2 0 0 faxmachine2 bo_faxmachine2 0
+
+
+spr_zmountedfish 0 0 mountedfish bo_mountedfish 0
+
+
+spr_zframedfamilyphoto1 0 0 framedfamilyphoto1 bo_framedfamilyphoto 0
+
+
+spr_zframedfamilyphoto2 0 0 framedfamilyphoto2 bo_framedfamilyphoto 0
+
+
+spr_zframedfamilyphoto3 0 0 framedfamilyphoto3 bo_framedfamilyphoto 0
+
+
+spr_zframedfamilyphoto4 0 0 framedfamilyphoto4 bo_framedfamilyphoto 0
+
+
+spr_znewspaperpage1 0 0 newspaperpage1 bo_newspaperpage 0
+
+
+spr_znewspaperpage2 0 0 newspaperpage2 bo_newspaperpage 0
+
+
+spr_znewspaperpage3 0 0 newspaperpage3 bo_newspaperpage 0
+
+
+spr_znewspaperpage4 0 0 newspaperpage4 bo_newspaperpage 0
+
+
+spr_znewspaperpage5 0 0 newspaperpage5 bo_newspaperpage 0
+
+
+spr_znewspaperpage6 0 0 newspaperpage6 bo_newspaperpage 0
+
+
+spr_znewspaperpage7 0 0 newspaperpage7 bo_newspaperpage 0
+
+
+spr_ztrophy 0 0 trophy bo_trophy 0
+
+
+spr_zmountedelephant 0 0 mountedelephant bo_mountedelephant 0
+
+
+spr_zashtray 0 0 ashtray bo_ashtray 0
+
+
+spr_zpencilpenholder 0 0 pencilpenholder bo_pencilpenholder 0
+
+
+spr_zceilinglight 0 0 ceilinglight bo_ceilinglight 0
+
+
+spr_zframedgreatwavepainting 0 0 framedgreatwavepainting 0 0
+
+
+spr_zchiefsdeskdone 0 0 chiefsdeskdone bo_chiefsdeskdone 0
+
+
+spr_zchiefscarpet 0 0 chiefscarpet bo_chiefscarpet 0
+
+
+spr_zcoffeetable 0 0 coffeetable bo_coffeetable 0
+
+
+spr_zchiefsbookshelf 0 0 chiefsbookshelf bo_chiefsbookshelf 0
+
+
+spr_zpolicephoto1 0 0 policephoto1 bo_framedfamilyphoto 0
+
+
+spr_zpolicephoto2 0 0 policephoto2 bo_framedfamilyphoto 0
+
+
+spr_zpolicephoto3 0 0 policephoto3 bo_framedfamilyphoto 0
+
+
+spr_zpolicephoto4 0 0 policephoto4 bo_framedfamilyphoto 0
+
+
+spr_ztablechunk 0 0 tablechunk bo_tablechunk 0
+
+
+spr_zotherbookshelf 0 0 otherbookshelf bo_otherbookshelf 0
+
+
+spr_zjapanphoto1 0 0 japanphoto1 bo_framedfamilyphoto 0
+
+
+spr_zjapanphoto2 0 0 japanphoto2 bo_framedfamilyphoto 0
+
+
+spr_zjapanphoto3 0 0 japanphoto3 bo_framedfamilyphoto 0
+
+
+spr_zjapanphoto4 0 0 japanphoto4 bo_framedfamilyphoto 0
+
+
+spr_zreddoor 0 0 reddoor bo_reddoor 0
+
+
+spr_zwoodencabinet 0 0 woodencabinet bo_woodencabinet 0
+
+
+spr_zchestofdrawers 0 0 chestofdrawers bo_chestofdrawers 0
+
+
+spr_zflagofjapan 0 0 flagofjapan 0 0
+
+
+spr_zprisonbed 0 0 prisonbed bo_prisonbed 0
+
+
+spr_zprisoncelldoor 0 0 prisoncelldoor bo_prisoncelldoor 0
+
+
+spr_zprisoncircuitbreaker 0 0 prisoncellcircuitbreaker 0 0
+
+
+spr_zprisonelectricbox 0 0 prisoncellelectricbox bo_prisoncellelectricbox 0
+
+
+spr_zprisonkeypad 0 0 prisoncellkeypad 0 0
+
+
+spr_zblueprisonshelf 0 0 blueprisonshelf bo_blueprisonshelf 0
+
+
+spr_zprisonentrydoor 0 0 prisonentrydoor bo_prisondoor 0
+
+
+spr_zprisondoor1 0 0 prisondoor1 bo_prisondoor 0
+
+
+spr_zprisondoor2 0 0 prisondoor2 bo_prisondoor 0
+
+
+spr_zrollingstool 0 0 rollingstool bo_rollingstool 0
+
+
+spr_zelevatordoor 0 0 elevatordoor bo_elevatordoor 0
+
+
+spr_zelevatordoorlarge 0 0 largeelevatordoor bo_largeelevatordoor 0
+
+
+spr_zelevatorbutton 0 0 elevatordoorbutton bo_elevatordoorbutton 0
+
+
+spr_zmainlobby 0 0 mainlobbydone2 bo_mainlobbydone2 0
+
+
+spr_zstoragedoor 0 0 storagedoor bo_storagedoor 0
+
+
+spr_zwoodencrate 0 0 woodencrate bo_woodencrate 0
+
+
+spr_zmetalshelf 0 0 metalshelf bo_metalshelf 0
+
+
+spr_zsmallmetalgreenshelf 0 0 smallmetalshelf bo_smallmetalshelf 0
+
+
+spr_zpaperbag1 0 0 paperbag bo_paperbag 0
+
+
+spr_zpaperbag2 0 0 paperbag2 bo_paperbag 0
+
+
+spr_zshutterdoor1 0 0 shutterdoor1 bo_shutterdoor 0
+
+
+spr_zshutterdoor2 0 0 shutterdoor2 bo_shutterdoor 0
+
+
+spr_zkobanshelter 0 0 kobanshelter bo_kobanshelter 0
+
+
+spr_zpolicekobanscene 0 0 policekobanscene bo_policekobanscene 0
+
+
+spr_zpolicekobangrasspiece 0 0 kobangrasspiece bo_kobangrasspiece 0
+
+
+spr_zpolicekobannoticeboard 0 0 kobannoticeboard bo_kobannoticeboard 0
+
+
+spr_zpolicekobanalarmpole 0 0 redlightalarmpole bo_redlightalarmpole 0
+
+
+spr_zkobanbarsandwall 0 0 kobanbarsandwall bo_kobanbarsandwall 0
+
+
+spr_zdisabledparkingsign 0 0 disabledparkingsign bo_disabledparkingsign 0
+
+
+spr_zkobanwhole 0 0 kobanwhole bo_kobanwhole 0
+
+
+spr_zcarparktreeplacer 0 0 carparktreeplacer bo_carparktreeplacer 0
+
+
+spr_zconcretebushpiece1 0 0 concretebushpiece1 bo_concretebushpiece1 0
+
+
+spr_zdangeronlyauthorizedallowed 0 0 dangeronlyauthorizedallowed bo_dangeronlyauthorizedallowed 0
+
+
+spr_zchildrencrossingsign 0 0 childrencrossingsign bo_childrencrossingsign 0
+
+
+spr_zsmallwarehouse 0 0 smallwarehouse bo_smallwarehouse 0
+
+
+spr_zstoragebuildingshutters 0 0 storagebuildingshutters bo_storagebuildingshutters 0
+
+
+spr_zfirestation 0 0 firestation bo_firestation 0
+
+
+spr_zjapanesehouse 0 0 japanesehouse bo_japanesehouse 0
+
+
+spr_zsmallorangejapanesehouse 0 0 smallorangejapanesehouse bo_smallorangejapanesehouse 0
+
+
+spr_zredbarrel 0 0 redbarrel bo_redbarrel 0
+
+
+spr_zgreenbarrel 0 0 greenbarrel bo_greenbarrel 0
+
+
+spr_zoldrustybarrel 0 0 oldrustybarrel bo_oldrustybarrel 0
+
+
+spr_z4apartmentbuilding 0 0 fourapartmentbuilding bo_4apartmentbuilding 0
+
+
+spr_zjapaneseshop 0 0 japaneseshop bo_japaneseshop 0
+
+
+spr_zsmallflat 0 0 smallflat bo_smallflat 0
+
+
+spr_zlargeflat 0 0 largeflat bo_largeflat 0
+
+
+spr_zgas_station 0 0 gas_station bo_gas_station 0
+
+
+spr_zlarge_flat_scene 0 0 large_flat_scene bo_large_flat_scene 0
+
+
+spr_zlarge_brown_apartment 0 0 large_brown_apartment bo_large_brown_apartment 0
+
+
+spr_zalternate_brown_apartment 0 0 alternate_brown_apartment bo_alternate_brown_apartment 0
+
+
+spr_zlarge_flat_lower_poly 0 0 large_flat_lower_poly bo_large_flat_lower_poly 0
+
+
+spr_zchain_link_fence 0 0 chain_link_fence bo_chain_link_fence 0
+
+
+spr_ztakagimansion 0 0 takagimansion bo_takagimansion 0
+
+
+spr_zhigh_school_scene 0 0 high_school_scene bo_high_school_scene 0
+
+
+spr_ztraditional_japanese_buildings 0 0 traditional_japanese_buildings bo_traditional_japanese_buildings 0
+
+
+spr_ztraditional_japanese_storehouse 0 0 traditional_japanese_storehouse bo_traditional_japanese_storehouse 0
+
+
+spr_ztraditional_japanese_core_building 0 0 traditional_japanese_core_building bo_traditional_japanese_core_building 0
+
+
+spr_zwater_fountain 0 0 water_fountain bo_water_fountain 0
+
+
+spr_zwater_pond 0 0 water_pond bo_water_pond 0
+
+
+spr_ztraditional_japanese_walls 0 0 traditional_japanese_walls bo_traditional_japanese_walls 0
+
+
+spr_zjapanese_torii 0 0 japanese_torii bo_japanese_torii 0
+
+
+spr_ztraditional_japan_scene 0 0 traditional_japan_scene bo_traditional_japan_scene 0
+
+
+spr_zsubway_scene 0 0 subway_scene bo_subway_scene 0
+
+
+spr_zblockaded_street 0 0 blockaded_street bo_blockaded_street 0
+
+
+spr_zxpearselargewoodenpallet 41975808 40 xpearselargewoodenpallet bo_xpearselargewoodenpallet 0
+
+
+spr_zxpearsemediumwoodenpallet 31490048 30 xpearsemediumwoodenpallet bo_xpearsemediumwoodenpallet 0
+
+
+spr_zxpearsesmallwoodenpallet 21004288 20 xpearsesmallwoodenpallet bo_xpearsesmallwoodenpallet 0
+
+
+spr_zfemale_toilet_door 62947328 60 female_toilet_door bo_female_toilet_door 0
+
+
+spr_zmale_toilet_door 62947328 60 male_toilet_door bo_male_toilet_door 0
+
+
+spr_zombie_crate 0 0 scn_prop_crate bo_scn_prop_crate 0
+
+
+spr_zombie_high_rise 0 0 scn_prop_high_rise_1 bo_scn_prop_high_rise_1 0
+
+
+spr_zombie_high_rise2 0 0 scn_prop_high_rise_2 bo_scn_prop_high_rise_2 0
+
+
+spr_zombie_pavement 0 0 scn_prop_pavement bo_scn_prop_pavement 0
+
+
+spr_zombie_car_01 0 0 scn_prop_car_01 bo_car_01 0
+
+
+spr_zombie_high_rise3 0 0 scn_prop_high_rise_3 bo_scn_prop_high_rise_3 0
+
+
+spr_zombie_high_rise4 0 0 scn_prop_high_rise_4 bo_scn_prop_high_rise_4 0
+
+
+spr_zombie_supermarket 0 0 scn_prop_supermarket bo_supermarket 0
+
+
+spr_zombie_high_rise9 0 0 scn_prop_high_rise_9 bo_scn_prop_high_rise_9 0
+
+
+spr_zombie_scn_prop_bus 0 0 scn_prop_bus bo_scn_prop_bus 0
+
+
+spr_zombie_scn_prop_container_1 0 0 scn_prop_container_1 bo_scn_prop_container_1 0
+
+
+spr_zombie_scn_prop_container_2 0 0 scn_prop_container_2 bo_scn_prop_container_2 0
+
+
+spr_zombie_scn_prop_container_3 0 0 scn_prop_container_3 bo_scn_prop_container_3 0
+
+
+spr_zombie_scn_prop_container_4 0 0 scn_prop_container_4 bo_scn_prop_container_4 0
+
+
+spr_zombie_scn_prop_fence_1 0 0 scn_prop_fence_1 bo_scn_prop_fence_1 0
+
+
+spr_zombie_scn_prop_fence_2 0 0 scn_prop_fence_2 bo_scn_prop_fence_2 0
+
+
+spr_zombie_scn_prop_SH_arch 0 0 scn_prop_SH_arch bo_scn_prop_SH_arch 0
+
+
+spr_zombie_scn_prop_SH_door 0 0 scn_prop_SH_door bo_scn_prop_SH_door 0
+
+
+spr_zombie_scn_prop_light_pole 0 0 scn_prop_light_pole bo_scn_prop_light_pole 0
+
+
+spr_zombie_scn_prop_concrete_blockade 0 0 scn_prop_concrete_blockade bo_scn_prop_concrete_blockade 0
+
+
+spr_zombie_scn_prop_trash_bin_1 0 0 scn_prop_trash_bin_1 bo_scn_prop_trash_bin_1 0
+
+
+spr_zombie_scn_prop_phone_booth 0 0 scn_prop_phone_booth bo_scn_prop_phone_booth 0
+
+
+spr_zombie_high_rise6 0 0 scn_prop_high_rise_6 bo_scn_prop_high_rise_6 0
+
+
+spr_zombie_high_rise7 0 0 scn_prop_high_rise_7 bo_scn_prop_high_rise_7 0
+
+
+spr_zombie_barrel 0 0 scn_prop_barrel bo_scn_prop_barrel 0
+
+
+spr_zombie_blockade 0 0 scn_prop_blockade bo_scn_prop_blockade 0
+
+
+spr_zombie_sandbag_wall 0 0 scn_prop_sandbagwall bo_scn_prop_sandbagwall 0
+
+
+spr_zombie_high_rise8 0 0 scn_prop_high_rise_8 bo_scn_prop_high_rise_8 0
+
+
+spr_zombie_military_HQ 0 0 scn_prop_military_HQ bo_scn_prop_military_HQ 0
+
+
+spr_zombie_in_highrise_1 0 0 scn_prop_in_highrise_1 bo_scn_prop_in_highrise_1 0
+
+
+spr_zombie_road_line_single 0 0 scn_prop_road_line_single bo_scn_prop_road_line_single 0
+
+
+spr_zombie_road_line_multiple 0 0 scn_prop_road_line_multiple bo_scn_prop_road_line_multiple 0
+
+
+spr_zombie_high_rise5 0 0 scn_prop_high_rise_5 bo_scn_prop_high_rise_5 0
+
+
+spr_zombie_tent 0 0 scn_prop_tent bo_scn_prop_tent 0
+
+
+spr_zombie_military_tent 0 0 scn_prop_big_military_tent bo_scn_prop_big_military_tent 0
+
+
+spr_zombie_small_bunker 0 0 scn_prop_small_bunker bo_scn_prop_small_bunker 0
+
+
+spr_zgas_tank 0 0 gas_tank bo_gas_tank 0
+
+
+spr_zmetal_drum 0 0 metal_drum bo_metal_drum 0
+
+
+spr_zsack_multi 0 0 sack_multi bo_sack_multi 0
+
+
+spr_pinkflowerstalk 0 0 pinkflowerstalk 0 0
+
+
+spr_pinkflower 0 0 pinkflower 0 0
+
+
+spr_redrose 0 0 redrose 0 0
+
+
+spr_yellowflower 0 0 yellowflower 0 0
+
+
+spr_zroadstopper 0 0 roadstoppersingle bo_roadstoppersingle 0
+
+
+spr_zbridgesceneprop 0 0 bridgesceneprop bo_bridgesceneprop 0
+
+
+spr_zlonghouse 0 0 longhouse bo_longhouse 0
+
+
+spr_zHOTD_fire 0 0 0 0 0
+
+
+spr_zHOTD_mediumfire 0 0 0 0 0
+
+
+spr_zHOTD_largefire 0 0 0 0 0
+
+
+spr_shaunsign 0 0 shaunsign bo_shaunsign 0
+
+
+spr_fall_sakura_flowers 0 0 0 0 0
+
+
+spr_sakura_flowers_on_ground 0 0 fallen_sakura_flowers 0 0
+
+
+spr_sakura_tree 0 0 tree_sakura_1 bo_tree_sakura_1 0
+
+
+spr_sakura_tree_small 0 0 small_tree_sakura_1 bo_small_tree_sakura_1 0
+
+
+spr_high_school_tree_large 0 0 high_school_tree_large bo_high_school_tree_large 0
+
+
+spr_high_school_tree_small 0 0 high_school_tree_small bo_high_school_tree_small 0
+
+
+spr_high_school_tree_pine 0 0 high_school_pine_tree bo_high_school_pine_tree 0
+
+
+spr_high_school_tree_pink_chestnut 0 0 pink_chestnut bo_pink_chestnut 0
+
+
+spr_high_school_tree_pink_pine_small 0 0 pink_small_pine 0 0
+
+
+spr_high_school_tree_pink_bush 0 0 small_pink_yellow_flower_bush 0 0
+
+
+spr_z_vending_machine_pink 0 0 pink_vending_machine bo_pink_vending_machine 0
+
+
+spr_z_vending_machine_coke 0 0 coke_zero_vending_machine bo_pink_vending_machine 0
+
+
+spr_z_vending_machine_pepsi 0 0 pepsi_vending_machine bo_pink_vending_machine 0
+
+
+spr_z_vending_machine_wild_health 0 0 wild_health_vending_machine bo_pink_vending_machine 0
+
+
+spr_z_tournament_fight_arena 0 0 tournament_fight_arena bo_tournament_fight_arena 0
+
+
+spr_z_tournament_small_light 0 0 small_light bo_small_light 0
+
+
+spr_banner_police 0 0 banner_police 0 0
+
+
+spr_banner_shido 0 0 banner_shido 0 0
+
+
+spr_banner_zombie 0 0 banner_zombie 0 0
+
+
+spr_banner_takagi 0 0 banner_takagi 0 0
+
+
+spr_fangzi1 0 0 fangzi1 bo_fangzi1 0
+
+
+spr_fangzi2 0 0 fangzi2 bo_fangzi2 0
+
+
+spr_fangzi3 0 0 fangzi3 bo_fangzi2 0
+
+
+spr_fangzi4 0 0 fangzi4 bo_fangzi2 0
+
+
+spr_leitai 0 0 leitai bo_leitai 0
+
+
+spr_guanggao 0 0 guanggao bo_guanggaopai1 0
+
+
+spr_guanggao2 0 0 guanggao2 bo_guanggaopai1 0
+
+
+spr_guanggao3 0 0 guanggao3 bo_guanggaopai1 0
+
+
+spr_guanggao4 0 0 guanggao4 bo_guanggaopai1 0
+
+
+spr_fangshui 0 0 fangshui bo_fangshui 0
+
+
+spr_ludeng 0 0 ludeng bo_ludeng 0
+
+
+spr_wall1 0 0 wall1 bo_wall 0
+
+
+spr_wall2 0 0 wall2 bo_wall 0
+
+
+spr_wall3 0 0 wall3 bo_wall 0
+
+
+spr_wall4 0 0 wall4 bo_wall 0
+
+
+spr_wall5 0 0 wall5 bo_wall 0
+
+
+spr_wall6 0 0 wall6 bo_wall 0
+
+
+spr_wall7 0 0 wall7 bo_wall 0
+
+
+spr_wall8 0 0 wall8 bo_wall 0
+
+
+spr_wall9 0 0 wall9 bo_wall 0
+
+
+spr_wall10 0 0 wall10 bo_wall 0
+
+
+spr_wall11 0 0 wall11 bo_wall 0
+
+
+spr_wall12 0 0 wall12 bo_wall 0
+
+
+spr_wall13 0 0 wall13 bo_wall 0
+
+
+spr_wall14 0 0 wall14 bo_wall 0
+
+
+spr_wall15 0 0 wall15 bo_wall 0
+
+
+spr_wallQ 0 0 wallQ bo_wallQ 0
+
+
+spr_men 0 0 men bo_men 0
+
+
+spr_men2 0 0 men2 bo_men 0
+
+
+spr_zhuozi 0 0 zhuozi bo_zhuozi 0
+
+
+spr_yizi 0 0 yizi bo_yizi 0
+
+
+spr_yizi2 0 0 yizi2 bo_yizi2 0
+
+
+spr_yizi3 0 0 yizi3 bo_yizi3 0
+
+
+spr_shuiguod 0 0 shuiguod bo_shuiguod 0
+
+
+spr_qiumen 0 0 qiumen bo_qiumen 0
+
+
+spr_zuqiu1 327680 0 zuqiu1 bo_zuqiu 0
+
+
+spr_zuqiu2 327680 0 zuqiu2 bo_zuqiu 0
+
+
+spr_zuqiu3 327680 0 zuqiu3 bo_zuqiu 0
+
+
+spr_changj 0 0 changj bo_changj 0
+
+
+spr_sgh 0 0 sgh bo_sgh 0
+
+
+spr_apple_basketa 327680 0 apple_basket bo_apple_basket 0
+
+
+spr_orange 0 0 orange 0 0
+
+
+spr_wbox 327680 0 wbox bo_wbox 0
+
+
+spr_fridge 0 0 fridge bo_fridge 0
 
 

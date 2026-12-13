@@ -1250,3 +1250,247 @@ itm_armani_fixer_suit|阿玛尼不良债权掮客西装
 itm_armani_fixer_suit_pl|阿玛尼不良债权掮客西装
 itm_marubo_trench|丸暴刑警风衣
 itm_marubo_trench_pl|丸暴刑警风衣
+itm_raw_dyes2|染 料
+itm_raw_dyes2_pl|染 料
+itm_flintlock_pisto2|火 枪
+itm_flintlock_pisto2_pl|火 枪
+itm_m1911|m1911 手枪
+itm_m1911_pl|m1911 手枪
+itm_m1911a1|m1911a1 手枪
+itm_m1911a1_pl|m1911a1 手枪
+itm_brownings|伯 莱 宁 手 枪
+itm_brownings_pl|伯 莱 宁 手 枪
+itm_keerte1|柯 尔 特 左 轮 手 枪
+itm_keerte1_pl|柯 尔 特 左 轮 手 枪
+itm_kerte|柯 尔 特 左 轮 手 枪
+itm_kerte_pl|柯 尔 特 左 轮 手 枪
+itm_weisen|韦 森 左 轮 手 枪
+itm_weisen_pl|韦 森 左 轮 手 枪
+itm_tompson1928|汤 普 生 冲 锋 枪
+itm_tompson1928_pl|汤 普 生 冲 锋 枪
+itm_tompson1928s|汤 普 生 冲 锋 枪
+itm_tompson1928s_pl|汤 普 生 冲 锋 枪
+itm_tompson1928b|汤 普 生 冲 锋 枪
+itm_tompson1928b_pl|汤 普 生 冲 锋 枪
+itm_tompson1928h|汤 普 生 冲 锋 枪
+itm_tompson1928h_pl|汤 普 生 冲 锋 枪
+itm_musket|猎 枪
+itm_musket_pl|猎 枪
+itm_musket_small|小 型 猎 枪
+itm_musket_small_pl|小 型 猎 枪
+itm_m1903|m1903 步 枪
+itm_m1903_pl|m1903 步 枪
+itm_m1903_sniper|m1903 狙 击 步 枪
+itm_m1903_sniper_pl|m1903 狙 击 步 枪
+itm_browningb|伯 莱 宁 步 枪
+itm_browningb_pl|伯 莱 宁 步 枪
+itm_dangu|弹 鼓
+itm_dangu_pl|弹 鼓
+itm_danyao|弹 药
+itm_danyao_pl|弹 药
+itm_niunai|牛 奶
+itm_niunai_pl|牛 奶
+itm_sack_coat_a|黑 色 西 服
+itm_sack_coat_a_pl|黑 色 西 服
+itm_sack_coat_b|灰 色 西 服
+itm_sack_coat_b_pl|灰 色 西 服
+itm_frock_coat_a|黑 色 大 衣
+itm_frock_coat_a_pl|黑 色 大 衣
+itm_frock_coat_b|白 色 大 衣
+itm_frock_coat_b_pl|白 色 大 衣
+itm_vest_a|服 务 员 装
+itm_vest_a_pl|服 务 员 装
+itm_vest_b|服 务 员 装
+itm_vest_b_pl|服 务 员 装
+itm_business_suit_a|黑 色 西 装
+itm_business_suit_a_pl|黑 色 西 装
+itm_business_suit_b|灰 色 西 装
+itm_business_suit_b_pl|灰 色 西 装
+itm_police_a|警 官 服
+itm_police_a_pl|警 官 服
+itm_police_b|警 长 服
+itm_police_b_pl|警 长 服
+itm_police_c|警 员 服
+itm_police_c_pl|警 员 服
+itm_police_d|防 弹 衣
+itm_police_d_pl|防 弹 衣
+itm_c1|衬 衫
+itm_c1_pl|衬 衫
+itm_c2|衬 衫
+itm_c2_pl|衬 衫
+itm_c3|衬 衫
+itm_c3_pl|衬 衫
+itm_c4|衬 衫
+itm_c4_pl|衬 衫
+itm_c5|衬 衫
+itm_c5_pl|衬 衫
+itm_c6|衬 衫
+itm_c6_pl|衬 衫
+itm_c7|衬 衫
+itm_c7_pl|衬 衫
+itm_yifu1|警 衣
+itm_yifu1_pl|警 衣
+itm_yifu2|工 人 服
+itm_yifu2_pl|工 人 服
+itm_yifu3|羽 绒 服
+itm_yifu3_pl|羽 绒 服
+itm_yifu4|工 作 服
+itm_yifu4_pl|工 作 服
+itm_yifu5|特 制 防 弹 服
+itm_yifu5_pl|特 制 防 弹 服
+itm_yifu6|蓝 色 大 衣
+itm_yifu6_pl|蓝 色 大 衣
+itm_yifu7|医 生 服
+itm_yifu7_pl|医 生 服
+itm_yifun|女 衬 衫
+itm_yifun_pl|女 衬 衫
+itm_wenshen1|龙 纹 身
+itm_wenshen1_pl|龙 纹 身
+itm_jujishou|时 尚 服 装
+itm_jujishou_pl|时 尚 服 装
+itm_mshirt|青 年 服
+itm_mshirt_pl|青 年 服
+itm_mshirta|青 年 服
+itm_mshirta_pl|青 年 服
+itm_suita|公 务 员 装
+itm_suita_pl|公 务 员 装
+itm_suitb|保 安 服
+itm_suitb_pl|保 安 服
+itm_suitd|公 务 员 装
+itm_suitd_pl|公 务 员 装
+itm_xifu1|西 服
+itm_xifu1_pl|西 服
+itm_xifu2|西 服
+itm_xifu2_pl|西 服
+itm_xifu3|西 服
+itm_xifu3_pl|西 服
+itm_clothing_a|牛 仔 装
+itm_clothing_a_pl|牛 仔 装
+itm_nvjing|女 警
+itm_nvjing_pl|女 警
+itm_xunjing|巡 警 服
+itm_xunjing_pl|巡 警 服
+itm_banda|绷 带
+itm_banda_pl|绷 带
+itm_kb|黑 色 连 体 衣
+itm_kb_pl|黑 色 连 体 衣
+itm_ph|警 帽
+itm_ph_pl|警 帽
+itm_nongmin|市 民 服
+itm_nongmin_pl|市 民 服
+itm_shiminf|市 民 服
+itm_shiminf_pl|市 民 服
+itm_shiminm|市 民 服
+itm_shiminm_pl|市 民 服
+itm_clotha|蓝 毛 衣
+itm_clotha_pl|蓝 毛 衣
+itm_clothb|迷 彩 服
+itm_clothb_pl|迷 彩 服
+itm_clothc|皮 夹 克
+itm_clothc_pl|皮 夹 克
+itm_clothd|迷 彩 服
+itm_clothd_pl|迷 彩 服
+itm_full|西 服
+itm_full_pl|西服
+itm_gf_underwearman|男 士 内 裤
+itm_gf_underwearman_pl|男 士 内 裤
+itm_hongqun|红 色 连 衣 裙
+itm_hongqun_pl|红 色 连 衣 裙
+itm_nongmina|便 装
+itm_nongmina_pl|便 装
+itm_nongminl|便 装
+itm_nongminl_pl|便 装
+itm_nongminh|便 装
+itm_nongminh_pl|便 装
+itm_baowen1|豹 纹 衣
+itm_baowen1_pl|豹 纹 衣
+itm_baowen2|豹 纹 衣
+itm_baowen2_pl|豹 纹 衣
+itm_whitecloth|白 色 运 动 服
+itm_whitecloth_pl|白 色 运 动 服
+itm_policehat_a|警 帽
+itm_policehat_a_pl|警 帽
+itm_maozi1|帽 子
+itm_maozi1_pl|帽 子
+itm_maozi2|黑 帽
+itm_maozi2_pl|黑 帽
+itm_mojing1|红 光 墨 镜
+itm_mojing1_pl|红 光 墨 镜
+itm_mojing2|蓝 光 墨 镜
+itm_mojing2_pl|蓝 光 墨 镜
+itm_mojing3|黑 色 墨 镜
+itm_mojing3_pl|黑 色 墨 镜
+itm_jingmao|警 帽
+itm_jingmao_pl|警 帽
+itm_coachman|礼 帽
+itm_coachman_pl|礼 帽
+itm_kb_hat|黑 色 面 罩
+itm_kb_hat_pl|黑 色 面 罩
+itm_shoes_a|黑 皮 靴
+itm_shoes_a_pl|黑 皮 靴
+itm_shoes_b|黑 皮 靴
+itm_shoes_b_pl|黑 皮 靴
+itm_jeanshoes|蓝 色 靴
+itm_jeanshoes_pl|蓝 色 靴
+itm_heixue|黑 靴
+itm_heixue_pl|黑 靴
+itm_heixue2|黑 靴
+itm_heixue2_pl|黑 靴
+itm_heiwa|黑 袜
+itm_heiwa_pl|黑 袜
+itm_bx1|豹 纹 袜
+itm_bx1_pl|豹 纹 袜
+itm_bx2|豹 纹 袜
+itm_bx2_pl|豹 纹 袜
+itm_shiminfs|女 靴
+itm_shiminfs_pl|女 靴
+itm_bandb|黑 色 运 动 鞋
+itm_bandb_pl|黑 色 运 动 鞋
+itm_jingxue|警 靴
+itm_jingxue_pl|警 靴
+itm_bishou|军 用 匕 首
+itm_bishou_pl|军 用 匕 首
+itm_sgd|水 果 刀
+itm_sgd_pl|水 果 刀
+itm_pipe1|钢 棍
+itm_pipe1_pl|钢 棍
+itm_pipe2|钢 管
+itm_pipe2_pl|钢 管
+itm_gf_ironpipe|粗 钢 管
+itm_gf_ironpipe_pl|粗 钢 管
+itm_jinggun|警 棍
+itm_jinggun_pl|警 棍
+itm_hammerm|小 木 锤
+itm_hammerm_pl|小 木 锤
+itm_jingb|警 鞭
+itm_jingb_pl|警 鞭
+itm_mugun|木 棍
+itm_mugun_pl|木 棍
+itm_shovel_small|小 型 铲 子
+itm_shovel_small_pl|小 型 铲 子
+itm_bangqiu|棒 球 木 棒
+itm_bangqiu_pl|棒 球 木 棒
+itm_bangqiut|棒 球 铁 棒
+itm_bangqiut_pl|棒 球 铁 棒
+itm_bottle|啤 酒 瓶
+itm_bottle_pl|啤 酒 瓶
+itm_ssh|杀 手 面 罩
+itm_ssh_pl|杀 手 面 罩
+itm_xiandan|霰 弹 枪
+itm_xiandan_pl|霰 弹 枪
+itm_cluo|C 罗 球 衣
+itm_cluo_pl|C 罗 球 衣
+itm_cluowa|C 罗 球 袜
+itm_cluowa_pl|C 罗 球 袜
+itm_gf_orange|橙 子
+itm_gf_orange_pl|橙 子
+itm_apple_a|红 苹 果
+itm_apple_a_pl|红 苹 果
+itm_apple_b|绿 苹 果
+itm_apple_b_pl|绿 苹 果
+itm_money_stack|一 捆 美 金
+itm_money_stack_pl|一 捆 美 金
+itm_money_stacks|一 大 堆 美 金
+itm_money_stacks_pl|一 大 堆 美 金
+itm_qianming|C 罗 的 签 名
+itm_qianming_pl|C 罗 的 签 名

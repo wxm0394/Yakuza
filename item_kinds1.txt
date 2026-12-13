@@ -1,5 +1,5 @@
 itemsfile version 3
-969
+1454
  itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 0 103 0 90 0 522 528
  0
 0
@@ -4218,6 +4218,1985 @@ itemsfile version 3
 0
 
  itm_marubo_trench Marubo_Detective_Trenchcoat Marubo_Detective_Trenchcoat 1  nobleman_outf 0  553713677 0 640 123731968 5.000000 85 0 32 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_humvee Humvee Humvee 1  Humvee 0  65537 0 2000 0 0.000000 90 0 80 0 0 500 50 50 110 0 75 0
+ 0
+0
+
+ itm_cartridges_10 Ammo Ammo 2  pistol_ammo_box 0  bullet 2305843009213693952  32786 0 163 0 2.250000 60 0 0 0 0 0 0 0 3 10 257 0
+ 0
+0
+
+ itm_police_riot_shield Riot_shield Riot_shield 1  japanese_police_riot_shield 0  65543 5100273664 125 0 4.000000 100 0 18 0 0 1000 50 0 60 0 0 0
+ 0
+0
+
+ itm_2x4 2x4 2x4 1  2x4 0  4653058 9223388529554358286 11 0 3.500000 100 0 0 0 0 0 95 0 95 0 256 527
+ 0
+0
+
+ itm_ghurka_knife Ghurka_Knife Ghurka_Knife 1  GhurkaKnife 0  12648450 9223372037685248015 13 0 1.750000 100 0 0 0 0 0 130 0 60 0 296 30
+ 0
+0
+
+ itm_baseballbat Takashi's_Baseball_Bat Takashi's_Baseball_Bat 1  takashi_baseball_bat 0  6750211 9223635919670608127 82 0 2.000000 100 0 0 0 0 0 75 0 95 0 256 544
+ 0
+0
+
+ itm_butcher_knife Butcher_Knife Butcher_Knife 1  butcherknife 0  12648450 9223372037685248015 13 0 0.750000 100 0 0 0 0 0 160 0 50 0 292 28
+ 0
+0
+
+ itm_cartoon_hand_axe Cartoon_Hand_Axe Cartoon_Hand_Axe 1  cartoonmodernhandaxe 0  80019458 9223388530091229198 24 0 2.000000 100 0 0 0 0 0 105 0 85 0 256 32
+ 0
+0
+
+ itm_combat_knife Combat_Knife Combat_Knife 1  combatknife 0  12648450 9223372037685248015 13 0 0.750000 100 0 0 0 0 0 120 0 40 0 290 24
+ 0
+0
+
+ itm_syringe Syringe Syringe 1  hypodermicneedle 0  12648450 9223372037685248015 13 0 0.000000 100 0 0 0 0 0 200 0 40 0 264 0
+ 0
+0
+
+ itm_saekos_sword Murata-tou Murata-tou 2  katana1 0  katanascabbard1 3458764513820540928  6356995 9223635962888716543 342 0 2.000000 100 0 0 0 0 0 115 0 105 0 290 46
+ 0
+0
+
+ itm_meatcleaver Meat_Cleaver Meat_Cleaver 1  meatcleaver 0  12910594 9223372037685248014 23 0 1.500000 100 0 0 0 0 0 120 0 60 0 256 27
+ 0
+0
+
+ itm_medical_pole Medical_Pole Medical_Pole 1  medicalpole 0  1212612612 4222129415393024 60 0 2.000000 100 0 0 0 0 0 80 0 170 0 526 530
+ 0
+0
+
+ itm_modern_hand_axe Modern_Hand_Axe Modern_Hand_Axe 1  modernhandaxe 0  80019458 9223388530091229198 24 0 2.000000 100 0 0 0 0 0 105 0 85 0 256 34
+ 0
+0
+
+ itm_mop_pole Mop_Pole Mop_Pole 1  new_mop_pole 0  1212612612 4222129415389440 60 0 2.000000 100 0 0 0 0 0 80 0 170 0 526 530
+ 0
+0
+
+ itm_nokiaphone Nokia_Phone Nokia_Phone 1  nokiaphonev2 0  4259850 65536 1 0 1.000000 100 0 0 0 0 0 97 20 8 1 516 0
+ 0
+0
+
+ itm_pencil Pencil Pencil 1  xPearsepencilmodel 0  12648450 9223372037685248015 13 0 0.000000 100 0 0 0 0 0 200 0 30 0 262 0
+ 0
+0
+
+ itm_woodensword Wooden_Sword Wooden_Sword 1  woodensword 0  12910595 9223635920207479039 47 0 2.500000 100 0 0 0 0 0 130 0 90 0 256 530
+ 0
+0
+
+ itm_patientmedical_pole Patient_Medical_Pole Patient_Medical_Pole 1  paitentmedicalpole 0  1212612612 4222129415393024 60 0 2.000000 100 0 0 0 0 0 80 0 170 0 534 526
+ 0
+0
+
+ itm_monkeywrench Monkey_Wrench Monkey_Wrench 1  monkeywrench 0  4653058 9223388529554358286 42 0 5.500000 100 0 0 0 0 0 65 0 60 0 256 540
+ 0
+0
+
+ itm_spanner Spanner Spanner 1  spanner 0  4259850 65536 1 0 1.000000 100 0 0 0 0 0 97 25 8 6 524 0
+ 0
+0
+
+ itm_cleaningmop Cleaning_Mop Cleaning_Mop 1  cleaningmop 0  1212612612 4222129415389440 60 0 2.000000 100 0 0 0 0 0 80 0 140 0 524 526
+ 0
+0
+
+ itm_protestsign Protester_Sign Protester_Sign 1  protestsign 0  4653059 9223635919670608127 16 0 6.500000 100 0 0 0 0 0 70 0 110 0 256 524
+ 0
+0
+
+ itm_zombiepunch Zombie_Punch Zombie_Punch 1  nothing 0  4325378 9223388529554358286 12 0 0.500000 100 0 0 0 0 0 50 0 50 0 256 296
+ 0
+0
+
+ itm_pocketknife Pocket_Knife Pocket_Knife 1  pocketknife 0  12648450 9223372037685248015 18 0 0.750000 100 0 0 0 0 0 120 0 60 0 280 32
+ 0
+0
+
+ itm_bowie_knife Bowie_Knife Bowie_Knife 1  bowie 0  12648450 9223372037685248015 28 0 0.250000 100 0 0 0 0 0 150 0 65 0 281 36
+ 0
+0
+
+ itm_firemanaxe Fireman's_Axe Fireman's_Axe 1  fireman_axe 0  82116611 9223635920207479039 52 0 4.000000 100 0 0 0 0 0 80 0 110 0 256 34
+ 0
+0
+
+ itm_machete Machete Machete 1  machete_v2 0  4259842 9223388529822793742 60 0 1.500000 100 0 0 0 0 0 130 0 90 0 256 36
+ 0
+0
+
+ itm_thudpipe Thud_Pipe Thud_Pipe 1  thug_pipe_2 0  4653058 9223388529554358286 23 0 3.500000 100 0 0 0 0 0 90 0 70 0 256 528
+ 0
+0
+
+ itm_ironpipe Iron_Pipe Iron_Pipe 1  thug_pipe_1 0  4653059 9223388529554358286 36 0 4.500000 100 0 0 0 0 0 70 0 120 0 256 530
+ 0
+0
+
+ itm_electricguitar Electric_Guitar Electric_Guitar 1  electric_guitar 0  80019459 9223635920207479039 85 0 3.000000 100 0 0 0 0 0 70 0 120 0 256 530
+ 0
+0
+
+ itm_handsaw Hand_Saw Hand_Saw 1  hand_saw 0  4259842 9223388529822793742 54 0 4.500000 100 0 0 0 0 0 110 0 110 0 256 24
+ 0
+0
+
+ itm_onehandedfireaxe One_Handed_Fire_Axe One_Handed_Fire_Axe 1  old_1h_fire_axe 0  80019459 9223635920207479039 64 0 4.000000 100 0 0 0 0 0 90 0 100 0 256 26
+ 0
+0
+
+ itm_broom Broom Broom 1  old_broom 0  1212612612 4222129415393024 60 0 1.000000 100 0 0 0 0 0 100 0 120 0 518 526
+ 0
+0
+
+ itm_shovelold Old_Shovel Old_Shovel 1  old_shovel_old 0  1212612612 4222129415393024 60 0 1.500000 100 0 0 0 0 0 80 0 130 0 536 530
+ 0
+0
+
+ itm_policebaton Police_Baton Police_Baton 1  policebaton 0  4653058 9223388529554358286 43 0 3.000000 100 0 0 0 0 0 90 0 100 0 256 527
+ 0
+0
+
+ itm_shintopunch Shido_Super_Duper_Punch Shido_Super_Duper_Punch 1  nothing 0  4587522 9223388529554358286 12 0 0.500000 100 0 0 0 0 0 50 0 120 0 256 376
+ 0
+0
+
+ itm_yakuzakatana Yakuza's_Katana Yakuza's_Katana 2  katana_a 0  katana_a_scabbard 3458764513820540928  4259843 9223635962888716543 67 24596 2.000000 100 0 0 0 0 0 108 0 95 0 278 38
+ 0
+0
+
+ itm_pipe Pipe Pipe 1  ironpipe 0  4653058 9223388529554358286 38 0 4.500000 100 0 0 0 0 0 70 0 70 0 256 530
+ 0
+0
+
+ itm_throwablegreenapple Green_Apples Green_Apples 1  greenapple 0  4259850 65536 40 0 1.000000 100 0 0 0 0 0 110 60 10 6 524 0
+ 0
+0
+
+ itm_throwableredapple Red_Apples Red_Apples 1  redapple 0  4259850 65536 54 0 1.000000 100 0 0 0 0 0 110 60 10 6 524 0
+ 0
+0
+
+ itm_irelandflagpole Ireland_Flag_Pole Ireland_Flag_Pole 1  irelandflagpole 0  1212612612 4222129415393024 60 0 5.000000 100 0 0 0 0 0 80 0 120 0 522 527
+ 0
+0
+
+ itm_japanflagpole Japan_Flag_Pole Japan_Flag_Pole 1  japanflagpole 0  1212612612 4222129415393024 60 0 5.000000 100 0 0 0 0 0 80 0 120 0 525 524
+ 0
+0
+
+ itm_netherlandsflagpole Netherlands_Flag_Pole Netherlands_Flag_Pole 1  netherlandsflagpole 0  1212612612 4222129415393024 60 0 5.000000 100 0 0 0 0 0 80 0 120 0 521 528
+ 0
+0
+
+ itm_americanflagpole American_Flag_Pole American_Flag_Pole 1  americanflag 0  1212612612 4222129415393024 60 0 5.000000 100 0 0 0 0 0 80 0 120 0 523 526
+ 0
+0
+
+ itm_germanyflagpole German_Flag_Pole German_Flag_Pole 1  germanyflag 0  1212612612 4222129415393024 60 0 5.000000 100 0 0 0 0 0 80 0 120 0 517 530
+ 0
+0
+
+ itm_polandflagpole Poland_Flag_Pole Poland_Flag_Pole 1  polandflag 0  1212612612 4222129415393024 60 0 5.000000 100 0 0 0 0 0 80 0 120 0 532 522
+ 0
+0
+
+ itm_baseballbat_1 Baseball_Bat_Pro_Model Baseball_Bat_Pro_Model 1  baseball_bat1 0  6750211 9223635919670608127 52 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 532
+ 0
+0
+
+ itm_baseballbat_2 Old_Louisville_Slugger_Baseball_Bat Old_Louisville_Slugger_Baseball_Bat 1  baseball_bat2 0  6750211 9223635919670608127 48 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 534
+ 0
+0
+
+ itm_baseballbat_3 Dirty_Old_Baseball_Bat Dirty_Old_Baseball_Bat 1  baseball_bat3 0  6750211 9223635919670608127 61 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 535
+ 0
+0
+
+ itm_baseballbat_4 Louisville_Slugger_Baseball_Bat Louisville_Slugger_Baseball_Bat 1  baseball_bat4 0  6750211 9223635919670608127 33 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 531
+ 0
+0
+
+ itm_baseballbat_5 AMP_Baseball_Bat AMP_Baseball_Bat 1  baseball_bat5 0  6750211 9223635919670608127 45 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 540
+ 0
+0
+
+ itm_baseballbat_6 Plain_Baseball_Bat Plain_Baseball_Bat 1  baseball_bat6 0  6750211 9223635919670608127 52 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 533
+ 0
+0
+
+ itm_baseballbat_7 Demarini_Pro_Maple_Baseball_Bat Demarini_Pro_Maple_Baseball_Bat 1  baseball_bat7 0  6750211 9223635919670608127 61 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 535
+ 0
+0
+
+ itm_baseballbat_8 Axe_Element_Baseball_Bat Axe_Element_Baseball_Bat 1  baseball_bat8 0  6750211 9223635919670608127 38 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 539
+ 0
+0
+
+ itm_baseballbat_9 Louisville_Slugger_Youth_Baseball_Bat Louisville_Slugger_Youth_Baseball_Bat 1  baseball_bat9 0  6750211 9223635919670608127 51 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 534
+ 0
+0
+
+ itm_baseballbat_10 Vexxum_Baseball_Bat Vexxum_Baseball_Bat 1  baseball_bat10 0  6750211 9223635919670608127 49 0 2.000000 100 0 0 0 0 0 70 0 95 0 256 538
+ 0
+0
+
+ itm_cricket_bat Cricket_Bat Cricket_Bat 1  cricket_bat 0  6750211 9223635919670608127 62 0 2.000000 100 0 0 0 0 0 65 0 95 0 256 540
+ 0
+0
+
+ itm_kitchenknife Kitchen_Knife Kitchen_Knife 1  kitchen_knife 0  12648450 9223372037685248015 54 0 0.500000 100 0 0 0 0 0 110 0 40 0 268 26
+ 0
+0
+
+ itm_plasticknife Plastic_Knife Plastic_Knife 1  plastic_knife 0  12648450 9223372037685248015 28 0 0.500000 100 0 0 0 0 0 110 0 30 0 258 5
+ 0
+0
+
+ itm_xpearsethrowingknife Throwing_Knives Throwing_Knives 1  xPearsethrowing_knife 0  4259850 131072 49 0 3.500000 100 0 0 0 0 0 121 25 0 10 20 0
+ 0
+0
+
+ itm_throwing_toilet_roll Throwing_Toilet_Roll Throwing_Toilet_Roll 1  low_poly_toilet_roll 0  4259850 65536 1 0 3.000000 100 0 0 0 0 0 80 25 0 6 517 0
+ 0
+0
+
+ itm_candycane Candy_Cane Candy_Cane 1  candy_cane 0  4653058 9223388529554358286 43 0 2.500000 100 0 0 0 0 0 90 0 100 0 256 534
+ 0
+0
+
+ itm_banana_throwable Throwable_Banana Throwable_Banana 1  xPearse_Banana_Throwable 0  4259850 65536 5 0 1.000000 100 0 0 0 0 0 85 40 12 6 518 0
+ 0
+0
+
+ itm_condor_throwing_axe Condor_Throwing_Axe's Condor_Throwing_Axe's 1  condor_throwing_axe 0  4259850 131072 49 0 2.000000 100 0 0 0 0 0 110 30 0 12 30 0
+ 0
+0
+
+ itm_chinese_axe_gang_hatchet Chinese_Axe_Gang_Hatchet Chinese_Axe_Gang_Hatchet 1  chinese_axe_gang_hatchet 0  80019458 9223388530091229198 75 0 2.000000 100 0 0 0 0 0 100 0 72 0 256 286
+ 0
+0
+
+ itm_lagana_tactical_tomahawk LaGana_Tactical_Tomahawk LaGana_Tactical_Tomahawk 1  lagana_tactical_tomahawk 0  80019458 9223388530091229198 85 0 1.000000 100 0 0 0 0 0 120 0 45 0 256 290
+ 0
+0
+
+ itm_emerson_tomahawk_cqc Emerson_Tomahawk_CQC-T Emerson_Tomahawk_CQC-T 1  emerson_tomahawk_cqc 0  80019458 9223388530091229198 96 0 1.000000 100 0 0 0 0 0 125 0 45 0 256 292
+ 0
+0
+
+ itm_bread_knife Bread_Knife Bread_Knife 1  bread_knife 0  12648450 9223372037685248015 33 0 0.500000 100 0 0 0 0 0 130 0 60 0 526 18
+ 0
+0
+
+ itm_chef_knife Chef_Knife Chef_Knife 1  chef_knife 0  12648450 9223372037685248015 36 0 0.500000 100 0 0 0 0 0 120 0 50 0 22 24
+ 0
+0
+
+ itm_cutlass_machete Cutlass_Machete Cutlass_Machete 1  cutlass_machete 0  4259842 9223388529822793742 98 0 1.500000 100 0 0 0 0 0 130 0 90 0 256 34
+ 0
+0
+
+ itm_katana_machete Katana_Machete Katana_Machete 1  katana_machete 0  6356995 9223635924301119728 185 0 3.000000 100 0 0 0 10 0 93 0 120 0 288 42
+ 0
+0
+
+ itm_malepeuniform Male_PE_Uniform Male_PE_Uniform 1  male_pe_outfit 0  553713677 0 12 0 1.250000 18 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_maleschooluniform Male_School_Uniform Male_School_Uniform 1  regular_school_uniform 0  553713677 0 15 0 1.000000 12 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_whitecrohighoutfit Cro_High_Outfit_White Cro_High_Outfit_White 1  regular_school_uniform_white 0  553713677 0 65 0 0.500000 12 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirluniform Female_School_Uniform Female_School_Uniform 1  regular_girl_outfit 0  553713677 0 52 0 1.000000 20 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_femalepeoutfitalive Female_PE_Uniform Female_PE_Uniform 1  pe_girl_outfit 0  553713677 0 11 0 1.000000 16 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirllegtights School_Girl_Leg_Tights School_Girl_Leg_Tights 1  school_girl_tights 0  536940302 0 26 0 0.000000 21 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_maleschooluniform_grey Male_School_Uniform_Grey Male_School_Uniform_Grey 1  regular_school_uniform_grey 0  553713677 0 15 0 1.000000 12 0 8 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_maleschooluniform_darkgreen Male_School_Uniform_Dark_Green Male_School_Uniform_Dark_Green 1  regular_school_uniform_darkgreen 0  553713677 0 15 0 1.000000 12 0 8 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_malepeuniform_red Male_PE_Uniform_Red Male_PE_Uniform_Red 1  male_pe_outfit_red 0  553713677 0 12 0 1.250000 18 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_malepeuniform_darkblue Male_PE_Uniform_Dark_Blue Male_PE_Uniform_Dark_Blue 1  male_pe_outfit_darkblue 0  553713677 0 12 0 1.250000 18 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_malepeuniform_darkgreen Male_PE_Uniform_Dark_Green Male_PE_Uniform_Dark_Green 1  male_pe_outfit_darkgreen 0  553713677 0 12 0 1.250000 18 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirluniform_red Female_School_Uniform_Red Female_School_Uniform_Red 1  regular_girl_outfit_red 0  553713677 0 52 0 1.000000 20 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirluniform_grey Female_School_Uniform_Grey Female_School_Uniform_Grey 1  regular_girl_outfit_grey 0  553713677 0 52 0 1.000000 20 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirluniform_darkblue Female_School_Uniform_Dark_Blue Female_School_Uniform_Dark_Blue 1  regular_girl_outfit_darkblue 0  553713677 0 52 0 1.000000 20 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirluniform_darkgreen Female_School_Uniform_Dark_Green Female_School_Uniform_Dark_Green 1  regular_girl_outfit_darkgreen 0  553713677 0 52 0 1.000000 20 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_femalepeoutfitalive_red Female_PE_Uniform_Red Female_PE_Uniform_Red 1  pe_girl_outfit_red 0  553713677 0 11 0 1.000000 16 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_femalepeoutfitalive_darkblue Female_PE_Uniform_Dark_Blue Female_PE_Uniform_Dark_Blue 1  pe_girl_outfit_darkblue 0  553713677 0 11 0 1.000000 16 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_femalepeoutfitalive_darkgreen Female_PE_Uniform_Dark_Green Female_PE_Uniform_Dark_Green 1  pe_girl_outfit_darkgreen 0  553713677 0 11 0 1.000000 16 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_policeleader Police_Officer's_Uniform Police_Officer's_Uniform 1  police_officer_costume 0  553713677 0 175 0 2.000000 14 0 6 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_officer_with_jacket Police_Officer_with_Jacket Police_Officer_with_Jacket 1  police_officer_with_jacket 0  553713677 0 92 0 2.000000 6 0 7 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_officer_blue_short_shirt Police_Short_Blue_Sleeve_Shirt Police_Short_Blue_Sleeve_Shirt 1  police_officer_blue_short_sleeve_shirt 0  553713677 0 83 0 2.000000 16 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_officer_white_short_shirt Police_Short_White_Sleeve_Shirt Police_Short_White_Sleeve_Shirt 1  police_officer_white_short_sleeve_shirt 0  553713677 0 121 0 2.000000 18 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_officer_blue_long_shirt Police_Long_Blue_Sleeve_Shirt Police_Long_Blue_Sleeve_Shirt 1  police_officer_blue_long_sleeve_shirt 0  553713677 0 65 0 2.000000 8 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_officer_white_long_shirt Police_Long_White_Sleeve_Shirt Police_Long_White_Sleeve_Shirt 1  police_officer_white_long_sleeve_shirt 0  553713677 0 164 0 2.000000 6 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_investigation_uniform Police_Investigation_Uniform Police_Investigation_Uniform 1  investigation_uniform 0  553713677 0 96 0 1.000000 12 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_short_sleeve_blue_knife_vest Police_Short_Blue_Shirt_with_Stab_Vest Police_Short_Blue_Shirt_with_Stab_Vest 1  police_officer_knife_vest_blue_short_sleeve 0  553713677 0 43 0 2.000000 20 0 15 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_short_sleeve_white_knife_vest Police_Short_White_Shirt_with_Stab_Vest_ Police_Short_White_Shirt_with_Stab_Vest_ 1  police_officer_knife_vest_white_short_sleeve 0  553713677 0 43 0 2.000000 13 0 15 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_long_sleeve_blue_knife_vest Police_Long_Blue_Shirt_with_Stab_Vest Police_Long_Blue_Shirt_with_Stab_Vest 1  police_officer_knife_vest_blue_long_sleeve 0  553713677 0 43 0 2.000000 11 0 15 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_long_sleeve_white_knife_vest Police_Long_White_Shirt_with_Stab_Vest Police_Long_White_Shirt_with_Stab_Vest 1  police_officer_knife_vest_white_long_sleeve 0  553713677 0 43 0 2.000000 17 0 15 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_police_hat Blue_Police_Hat Blue_Police_Hat 1  blue_police_hat_no_hair 0  536936460 0 52 0 0.000000 15 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_white_police_hat White_Police_Hat White_Police_Hat 1  white_police_hat_no_hair 0  536936460 0 45 0 0.000000 16 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_police_hat_black_hair Blue_Police_Hat_Black_Hair Blue_Police_Hat_Black_Hair 1  blue_police_hat_black_hair 0  536936460 0 67 0 0.000000 14 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_police_hat_brown_hair Blue_Police_Hat_Brown_Hair Blue_Police_Hat_Brown_Hair 1  blue_police_hat_brown_hair 0  536936460 0 24 0 0.000000 18 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_white_police_hat_black_hair White_Police_Hat_Black_Hair White_Police_Hat_Black_Hair 1  white_police_hat_black_hair 0  536936460 0 80 0 0.000000 13 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_white_police_hat_brown_hair White_Police_Hat_Brown_Hair White_Police_Hat_Brown_Hair 1  white_police_hat_brown_hair 0  536936460 0 33 0 0.000000 12 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_riot_police_helmet Riot_Police_Helmet Riot_Police_Helmet 1  police_riot_helmet 0  536936460 0 125 0 0.500000 40 15 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blackthug Dunk_Shirt Dunk_Shirt 1  blackguymodel 0  553648141 0 46 0 6.000000 8 0 7 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blackthugshoes Black_Thugs_Shoes Black_Thugs_Shoes 1  blackguyshoes 0  536874766 0 5 0 0.250000 10 0 0 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_femalepeshoes Female_PE_Shoes Female_PE_Shoes 1  peshoes 0  536940302 0 13 0 0.250000 8 0 0 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_towelguy School_Uniform_with_Towel School_Uniform_with_Towel 1  towelman 0  553713677 0 16 0 3.000000 9 0 7 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_takashi Takashi's_Uniform Takashi's_Uniform 1  takishi 0  553713677 0 43 0 1.000000 5 0 12 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_horano Horano's_Uniform Horano's_Uniform 1  fatguyschool 0  553713677 0 34 0 4.000000 7 0 14 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_policerookie Police_Rookie_Uniform Police_Rookie_Uniform 1  policeoutfit 0  553713677 0 34 0 1.250000 11 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_redcrossrookie Red_Cross_Volunteer_Uniform Red_Cross_Volunteer_Uniform 1  redcrossrook 0  553713677 0 24 0 1.750000 12 0 6 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_redcrossleader Red_Cross_Leader_Uniform Red_Cross_Leader_Uniform 1  redcrossleadervariant 0  553713677 0 28 0 1.500000 8 0 7 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_workboots Work_Boots Work_Boots 1  workboots 0  536940302 0 20 0 0.750000 10 0 0 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bandagedthug Bandaged_Thug Bandaged_Thug 1  bandagethug 0  553713677 0 29 0 0.000000 15 0 2 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_chefthug Chef_Clothes Chef_Clothes 1  chefthug 0  553713677 0 16 0 1.000000 18 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hoodedthug Hoody_with_Backpack Hoody_with_Backpack 1  hoodedthug 0  553713677 0 12 0 1.250000 12 0 8 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shinto Mr_Shido's_Outfit Mr_Shido's_Outfit 1  shintofull 0  553713677 0 8 0 0.750000 6 0 18 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_policestraps Police_Rookie_Uniform_with_Straps Police_Rookie_Uniform_with_Straps 1  strapvariant 0  553713677 0 28 0 1.750000 11 0 11 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_protesterleader Protester_Leader Protester_Leader 1  protestleader 0  553713677 0 22 0 1.000000 12 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_businesssuit Business_Suit Business_Suit 1  businesssuit 0  553713677 0 14 0 1.750000 16 0 6 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hoodedprotester Hoody Hoody 1  hoodedprotester 0  553713677 0 28 0 2.000000 6 0 7 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_womanprotester Summer_Time_Wear Summer_Time_Wear 1  womanprotester 0  553713677 0 12 0 0.500000 8 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nurse School_Nurse_Outfit School_Nurse_Outfit 1  nursesuit 0  553713677 0 16 0 0.750000 8 0 6 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nurseshoes School_Nurse_Shoes School_Nurse_Shoes 1  nurseshoes 0  536940302 0 28 0 0.750000 6 0 0 4 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_womanprotestershoes Summer_Time_Wear_Shoes Summer_Time_Wear_Shoes 1  womanprotestershoes 0  536940302 0 34 0 0.750000 10 0 0 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirluniformlongskirt Female_School_Uniform_Long_Skirt Female_School_Uniform_Long_Skirt 1  longskirt 0  553713677 0 24 0 1.000000 12 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolshoesfemalealive Female_School_Shoes Female_School_Shoes 1  livingshoes 0  536940302 0 14 0 0.750000 18 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshorts1 Red_Tank_Top_and_Green_Cargo_Shorts Red_Tank_Top_and_Green_Cargo_Shorts 1  resi2femzomalive1 0  553713677 0 65 0 0.000000 14 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshorts1variant Black_Tank_Top_and_Orange_Cargo_Shorts Black_Tank_Top_and_Orange_Cargo_Shorts 1  resi2femzomalive1var 0  553713677 0 65 0 0.000000 14 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshorts2 Black_Tank_Top_and_Denim_Shorts Black_Tank_Top_and_Denim_Shorts 1  resi2femzomalive2 0  553713677 0 28 0 0.000000 22 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshorts2variant Black_Tank_Top_and_Red_Denim_Shorts Black_Tank_Top_and_Red_Denim_Shorts 1  resi2femzomalive2var 0  553713677 0 28 0 0.000000 22 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_vshirtbluejeans V-Shirt_Blue_Trousers V-Shirt_Blue_Trousers 1  vshirtguydone1 0  553713677 0 65 0 0.500000 12 0 8 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bandagedworkboots Work_Boots_2 Work_Boots_2 1  bandageworkboots 0  536940302 0 20 0 0.750000 10 0 0 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_freddie Freddie Freddie 1  freddie 0  553713677 0 65 0 0.500000 12 0 18 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gorilla Gorilla Gorilla 1  gorilla_body 0  553648141 0 65 0 8.500000 12 0 38 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gorillalegs Gorilla_Legs Gorilla_Legs 1  gorillalegs 0  536874766 0 20 0 2.750000 10 0 0 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_freddieboots Freddie_Boots Freddie_Boots 1  freedieboots 0  536874766 0 20 0 1.750000 10 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schooluniformlong School_Outfit School_Outfit 1  schooluniformlong 0  553713677 0 65 0 0.500000 12 0 18 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_crohighbootsblack Black_Shoes Black_Shoes 1  blackcroshoes 0  536940302 0 20 0 1.750000 10 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_crohighbootswhite White_Shoes White_Shoes 1  whitecroshoes 0  536940302 0 20 0 1.750000 10 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shintolackey Office_Shirt,_Black_Trousers Office_Shirt,_Black_Trousers 1  shintoslackey 0  553713677 0 26 0 1.000000 7 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_underwearman Underwear Underwear 1  underwearman 0  553713677 0 42 0 0.500000 12 0 1 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_whiteshirtblacktrousers White_Shirt,_Black_Trousers White_Shirt,_Black_Trousers 1  whiteshirtblacktrousers 0  553713677 0 34 0 3.000000 14 0 2 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_greenshirtblacktrousers Green_Shirt,_Black_Trousers Green_Shirt,_Black_Trousers 1  greenshirtblacktrousers 0  553713677 0 53 0 2.000000 15 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_freddykruegeroutfit Freddy_Krueger_Outfit Freddy_Krueger_Outfit 1  freddykrueger 0  553713677 0 142 0 3.000000 6 0 12 4 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_adawongoutfit Casual_Wear_and_Tights Casual_Wear_and_Tights 1  adawongdone 0  553713677 0 80 0 1.000000 12 0 4 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_adalegs Casual_Wear,_Leg_Part Casual_Wear,_Leg_Part 1  adafeet 0  536940302 0 32 0 1.000000 18 0 0 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_moddershirt HOTD_Supporter_Shirt HOTD_Supporter_Shirt 1  moddershirt 0  553713677 0 85 0 1.000000 11 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blackdressshirt Black_Dress_Shirt_and_Dark_Jeans Black_Dress_Shirt_and_Dark_Jeans 1  blackshirtdarkjeans 0  553713677 0 65 0 1.000000 11 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_canadashirt Canada_Supporter_Outfit Canada_Supporter_Outfit 1  canadashirt 0  553713677 0 97 0 1.000000 11 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wooly_jacket Wooly_Jacket_with_Black_Shirt_and_Jeans Wooly_Jacket_with_Black_Shirt_and_Jeans 1  wooly_jacket_nikodyz_costume 0  553713677 0 115 0 2.000000 18 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_businesssuit_black Black_Business_Suit Black_Business_Suit 1  business_suit_a 0  553713677 0 93 0 2.500000 16 0 6 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_business_shoes Business_Shoes Business_Shoes 1  shoes_dress_a 0  536940302 0 50 0 0.500000 10 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_matsudo_costume Matsudo_Costume Matsudo_Costume 1  matsudo_costume 0  553713677 0 115 0 2.000000 19 0 6 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mechanicworksuit2 Mechanic_Trainee_Outfit Mechanic_Trainee_Outfit 1  mechanicworksuit2 0  553713677 0 130 0 1.000000 13 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_right_wing_activist_leader Right_Wing_Activist_Leader_Costume Right_Wing_Activist_Leader_Costume 1  right_wing_activist_leader 0  553713677 0 160 0 1.000000 15 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_right_wing_activist Right_Wing_Activist_Costume Right_Wing_Activist_Costume 1  right_wing_activist 0  553713677 0 120 0 1.000000 11 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_right_wing_activist_no_japan Right_Wing_Activist_No_Japan_Symbol_Costume Right_Wing_Activist_No_Japan_Symbol_Costume 1  right_wing_activist_without_japan_on_arm 0  553713677 0 125 0 1.000000 10 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_souichiro_takagi_costume Souichiro_Takagi's_Outfit Souichiro_Takagi's_Outfit 1  Souichiro_Takagi_costume 0  553713677 0 190 0 1.000000 9 0 5 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mansion_security Mansion_Security Mansion_Security 1  mansion_security 0  553713677 0 120 0 1.000000 16 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_alternate_mansion_security Alternate_Mansion_Security Alternate_Mansion_Security 1  alternate_mansion_security 0  553713677 0 115 0 1.000000 17 0 4 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blacksocks Black_Socks Black_Socks 1  black_socks 0  536874766 0 20 0 0.000000 25 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_whitesocks White_Socks White_Socks 1  white_socks 0  536874766 0 20 0 0.000000 25 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yuriko_takagi_dress Yuriko_Takagi's_Dress Yuriko_Takagi's_Dress 1  yuriko_takagi_dress 0  553713677 0 174 0 0.000000 14 0 2 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yuriko_takagi_high_heels Black_High_Heels Black_High_Heels 1  yuriko_takagi_high_heels 0  536940302 0 41 0 1.000000 18 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woolyhat1 Wooly_Hat Wooly_Hat 1  woolyhat1 0  536936460 0 20 0 0.000000 22 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woolyhat2 Black_Wooly_Hat Black_Wooly_Hat 1  woolyhat2 0  536936460 0 24 0 0.000000 16 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blackthugcap White_Crown_Icon_Cap_and_Bandana White_Crown_Icon_Cap_and_Bandana 1  blackguycap 0  536936460 0 27 0 0.000000 8 5 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_policehat Police_Hat Police_Hat 1  policehat 0  536936460 0 22 0 0.250000 12 6 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_redcrosshat Red_Cross_Helmet Red_Cross_Helmet 1  redcrosshat 0  536936460 0 26 0 0.500000 18 6 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gorillahead Gorilla_Head Gorilla_Head 1  gorilla_head_full 0  536870924 0 22 0 4.250000 18 24 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_freddysfedorahat Freddy's_Fedora_Hat Freddy's_Fedora_Hat 1  fedora_b 0  536936460 0 64 0 0.500000 6 8 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_japancap Japan_Cap Japan_Cap 1  japancap 0  536936460 0 32 0 0.000000 18 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_irelandcap Ireland_Cap Ireland_Cap 1  irelandcap 0  536936460 0 64 0 0.000000 15 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_canadacap Canada_Cap Canada_Cap 1  canadacap 0  536936460 0 45 0 0.000000 12 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_francecap France_Cap France_Cap 1  francecap 0  536936460 0 28 0 0.000000 14 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_netherlandscap Netherlands_Cap Netherlands_Cap 1  netherlandscap 0  536936460 0 53 0 0.000000 17 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_purpleglasses Purple_Glasses Purple_Glasses 1  banglasses 0  553713676 0 86 0 0.000000 25 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bluecamocap Blue_Camo_Cap Blue_Camo_Cap 1  bluecamocap 0  536936460 0 86 0 0.000000 14 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woodlandcamocap Woodland_Camo_Cap Woodland_Camo_Cap 1  woodlandcamocap 0  536936460 0 64 0 0.000000 18 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_redcamocap Red_Camo_Cap Red_Camo_Cap 1  redcamocap 0  536936460 0 91 0 0.000000 10 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_browncamocap Brown_Camo_Cap Brown_Camo_Cap 1  browncamocap 0  536936460 0 88 0 0.000000 12 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_horsehead Pony_Man_Head_Piece Pony_Man_Head_Piece 1  horsehead 0  536936460 0 88 0 3.000000 19 6 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hirano_glasses Hirano's_Glasses Hirano's_Glasses 1  hirano_glasses 0  553713676 0 135 0 0.000000 15 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mr_shido_glasses Mr_Shido's_Glasses Mr_Shido's_Glasses 1  mr_shido_glasses 0  553713676 0 140 0 0.000000 15 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_saya_glasses Saya's_Glasses Saya's_Glasses 1  saya_glasses 0  553713676 0 160 0 0.000000 15 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bkheadband Black_Knight_Headband Black_Knight_Headband 1  bkheadband 0  16842764 0 75 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jlfheadband Japanese_Liberation_Front_Headband Japanese_Liberation_Front_Headband 1  jlfheadband 0  16842764 0 78 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ninjaheadband Ninja_Headband Ninja_Headband 1  ninjaheadband 0  16842764 0 62 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ninjaheadbandevil Nin-Ja_Headband Nin-Ja_Headband 1  evilninjaheadband 0  16842764 0 68 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_china_star_headband China_Star_Headband China_Star_Headband 1  china_star_headband 0  16842764 0 32 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_naruto_konoha_headband Naruto_Konoha_Headband Naruto_Konoha_Headband 1  naruto_headband 0  16842764 0 36 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_metal_plate_headband Metal_Plate_Headband Metal_Plate_Headband 1  metal_plate_headband 0  16842764 0 21 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_anarchy_headband Anarchy_Headband Anarchy_Headband 1  anarchy_headband 0  16842764 0 12 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_warhammer_40k_headband Warhammer_40k_Headband Warhammer_40k_Headband 1  warhammer_40k_headband 0  16842764 0 51 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_fairy_tale_headband Fairy_Tale_Headband Fairy_Tale_Headband 1  fairy_tale_headband 0  16842764 0 35 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_rothschild_family_headband Rothschild_Family_Headband Rothschild_Family_Headband 1  rothschild_family_headband 0  16842764 0 63 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_corraider_headband Corraider_Headband Corraider_Headband 1  corraider_headband 0  16842764 0 25 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_oda_nobunaga_headband Oda_Nobunaga_Headband Oda_Nobunaga_Headband 1  oda_nobunaga_headband 0  16842764 0 77 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_metal_plate_experienced_headband Metal_Plate_Experienced_Headband Metal_Plate_Experienced_Headband 1  experienced_metal_plate_headband 0  16842764 0 29 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woodland_camo_headband Woodland_Camo_Headband Woodland_Camo_Headband 1  woodland_camo_headband 0  16842764 0 46 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_urban_camo_headband Urban_Camo_Headband Urban_Camo_Headband 1  urban_camo_headband 0  16842764 0 48 0 0.000000 8 1 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blackguyhands Black_Thug_Hands Black_Thug_Hands 1  lthr_glove_blackguy_L 0  536870927 0 13 0 0.250000 12 0 2 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gorillahands Gorilla_Hands Gorilla_Hands 1  lthr_glove_gorilla_L 0  536870927 0 20 0 2.250000 12 0 14 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_woolygloves Wooly_Gloves Wooly_Gloves 1  lthr_glove_wooly_L 0  536936463 0 22 0 0.000000 16 0 1 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_fingerlesswoolygloves Fingerless_Wooly_Gloves Fingerless_Wooly_Gloves 1  lthr_glove_woolyfingerless_L 0  536936463 0 28 0 0.000000 14 0 1 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_white_takagi_gloves White_Takagi_Gloves White_Takagi_Gloves 1  lthr_glove_takagi_L 0  536936463 0 31 0 0.000000 16 0 1 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_santahat Santa_Hat Santa_Hat 1  santa_hat 0  536870924 0 28 0 0.000000 14 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_santasuit Santa_Suit Santa_Suit 1  santa_suit3 0  553648141 0 11 0 20.000000 16 0 7 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_santaboots Santa_Boots Santa_Boots 1  santa_boots 0  536874766 0 16 0 4.000000 22 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_policeleader Zombie_Police_Officer's_Uniform Zombie_Police_Officer's_Uniform 1  zombie_police_officer_costume 0  553648141 0 175 0 11.000000 14 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_officer_with_jacket Zombie_Police_Officer_with_Jacket Zombie_Police_Officer_with_Jacket 1  zombie_police_officer_with_jacket 0  553648141 0 92 0 11.000000 6 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_officer_blue_short_shirt Zombie_Police_Short_Blue_Sleeve_Shirt Zombie_Police_Short_Blue_Sleeve_Shirt 1  zombie_police_officer_blue_short_sleeve_shirt 0  553648141 0 83 0 11.000000 16 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_officer_white_short_shirt Zombie_Police_Short_White_Sleeve_Shirt Zombie_Police_Short_White_Sleeve_Shirt 1  zombie_police_officer_white_short_sleeve_shirt 0  553648141 0 121 0 11.000000 18 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_officer_blue_long_shirt Zombie_Police_Long_Blue_Sleeve_Shirt Zombie_Police_Long_Blue_Sleeve_Shirt 1  zombie_police_officer_blue_long_sleeve_shirt 0  553648141 0 65 0 11.000000 8 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_officer_white_long_shirt Zombie_Police_Long_White_Sleeve_Shirt Zombie_Police_Long_White_Sleeve_Shirt 1  zombie_police_officer_white_long_sleeve_shirt 0  553648141 0 164 0 11.000000 6 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_short_sleeve_blue_knife_vest Zombie_Police_Short_Blue_Shirt_with_Stab_Vest Zombie_Police_Short_Blue_Shirt_with_Stab_Vest 1  zombie_police_officer_knife_vest_blue_short_sleeve 0  553648141 0 43 0 11.000000 20 0 38 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_short_sleeve_white_knife_vest Zombie_Police_Short_White_Shirt_with_Stab_Vest_ Zombie_Police_Short_White_Shirt_with_Stab_Vest_ 1  zombie_police_officer_knife_vest_white_short_sleeve 0  553648141 0 43 0 11.000000 13 0 38 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_police_long_sleeve_blue_knife_vest Zombie_Police_Long_Blue_Shirt_with_Stab_Vest Zombie_Police_Long_Blue_Shirt_with_Stab_Vest 1  zombie_police_officer_knife_vest_blue_long_sleeve 0  553648141 0 43 0 11.000000 11 0 38 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombiepolice_long_sleeve_white_knife_vest Zombie_Police_Long_White_Shirt_with_Stab_Vest Zombie_Police_Long_White_Shirt_with_Stab_Vest 1  zombie_police_officer_knife_vest_white_long_sleeve 0  553648141 0 43 0 11.000000 17 0 38 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_blue_police_hat Zombie_Blue_Police_Hat Zombie_Blue_Police_Hat 1  zombie_blue_police_hat_no_hair 0  536870924 0 52 0 0.000000 15 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_white_police_hat Zombie_White_Police_Hat Zombie_White_Police_Hat 1  zombie_white_police_hat_no_hair 0  536870924 0 45 0 0.000000 16 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_blue_police_hat_black_hair Zombie_Blue_Police_Hat_Black_Hair Zombie_Blue_Police_Hat_Black_Hair 1  zombie_blue_police_hat_black_hair 0  536870924 0 67 0 0.000000 14 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_blue_police_hat_brown_hair Zombie_Blue_Police_Hat_Brown_Hair Zombie_Blue_Police_Hat_Brown_Hair 1  zombie_blue_police_hat_brown_hair 0  536870924 0 24 0 0.000000 18 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_white_police_hat_black_hair Zombie_White_Police_Hat_Black_Hair Zombie_White_Police_Hat_Black_Hair 1  zombie_white_police_hat_black_hair 0  536870924 0 80 0 0.000000 13 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_white_police_hat_brown_hair Zombie_White_Police_Hat_Brown_Hair Zombie_White_Police_Hat_Brown_Hair 1  zombie_white_police_hat_brown_hair 0  536870924 0 33 0 0.000000 12 2 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_mansion_security Zombie_Mansion_Security Zombie_Mansion_Security 1  zombie_mansion_security 0  553648141 0 120 0 11.000000 16 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_alternate_mansion_security Zombie_Alternate_Mansion_Security Zombie_Alternate_Mansion_Security 1  zombie_alternate_mansion_security 0  553648141 0 115 0 11.000000 17 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_femalepeoutfit Female_Zombie_PE_Uniform Female_Zombie_PE_Uniform 1  pe_girl_outfit_zombie 0  553648141 0 11 0 11.000000 16 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_femalezombieschooluniform Female_Zombie_School_Uniform Female_Zombie_School_Uniform 1  regular_girl_outfit_zombie 0  553648141 0 28 0 11.000000 16 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_malepeuniform_zombie Male_PE_Uniform_Zombie Male_PE_Uniform_Zombie 1  male_pe_outfit_zombie 0  553648141 0 12 0 11.000000 18 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_maleschooluniform_zombie Male_School_Uniform_Zombie Male_School_Uniform_Zombie 1  regular_school_uniform_zombie 0  553648141 0 15 0 11.000000 12 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_maleschooluniform_white_zombie Male_School_White_Uniform_Zombie Male_School_White_Uniform_Zombie 1  regular_school_uniform_white_zombie 0  553648141 0 15 0 11.000000 12 0 30 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_blacksocks Zombie_Black_Socks Zombie_Black_Socks 1  black_socks_zombie 0  536874766 0 20 0 0.000000 25 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_whitesocks Zombie_White_Socks Zombie_White_Socks 1  white_socks_zombie 0  536874766 0 20 0 0.000000 25 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_schoolgirllegtights_zombie School_Girl_Leg_Tights_Zombie School_Girl_Leg_Tights_Zombie 1  school_girl_tights_zombie 0  536874766 0 26 0 0.000000 21 0 0 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_shido_lackey Office_Shirt,_Black_Trousers Office_Shirt,_Black_Trousers 1  zombie_shido_lackey 0  553648141 0 26 0 11.000000 7 0 32 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_freddy Freddy_Krueger_Outfit Freddy_Krueger_Outfit 1  zombie_freddy_kreuger 0  553648141 0 225 0 11.000000 6 0 32 4 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_white_shirt White_Shirt,_Black_Trousers White_Shirt,_Black_Trousers 1  zombie_white_shirt 0  553648141 0 34 0 11.000000 14 0 32 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_green_shirt Green_Shirt,_Black_Trousers Green_Shirt,_Black_Trousers 1  zombie_green_shirt 0  553648141 0 53 0 11.000000 15 0 32 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_v_shirt V-Shirt_Blue_Trousers V-Shirt_Blue_Trousers 1  zombie_v_shirt 0  553648141 0 65 0 11.000000 12 0 32 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_modder_shirt HOTD_Supporter_Shirt HOTD_Supporter_Shirt 1  zombie_modder_shirt 0  553648141 0 85 0 11.000000 11 0 32 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_black_dress_shirt Black_Dress_Shirt_and_Dark_Jeans Black_Dress_Shirt_and_Dark_Jeans 1  zombie_black_dress_shirt 0  553648141 0 65 0 11.000000 11 0 32 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombie_canada_shirt Canada_Supporter_Outfit Canada_Supporter_Outfit 1  zombie_canada_shirt 0  553648141 0 97 0 11.000000 11 0 32 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombiegirlhands Zombie_Girl_Hands Zombie_Girl_Hands 1  lthr_glove_zomgirl_L 0  536870927 0 20 0 0.250000 12 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_malezombieschoolshoes Male_Zombie_School_Shoes Male_Zombie_School_Shoes 1  malezombieschoolshoes 0  536874766 0 18 0 0.750000 8 0 0 4 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_teacherclothing Zombie_Teacher Zombie_Teacher 1  teachermodel 0  553648141 0 32 0 11.000000 4 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombiegirlschoolshoes Female_Zombie_School_Shoes Female_Zombie_School_Shoes 1  zombiegirlshoesversion2 0  536874766 0 16 0 0.750000 16 0 0 4 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombielongskirt Female_Zombie_School_Long_Skirt_Uniform Female_Zombie_School_Long_Skirt_Uniform 1  zombielongskirt 0  553648141 0 43 0 11.000000 19 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshortsdead1 Red_Tank_Top_and_Green_Cargo_Shorts_Undead Red_Tank_Top_and_Green_Cargo_Shorts_Undead 1  zombie_female_red_top_green_pants 0  553648141 0 75 0 11.000000 18 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshortsdead1variant Black_Tank_Top_and_Orange_Cargo_Shorts_Undead Black_Tank_Top_and_Orange_Cargo_Shorts_Undead 1  zombie_female_black_top_orange_pants 0  553648141 0 75 0 11.000000 18 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshortsdead2 Black_Tank_Top_and_Denim_Shorts_Undead Black_Tank_Top_and_Denim_Shorts_Undead 1  zombie_female_black_top_blue_pants 0  553648141 0 92 0 11.000000 12 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_tanktopandshortsdead2variant Black_Tank_Top_and_Red_Denim_Shorts_Undead Black_Tank_Top_and_Red_Denim_Shorts_Undead 1  zombie_female_black_top_red_pants 0  553648141 0 92 0 11.000000 12 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombievshirtbluejeans Zombie_V-Shirt_Blue_Trousers Zombie_V-Shirt_Blue_Trousers 1  zomvshirt 0  553648141 0 65 0 11.000000 12 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomunderwear Zombie_Underwear Zombie_Underwear 1  zomunderwear 0  553648141 0 42 0 11.000000 12 0 35 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomchefthug Zombie_Chef_Clothes Zombie_Chef_Clothes 1  chefthug 0  553648141 0 16 0 11.000000 18 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomhoodedthug Zombie_Hoody_with_Backpack Zombie_Hoody_with_Backpack 1  hoodedthug 0  553648141 0 12 0 11.000000 12 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomhoodedprotester Zombie_Hoody Zombie_Hoody 1  hoodedprotester 0  553648141 0 28 0 11.000000 6 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombusinesssuit Zom_Business_Suit Zom_Business_Suit 1  businesssuit 0  553648141 0 32 0 11.000000 18 0 35 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomlegs Zombie_Legs Zombie_Legs 1  zombielegs 0  536874766 0 16 0 4.000000 22 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomnurseshoes Zombie_Nurse_Shoes Zombie_Nurse_Shoes 1  zombie_nurse_shoes 0  536874766 0 16 0 4.000000 22 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_malepeshoes Male_Zombie_PE_Shoes Male_Zombie_PE_Shoes 1  malepeshoes 0  536874766 0 16 0 4.000000 22 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_teacherflipflops Teacher_Flip_Flops Teacher_Flip_Flops 1  teacherflipflops 0  536874766 0 24 0 0.500000 4 0 0 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zombootsblack Zom_Boots_Black Zom_Boots_Black 1  blackcroshoes 0  536874766 0 20 0 1.750000 10 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zompolicerookie Zombie_Police_Rookie_Uniform Zombie_Police_Rookie_Uniform 1  policeoutfit 0  553648141 0 34 0 11.000000 11 0 43 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zompolicehat Zombie_Police_Hat Zombie_Police_Hat 1  policehat 0  536870924 0 22 0 2.250000 12 6 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomcrohighbootsblack Zombie_Black_Boots Zombie_Black_Boots 1  blackcroshoes 0  536874766 0 20 0 5.750000 10 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zompolicestraps Zombie_Police_Rookie_Uniform_with_Straps Zombie_Police_Rookie_Uniform_with_Straps 1  strapvariant 0  553648141 0 28 0 11.000000 11 0 31 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_zomprotesterleader Zombie_Protester_Leader Zombie_Protester_Leader 1  protestleader 0  553648141 0 22 0 11.000000 12 0 32 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nudezombiemale Nude_Male_Zombie Nude_Male_Zombie 1  zombie_man_bodynude 0  553648141 0 22 0 20.000000 12 0 20 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nudezombiefemale Nude_Female_Zombie Nude_Female_Zombie 1  zombie_woman_bodynude 0  553648141 0 22 0 20.000000 12 0 20 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_biscuits Biscuits Biscuits 1  japanesebiscuits 0  34144267 0 20 0 2.000000 50 50 0 0 0 0 0 0 0 10 0 0
+ 0
+0
+
+ itm_currysaucemix Curry_Sauce_Mix Curry_Sauce_Mix 1  japanesecurrysaucemix 0  34144267 0 9 0 1.000000 45 30 0 0 0 0 0 0 0 5 0 0
+ 0
+0
+
+ itm_curry Curry Curry 1  japanesecurrytall 0  34144267 0 22 0 2.000000 55 50 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_noodles Noodles Noodles 1  japanesenoodles 0  34144267 0 14 0 5.000000 60 60 0 0 0 0 0 0 0 4 0 0
+ 0
+0
+
+ itm_rice Rice Rice 1  japaneserice 0  34144267 0 26 0 2.000000 75 70 0 0 0 0 0 0 0 12 0 0
+ 0
+0
+
+ itm_lasagne Lasagne Lasagne 1  Lasagnedone 0  34144267 0 12 0 4.000000 35 30 0 0 0 0 0 0 0 4 0 0
+ 0
+0
+
+ itm_ritz Ritz_Crackers Ritz_Crackers 1  Ritz_crackersdone 0  34144267 0 36 0 3.000000 40 10 0 0 0 0 0 0 0 20 0 0
+ 0
+0
+
+ itm_unclebensrice Uncle_Bens_Rice Uncle_Bens_Rice 1  Uncle_Bensricedone 0  34144267 0 15 0 2.000000 35 50 0 0 0 0 0 0 0 5 0 0
+ 0
+0
+
+ itm_cartonofmilk Milk_Carton Milk_Carton 1  milkcarton 0  34144267 0 25 0 1.000000 65 90 0 0 0 0 0 0 0 5 0 0
+ 0
+0
+
+ itm_coffee Coffee Coffee 1  coffee_cup 0  34144267 0 30 0 1.000000 35 80 0 0 0 0 0 0 0 2 0 0
+ 0
+0
+
+ itm_kitkat KitKat KitKat 1  kitkat 0  34144267 0 5 0 0.000000 25 50 0 0 0 0 0 0 0 1 0 0
+ 0
+0
+
+ itm_mars Mars Mars 1  mars 0  34144267 0 5 0 0.000000 25 60 0 0 0 0 0 0 0 1 0 0
+ 0
+0
+
+ itm_pizza Frozen_Pizza Frozen_Pizza 1  pizza 0  34144267 0 30 0 2.000000 50 60 0 0 0 0 0 0 0 4 0 0
+ 0
+0
+
+ itm_ricecakemix Rice_Cake_Mix Rice_Cake_Mix 1  ricecakemix 0  34144267 0 7 0 6.000000 65 40 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_lime Lime Lime 1  lime 0  34144267 0 18 0 0.000000 30 60 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_orange Half_Orange Half_Orange 1  orange 0  34144267 0 18 0 0.000000 30 60 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_lemon Lemon Lemon 1  lemon 0  34144267 0 22 0 0.000000 30 60 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_tomato Tomato Tomato 1  tomato 0  34144267 0 25 0 0.000000 30 60 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_pizza2 Fresh_Pizza Fresh_Pizza 1  pizza2 0  34144267 0 53 0 3.000000 25 60 0 0 0 0 0 0 0 6 0 0
+ 0
+0
+
+ itm_cheesepasta Cheese_Pasta Cheese_Pasta 1  cheesepasta 0  34144267 0 23 0 2.000000 35 60 0 0 0 0 0 0 0 5 0 0
+ 0
+0
+
+ itm_cupofwater A_Cup_of_Water A_Cup_of_Water 1  cupofwater 0  34144267 0 5 0 0.000000 70 60 0 0 0 0 0 0 0 2 0 0
+ 0
+0
+
+ itm_jellyonplate Jelly_on_the_Plate Jelly_on_the_Plate 1  jellyonplate 0  34144267 0 25 0 2.250000 45 60 0 0 0 0 0 0 0 6 0 0
+ 0
+0
+
+ itm_canofcoke Can_of_Coke Can_of_Coke 1  cocacolacan 0  34144267 0 50 0 0.500000 45 140 0 0 0 0 0 0 0 3 0 0
+ 0
+0
+
+ itm_canofpepsi Can_of_Pepsi Can_of_Pepsi 1  canofpepsi 0  34144267 0 50 0 0.500000 45 160 0 0 0 0 0 0 0 3 0 0
+ 0
+0
+
+ itm_foodration1 Food_Ration,_Porridge_with_Strawberries Food_Ration,_Porridge_with_Strawberries 1  foodration1 0  34144267 0 22 0 3.000000 50 60 0 0 0 0 0 0 0 6 0 0
+ 0
+0
+
+ itm_foodration2 Food_Ration,_Hot_Cereal_Start_with_Mango Food_Ration,_Hot_Cereal_Start_with_Mango 1  foodration2 0  34144267 0 24 0 3.000000 50 140 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_foodration3 Food_Ration,_Savoury_Minced_Beef_with_Rice Food_Ration,_Savoury_Minced_Beef_with_Rice 1  foodration3 0  34144267 0 29 0 3.000000 50 160 0 0 0 0 0 0 0 10 0 0
+ 0
+0
+
+ itm_greenapple Green_Apple Green_Apple 1  greenapple 0  34144267 0 9 0 0.000000 10 70 0 0 0 0 0 0 0 1 0 0
+ 0
+0
+
+ itm_redapple Red_Apple Red_Apple 1  redapple 0  34144267 0 8 0 0.000000 10 80 0 0 0 0 0 0 0 1 0 0
+ 0
+0
+
+ itm_aftereight After_Eight After_Eight 1  aftereight 0  34144267 0 29 0 0.250000 35 90 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_microchips Micro_Chips Micro_Chips 1  microchips 0  34144267 0 24 0 0.250000 30 110 0 0 0 0 0 0 0 4 0 0
+ 0
+0
+
+ itm_viscount Viscount Viscount 1  viscount 0  34144267 0 27 0 0.000000 15 60 0 0 0 0 0 0 0 1 0 0
+ 0
+0
+
+ itm_supernoodles Super_Noodles Super_Noodles 1  supernoodles 0  34144267 0 21 0 1.000000 30 70 0 0 0 0 0 0 0 4 0 0
+ 0
+0
+
+ itm_corn_flakes Corn_Flakes Corn_Flakes 1  cornflakes 0  34144267 0 28 0 1.000000 25 160 0 0 0 0 0 0 0 4 0 0
+ 0
+0
+
+ itm_toilet_roll Toilet_Roll Toilet_Roll 1  toilet_roll 0  34144267 0 90 0 0.500000 40 110 0 0 0 0 0 0 0 30 0 0
+ 0
+0
+
+ itm_macaroon Macaroon Macaroon 1  macaroon 0  34144267 0 9 0 0.250000 10 120 0 0 0 0 0 0 0 1 0 0
+ 0
+0
+
+ itm_kitkat_chunky Kit_Kat_Chunky_White_4_Pack Kit_Kat_Chunky_White_4_Pack 1  kitkat_chunky_4_pack 0  34144267 0 18 0 0.500000 25 160 0 0 0 0 0 0 0 8 0 0
+ 0
+0
+
+ itm_purple_chocolate_bar Purple_Chocolate_Bar Purple_Chocolate_Bar 1  purple_chocolate_bar 0  34144267 0 13 0 0.000000 45 180 0 0 0 0 0 0 0 20 0 0
+ 0
+0
+
+ itm_large_bowl_uncooked_rice Large_Bowl_of_Uncooked_Rice Large_Bowl_of_Uncooked_Rice 1  large_bowl_uncooked_rice 0  34144267 0 31 0 5.000000 55 40 0 0 0 0 0 0 0 40 0 0
+ 0
+0
+
+ itm_large_bowl_whole_grain Large_Bowl_of_Whole_Grain Large_Bowl_of_Whole_Grain 1  large_bowl_whole_grain 0  34144267 0 32 0 5.000000 65 30 0 0 0 0 0 0 0 40 0 0
+ 0
+0
+
+ itm_small_bowl_baked_beans Small_Bowl_of_Baked_Beans Small_Bowl_of_Baked_Beans 1  small_bowl_baked_beans 0  34144267 0 10 0 0.000000 45 60 0 0 0 0 0 0 0 6 0 0
+ 0
+0
+
+ itm_small_bowl_green_peas Small_Bowl_of_Green_Peas Small_Bowl_of_Green_Peas 1  small_bowl_green_peas 0  34144267 0 11 0 0.000000 40 70 0 0 0 0 0 0 0 6 0 0
+ 0
+0
+
+ itm_small_bowl_noodles Small_Bowl_of_Noodles Small_Bowl_of_Noodles 1  small_bowl_noodles 0  34144267 0 12 0 0.000000 65 90 0 0 0 0 0 0 0 5 0 0
+ 0
+0
+
+ itm_small_bowl_ramen Small_Bowl_of_Ramen Small_Bowl_of_Ramen 1  small_bowl_ramen 0  34144267 0 13 0 0.000000 60 100 0 0 0 0 0 0 0 5 0 0
+ 0
+0
+
+ itm_small_bowl_rice Small_Bowl_of_Rice Small_Bowl_of_Rice 1  small_bowl_rice 0  34144267 0 9 0 0.000000 65 80 0 0 0 0 0 0 0 7 0 0
+ 0
+0
+
+ itm_small_bowl_stir_fry Small_Bowl_of_Stir_Fry Small_Bowl_of_Stir_Fry 1  small_bowl_stir_fry 0  34144267 0 14 0 0.000000 70 120 0 0 0 0 0 0 0 7 0 0
+ 0
+0
+
+ itm_xpearse_orange Whole_Orange Whole_Orange 1  xpearse_orange 0  34144267 0 12 0 0.500000 20 90 0 0 0 0 0 0 0 9 0 0
+ 0
+0
+
+ itm_xpearse_carrot Carrot Carrot 1  xpearse_carrot 0  34144267 0 15 0 1.000000 25 70 0 0 0 0 0 0 0 12 0 0
+ 0
+0
+
+ itm_xpearse_banana Banana Banana 1  xPearse_Banana 0  34144267 0 18 0 1.500000 15 80 0 0 0 0 0 0 0 4 0 0
+ 0
+0
+
+ itm_small_bowl_sweet_corn Small_Bowl_of_Sweet_Corn Small_Bowl_of_Sweet_Corn 1  small_bowl_sweet_corn 0  34144267 0 8 0 0.000000 35 60 0 0 0 0 0 0 0 6 0 0
+ 0
+0
+
+ itm_woodencrate Supply_Crate Supply_Crate 1  woodencrate 0  65547 0 250 0 10.000000 10 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_package Package Package 1  taiwanpackage 0  65547 0 150 0 3.000000 15 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sack Sack Sack 1  foodration 0  65547 0 180 0 6.000000 20 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ar10_rifle AR-10 AR-10 1  ar-10 0  6357009 555930353664 610 0 4.000000 90 0 0 75 0 0 38 150 0 20 306 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_ar10_rifle_sniper_scope AR-10_with_Sniper_Scope AR-10_with_Sniper_Scope 1  ar10_sniper_scope 0  6357009 555930353664 645 0 4.000000 90 0 0 95 0 0 34 160 0 20 310 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_ar10_rifle_sightless Sightless_AR-10 Sightless_AR-10 1  ar10_sightless 0  6357009 555930353664 565 0 4.000000 90 0 0 65 0 0 44 140 0 20 304 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_nail_gun_with_wooden_stock Nail_Gun_with_Wooden_Stock Nail_Gun_with_Wooden_Stock 1  nail_gun_with_wooden_stock 0  6357009 555930353664 360 0 5.000000 90 0 0 70 0 0 75 180 0 48 271 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_m16_rifle M-16 M-16 1  m16 0  6357009 555930353664 580 0 4.000000 90 0 0 70 0 0 42 160 0 30 306 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_m16_rifle_basic_scope M-16_with_Basic_Scope M-16_with_Basic_Scope 1  m16_basic_scope 0  6357009 555930353664 650 0 4.000000 60 0 0 85 0 0 40 150 0 30 309 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_m16_rifle_rifle_scope M-16_with_Rifle_Scope M-16_with_Rifle_Scope 1  m16_rifle_scope 0  6357009 555930353664 730 0 4.000000 40 0 0 95 0 0 38 170 0 30 311 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_mp5 MP5 MP5 1  mp5 0  6357009 555930353664 590 0 3.500000 90 0 0 70 0 0 40 160 0 30 301 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_mp5_cqc MP5_CQC_Variant MP5_CQC_Variant 1  mp5_small 0  6357009 555930353664 615 0 4.500000 90 0 0 75 0 0 50 180 0 32 296 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_scopedshotgun Scoped_Shotgun Scoped_Shotgun 1  scopedshotgun 0  6357009 555930353664 740 0 4.000000 90 0 0 85 0 0 38 160 0 5 341 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_browningcynergy Browning_Cygenery Browning_Cygenery 1  browning_cynergy 0  6357009 555930353664 710 0 4.000000 90 0 0 65 0 0 38 160 0 15 331 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_mk12spr Mk12_Special_Purpose_Rifle Mk12_Special_Purpose_Rifle 1  mk12_spr 0  6357009 555930353664 925 0 5.000000 90 0 0 95 0 0 38 160 0 20 346 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_mossberg930 Mossberg_930 Mossberg_930 1  mossberg_930 0  6357009 555930353664 810 0 4.000000 90 0 0 70 0 0 38 160 0 9 336 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_smithandwesson Smith_and_Wesson Smith_and_Wesson 1  sw_629_2 0  4259856 481036795904 360 0 1.500000 100 0 0 75 0 0 55 160 0 6 311 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_nail_gun Nail_Gun Nail_Gun 1  nail_gun 0  4259856 481036795904 210 0 3.000000 100 0 0 60 0 0 80 180 0 48 271 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_coltpistol M1911_Colt_Pistol M1911_Colt_Pistol 1  colt_1911 0  4259856 481036795904 290 0 1.500000 100 0 0 55 0 0 55 160 0 7 293 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_glock Glock Glock 1  glock_22 0  4259856 481036795904 341 0 1.500000 100 0 0 60 0 0 55 160 0 15 291 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_beretta Beretta Beretta 1  beretta_92fs 0  4259856 481036795904 275 0 1.500000 100 0 0 65 0 0 55 160 0 18 296 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_sigsauer SIG_SAUER_P229 SIG_SAUER_P229 1  sig_p229 0  4259856 481036795904 300 0 1.500000 100 0 0 70 0 0 55 160 0 17 302 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_usp USP USP 1  usp 0  4259856 481036795904 255 0 1.500000 100 0 0 75 0 0 55 160 0 12 298 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_smithandwessonm500 Smith_and_Wesson_M500 Smith_and_Wesson_M500 1  sw_model_500 0  4259856 481036795904 370 0 1.500000 100 0 0 85 0 0 55 160 0 6 311 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_sawnoffshotgun Sawn_Off_Shotgun Sawn_Off_Shotgun 1  xpearsesawnoff 0  4259856 481036795904 285 0 2.000000 100 0 0 55 0 0 55 160 0 2 341 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_arena_shield_re Shield Shield 1  arena_shield_red 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_arena_shield_blu Shield Shield 1  arena_shield_blue 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_arena_shield_gree Shield Shield 1  arena_shield_green 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_arena_shield_yello Shield Shield 1  arena_shield_yellow 0  262151 4831838208 42 167772194 2.000000 100 0 1 0 0 360 100 0 60 0 0 0
+ 0
+0
+
+ itm_raw_dyes2 Dyes Dyes 1  dyes 0  65547 0 200 0 10.000000 90 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_broadsword Broadsword Broadsword 2  broadsword 0  scab_broadsword 3458764513820540928  4259842 9223388564182532110 122 24596 2.500000 100 0 0 0 8 0 91 0 101 0 256 27
+ 0
+0
+
+ itm_nomad_sabre Nomad_Sabre Nomad_Sabre 2  shashqa 0  scab_shashqa 3458764513820540928  4259842 9223388564182532110 115 24596 1.750000 100 0 0 0 0 0 101 0 100 0 256 27
+ 0
+0
+
+ itm_bastard_sword Bastard_Sword Bastard_Sword 2  bastard_sword 0  scab_bastardsw 3458764513820540928  4259843 9223635954298781951 279 24596 2.250000 100 0 0 0 9 0 102 0 120 0 283 33
+ 0
+0
+
+ itm_double_axe Double_Axe Double_Axe 1  dblhead_ax 0  73728003 9223635923965575392 359 262164 6.500000 100 0 0 0 12 0 85 0 95 0 256 43
+ 0
+0
+
+ itm_flintlock_pisto2 Flintlock_Pisto2 Flintlock_Pisto2 1  flintlock_pistol 0  4259856 481036795904 230 0 1.500000 100 0 0 65 0 0 38 160 0 1 301 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_m1911 M1911 M1911 2  m1911 0  m1911 3458764513820540928  4259856 481036795904 365 131082 1.500000 100 0 0 92 0 0 100 165 0 8 311 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_m1911a1 M1911a1 M1911a1 2  brownings 0  brownings 3458764513820540928  4259856 481036795904 320 131082 1.500000 100 0 0 93 0 0 100 165 0 8 311 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_brownings Brownings Brownings 2  brownings 0  brownings 3458764513820540928  4259856 481036795904 300 131082 1.500000 100 0 0 92 0 0 100 163 0 7 305 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_keerte1 Keerte1 Keerte1 1  keerte1 0  4259856 481036795904 311 131082 1.500000 100 0 0 81 0 0 100 150 0 6 302 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_kerte Kerte Kerte 1  kerte 0  4259856 481036795904 290 131082 1.500000 100 0 0 89 0 0 100 152 0 6 305 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_weisen Weisen Weisen 1  weisen 0  4259856 481036795904 330 131082 1.500000 100 0 0 85 0 0 100 160 0 6 302 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_tompson1928 Tompson1928 Tompson1928 2  tompson1928 0  tompson1928 3458764513820540928  272695313 549756338176 620 131082 1.500000 100 0 0 93 0 0 100 260 0 40 312 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_tompson1928s Tompson1928s Tompson1928s 1  tompson1928s 0  272695313 549756338176 600 131082 1.500000 100 0 0 95 0 0 100 260 0 30 316 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_tompson1928b Tompson1928b Tompson1928b 2  tompson1928 0  tompson1928 3458764513820540928  272695313 549756338176 600 131082 1.500000 100 0 0 95 0 0 100 260 0 40 312 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_tompson1928h Tompson1928h Tompson1928h 1  tompson1928h 0  272695313 549756338176 600 131082 1.500000 100 0 0 95 0 0 100 260 0 30 316 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_musket Musket Musket 1  musket 0  4259857 549756338176 290 131082 1.500000 100 0 0 80 0 0 100 260 0 2 315 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_musket_small Musket_small Musket_small 1  musket_small 0  4259857 549756338176 260 131082 1.500000 100 0 0 86 0 0 100 260 0 2 311 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_xiandan M1903 M1903 2  xiandan 0  xiandan 3458764513820540928  272695313 549756338176 690 131082 1.500000 100 0 0 155 0 0 100 305 0 2 351 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_m1903 M1903 M1903 2  m1903 0  m1903 3458764513820540928  272695313 549756338176 1090 131082 1.500000 100 0 0 195 0 0 100 375 0 5 336 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_m1903_sniper M1903_sniper M1903_sniper 1  m1903_sniper 0  272695313 549756338176 1590 131082 1.500000 100 0 0 255 0 0 100 390 0 5 376 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_browningb Browningb Browningb 2  browningb 0  tompson1928 3458764513820540928  272695313 549756338176 990 131082 1.500000 100 0 0 132 0 0 100 260 0 5 331 0
+ 0
+1
+-51.000000  3 600 1 195 721 2 1 27 1969 3 29 1 15 
+
+ itm_dangu Dangu Dangu 1  dangu 0  16875538 0 41 4398046511112 2.250000 90 0 0 0 0 0 0 0 3 50 257 0
+ 0
+0
+
+ itm_danyao danyao danyao 1  cartridge_a 0  16875538 0 41 4398046511112 2.250000 90 0 0 0 0 0 0 0 3 50 257 0
+ 0
+0
+
+ itm_niunai Niunai Niunai 1  niunai 0  34144267 0 35 0 15.000000 110 90 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_gf_orange Niunai Niunai 1  orange 0  34144267 0 35 0 15.000000 110 90 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_apple_a Niunai Niunai 1  apple_a 0  34144267 0 35 0 15.000000 110 90 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_apple_b Niunai Niunai 1  apple_b 0  34144267 0 35 0 15.000000 110 90 0 0 0 0 0 0 0 50 0 0
+ 0
+0
+
+ itm_sack_coat_a Black_Sack_Coat Black_Sack_Coat 1  sack_coat_a 0  21037069 0 320 0 3.000000 100 2 21 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_sack_coat_b Black_Sack_Coat Black_Sack_Coat 1  sack_coat_b 0  21037069 0 320 0 3.000000 100 2 21 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_frock_coat_a Black_Sack_Coat Black_Sack_Coat 1  frock_coat_a 0  21037069 0 350 0 5.000000 100 0 25 9 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_frock_coat_b Black_Sack_Coat Black_Sack_Coat 1  frock_coat_b 0  21037069 0 360 0 5.000000 100 0 25 9 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_vest_a Black_Sack_Coat Black_Sack_Coat 1  vest_a 0  21037069 0 150 0 5.000000 100 0 17 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_vest_b Black_Sack_Coat Black_Sack_Coat 1  vest_b 0  21037069 0 180 0 5.000000 100 0 17 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_business_suit_a Black_Sack_Coat Black_Sack_Coat 1  business_suit_a 0  21037069 0 500 0 5.000000 100 0 33 11 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_business_suit_b Black_Sack_Coat Black_Sack_Coat 1  business_suit_b 0  21037069 0 460 0 5.000000 100 0 33 11 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_a Police_a Police_a 1  police_a 0  21037069 0 450 0 5.000000 100 0 30 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_b Police_b Police_b 1  police_b 0  21037069 0 300 0 4.000000 100 0 25 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_c Police_c Police_c 1  police_c 0  21037069 0 210 0 3.000000 100 0 20 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_police_d Police_d Police_d 1  police_d 0  21037069 0 6500 0 6.000000 100 0 45 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_c1 c1 c1 1  c1 0  21037069 0 80 0 1.000000 100 0 12 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_c2 c2 c2 1  c2 0  21037069 0 99 0 1.000000 100 0 11 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_c3 c3 c3 1  c3 0  21037069 0 110 0 1.000000 100 0 13 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_c4 c4 c4 1  c4 0  21037069 0 88 0 1.000000 100 0 8 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_c5 c5 c5 1  c5 0  21037069 0 100 0 1.000000 100 0 10 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_c6 c6 c6 1  c6 0  21037069 0 105 0 1.000000 100 0 11 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_c7 c7 c7 1  c7 0  21037069 0 50 0 1.000000 100 0 6 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifu1 yifu1 yifu1 1  yifu1 0  21037069 0 1050 0 5.000000 100 0 35 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifu2 yifu2 yifu2 1  yifu2 0  21037069 0 500 0 5.000000 100 0 32 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifu3 yifu3 yifu3 1  yifu3 0  21037069 0 600 0 5.000000 100 0 19 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifu4 yifu4 yifu4 1  yifu4 0  21037069 0 536 0 5.000000 100 0 15 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifu5 yifu5 yifu5 1  yifu5 0  21037069 0 10000 0 5.000000 100 0 55 25 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifu6 yifu6 yifu6 1  yifu6 0  21037069 0 352 0 5.000000 100 0 37 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifu7 yifu7 yifu7 1  yifu7 0  21037069 0 800 0 5.000000 100 0 23 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_yifun yifun yifun 1  yifun 0  21037069 0 100 0 5.000000 100 0 35 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wenshen1 wenshen1 wenshen1 1  wenshen1 0  21037069 0 99 0 5.000000 100 0 12 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_wenshen2 wenshen2 wenshen2 1  wenshen2 0  21037069 0 106 0 5.000000 100 0 12 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jujishou jujishou jujishou 1  jujishou 0  21037069 0 200 0 5.000000 100 0 26 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mshirt mshirt mshirt 1  mshirt 0  21037069 0 173 0 5.000000 100 0 17 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mshirta mshirta mshirta 1  mshirta 0  21037069 0 180 0 5.000000 100 0 18 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_suita Suita Suita 1  suita 0  21037069 0 170 0 5.000000 100 0 17 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_suitb Suitb Suitb 1  suitb 0  21037069 0 150 0 5.000000 100 0 15 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_suitd Suitd Suitd 1  suitd 0  21037069 0 160 0 5.000000 100 0 16 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_xifu2 Xifu2 Xifu2 1  xifu2 0  21037069 0 221 0 5.000000 100 0 22 4 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_xifu1 Xifu1 Xifu1 1  xifu1 0  21037069 0 257 0 5.000000 100 0 25 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_xifu3 Xifu3 Xifu3 1  xifu3 0  21037069 0 272 0 5.000000 100 0 27 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_clothing_a Clothing_a Clothing_a 1  clothing_a 0  21037069 0 175 0 5.000000 100 0 17 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nvjing Nvjing Nvjing 1  nvjing 0  21037069 0 383 0 5.000000 100 0 38 15 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_xunjing Xunjing Xunjing 1  xunjing 0  21037069 0 273 0 5.000000 100 0 27 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_banda Banda Banda 1  banda 0  21037069 0 321 0 5.000000 100 0 32 17 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_kb kb kb 1  kb 0  21037069 0 255 0 5.000000 100 0 25 9 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ph Ph Ph 1  ph 0  4259852 0 209 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nongmin nongmin nongmin 1  nongmin 0  21037069 0 66 0 5.000000 100 0 6 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shiminf shiminf shiminf 1  shiminf 0  21037069 0 94 0 5.000000 100 0 9 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shiminm shiminm shiminm 1  shiminm 0  21037069 0 82 0 5.000000 100 0 8 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_clotha clotha clotha 1  clotha 0  21037069 0 164 0 5.000000 100 0 16 1 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_clothb clothb clothb 1  clothb 0  21037069 0 248 0 5.000000 100 0 24 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_clothc clothc clothc 1  clothc 0  21037069 0 156 0 5.000000 100 0 15 3 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_clothd clothd clothd 1  clothd 0  21037069 0 261 0 5.000000 100 0 26 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cluo cluo cluo 1  cluo 0  16781325 0 279 0 5.000000 100 0 26 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_full full full 1  full 0  21037069 0 292 0 5.000000 100 0 29 16 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gf_underwearman underwearman underwearman 1  underwearman 0  21037069 0 13 0 5.000000 100 0 3 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hongqun hongqun hongqun 1  hongqun 0  21037069 0 193 0 5.000000 100 0 19 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nongmina nongmina nongmina 1  nongmina 0  21037069 0 80 0 5.000000 100 0 8 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nongminl nongminl nongminl 1  nongminl 0  21037069 0 90 0 5.000000 100 0 9 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_nongminh nongminh nongminh 1  nongminh 0  21037069 0 111 0 5.000000 100 0 11 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_whitecloth whitecloth whitecloth 1  whitecloth 0  21037069 0 158 0 5.000000 100 0 15 2 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_baowen1 baowen1 baowen1 1  baowen1 0  21037069 0 292 0 5.000000 100 0 29 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_baowen2 baowen2 baowen2 1  baowen2 0  21037069 0 381 0 5.000000 100 0 38 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_policehat_a Policehat_a Policehat_a 1  policehat_a 0  4259852 0 300 123731968 2.000000 100 20 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_maozi1 maozi1 maozi1 1  maozi1 0  4259852 0 10 123731968 2.000000 100 3 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_maozi2 maozi2 maozi2 1  maozi2 0  4259852 0 13 123731968 2.000000 100 3 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mojing1 mojing1 mojing1 1  mojing1 0  4259852 0 261 123731968 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mojing2 mojing2 mojing2 1  mojing2 0  4259852 0 262 123731968 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_mojing3 mojing3 mojing3 1  mojing3 0  4259852 0 265 123731968 2.000000 100 16 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jingmao Jingmao Jingmao 1  jingmao 0  4259852 0 276 123731968 2.000000 100 17 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_coachman Jingmao Jingmao 1  coachman 0  4259852 0 255 123731968 2.000000 100 15 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_kb_hat kb_hat kb_hat 1  kb_hat 0  68723736588 0 38 123731968 1.500000 100 24 0 0 7 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_ssh ssh ssh 1  ssh 0  4259852 0 278 123731968 2.000000 100 17 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shoes_b Shoes_b Shoes_b 1  shoes_b 0  4263694 0 129 704643236 3.000000 100 0 0 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shoes_a Shoes_a Shoes_a 1  shoes_a 0  4263694 0 127 704643236 3.000000 100 0 0 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_cluowa Shoes_a Shoes_a 1  cluowa 0  7950 0 121 704643236 3.000000 100 0 0 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jeanshoes jeanshoes jeanshoes 1  jeanshoes 0  4263694 0 52 704643236 3.000000 100 0 0 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_whiteshoes whiteshoes whiteshoes 1  whiteshoes 0  4263694 0 66 704643236 3.000000 100 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_heixue heixue heixue 1  heixue 0  4263694 0 69 704643236 3.000000 100 0 0 6 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_heixue2 heixue2 heixue2 1  heixue2 0  4263694 0 153 704643236 3.000000 100 0 0 15 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_heiwa heiwa heiwa 1  heiwa 0  4263694 0 121 704643236 3.000000 100 0 0 12 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bx1 bx1 bx1 1  bx1 0  4263694 0 115 704643236 3.000000 100 0 0 11 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bx2 bx2 bx2 1  bx2 0  4263694 0 101 704643236 3.000000 100 0 0 10 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shiminfs shiminfs shiminfs 1  shiminfs 0  4263694 0 52 704643236 3.000000 100 0 0 5 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bandb Bandb Bandb 1  bandb 0  4263694 0 70 704643236 3.000000 100 0 0 7 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jingxue Jingxue Jingxue 1  jingxue 0  4263694 0 270 704643236 3.000000 100 0 0 27 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_bishou Bishou Bishou 2  bishou 0  bishou 3458764513820540928  4259842 9223388564182532111 500 155668 1.500000 100 0 0 0 0 0 155 0 55 0 355 52
+ 0
+0
+
+ itm_sgd sgd sgd 2  sgd 0  sgd 3458764513820540928  4259842 9223388564182532111 108 155668 1.500000 100 0 0 0 0 0 125 0 52 0 292 21
+ 0
+0
+
+ itm_pipe1 pipe1 pipe1 2  pipe1 0  pipe1 3458764513820540928  4259842 9223388564182532111 148 155668 1.500000 100 0 0 0 0 0 90 0 97 0 277 36
+ 0
+0
+
+ itm_pipe2 pipe2 pipe2 2  pipe2 0  pipe2 3458764513820540928  4259842 9223388564182532111 160 155668 1.500000 100 0 0 0 0 0 85 0 97 0 275 39
+ 0
+0
+
+ itm_gf_ironpipe ironpipe ironpipe 2  ironpipe 0  bishou 3458764513820540928  4259842 9223388564182532111 178 155668 1.500000 100 0 0 0 0 0 79 0 95 0 271 45
+ 0
+0
+
+ itm_jinggun Jinggun Jinggun 2  jinggun 0  jinggun 3458764513820540928  4653058 9223388529554358286 0 0 2.500000 100 0 0 0 0 0 99 0 99 0 275 548
+ 0
+0
+
+ itm_hammerm Jinggun Jinggun 2  hammerm 0  hammerm 3458764513820540928  4653058 9223388529554358286 0 0 2.500000 100 0 0 0 0 0 105 0 60 0 262 529
+ 0
+0
+
+ itm_jingb Jingb Jingb 2  jingb 0  jingb 3458764513820540928  4653058 9223388529554358286 0 0 2.500000 100 0 0 0 0 0 102 0 95 0 266 543
+ 0
+0
+
+ itm_mugun Mugun Mugun 1  mugun 0  4653058 9223388529554358286 0 0 2.500000 100 0 0 0 0 0 95 0 110 0 268 538
+ 0
+0
+
+ itm_shovel_small shovel_small shovel_small 1  shovel_small 0  1078001668 4222129415393024 99 8202 2.000000 100 0 0 0 0 0 87 0 110 0 535 527
+ 0
+0
+
+ itm_bangqiu bangqiu bangqiu 1  bangqiu 0  1078001668 4222129415393024 100 8202 2.000000 100 0 0 0 0 0 97 0 90 0 528 537
+ 0
+0
+
+ itm_bangqiut bangqiut bangqiut 1  bangqiut 0  1078001668 4222129415393024 150 8202 2.000000 100 0 0 0 0 0 77 0 90 0 532 547
+ 0
+0
+
+ itm_brick_melee Heavy_Throwing_Axe Heavy_Throwing_Axe 1  brick 0  71303170 9223388529554358286 19 4398046519304 3.000000 100 0 0 0 4 0 97 0 33 0 0 15
+ 0
+0
+
+ itm_bottle Heavy_Throwing_Axes Heavy_Throwing_Axes 1  bottle 0  541130762 196608 23 4398046519304 3.000000 100 0 0 0 0 0 97 27 36 20 12 0
+ 0
+0
+
+ itm_bottle_melee Heavy_Throwing_Axe Heavy_Throwing_Axe 1  bottle 0  71303170 9223388529554358286 23 4398046519304 3.000000 100 0 0 0 4 0 97 0 36 0 0 12
+ 0
+0
+
+ itm_money_stack Velvet Velvet 1  money_stack 0  11 0 10000 0 40.000000 30 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_money_stacks Velvet Velvet 1  money_stacks 0  11 0 100000 0 40.000000 30 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_qianming Velvet Velvet 1  qianming 0  4107 0 0 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 
