@@ -1032,3 +1032,12 @@ mno_osaka_finale_yakuza|老派极道之路：领取极道打刀与泡沫双排�
 mno_osaka_finale_syndicate|港区走私之路：领取格洛克 22 手枪与黑帮大衣，结交神户港走私集团（关系 +10）。
 mno_osaka_finale_police|丸暴线人之路：领取西格绍尔 P229 与丸暴风衣，结交大阪府警（关系 +10）。
 mno_osaka_finale_nishinari|釜崎街头之路：领取莫斯伯格 930 霰弹枪与工装棉服，结交西成自警团（关系 +10）。
+mno_town_brothel|进入你的私密夜总会 / 飞田新地料亭包厢。
+mno_town_osaka_nightlife|前往北新地夜总会 / 飞田新地街区（买情报 & 收保护费）。
+menu_osaka_nightlife_hub|1993 大阪夜场——{s1} 霓虹欢场^^粉红霓虹倒映在湿漉漉的柏油路面上，丝绒帷幕后的高级包厢飘出泡沫时代的爵士乐。红木吧台后，俱乐部妈妈桑一边倒着三得利威士忌，一边与丸暴刑警、银行行员和各路极道若头交换风声。^^{s1} 街区控制状态：{s2}^全大阪每周夜场保护费与分红总计：{reg1} 日元/周^当前闇金十日一割欠款：{reg2} 日元
+mno_nightlife_buy_intel|向妈妈桑花 300 日元买地下情报（追踪追杀组与敌对干事动向）。
+mno_nightlife_bottle_service|请兄弟们在 VIP 包厢开三得利威士忌（400 日元：全队士气 +15，主角回满血）。
+mno_nightlife_demand_mikajime|强行立规矩收保护费（みかじめ料：立得 500 日元，此后 800 日元/周；非己方城会招惹府警）。
+mno_nightlife_invest_club|斥资 2,000 日元入股夜总会当幕后老板（1,100 日元/周合法分红，城镇关系 +3，声望 +5）。
+mno_nightlife_goto_yamikin|上楼结清闇金十日一割债务。
+mno_nightlife_leave|走出包厢，回到霓虹街头。

@@ -44,6 +44,7 @@ mods_active = [
 	"rvr",
 	"yakuza_troops",
 	"yakuza_story",
+	"yakuza_nightlife",
 	"yakuza_text"
 ]
 

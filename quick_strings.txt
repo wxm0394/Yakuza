@@ -1,4 +1,4 @@
-4663
+4675
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4662,3 +4662,15 @@ qstr_STORYLINE_COMPLETE:_Ya STORYLINE_COMPLETE:_Yami-kin_debt_cleared!_+5,000_ye
 qstr_STORYLINE_COMPLETE:_Yam STORYLINE_COMPLETE:_Yami-kin_debt_cleared!_+5,000_yen,_+15_Renown,_Mossberg_930_+_ammo,_Dokajan_Jacket,_+10_Nishinari_Union_relation.
 qstr_OSAKA_1993:_Crew_ass OSAKA_1993:_Crew_assembled!_(+800_XP,_+1,000_yen)._ALERT:_Kurogane_Finance_Hit_Squad_has_spotted_you_on_the_road!
 qstr_OSAKA_1993:_Kurogane OSAKA_1993:_Kurogane_Hit_Squad_eliminated!_(+2,000_XP)._You_seized_the_Toichi_Debt_Ledger_--_enter_any_town_to_meet_Aniki_Kenji!
+qstr_Silent_Partner_Club_ Silent_Partner_Club_Stake_(1,100_yen/week)
+qstr_Mikajime_ryo_Protect Mikajime-ryo_Protection_Racket_(800_yen/week)
+qstr_Unclaimed_District Unclaimed_District
+qstr_MAMA_SAN_INTEL:_Kuro MAMA-SAN_INTEL:_Kurogane_Finance_Hit_Squad_({reg4}_armed_men)_was_just_spotted_{reg3}_km_from_here!
+qstr_MAMA_SAN_INTEL:_Yami MAMA-SAN_INTEL:_Yami-kin_Debt_Collectors_({reg4}_enforcers)_are_prowling_{reg3}_km_from_here!
+qstr_MAMA_SAN_INTEL:_{s5} MAMA-SAN_INTEL:_{s5}_({reg5}_crew)_was_last_seen_moving_{reg6}_km_outside_this_district._(+120_XP)
+qstr_MAMA_SAN_INTEL:_The_ MAMA-SAN_INTEL:_The_streets_around_here_are_quiet_tonight_--_no_major_syndicate_patrols_nearby._(+120_XP)
+qstr_NIGHTLIFE:_Your_crew NIGHTLIFE:_Your_crew_unwinds_in_the_VIP_booth._Party_morale_+15_and_your_health_is_restored!
+qstr_MIKAJIME_RYO:_You_le MIKAJIME-RYO:_You_leaned_on_the_district_clubs._Collected_500_yen_upfront_(+800_yen/week)._Osaka_Police_relation_-2.
+qstr_MIKAJIME_RYO:_As_bos MIKAJIME-RYO:_As_boss_of_this_turf,_you_secured_500_yen_upfront_and_800_yen/week_in_protection_fees.
+qstr_CABARET_STAKE:_You_b CABARET_STAKE:_You_became_silent_partner_of_this_district's_premier_club!_+1,100_yen/week_clean_income,_+5_Renown.
+qstr_WEEKLY_MIKAJIME_RYO_ WEEKLY_MIKAJIME-RYO_&_CABARET_INCOME:_+{reg1}_yen_collected_from_{reg2}_Osaka_districts!

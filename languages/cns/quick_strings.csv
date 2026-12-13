@@ -728,3 +728,15 @@ qstr_Troop_ratio_bar:|战场兵力对比条：
 qstr_Decapitation:|斩首特效：
 qstr_Cheat_mode:|作弊菜单模式：
 qstr_{reg0}_parties_remov|已从大地图移除 {reg0} 支队伍。
+qstr_Silent_Partner_Club_|幕后入股夜总会（1,100 日元/周）
+qstr_Mikajime_ryo_Protect|已立规矩收保护费（800 日元/周）
+qstr_Unclaimed_District|尚未插旗
+qstr_MAMA_SAN_INTEL:_Kuro|【妈妈桑情报】黑金金融追杀组（{reg4} 名武装打手）刚在距离此地 {reg3} 公里处露面！
+qstr_MAMA_SAN_INTEL:_Yami|【妈妈桑情报】闇金催收队（{reg4} 名催收打手）正在距离此地 {reg3} 公里处搜寻你的行踪！
+qstr_MAMA_SAN_INTEL:_{s5}|【妈妈桑情报】{s5}（{reg5} 人）最后一次被目击出现在距离本街区 {reg6} 公里外。（+120 经验）
+qstr_MAMA_SAN_INTEL:_The_|【妈妈桑情报】今晚附近街面风平浪静，周边没有大型敌对团伙活动。（+120 经验）
+qstr_NIGHTLIFE:_Your_crew|【夜场犒劳】兄弟们在 VIP 包厢痛饮一番，全队士气 +15，你的体力已完全恢复！
+qstr_MIKAJIME_RYO:_You_le|【みかじめ料】你向本街区夜店立下规矩，当场收得 500 日元（此后每周 800 日元）。大阪府警关系 -2。
+qstr_MIKAJIME_RYO:_As_bos|【みかじめ料】作为本地话事人，你稳妥收下 500 日元首期保护费，此后每周入账 800 日元。
+qstr_CABARET_STAKE:_You_b|【夜总会入股】你已成为本区头牌俱乐部的幕后股东！每周稳定分红 1,100 日元，声望 +5。
+qstr_WEEKLY_MIKAJIME_RYO_|【每周夜场结算】本周从大阪 {reg2} 个街区共收齐保护费与夜总会分红 +{reg1} 日元！
