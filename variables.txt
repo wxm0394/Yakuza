@@ -1911,3 +1911,5 @@ g_yamikin_collector_party
 g_cstm_choose_troop_tree
 g_osaka_story_stage
 g_osaka_hit_squad_party
+g_player_renown
+g_osaka_diplomacy_init
