@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Gang of Nishinariku ModMerger: 1993 Osaka/Kansai names for 15 towns / 9 castles / 13 villages
+"""Gang of Nishinariku ModMerger: 1993 Osaka/Kansai/Japan names for 16 towns / 9 castles / 13 villages
 (preserving all Dickplomacy map coords and keeping remaining medieval settlements with Native names)."""
 
 PARTY_RENAME = {'castle_1': 'Nishinomiya',
@@ -18,6 +18,7 @@ PARTY_RENAME = {'castle_1': 'Nishinomiya',
  'town_12': 'Higashiosaka (Fuse)',
  'town_13': 'Kyoto (Gion)',
  'town_14': 'Wakayama (Port)',
+ 'town_15': 'Yokohama (Kannai)',
  'town_19': 'Tennoji (Shinsekai)',
  'town_2': 'Kobe (Sannomiya)',
  'town_3': 'Suita (Senri)',

@@ -1,5 +1,5 @@
 soundsfile version 3
-440
+968
  drum_3.ogg 769
  tutorial_1.ogg 1793
  tutorial_2.ogg 1793
@@ -440,7 +440,535 @@ soundsfile version 3
  zombie_teacher_yawns.ogg 2560
  zombie_teacher_moans.ogg 2560
  zombies_moaning_at_gas_station.ogg 2560
-223
+ rvr/UI/rvr_click.wav 257
+ rvr/Root/rvr_silence.ogg 1937
+ rvr/Items/rvr_swing_uni_01.ogg 1312
+ rvr/Items/rvr_swing_uni_02.ogg 1312
+ rvr/Items/rvr_swing_uni_03.ogg 1312
+ rvr/Human/rvr_step_01.wav 272
+ rvr/Human/rvr_step_02.wav 272
+ rvr/Human/rvr_step_03.wav 272
+ rvr/Human/rvr_step_04.wav 272
+ rvr/Human/rvr_jump_end.wav 1424
+ rvr/Human/state/rvr_man_heavy_breath_01.wav 304
+ rvr/Human/state/rvr_man_heavy_breath_02.wav 304
+ rvr/Human/state/rvr_man_heavy_breath_03.wav 304
+ rvr/Human/state/rvr_man_heavy_breath_04.wav 304
+ rvr/Human/state/rvr_man_heavy_breath_05.wav 304
+ rvr/Human/rvr_man_hit_fist_01.wav 2640
+ rvr/Human/rvr_man_hit_fist_02.wav 2640
+ rvr/Human/rvr_man_hit_fist_03.wav 2640
+ rvr/Human/rvr_man_hit_fist_04.wav 2640
+ rvr/Human/rvr_man_hit_fist_05.wav 2640
+ rvr/Human/rvr_man_hit_fist_06.wav 2640
+ rvr/Human/rvr_man_hit_fist_07.wav 2640
+ rvr/Human/rvr_man_hit_fist_08.wav 2640
+ rvr/Human/rvr_man_talk_m01.ogg 1360
+ rvr/Human/rvr_man_talk_m02.ogg 1360
+ rvr/Human/rvr_dummy_talk_m01.ogg 1360
+ rvr/Human/rvr_dummy_talk_s01.ogg 1360
+ rvr/Human/rvr_man_talk_hello_reply_01.ogg 1360
+ rvr/Human/rvr_man_talk_hello_reply_02.ogg 1360
+ rvr/Human/rvr_man_talk_hello_reply_03.ogg 1360
+ rvr/Human/rvr_man_talk_l01.ogg 848
+ rvr/Human/rvr_man_outgoing_hello_02.ogg 848
+ rvr/Human/rvr_want_drink_hobo.ogg 848
+ rvr/Human/rvr_want_drink_worker.ogg 1360
+ rvr/Human/rvr_dummy_talk_l01.ogg 848
+ rvr/City/rvr_city_underground_road.wav 851
+ rvr/City/rvr_door_creak_01.wav 608
+ rvr/City/rvr_door_creak_02.wav 608
+ rvr/City/rvr_door_creak_03.wav 608
+ rvr/City/rvr_door_unlock.ogg 608
+ rvr/City/rvr_door_lock.ogg 608
+ rvr/Items/rvr_metal_squeak_01.wav 608
+ rvr/Items/rvr_metal_squeak_02.wav 608
+ rvr/Items/bills/rvr_bill1_e.ogg 2657
+ rvr/Items/bills/rvr_bill5_e.ogg 2657
+ rvr/Items/bills/rvr_bill20_e.ogg 2657
+ rvr/Items/bills/rvr_cent25_e.ogg 2657
+ rvr/Items/bills/rvr_bill_q.ogg 2657
+ rvr/City/rvr_door_flat_cl_75ms_light.ogg 1376
+ rvr/City/rvr_door_flat_op_175ms_light.ogg 1376
+ rvr/City/rvr_door_flat_op_90ms_hard.ogg 1376
+ rvr/City/rvr_door_room_op_85ms_light.ogg 608
+ rvr/City/rvr_door_room_cl_100ms_light.ogg 1376
+ rvr/City/rvr_door_lock_fail_open.ogg 864
+ rvr/City/rvr_door_metal_1s_01.wav 864
+ rvr/City/rvr_door_metal_3s_01.wav 864
+ rvr/City/rvr_door_metal_2s_02.wav 864
+ rvr/City/rvr_door_cell_open_01.ogg 1376
+ rvr/City/rvr_door_cell_close_01.ogg 1376
+ rvr/Items/rvr_tape_rip.ogg 1376
+ rvr/City/rvr_door_force_cops_01.ogg 1888
+ rvr/City/rvr_door_force_cops_02.ogg 1888
+ rvr/City/rvr_door_force_cops_03.ogg 1888
+ rvr/Items/rvr_put_in_pot.wav 608
+ rvr/Items/rvr_put_sugar.ogg 1120
+ rvr/Items/rvr_trash_throw.wav 1120
+ rvr/Items/rvr_bucket_drop.wav 1120
+ rvr/Items/rvr_water_boiler_no_water_loop.ogg 610
+ rvr/Items/rvr_metal_turn_on.ogg 1376
+ rvr/Items/rvr_metal_turn_off.wav 1376
+ rvr/Items/rvr_bottled.wav 608
+ rvr/Human/rvr_man_hands_happy.wav 608
+ rvr/Human/rvr_man_hands_hello.ogg 608
+ rvr/Human/rvr_man_angry_01.wav 608
+ rvr/Items/rvr_pot_loop.ogg 354
+ rvr/Items/rvr_radio_news_neutral.ogg 1008
+ rvr/Items/rvr_radio_gypsy_02.ogg 1008
+ rvr/Items/rvr_radio_bei_mir_bist_du_schn.ogg 1008
+ rvr/Items/rvr_radio_strangers_in_the_night.ogg 1008
+ rvr/Items/rvr_radio_big_spender.ogg 1008
+ rvr/Items/rvr_radio_bo_carter_lets_get_drunk_again.ogg 1008
+ rvr/Items/rvr_radio_sylvia_syms_comes_love.ogg 2032
+ rvr/Items/rvr_radio_nobody_knows_you_when_youre_down_and_out.ogg 1008
+ rvr/Items/rvr_radio_blues_en_mineur.ogg 1008
+ rvr/Items/rvr_radio_korobeiniki.ogg 1008
+ rvr/Items/rvr_radio_sylvia_symsfortune_teller_cookies.ogg 2032
+ rvr/Items/rvr_radio_gonna_hands.ogg 1008
+ rvr/Items/rvr_radio_come_on_home.ogg 1008
+ rvr/Items/rvr_radio_guy_paquinet.ogg 1008
+ rvr/Items/rvr_radio_smoke_gets_in_your_eyes.ogg 2032
+ rvr/Items/rvr_radio_news.wav 1049256
+ rvr/Items/rvr_radio_found.ogg 1376
+ rvr/Items/rvr_radio_searching_01.ogg 1376
+ rvr/Items/rvr_radio_searching_02.ogg 1376
+ rvr/Items/rvr_phone_puton.ogg 1360
+ rvr/Items/rvr_phone_putdown.ogg 1360
+ rvr/Items/rvr_phone_disk_turn.ogg 2609
+ rvr/Items/rvr_phone_disk_loop.ogg 2579
+ rvr/Items/rvr_phone_disk_stopped.ogg 2641
+ rvr/Items/rvr_phone_noise.ogg 1360
+ rvr/Items/rvr_phone_dial_tone_loop.ogg 2579
+ rvr/Items/rvr_phone_dial_tone.ogg 2577
+ rvr/Items/rvr_phone_busy_loop.ogg 1363
+ rvr/Items/rvr_phone_hello.ogg 1360
+ rvr/Items/rvr_phone_cant_wait.ogg 1360
+ rvr/Items/rvr_phone_ok_fine.ogg 1360
+ rvr/Items/rvr_phone_dummy_talk_m01.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_01.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_02.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_03.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_04.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_05.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_06.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_07.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_08.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_09.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_10.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_11.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_12.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_neutral_13.ogg 1872
+ rvr/Human/call/rvr_voice_call_01_angry_01.ogg 1872
+ rvr/City/rvr_splash_go_out.ogg 1952
+ rvr/Items/rvr_pot_down.ogg 608
+ rvr/Items/rvr_stove_power.wav 608
+ rvr/Items/rvr_stove_pull_bottle.ogg 1632
+ rvr/Items/rvr_irontine_hit_02.wav 608
+ rvr/Items/rvr_irontine_hit_03.wav 608
+ rvr/Items/rvr_irontine_hit_04.wav 608
+ rvr/Items/rvr_hit_knife_01.ogg 1120
+ rvr/Items/rvr_hit_knife_02.ogg 1120
+ rvr/Items/rvr_hit_knife_03.ogg 1120
+ rvr/Items/rvr_open_knife_01.ogg 1120
+ rvr/Items/rvr_close_knife_01.ogg 1120
+ rvr/Items/rvr_irontine_hit_01.wav 608
+ rvr/Items/rvr_irontine_hit_box_bottles_01.ogg 608
+ rvr/Items/rvr_irontine_hit_box_bottles_02.ogg 608
+ rvr/Items/rvr_irontine_hit_box_bottles_03.ogg 608
+ rvr/Items/rvr_box_drop.wav 864
+ rvr/Items/rvr_stove_loop_02.ogg 866
+ rvr/Items/rvr_stove_cooking_alco_loop.ogg 1376
+ rvr/Items/rvr_fan_loop_01.ogg 866
+ rvr/Items/rvr_kitchen_items.ogg 608
+ rvr/Items/rvr_coca_toilet.ogg 1888
+ rvr/Items/rvr_plunger.ogg 1376
+ rvr/Items/coins/rvr_coin_hand_e_01.ogg 865
+ rvr/Items/coins/rvr_coin_push_01.wav 865
+ rvr/Items/coins/rvr_coin_push_02.wav 865
+ rvr/Items/coins/rvr_coin_push_03.wav 865
+ rvr/Items/coins/rvr_coin_push_04.wav 865
+ rvr/Items/coins/rvr_coin_counting_01.ogg 865
+ rvr/Items/coins/rvr_coin_counting_02.ogg 865
+ rvr/Items/coins/rvr_coin_counting_03.ogg 865
+ rvr/Items/coins/rvr_coin_counting_04.ogg 865
+ rvr/Items/rvr_drop_keys.wav 864
+ rvr/Items/rvr_hacksaw_01.ogg 864
+ rvr/Items/rvr_hacksaw_02.ogg 864
+ rvr/Items/rvr_hacksaw_03.ogg 864
+ rvr/Items/rvr_brooming_01.ogg 608
+ rvr/Items/rvr_brooming_02.ogg 608
+ rvr/Items/rvr_brooming_03.ogg 608
+ rvr/Items/rvr_antitoxic_react.ogg 1376
+ rvr/City/rvr_toilet_flush.wav 1120
+ rvr/City/rvr_door_knock_long.ogg 2288
+ rvr/City/rvr_door_knock_short.ogg 2288
+ rvr/City/rvr_door_ring.ogg 1776
+ rvr/City/rvr_phone_ring.wav 1632
+ rvr/Items/rvr_pour_coca.ogg 608
+ rvr/Items/rvr_pour_dry.wav 608
+ rvr/Items/rvr_pour_from_bottle.wav 608
+ rvr/Items/rvr_bottle_putdown.wav 1632
+ rvr/Items/rvr_drop_staff_ground_01.ogg 1120
+ rvr/Items/rvr_drop_staff_ground_02.ogg 1120
+ rvr/Items/rvr_drop_staff_ground_03.ogg 1120
+ rvr/Items/rvr_drop_staff_ground_04.ogg 1120
+ rvr/Items/rvr_drop_staff_table_01.ogg 1120
+ rvr/Items/rvr_drop_irontine.wav 864
+ rvr/Items/rvr_crate_destroy.ogg 1120
+ rvr/Items/rvr_glass_destroy.ogg 1120
+ rvr/Items/rvr_glass_break_01.wav 1376
+ rvr/Items/rvr_glass_break_02.wav 1376
+ rvr/Items/rvr_glass_break_03.wav 1376
+ rvr/Items/rvr_glass_break_04.wav 1376
+ rvr/Items/rvr_glass_cincin_01.wav 1376
+ rvr/Items/rvr_glass_cincin_02.wav 1376
+ rvr/Items/rvr_glass_cincin_03.wav 1376
+ rvr/Items/rvr_glass_cincin_04.wav 1376
+ rvr/Items/rvr_moneybank_roll.ogg 1120
+ rvr/Items/rvr_moneybank_roll_a.ogg 1120
+ rvr/Items/rvr_moneybank_roll_b.ogg 1120
+ rvr/Items/rvr_moneybank_roll_c.ogg 1120
+ rvr/Items/rvr_crate_open.ogg 1120
+ rvr/Items/rvr_bottle_cork_open.ogg 1376
+ rvr/Items/rvr_uni_pickup.ogg 1376
+ rvr/Human/rvr_man_belch_01.wav 1632
+ rvr/Human/rvr_man_belch_02.wav 1632
+ rvr/Human/rvr_man_belch_03.wav 1632
+ rvr/Human/rvr_man_eat_02.ogg 1376
+ rvr/Human/rvr_man_eat_hard_01.ogg 864
+ rvr/Human/rvr_man_drink.ogg 1376
+ rvr/Human/rvr_man_puke_01.wav 1376
+ rvr/Human/rvr_man_cough_01.wav 848
+ rvr/Human/rvr_man_slurp_01.wav 848
+ rvr/Human/rvr_man_slurp_02.wav 848
+ rvr/Human/rvr_man_spit_01.wav 1376
+ rvr/Human/rvr_man_spit_02.wav 1376
+ rvr/Human/rvr_man_spit_03.wav 1376
+ rvr/Human/rvr_man_no_no_no_01.wav 1376
+ rvr/Human/rvr_man_humph_01.wav 848
+ rvr/Human/rvr_man_humph_02.wav 848
+ rvr/Human/rvr_man_humph_03.wav 848
+ rvr/Human/rvr_man_humph_04.wav 848
+ rvr/Human/rvr_man_chew_strong_01.ogg 848
+ rvr/Human/rvr_man_chew_lite_01.ogg 848
+ rvr/Human/rvr_man_pain_01.wav 864
+ rvr/Human/rvr_man_groaning_1_2.wav 864
+ rvr/Human/rvr_man_groaning_1_3.wav 864
+ rvr/Human/rvr_man_groaning_3_2.wav 864
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_01.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_02.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_03.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_04.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_05.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_06.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_07.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_08.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_09.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_10.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_11.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_12.ogg 2656
+ rvr/Human/mumble/rvr_voice_mumble_01_neutral_13.ogg 2656
+ rvr/Human/allo/rvr_voice_call_01_allo_01.ogg 2656
+ rvr/Human/allo/rvr_voice_call_01_allo_02.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_neutral_01.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_neutral_02.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_neutral_03.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_neutral_04.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_neutral_01.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_neutral_02.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_neutral_03.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_neutral_04.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_neutral_01.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_neutral_02.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_neutral_03.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_neutral_04.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_angry_01.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_angry_03.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_angry_04.ogg 2656
+ rvr/Human/voice/01/rvr_snd_voice_01_angry_07.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_angry_01.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_angry_03.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_angry_04.ogg 2656
+ rvr/Human/voice/02/rvr_snd_voice_02_angry_07.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_angry_01.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_angry_03.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_angry_04.ogg 2656
+ rvr/Human/voice/03/rvr_snd_voice_03_angry_07.ogg 2656
+ rvr/Human/voice/01/rvr_man_talk_hello_reply_01.ogg 2656
+ rvr/Human/voice/02/rvr_man_talk_hello_reply_02.ogg 2656
+ rvr/Human/voice/03/rvr_man_talk_hello_reply_03.ogg 2656
+ rvr/Human/pain/rvr_pain_get_bullet_01.wav 1376
+ rvr/Human/pain/rvr_pain_get_bullet_02.wav 1376
+ rvr/Items/weapons/rvr_bullet_hit_wall_01.wav 1376
+ rvr/Items/weapons/rvr_bullet_hit_wall_02.wav 1376
+ rvr/Items/weapons/rvr_drop_unused_bullets.wav 1376
+ rvr/Items/rvr_drop_dice.ogg 1376
+ rvr/Items/rvr_dice_shuffle.ogg 1376
+ rvr/Items/rvr_drop_knife.ogg 1376
+ rvr/Items/rvr_broken_knife_01.ogg 1376
+ rvr/Items/weapons/rvr_revolver_bullet_put_in.wav 1376
+ rvr/Items/weapons/rvr_revolver_bullets.wav 1376
+ rvr/Items/weapons/rvr_revolver_click_01.wav 1376
+ rvr/Items/weapons/rvr_revolver_cock_01.wav 1376
+ rvr/Items/weapons/rvr_revolver_cock_02.wav 1376
+ rvr/Items/weapons/rvr_revolver_fire_04.wav 3824
+ rvr/Items/weapons/rvr_revolver_fire_04_world.wav 3824
+ rvr/Items/weapons/rvr_revolver_drop.wav 1376
+ rvr/Items/weapons/rvr_revolver_fire_empty.wav 1376
+ rvr/Items/weapons/rvr_revolver_open.wav 1376
+ rvr/Items/weapons/rvr_revolver_roll.wav 1376
+ rvr/Items/rvr_unpack_01.ogg 1376
+ rvr/Items/rvr_zippo_open_01.ogg 1376
+ rvr/Items/rvr_zippo_fire_on.ogg 1376
+ rvr/Items/rvr_zippo_close_01.ogg 1376
+ rvr/Items/rvr_handcuffs_open.ogg 1376
+ rvr/Items/rvr_handcuffs_close.ogg 1376
+ rvr/Items/rvr_handcuffs_walk_01.ogg 304
+ rvr/Items/rvr_handcuffs_walk_02.ogg 304
+ rvr/Items/rvr_handcuffs_walk_03.ogg 304
+ rvr/Items/rvr_suitcase_unlock_01.ogg 864
+ rvr/Items/rvr_suitcase_unlock_02.ogg 864
+ rvr/Items/rvr_suitcase_lock_01.ogg 864
+ rvr/Items/rvr_suitcase_lock_02.ogg 864
+ rvr/Items/rvr_door_cell_pick_locker.ogg 864
+ rvr/Items/rvr_padlock_lock_01.ogg 864
+ rvr/Items/rvr_padlock_unlock_01.ogg 864
+ rvr/Human/hit/rvr_body_hit_razor_01.wav 1376
+ rvr/Human/hit/rvr_body_hit_razor_02.wav 1376
+ rvr/Human/hit/rvr_body_hit_razor_03.wav 1376
+ rvr/Human/hit/rvr_body_hit_fist_block_01.wav 1376
+ rvr/Human/hit/rvr_body_hit_fist_block_02.wav 1376
+ rvr/Human/hit/rvr_body_hit_fist_block_03.wav 1376
+ rvr/Human/hit/rvr_body_hit_fist_block_04.wav 1376
+ rvr/Human/rvr_man_bulgar_fight_17.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_16.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_15.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_14.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_13.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_12.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_11.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_10.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_09.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_08.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_07.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_06.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_05.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_04.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_03.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_02.ogg 1376
+ rvr/Human/rvr_man_bulgar_fight_01.ogg 1376
+ rvr/Human/rvr_man_blow_off_01.ogg 1376
+ rvr/Human/rvr_man_blow_off_02.ogg 1376
+ rvr/Human/rvr_man_blow_off_03.ogg 1376
+ rvr/Human/rvr_man_blow_off_04.ogg 1376
+ rvr/Human/rvr_man_blow_off_05.ogg 1376
+ rvr/Human/rvr_man_pulse_low_01.ogg 1377
+ rvr/Human/rvr_man_pulse_low_echo_01.ogg 1377
+ rvr/Human/rvr_man_hard_breath_01.ogg 1376
+ rvr/Human/rvr_man_breath_fist_01.ogg 1376
+ rvr/Human/rvr_man_breath_fist_02.ogg 1376
+ rvr/Human/rvr_man_breath_fist_03.ogg 1376
+ rvr/Human/rvr_man_breath_fist_04.ogg 1376
+ rvr/Human/rvr_man_breath_fist_05.ogg 1376
+ rvr/Human/hit/rvr_body_hit_knuckles_01.wav 1376
+ rvr/Human/hit/rvr_body_hit_knuckles_02.wav 1376
+ rvr/Human/hit/rvr_body_hit_knuckles_03.wav 1376
+ rvr/Human/hit/rvr_body_hit_knuckles_04.wav 1376
+ rvr/Human/hit/rvr_body_punch_01.wav 1376
+ rvr/Human/hit/rvr_body_punch_02.wav 1376
+ rvr/Human/hit/rvr_body_punch_03.wav 1376
+ rvr/Human/hit/rvr_body_punch_04.wav 1376
+ rvr/Human/hit/rvr_wpn_impact_knife_01.wav 1376
+ rvr/Human/hit/rvr_wpn_impact_knife_02.wav 1376
+ rvr/Human/hit/rvr_wpn_impact_knife_03.wav 1376
+ rvr/Human/hit/rvr_wpn_impact_knife_04.wav 1376
+ rvr/Human/hit/rvr_wpn_impact_club_01.wav 1376
+ rvr/Human/hit/rvr_wpn_impact_club_02.wav 1376
+ rvr/Human/hit/rvr_wpn_impact_club_03.wav 1376
+ rvr/Items/rvr_clothes_rummage_01.wav 1376
+ rvr/Items/rvr_newspaper_01.wav 1376
+ rvr/Items/rvr_cabinet_stamp_01.wav 1376
+ rvr/Items/rvr_cabinet_attach_01.wav 1376
+ rvr/Items/rvr_code_forward_01.wav 1376
+ rvr/Items/rvr_code_backward_01.wav 1376
+ rvr/Items/rvr_newspaper_turn_01.wav 1376
+ rvr/Items/rvr_clothes_rummage_02.wav 1376
+ rvr/Items/rvr_drop_plastic_empty_01.wav 1376
+ rvr/Items/rvr_drop_plastic_empty_02.wav 1376
+ rvr/Items/rvr_drop_plastic_01.wav 1376
+ rvr/Items/rvr_drop_plastic_02.wav 1376
+ rvr/Human/pain/rvr_pain_get_blunt_01.wav 1376
+ rvr/Human/pain/rvr_pain_get_blunt_02.wav 1376
+ rvr/Human/pain/rvr_pain_get_blunt_03.wav 1376
+ rvr/Human/pain/rvr_pain_get_blunt_04.wav 1376
+ rvr/City/drunker/rvr_city_drunker_song.ogg 1123
+ rvr/City/drunker/rvr_city_drunker_1_1.wav 1121
+ rvr/City/drunker/rvr_city_drunker_1_2.wav 1121
+ rvr/City/drunker/rvr_city_drunker_1_3.wav 1121
+ rvr/City/talk/rvr_worker_talk_01.ogg 867
+ rvr/City/talk/rvr_worker_talk_02.ogg 867
+ rvr/City/talk/rvr_worker_talk_03.ogg 867
+ rvr/City/talk/rvr_worker_talk_04.ogg 867
+ rvr/City/talk/rvr_worker_talk_05.ogg 867
+ rvr/City/talk/rvr_man_talk_neutral_outside_01.ogg 867
+ rvr/City/talk/rvr_man_talk_neutral_inside_01.ogg 611
+ rvr/City/talk/rvr_man_talk_happy_inside_01.ogg 611
+ rvr/City/talk/rvr_woman_talk_angry_inside_01.ogg 611
+ rvr/City/talk/rvr_woman_talk_neutral_inside_01.ogg 611
+ rvr/City/talk/rvr_woman_talk_happy_inside_01.ogg 611
+ rvr/City/amb/rvr_man_screams_loop_01.ogg 611
+ rvr/City/amb/rvr_house_baby_cry_loop_01.ogg 611
+ rvr/City/amb/rvr_house_baby_cry_loop_02.ogg 611
+ rvr/City/amb/rvr_house_wash_clothes_loop_01.ogg 611
+ rvr/City/amb/rvr_house_family_talking_loop_01.ogg 611
+ rvr/City/amb/rvr_house_rummage_loop_01.ogg 611
+ rvr/City/amb/rvr_house_pouring_loop_01.ogg 611
+ rvr/City/amb/rvr_house_bed_bouncing_loop_01.ogg 611
+ rvr/City/amb/rvr_house_children_laugh_01.ogg 611
+ rvr/City/amb/rvr_house_phone_rings_loop_01.ogg 611
+ rvr/City/amb/rvr_city_pappy_howling_loop_01.ogg 611
+ rvr/City/amb/rvr_house_fight_loop_01.ogg 611
+ rvr/City/service/rvr_communal_kitchen_01.ogg 611
+ rvr/City/entmt/rvr_city_standup_show.ogg 611
+ rvr/City/talk/rvr_city_whispering_men_01.ogg 611
+ rvr/City/talk/rvr_man_talk_angry_outside_01.ogg 1635
+ rvr/City/talk/rvr_man_talk_happy_outside_01.ogg 1635
+ rvr/City/talk/rvr_city_men_laughing_loop_01.ogg 1635
+ rvr/City/talk/rvr_woman_talk_angry_outside_01.ogg 1123
+ rvr/City/talk/rvr_woman_talk_neutral_outside_01.ogg 1123
+ rvr/City/talk/rvr_woman_talk_happy_outside_01.ogg 1123
+ rvr/City/voice/rvr_man_out_of_breath_01.ogg 1633
+ rvr/City/voice/rvr_man_spitting_01.ogg 1633
+ rvr/City/voice/rvr_man_straining_loop_01.ogg 1633
+ rvr/City/voice/rvr_man_nightmare_in_sleep_01.ogg 1633
+ rvr/City/voice/rvr_man_moans_loop_01.ogg 1633
+ rvr/City/voice/rvr_man_whistle_01.ogg 1120
+ rvr/City/voice/rvr_man_whistle_02.ogg 1120
+ rvr/City/voice/rvr_man_groaning_in_sleep_loop_01.ogg 1379
+ rvr/City/voice/rvr_man_groaning_in_sleep_loop_02.ogg 1379
+ rvr/City/amb/rvr_priest_riciting_loop_01.ogg 1379
+ rvr/City/talk/rvr_police_yells_hold_up_01.ogg 1633
+ rvr/City/service/rvr_city_train_station_announce_loop_01.ogg 1123
+ rvr/City/service/rvr_city_manual_typewriter_loop_01.ogg 1123
+ rvr/City/service/rvr_city_teletype_machine_loop_01.ogg 1123
+ rvr/City/service/rvr_city_police_loop_01.ogg 1123
+ rvr/City/amb/rvr_city_car_pass_by_01.ogg 1889
+ rvr/City/amb/rvr_world_train_pass_by_fast_01.ogg 1889
+ rvr/City/amb/rvr_world_train_start_13s_01.ogg 2145
+ rvr/City/amb/rvr_world_train_start_loop_02.ogg 2547
+ rvr/City/amb/rvr_world_train_start_loop_03.ogg 3315
+ rvr/City/amb/rvr_world_train_start_loop_04.ogg 3315
+ rvr/City/amb/rvr_world_train_moving_fast_loop_01.ogg 2803
+ rvr/City/amb/rvr_world_train_whistle_01.ogg 1121
+ rvr/City/amb/rvr_world_train_whistle_02.ogg 1121
+ rvr/City/amb/rvr_city_man_and_dog_fun_loop_01.ogg 1889
+ rvr/City/amb/rvr_dog_lapping_loop_01.ogg 1889
+ rvr/City/amb/rvr_dog_whimpering_loop_01.ogg 1889
+ rvr/City/amb/rvr_city_dog_barking_01.ogg 1889
+ rvr/City/amb/rvr_city_dog_barking_02.ogg 1889
+ rvr/City/amb/rvr_city_dog_growling_01.ogg 1889
+ rvr/City/amb/rvr_city_dog_growling_02.ogg 1889
+ rvr/City/amb/rvr_city_dog_growling_03.ogg 1889
+ rvr/City/amb/rvr_city_car_service_loop_01.ogg 1891
+ rvr/City/amb/rvr_city_car_service_loop_02.ogg 1891
+ rvr/City/amb/rvr_noisy_trading_place_loop_01.ogg 1123
+ rvr/City/industry/rvr_city_factory_loop_01.ogg 2403
+ rvr/City/industry/rvr_city_factory_loop_02.ogg 2403
+ rvr/City/amb/rvr_bld_rummage_rand_01.ogg 1121
+ rvr/City/amb/rvr_bld_rummage_rand_02.ogg 1121
+ rvr/City/amb/rvr_bld_rummage_rand_03.ogg 1121
+ rvr/City/amb/rvr_bld_rummage_rand_04.ogg 1121
+ rvr/City/amb/rvr_bld_rummage_rand_05.ogg 1121
+ rvr/City/amb/rvr_bld_rummage_rand_06.wav 1121
+ rvr/City/worker/rvr_city_building_rummage_loop_01.ogg 1379
+ rvr/City/worker/rvr_city_building_rummage_loop_02.ogg 1379
+ rvr/City/worker/rvr_city_building_rummage_loop_03.ogg 1379
+ rvr/City/worker/rvr_city_building_rummage_loop_04.ogg 1379
+ rvr/City/amb/rvr_city_traffic_jam_01.ogg 1123
+ rvr/City/worker/rvr_sweeping_01.ogg 1123
+ rvr/City/worker/rvr_sweeping_02.ogg 1123
+ rvr/City/worker/rvr_jackhammer_loop_01.ogg 1123
+ rvr/City/amb/rvr_amb_city_work_01.wav 1121
+ rvr/City/amb/rvr_amb_city_work_03.wav 1121
+ rvr/City/amb/rvr_amb_city_work_04.wav 1121
+ rvr/City/amb/rvr_amb_city_work_05.wav 1121
+ rvr/City/amb/rvr_amb_city_work_06.wav 1121
+ rvr/City/amb/rvr_amb_city_work_07.wav 1121
+ rvr/City/amb/rvr_amb_city_work_08.wav 1121
+ rvr/City/amb/rvr_amb_city_work_09.wav 1121
+ rvr/City/amb/rvr_amb_city_work_10.wav 1121
+ rvr/City/animals/rvr_cat_meow_01.ogg 1121
+ rvr/City/objects/rvr_window_hide_01.ogg 1121
+ rvr/City/objects/rvr_window_unhide_01.ogg 1121
+ rvr/City/objects/rvr_bld_window_pulse_01.ogg 1121
+ rvr/City/objects/rvr_bld_window_pulse_02.ogg 1121
+ rvr/City/animals/rvr_ravens_loop_01.ogg 1123
+ rvr/City/animals/rvr_cat_meow_03.wav 1121
+ rvr/City/animals/rvr_cat_meow_02.wav 1121
+ rvr/City/amb/rvr_harmony_loop_01.ogg 1123
+ rvr/City/music/rvr_city_music_fox_fairy.ogg 1123
+ rvr/City/music/rvr_city_music_accordeon_loop_01.ogg 1123
+ rvr/City/music/rvr_city_music_accordeon_loop_02.ogg 1123
+ rvr/City/music/rvr_city_music_saxophone_bad_loop_01.ogg 1123
+ rvr/City/music/rvr_gary_davis_i_heard_the_angels_singing.ogg 1122
+ rvr/City/objects/rvr_car_horn_01.ogg 1121
+ rvr/City/objects/rvr_car_horn_02.ogg 1121
+ rvr/City/objects/rvr_car_horn_03.ogg 1121
+ rvr/City/objects/rvr_car_horn_04.ogg 1121
+ rvr/City/objects/rvr_car_engine_fail_01.ogg 1121
+ rvr/City/objects/rvr_vintage_camera_flash_01.ogg 1121
+ rvr/City/entmt/rvr_salon_01.ogg 1891
+ rvr/City/entmt/rvr_salon_02.ogg 1891
+ rvr/City/entmt/rvr_salon_03.ogg 1891
+ rvr/City/entmt/rvr_salon_04.ogg 1891
+ rvr/City/entmt/rvr_salon_05.ogg 1891
+ rvr/City/entmt/rvr_city_cinema_01.ogg 1121
+ rvr/City/entmt/rvr_city_cinema_02.ogg 1121
+ rvr/City/entmt/rvr_city_cinema_03.ogg 1121
+ rvr/City/events/rvr_city_biplane_pass_01.ogg 1121
+ rvr/City/drive/rvr_truck_stay_loop_01.wav 867
+ rvr/City/amb/rvr_city_electro_pole_loop_01.ogg 1121
+ rvr/City/amb/rvr_city_lamp_loop_01.ogg 1121
+ rvr/City/amb/rvr_fontain_loop_01.ogg 1123
+ rvr/City/service/rvr_city_service_bell_01.ogg 1121
+ rvr/City/service/rvr_city_service_shop_01.ogg 1891
+ rvr/City/amb/rvr_pedestrian_mall_loop_01.ogg 1891
+ rvr/City/walk/rvr_wk_steps_lp_01.wav 1123
+ rvr/City/walk/rvr_wk_steps_lp_02.wav 1123
+ rvr/City/walk/rvr_wk_steps_lp_03.wav 1123
+ rvr/City/walk/rvr_wk_steps_slow_lp_01.wav 1123
+ rvr/City/walk/rvr_wk_town_lp_01.wav 1123
+ rvr/City/walk/rvr_wk_whistle_01.wav 1121
+ rvr/World/entry/rvr_world_house_walk_in_01.ogg 1121
+ rvr/Human/pain/rvr_pain_get_cut_01.ogg 1376
+ rvr/Human/pain/rvr_pain_get_cut_02.ogg 1376
+ rvr/Human/pain/rvr_pain_get_cut_03.ogg 1376
+ rvr/Human/pain/rvr_pain_get_cut_04.ogg 1376
+ rvr/Human/pain/rvr_pain_get_cut_05.ogg 1376
+ rvr/Human/pain/rvr_pain_get_cut_06.ogg 1376
+ rvr/Human/pain/rvr_pain_get_bloody_02.wav 1376
+ rvr/Human/state/rvr_man_hunger_01.ogg 353
+ rvr/Human/state/rvr_man_hunger_02.ogg 353
+ rvr/Human/state/rvr_man_hunger_03.ogg 353
+ rvr/Human/state/rvr_man_hunger_04.ogg 353
+ rvr/Human/state/rvr_man_hunger_05.ogg 353
+ rvr/Human/state/rvr_man_hunger_06.ogg 353
+ rvr/Human/state/rvr_man_smoking_01.ogg 1376
+ rvr/Human/state/rvr_man_smoking_02.ogg 1376
+ rvr/Human/state/rvr_man_state_up_01.wav 608
+ rvr/Human/state/rvr_man_state_up_02.wav 608
+ rvr/Human/voice/laugh/rvr_man_laugh_01_1.wav 608
+ rvr/Human/voice/laugh/rvr_man_laugh_02_3.wav 608
+ rvr/Human/voice/laugh/rvr_man_laugh_03_3.wav 608
+ rvr/Human/voice/laugh/rvr_man_laugh_03_6.wav 608
+ rvr/Human/rvr_man_hand_search_01.wav 1376
+ rvr/Human/rvr_man_hand_search_02.wav 1376
+ rvr/City/rvr_truck_come_in.ogg 2656
+ rvr/City/rvr_truck_come_out.ogg 2656
+ rvr/City/rvr_truck_horn_01.ogg 1888
+713
 snd_click 769 1 0 0 
 snd_tutorial_1 1793 1 1 0 
 snd_tutorial_2 1793 1 2 0 
@@ -664,3 +1192,493 @@ snd_zombie_grunt 1120 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 4
 snd_zombie_grunt_long 2128 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
 snd_zombie_yell 2144 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
 snd_zombie_victory 2640 10 430 0 431 0 432 0 433 0 434 0 435 0 436 0 437 0 438 0 439 0 
+snd_rvr_click 257 1 440 0 
+snd_rvr_gong 1937 1 441 0 
+snd_rvr_quest_taken 1937 1 441 0 
+snd_rvr_quest_completed 1937 1 441 0 
+snd_rvr_quest_succeeded 1937 1 441 0 
+snd_rvr_quest_concluded 1937 1 441 0 
+snd_rvr_quest_failed 1937 1 441 0 
+snd_rvr_quest_cancelled 1937 1 441 0 
+snd_rvr_money_received 1697 1 441 0 
+snd_rvr_money_paid 2721 1 441 0 
+snd_rvr_sword_clash_1 2352 1 441 0 
+snd_rvr_sword_clash_2 0 1 441 0 
+snd_rvr_sword_clash_3 0 1 441 0 
+snd_rvr_sword_swing 1312 3 442 0 443 0 444 0 
+snd_rvr_footstep_grass 272 4 445 0 446 0 447 0 448 0 
+snd_rvr_footstep_wood 1552 1 441 0 
+snd_rvr_footstep_horse 2176 1 441 0 
+snd_rvr_footstep_horse_1b 2176 1 441 0 
+snd_rvr_footstep_horse_1f 2176 1 441 0 
+snd_rvr_footstep_horse_2b 2176 1 441 0 
+snd_rvr_footstep_horse_2f 2176 1 441 0 
+snd_rvr_footstep_horse_3b 2176 1 441 0 
+snd_rvr_footstep_horse_3f 2176 1 441 0 
+snd_rvr_footstep_horse_4b 2176 1 441 0 
+snd_rvr_footstep_horse_4f 2176 1 441 0 
+snd_rvr_footstep_horse_5b 2176 1 441 0 
+snd_rvr_footstep_horse_5f 2176 1 441 0 
+snd_rvr_jump_begin 1936 1 441 0 
+snd_rvr_jump_end 1424 1 449 0 
+snd_rvr_jump_begin_water 1168 1 441 0 
+snd_rvr_jump_end_water 1168 1 441 0 
+snd_rvr_horse_jump_begin 2192 1 441 0 
+snd_rvr_horse_jump_end 2192 1 441 0 
+snd_rvr_horse_jump_begin_water 1680 1 441 0 
+snd_rvr_horse_jump_end_water 1680 1 441 0 
+snd_rvr_release_bow 1280 1 441 0 
+snd_rvr_release_crossbow 256 1 441 0 
+snd_rvr_throw_javelin 1280 1 441 0 
+snd_rvr_throw_axe 1792 1 441 0 
+snd_rvr_throw_knife 1280 1 441 0 
+snd_rvr_throw_stone 1792 1 441 0 
+snd_rvr_reload_crossbow 768 1 441 0 
+snd_rvr_reload_crossbow_continue 1536 1 441 0 
+snd_rvr_pull_bow 1280 1 441 0 
+snd_rvr_pull_arrow 1280 1 441 0 
+snd_rvr_arrow_pass_by 112 1 441 0 
+snd_rvr_bolt_pass_by 112 1 441 0 
+snd_rvr_javelin_pass_by 112 1 441 0 
+snd_rvr_stone_pass_by 2416 1 441 0 
+snd_rvr_axe_pass_by 112 1 441 0 
+snd_rvr_knife_pass_by 112 1 441 0 
+snd_rvr_bullet_pass_by 112 1 441 0 
+snd_rvr_incoming_arrow_hit_ground 1904 1 441 0 
+snd_rvr_incoming_bolt_hit_ground 1904 1 441 0 
+snd_rvr_incoming_javelin_hit_ground 1904 1 441 0 
+snd_rvr_incoming_stone_hit_ground 1904 1 441 0 
+snd_rvr_incoming_axe_hit_ground 1904 1 441 0 
+snd_rvr_incoming_knife_hit_ground 1904 1 441 0 
+snd_rvr_incoming_bullet_hit_ground 1904 1 441 0 
+snd_rvr_outgoing_arrow_hit_ground 1904 1 441 0 
+snd_rvr_outgoing_bolt_hit_ground 1904 1 441 0 
+snd_rvr_outgoing_javelin_hit_ground 2672 1 441 0 
+snd_rvr_outgoing_stone_hit_ground 1904 1 441 0 
+snd_rvr_outgoing_axe_hit_ground 1904 1 441 0 
+snd_rvr_outgoing_knife_hit_ground 1904 1 441 0 
+snd_rvr_outgoing_bullet_hit_ground 1904 1 441 0 
+snd_rvr_draw_sword 1056 1 441 0 
+snd_rvr_put_back_sword 1040 1 441 0 
+snd_rvr_draw_greatsword 1056 1 441 0 
+snd_rvr_put_back_greatsword 1040 1 441 0 
+snd_rvr_draw_axe 1056 1 441 0 
+snd_rvr_put_back_axe 1040 1 441 0 
+snd_rvr_draw_greataxe 1056 1 441 0 
+snd_rvr_put_back_greataxe 1040 1 441 0 
+snd_rvr_draw_spear 1056 1 441 0 
+snd_rvr_put_back_spear 1040 1 441 0 
+snd_rvr_draw_crossbow 1056 1 441 0 
+snd_rvr_put_back_crossbow 1040 1 441 0 
+snd_rvr_draw_revolver 1056 1 441 0 
+snd_rvr_put_back_revolver 1040 1 441 0 
+snd_rvr_draw_dagger 1056 1 441 0 
+snd_rvr_put_back_dagger 1040 1 441 0 
+snd_rvr_draw_bow 1056 1 441 0 
+snd_rvr_put_back_bow 1040 1 441 0 
+snd_rvr_draw_shield 1056 1 441 0 
+snd_rvr_put_back_shield 1040 1 441 0 
+snd_rvr_draw_other 1056 1 441 0 
+snd_rvr_put_back_other 1040 1 441 0 
+snd_rvr_body_fall_small 2384 1 441 0 
+snd_rvr_body_fall_big 2144 1 441 0 
+snd_rvr_horse_body_fall_begin 2656 1 441 0 
+snd_rvr_horse_body_fall_end 2656 1 441 0 
+snd_rvr_hit_wood_wood 3184 1 441 0 
+snd_rvr_hit_metal_metal 2672 1 441 0 
+snd_rvr_hit_wood_metal 2672 1 441 0 
+snd_rvr_shield_hit_wood_wood 2416 1 441 0 
+snd_rvr_shield_hit_metal_metal 2672 1 441 0 
+snd_rvr_shield_hit_wood_metal 2672 1 441 0 
+snd_rvr_shield_hit_metal_wood 2672 1 441 0 
+snd_rvr_shield_broken 144 1 441 0 
+snd_rvr_man_hit 272 1 441 0 
+snd_rvr_man_die 2208 1 441 0 
+snd_rvr_woman_hit 112 1 441 0 
+snd_rvr_woman_die 2464 1 441 0 
+snd_rvr_woman_yell 2432 1 441 0 
+snd_rvr_hide 0 1 441 0 
+snd_rvr_unhide 0 1 441 0 
+snd_rvr_neigh 0 1 441 0 
+snd_rvr_gallop 1024 1 441 0 
+snd_rvr_battle 1024 1 441 0 
+snd_rvr_arrow_hit_body 64 1 441 0 
+snd_rvr_metal_hit_low_armor_low_damage 2384 1 441 0 
+snd_rvr_metal_hit_low_armor_high_damage 2384 1 441 0 
+snd_rvr_metal_hit_high_armor_low_damage 2384 1 441 0 
+snd_rvr_metal_hit_high_armor_high_damage 2384 1 441 0 
+snd_rvr_wooden_hit_low_armor_low_damage 2384 1 441 0 
+snd_rvr_wooden_hit_low_armor_high_damage 2384 1 441 0 
+snd_rvr_wooden_hit_high_armor_low_damage 2384 1 441 0 
+snd_rvr_wooden_hit_high_armor_high_damage 2384 1 441 0 
+snd_rvr_mp_arrow_hit_target 2545 1 441 0 
+snd_rvr_player_hit_by_arrow 2720 1 441 0 
+snd_rvr_pistol_shot 2720 1 441 0 
+snd_rvr_man_grunt 1120 1 441 0 
+snd_rvr_man_breath_hard 304 5 450 0 451 0 452 0 453 0 454 0 
+snd_rvr_man_stun 2096 1 441 0 
+snd_rvr_man_grunt_long 1888 1 441 0 
+snd_rvr_man_yell 2128 1 441 0 
+snd_rvr_man_warcry 848 1 441 0 
+snd_rvr_encounter_looters 2049 1 441 0 
+snd_rvr_encounter_bandits 2049 1 441 0 
+snd_rvr_encounter_farmers 2049 1 441 0 
+snd_rvr_encounter_sea_raiders 2049 1 441 0 
+snd_rvr_encounter_steppe_bandits 2049 1 441 0 
+snd_rvr_encounter_nobleman 2049 1 441 0 
+snd_rvr_encounter_vaegirs_ally 2049 1 441 0 
+snd_rvr_encounter_vaegirs_neutral 2049 1 441 0 
+snd_rvr_encounter_vaegirs_enemy 2049 1 441 0 
+snd_rvr_sneak_town_halt 1 1 441 0 
+snd_rvr_horse_walk 1328 1 441 0 
+snd_rvr_horse_trot 1600 1 441 0 
+snd_rvr_horse_canter 1856 1 441 0 
+snd_rvr_horse_gallop 2128 1 441 0 
+snd_rvr_horse_breath 1040 1 441 0 
+snd_rvr_horse_snort 528 1 441 0 
+snd_rvr_horse_low_whinny 3072 1 441 0 
+snd_rvr_block_fist 0 1 441 0 
+snd_rvr_man_hit_blunt_weak 2640 8 455 0 456 0 457 0 458 0 459 0 460 0 461 0 462 0 
+snd_rvr_man_hit_blunt_strong 2640 8 455 0 456 0 457 0 458 0 459 0 460 0 461 0 462 0 
+snd_rvr_man_hit_pierce_weak 2640 8 455 0 456 0 457 0 458 0 459 0 460 0 461 0 462 0 
+snd_rvr_man_hit_pierce_strong 2640 8 455 0 456 0 457 0 458 0 459 0 460 0 461 0 462 0 
+snd_rvr_man_hit_cut_weak 2640 8 455 0 456 0 457 0 458 0 459 0 460 0 461 0 462 0 
+snd_rvr_man_hit_cut_strong 2640 8 455 0 456 0 457 0 458 0 459 0 460 0 461 0 462 0 
+snd_rvr_man_victory 2640 1 441 0 
+snd_rvr_fire_loop 1174 1 441 0 
+snd_rvr_torch_loop 1174 1 441 0 
+snd_rvr_dummy_hit 144 1 441 0 
+snd_rvr_dummy_destroyed 144 1 441 0 
+snd_rvr_gourd_destroyed 144 1 441 0 
+snd_rvr_cow_moo 2193 1 441 0 
+snd_rvr_cow_slaughter 2193 1 441 0 
+snd_rvr_distant_dog_bark 2097 1 441 0 
+snd_rvr_distant_owl 2353 1 441 0 
+snd_rvr_distant_chicken 2097 1 441 0 
+snd_rvr_distant_carpenter 817 1 441 0 
+snd_rvr_distant_blacksmith 1073 1 441 0 
+snd_rvr_arena_ambiance 899 1 441 0 
+snd_rvr_town_ambiance 899 1 441 0 
+snd_rvr_your_flag_taken 2721 1 441 0 
+snd_rvr_enemy_flag_taken 2721 1 441 0 
+snd_rvr_flag_returned 2721 1 441 0 
+snd_rvr_team_scored_a_point 2721 1 441 0 
+snd_rvr_enemy_scored_a_point 2721 1 441 0 
+snd_release_crossbow_medium 1280 1 441 0 
+snd_release_crossbow_far 1280 1 441 0 
+snd_bullet_hit_body 1280 1 441 0 
+snd_player_hit_by_bullet 1280 1 441 0 
+snd_rvr_gun_single_aim_fire_revolver 2288 1 441 0 
+snd_rvr_gun_single_aim_reload_revolver 848 1 441 0 
+snd_rvr_gun_single_ammo_put 848 1 441 0 
+snd_rvr_gun_single_ammo_start_drop_unused 848 1 441 0 
+snd_rvr_gun_single_ammo_start_open 848 1 441 0 
+snd_rvr_gun_single_ammo_stop 848 1 441 0 
+snd_rvr_loop_end 4082 1 441 0 
+snd_man_talk_m 1360 2 463 0 464 0 
+snd_man_talk_m_italiano 1360 2 465 0 466 0 
+snd_man_talk_m_cigano 1360 3 467 0 468 0 469 0 
+snd_man_talk_l 848 1 470 0 
+snd_man_outgoing_hello 848 1 471 0 
+snd_man_want_drink_hobo 848 1 472 0 
+snd_man_want_drink_worker 1360 1 473 0 
+snd_man_want_drink_gangster 1360 1 441 0 
+snd_dummy_talk_s 848 1 466 0 
+snd_dummy_talk_m 848 1 465 0 
+snd_dummy_talk_l 848 1 474 0 
+snd_city_way_underground_road 851 1 475 0 
+snd_door_creak 608 3 476 0 477 0 478 0 
+snd_door_unlock 608 1 479 0 
+snd_door_lock 608 1 480 0 
+snd_metal_squeak 608 2 481 0 482 0 
+snd_bill1_e 2657 1 483 0 
+snd_bill5_e 2657 1 484 0 
+snd_bill20_e 2657 1 485 0 
+snd_cent25_e 2657 1 486 0 
+snd_bill_q 2657 1 487 0 
+snd_door_flat_close_light_01 1376 1 488 0 
+snd_door_flat_open_light_01 1376 1 489 0 
+snd_door_flat_open_hard_01 1376 1 490 0 
+snd_door_room_open_light_01 608 1 491 0 
+snd_door_room_close_light_01 1376 1 492 0 
+snd_door_lock_fail_open 864 1 493 0 
+snd_door_metal_open_hard 864 1 494 0 
+snd_door_metal_open_light 864 1 495 0 
+snd_door_metal_open 864 1 496 0 
+snd_door_cell_open 1376 1 497 0 
+snd_door_cell_close 1376 1 498 0 
+snd_tape_rip 1376 1 499 0 
+snd_door_force1_cops 1888 1 500 0 
+snd_door_force2_cops 1888 1 501 0 
+snd_door_force3_cops 1888 1 502 0 
+snd_put_in_pot 608 1 503 0 
+snd_put_sugar 1120 1 504 0 
+snd_bucket_trash_throw 1120 1 505 0 
+snd_bucket_trash_drop 1120 1 506 0 
+snd_alcoboy_critical 1376 1 441 0 
+snd_alcoboy_no_water_loop 610 1 507 0 
+snd_metal_turn_on 1376 1 508 0 
+snd_metal_turn_off 1376 1 509 0 
+snd_bottled 608 1 510 0 
+snd_man_hands_happy 608 1 511 0 
+snd_man_hands 608 1 512 0 
+snd_man_angry 608 1 513 0 
+snd_man_hands_hello 608 1 467 0 
+snd_man_hands_hello_reply 608 2 468 0 469 0 
+snd_man_waaa 1632 1 441 0 
+snd_pot_loop 354 1 514 0 
+snd_radio_begin 816 1 441 0 
+snd_radio_news_newtral 1008 1 515 0 
+snd_radio_gypsy_2 1008 1 516 0 
+snd_radio_bei_mir_bist_du_schn 1008 1 517 0 
+snd_radio_news_newtral_morning 1008 1 515 0 
+snd_radio_strangers_in_the_night 1008 1 518 0 
+snd_radio_big_spender 1008 1 519 0 
+snd_radio_lets_get_drunk_again 1008 1 520 0 
+snd_radio_rvr_radio_sylvia_syms_comes_love 2032 1 521 0 
+snd_radio_nobody_knows_you_when_youre_down_and_out 1008 1 522 0 
+snd_radio_blues_en_mineur 1008 1 523 0 
+snd_radio_korobeiniki 1008 1 524 0 
+snd_radio_rvr_radio_sylvia_symsfortune_teller_cookies 2032 1 525 0 
+snd_radio_gonna_hands 1008 1 526 0 
+snd_radio_come_on_home 1008 1 527 0 
+snd_radio_guy_paquinet 1008 1 528 0 
+snd_radio_smoke_gets_in_your_eyes 2032 1 529 0 
+snd_radio_demo_end 1008 1 515 0 
+snd_radio_end 816 1 441 0 
+snd_radio_jnotes_news 1049256 1 530 0 
+snd_radio_found 1376 1 531 0 
+snd_radio_searching 1376 2 532 0 533 0 
+snd_radio_searching_loop 290 2 532 0 533 0 
+snd_phone_puton 1360 1 534 0 
+snd_phone_putdown 1360 1 535 0 
+snd_phone_disk_turn 2609 1 536 0 
+snd_phone_disk_loop 2579 1 537 0 
+snd_phone_disk_stopped 2641 1 538 0 
+snd_phone_noise 1360 1 539 0 
+snd_phone_dial_tone_loop 2579 1 540 0 
+snd_phone_dial_tone 2577 1 541 0 
+snd_phone_busy_loop 1363 1 542 0 
+snd_phone_busy 1361 1 542 0 
+snd_phone_hello 1360 1 543 0 
+snd_phone_cant_wait 1360 1 544 0 
+snd_phone_ok_fine 1360 1 545 0 
+snd_phone_dummy_talk_m 1872 1 546 0 
+snd_outgoing_dummy_m 1872 13 547 0 548 0 549 0 550 0 551 0 552 0 553 0 554 0 555 0 556 0 557 0 558 0 559 0 
+snd_outgoing_dummy_m_angry 1872 1 560 0 
+snd_splash_go_out 1952 1 561 0 
+snd_pot_down 608 1 562 0 
+snd_stove_power 608 1 563 0 
+snd_pull_bottle 1632 1 564 0 
+snd_hit_irontine 608 3 565 0 566 0 567 0 
+snd_hit_knife 1120 3 568 0 569 0 570 0 
+snd_open_knife 1120 1 571 0 
+snd_close_knife 1120 1 572 0 
+snd_hit_irontine_box_bottles 608 4 573 0 574 0 575 0 576 0 
+snd_box_drop 864 1 577 0 
+snd_stove_loop 866 1 578 0 
+snd_stove_cooking_alco 1376 1 579 0 
+snd_fan_loop 866 1 580 0 
+snd_rummage_kitchen_items 608 1 581 0 
+snd_coca_toilet 1888 1 582 0 
+snd_plunger 1376 1 583 0 
+snd_coin_pull 865 1 584 0 
+snd_coin_push 865 4 585 0 586 0 587 0 588 0 
+snd_coin_counting 865 4 589 0 590 0 591 0 592 0 
+snd_keys_drop 864 1 593 0 
+snd_hacksaw 864 3 594 0 595 0 596 0 
+snd_brooming 608 3 597 0 598 0 599 0 
+snd_antitoxic_react 1376 1 600 0 
+snd_whistle_police 1120 1 441 0 
+snd_toilet_flush 1120 1 601 0 
+snd_door_knock_l 2288 1 602 0 
+snd_door_knock_s 2288 1 603 0 
+snd_door_ring 1776 1 604 0 
+snd_phone_ring 1632 1 605 0 
+snd_pour_coca 608 1 606 0 
+snd_pour_dry 608 1 607 0 
+snd_pour_from_bottle 608 1 608 0 
+snd_bottle_putdown 1632 1 609 0 
+snd_drop_staff_ground 1120 4 610 0 611 0 612 0 613 0 
+snd_drop_staff_table 1120 1 614 0 
+snd_drop_irontine 864 1 615 0 
+snd_crate_destroy 1120 1 616 0 
+snd_glass_destroy 1120 1 617 0 
+snd_glass_break 1376 4 618 0 619 0 620 0 621 0 
+snd_glass_cincin 1376 4 622 0 623 0 624 0 625 0 
+snd_moneybank_roll 1120 1 626 0 
+snd_moneybank_roll_a 1120 3 627 0 628 0 629 0 
+snd_crate_open 1120 1 630 0 
+snd_bottle_cork_open 1376 1 631 0 
+snd_uni_pickup 1376 1 632 0 
+snd_man_belch 1632 3 633 0 634 0 635 0 
+snd_eat 1376 1 636 0 
+snd_eat_hard 864 1 637 0 
+snd_man_drink 1376 1 638 0 
+snd_man_puke 1376 2 639 0 639 0 
+snd_man_cough 848 1 640 0 
+snd_man_slurp 848 2 641 0 642 0 
+snd_man_spit 1376 3 643 0 644 0 645 0 
+snd_man_nonono 1376 1 646 0 
+snd_man_bud_drop 1376 1 441 0 
+snd_man_humph 848 4 647 0 648 0 649 0 650 0 
+snd_man_chew_strong 848 1 651 0 
+snd_man_chew_lite 848 1 652 0 
+snd_man_salut_drink 1120 1 441 0 
+snd_man_pain_pinch 864 1 653 0 
+snd_man_groaning 864 3 654 0 655 0 656 0 
+snd_man_01_mumble_neutral 2656 13 657 0 658 0 659 0 660 0 661 0 662 0 663 0 664 0 665 0 666 0 667 0 668 0 669 0 
+snd_man_01_call_allo 2656 2 670 0 671 0 
+snd_man_voice_01_neutral 2656 4 672 0 673 0 674 0 675 0 
+snd_man_voice_02_neutral 2656 4 676 0 677 0 678 0 679 0 
+snd_man_voice_03_neutral 2656 4 680 0 681 0 682 0 683 0 
+snd_man_voice_01_angry 2656 4 684 0 685 0 686 0 687 0 
+snd_man_voice_02_angry 2656 4 688 0 689 0 690 0 691 0 
+snd_man_voice_03_angry 2656 4 692 0 693 0 694 0 695 0 
+snd_man_voice_11_surprise 2656 1 441 0 
+snd_man_voice_01_hello_reply 2656 1 696 0 
+snd_man_voice_02_hello_reply 2656 1 697 0 
+snd_man_voice_03_hello_reply 2656 1 698 0 
+snd_man_pain_get_bullet 1376 2 699 0 700 0 
+snd_bullet_hit_wall 1376 2 701 0 702 0 
+snd_bullets_drop 1376 1 703 0 
+snd_dice_drop 1376 1 704 0 
+snd_dice_shuffle 1376 1 705 0 
+snd_knife_drop 1376 1 706 0 
+snd_knife_broken 1376 1 707 0 
+snd_revolver_bullet_put 1376 1 708 0 
+snd_revolver_bullets_take 1376 1 709 0 
+snd_revolver_click 1376 1 710 0 
+snd_revolver_cock 1376 2 711 0 712 0 
+snd_revolver_fire 3824 1 713 0 
+snd_revolver_fire_world 3824 1 714 0 
+snd_revolver_putdown 1376 1 715 0 
+snd_revolver_fire_empty 1376 1 716 0 
+snd_revolver_open 1376 1 717 0 
+snd_revolver_roll 1376 1 718 0 
+snd_ammobox_unpack 1376 1 719 0 
+snd_zippo_open 1376 1 720 0 
+snd_zippo_fire_on 1376 1 721 0 
+snd_zippo_close 1376 1 722 0 
+snd_handcuffs_open 1376 1 723 0 
+snd_handcuffs_close 1376 1 724 0 
+snd_handcuffs_walk 304 3 725 0 726 0 727 0 
+snd_suitcase_unlock 864 2 728 0 729 0 
+snd_suitcase_lock 864 2 730 0 731 0 
+snd_door_cell_pick_locker 864 1 732 0 
+snd_padlock_lock 864 1 733 0 
+snd_padlock_unlock 864 1 734 0 
+snd_body_hit_razor 1376 3 735 0 736 0 737 0 
+snd_body_hit_fist_block 1376 4 738 0 739 0 740 0 741 0 
+snd_man_bulgar_fight 1376 17 742 0 743 0 744 0 745 0 746 0 747 0 748 0 749 0 750 0 751 0 752 0 753 0 754 0 755 0 756 0 757 0 758 0 
+snd_man_blow_off 1376 5 759 0 760 0 761 0 762 0 763 0 
+snd_man_pulse_low 1377 1 764 0 
+snd_man_pulse_low_echo 1377 1 765 0 
+snd_man_breath_hard_lifepo 1376 1 766 0 
+snd_man_breath_fist 1376 5 767 0 768 0 769 0 770 0 771 0 
+snd_body_punch_knuckles 1376 4 772 0 773 0 774 0 775 0 
+snd_body_punch 1376 4 776 0 777 0 778 0 779 0 
+snd_fist_swing 1328 3 442 0 443 0 444 0 
+snd_hit_by_knife 1376 4 780 0 781 0 782 0 783 0 
+snd_hit_by_batton 1376 3 784 0 785 0 786 0 
+snd_clothes_equip 1376 1 787 0 
+snd_newspaper 1376 1 788 0 
+snd_cabinet_stamp 1376 1 789 0 
+snd_cabinet_attach 1376 1 790 0 
+snd_code_forward 1376 1 791 0 
+snd_code_backward 1376 1 792 0 
+snd_newspaper_turn 1376 1 793 0 
+snd_clothes_unequip 1376 1 794 0 
+snd_drop_plastic_empty 1376 2 795 0 796 0 
+snd_drop_plastic 1376 2 797 0 798 0 
+snd_man_pain_get_blunt 1376 4 799 0 800 0 801 0 802 0 
+snd_city_drunker_song_loop_01 1123 1 803 0 
+snd_city_drunker_talk_01 1121 4 803 0 804 0 805 0 806 0 
+snd_silence 1121 1 441 0 
+snd_city_talk_loop 867 6 807 0 808 0 809 0 810 0 811 0 812 0 
+snd_city_talk_inside_loop 611 20 813 0 814 0 815 0 816 0 817 0 818 0 819 0 820 0 821 0 822 0 823 0 824 0 825 0 826 0 827 0 828 0 829 0 830 0 831 0 832 0 
+snd_city_man_talk_angry_loop 1635 1 833 0 
+snd_city_man_talk_neutral_loop 1635 1 812 0 
+snd_city_man_talk_happy_loop 1635 2 834 0 835 0 
+snd_city_woman_talk_angry_loop 1123 1 836 0 
+snd_city_woman_talk_neutral_loop 1123 1 837 0 
+snd_city_woman_talk_happy_loop 1123 1 838 0 
+snd_world_man_out_of_breath 1633 1 839 0 
+snd_world_man_spitting 1633 1 840 0 
+snd_world_man_straining_loop 1633 1 841 0 
+snd_world_man_nightmare_in_sleep 1633 1 842 0 
+snd_world_man_moans 1633 1 843 0 
+snd_world_man_whistle 1120 2 844 0 845 0 
+snd_world_man_groaning_in_sleep_loop 1379 2 846 0 847 0 
+snd_world_priest_riciting_loop 1379 1 848 0 
+snd_world_police_yell_hold_up 1633 1 849 0 
+snd_world_men_laugting_loop 1123 1 835 0 
+snd_world_train_station_anounce_loop 1123 1 850 0 
+snd_world_manual_typewriter_loop 1123 1 851 0 
+snd_world_teletype_machine_loop 1123 1 852 0 
+snd_world_city_police_loop 1123 1 853 0 
+snd_world_car_pass_by 1889 1 854 0 
+snd_world_train_pass_by 1889 1 855 0 
+snd_world_train_start_13s 2145 1 856 0 
+snd_world_train_start_loop_01 2547 1 857 0 
+snd_world_train_start_loop_02 3315 1 857 0 
+snd_world_train_start_loop_03 3315 1 858 0 
+snd_world_train_start_loop_04 3315 1 859 0 
+snd_world_train_moving_fast_loop 2803 1 860 0 
+snd_world_train_whistle 1121 2 861 0 862 0 
+snd_world_dog 1889 3 863 0 864 0 865 0 
+snd_world_dog_barking 1889 2 866 0 867 0 
+snd_world_dog_growling 1889 3 868 0 869 0 870 0 
+snd_city_car_service_loop 1891 2 871 0 872 0 
+snd_world_pappy_howling_loop 1123 1 828 0 
+snd_world_noisy_trading_place_loop 1123 1 873 0 
+snd_world_house_phone_rings 1123 1 827 0 
+snd_city_factory_loop_01 2403 2 874 0 875 0 
+snd_city_bld_rummage_01 1121 6 876 0 877 0 878 0 879 0 880 0 881 0 
+snd_city_bld_rummage_loop_01 1379 4 882 0 883 0 884 0 885 0 
+snd_city_car_jam_loop 1123 1 886 0 
+snd_city_sweeping_loop 1123 2 887 0 888 0 
+snd_city_jackhammer_loop 1123 1 889 0 
+snd_city_work 1121 10 890 0 890 0 891 0 892 0 893 0 894 0 895 0 896 0 897 0 898 0 
+snd_city_life_rand 1121 14 890 0 890 0 891 0 892 0 893 0 894 0 895 0 896 0 897 0 898 0 899 0 889 0 900 0 901 0 
+snd_city_window_hide 1121 1 900 0 
+snd_city_window_unhide 1121 1 901 0 
+snd_city_window_pulse 1121 2 902 0 903 0 
+snd_city_ravens_loop 1123 1 904 0 
+snd_city_cat 1121 2 899 0 905 0 
+snd_city_cat_angry 1121 1 906 0 
+snd_city_street_music_loop 1123 5 907 0 908 0 909 0 910 0 911 0 
+snd_city_street_gary_loop 1122 1 912 0 
+snd_city_car_horn 1121 4 913 0 914 0 915 0 916 0 
+snd_city_car_engine_fail 1121 1 917 0 
+snd_city_camera_flash 1121 1 918 0 
+snd_city_salon_loop 1891 5 919 0 920 0 921 0 922 0 923 0 
+snd_city_cinema 1121 3 924 0 925 0 926 0 
+snd_city_biplane_pass 1121 1 927 0 
+snd_city_truck_stay_loop_01 867 1 928 0 
+snd_city_electro_pole_loop 1121 1 929 0 
+snd_city_lamp_loop 1121 1 930 0 
+snd_city_music_01 1121 1 908 0 
+snd_city_fontain_loop 1123 1 931 0 
+snd_city_service_bell 1121 1 932 0 
+snd_city_service_shop_loop 1891 1 933 0 
+snd_city_amb_pedestrian_mall_loop 1891 1 934 0 
+snd_walk_steps_ground_01_loop 1123 1 935 0 
+snd_walk_steps_ground_02_loop 1123 1 936 0 
+snd_walk_steps_ground_03_loop 1123 1 937 0 
+snd_walk_steps_slow_ground_01_loop 1123 1 938 0 
+snd_walk_town_amb_01_loop 1123 1 939 0 
+snd_walk_man_whistle 1121 1 940 0 
+snd_world_entry_house_in 1121 1 941 0 
+snd_world_entry_house_out 1121 1 941 0 
+snd_man_pain_get_cut 1376 6 942 0 943 0 944 0 945 0 946 0 947 0 
+snd_man_pain_get_bloody 1376 1 948 0 
+snd_man_hunger 353 6 949 0 950 0 951 0 952 0 953 0 954 0 
+snd_man_smoking 1376 2 955 0 956 0 
+snd_man_state_up 608 2 957 0 958 0 
+snd_man_laugh_evil 608 4 959 0 960 0 961 0 962 0 
+snd_man_hand_search 1376 2 963 0 964 0 
+snd_truck_come_in 2656 1 965 0 
+snd_truck_come_out 2656 1 966 0 
+snd_truck_horn 1888 1 967 0 
+snd_end 1280 1 441 0 

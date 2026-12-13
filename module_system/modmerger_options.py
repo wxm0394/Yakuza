@@ -40,7 +40,8 @@ mods_active = [
 	"recruit",
 	"gog",
 	"hotd",
-	"gf"
+	"gf",
+	"rvr"
 ]
 
 

@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 1342
+ 1830
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -4128,5 +4128,1469 @@ spr_wbox 327680 0 wbox bo_wbox 0
 
 
 spr_fridge 0 0 fridge bo_fridge 0
+
+
+spr_bld_donotcross 33554432 32 rvr_bld_donotcross_01 0 0
+
+
+spr_x_stove 33554432 32 rvr_stove_01 bo_rvr_stove_01 0
+
+
+spr_x_radio_off 301989888 32 rvr_radio_01_off bo_rvr_radio_01 0
+
+
+spr_x_table_01 33554432 32 rvr_interior_table_01 bo_rvr_interior_table_01 0
+
+
+spr_x_coca_loca 33554432 32 rvr_bottle_cocaloca_01_dropped bo_rvr_bottle_cocaloca_01_dropped 0
+
+
+spr_x_box_coca_loca_opened 35684352 34 0 0 0
+
+
+spr_x_box_coca_loca_closed 35684352 34 0 0 0
+
+
+spr_x_mattress 33554432 32 rvr_mattress_01 bo_rvr_mattress_01 0
+
+
+spr_x_telephone_tube 33554432 32 rvr_telephone bo_rvr_telephone 0
+
+
+spr_x_telephone_no_tube 33554432 32 rvr_telephone_no_tube bo_rvr_telephone_no_tube 0
+
+
+spr_x_dry_alco 33554432 32 rvr_dry_box_01_dropped bo_rvr_dry_box_01_dropped 0
+
+
+spr_x_toilet_01 838860800 32 rvr_toilet_01 bo_rvr_toilet_01 0
+
+
+spr_x_couch 33554432 32 rvr_couch_01 bo_rvr_couch_01 0
+
+
+spr_x_wallpaper_toilet_01 33554432 32 rvr_wp_toilet_01 0 0
+
+
+spr_x_wallpaper_toilet_02 33554432 32 rvr_wp_toilet_02 0 0
+
+
+spr_x_wallpaper_toilet_03 33554432 32 rvr_wp_toilet_03 0 0
+
+
+spr_x_stove_power_use 33554432 32 rvr_stove_01_trigger bo_rvr_life_button_01 0
+
+
+spr_x_stove_push_use 838877184 32 rvr_life_button_01 bo_rvr_life_button_01 0
+
+
+spr_x_stove_pull_use 838877184 32 rvr_life_button_01 bo_rvr_life_button_01 0
+
+
+spr_x_stove_fluid 33570816 32 Share_life_logic_fire 0 0
+
+
+spr_x_stove_dry 33570816 32 Share_life_logic_fire 0 0
+
+
+spr_x_alcoboy 33554432 32 rvr_moonshine_machine bo_rvr_moonshine_machine 0
+
+
+spr_x_stove_steam 33554432 32 0 0 0
+
+
+spr_x_radio_on 301989888 32 rvr_radio_01_on bo_rvr_radio_01 0
+
+
+spr_x_stove_fire 33554432 32 0 0 0
+
+
+spr_x_stove_sensor_weight 33554432 32 rvr_sensor_01_arrow 0 0
+
+
+spr_x_sensor_01 33554432 32 rvr_sensor_01 0 0
+
+
+spr_x_doorbell 33554432 32 rvr_doorbell_01 bo_rvr_doorbell_01 0
+
+
+spr_x_suitcase_opened 838860800 32 rvr_suitcase_01_opened bo_rvr_suitcase_01_opened 0
+
+
+spr_x_suitcase_closed 838860800 32 rvr_suitcase_01_inhand_dropped bo_rvr_suitcase_01_inhand_dropped 0
+
+
+spr_x_moneybank 33554432 32 0 0 0
+
+
+spr_x_tablo_roller 33554432 32 0 0 0
+
+
+spr_x_uni_button 33570816 32 rvr_life_button_01 bo_rvr_life_button_01 0
+
+
+spr_x_lock_valve 33554432 32 rvr_door_lock_01_valve bo_rvr_life_button_01 0
+
+
+spr_x_doorlock_socket 33554432 32 rvr_door_lock_01_lock 0 0
+
+
+spr_x_doorlock_locker 33554432 32 rvr_door_lock_01_locker 0 0
+
+
+spr_x_bucket_trash_s0 33554432 32 rvr_bucket_01_dropped bo_rvr_bucket_01_dropped 0
+
+
+spr_x_bucket_trash_s1 33554432 32 rvr_bucket_01_trash_dropped bo_rvr_bucket_01_dropped 0
+
+
+spr_x_moonshine_bottle 33554432 32 rvr_bottle_moonshine_full_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_deliver_crate_opened 838860800 32 rvr_cratebox_smug_opened_01 bo_rvr_crate_plane_opened_01 0
+
+
+spr_x_deliver_crate_closed 838860800 32 rvr_crate_plane_closed_01_dropped bo_rvr_cratebox_01_box 0
+
+
+spr_x_moonshine_bottle_empty 33554432 32 rvr_bottle_moonshine_empty_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_bottle_water_dirty 33554432 32 rvr_bottle_water_dirty_full_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_bottle_water_pure 33554432 32 rvr_bottle_water_pure_full_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_cigarette 33554432 32 rvr_cigarette_01_dropped bo_rvr_pills_01_dropped 0
+
+
+spr_x_cigarette_fired 33554432 32 rvr_cigarette_01_dropped bo_rvr_pills_01_dropped 0
+
+
+spr_x_cologne 33554432 32 rvr_cologne_01_dropped bo_rvr_cologne_01_dropped 0
+
+
+spr_x_soap 33554432 32 rvr_soap_01 bo_rvr_soap_01_dropped 0
+
+
+spr_x_catlitter 33554432 32 rvr_catlitter_01_dropped bo_rvr_catlitter_01_dropped 0
+
+
+spr_x_cocaloca_empty 33554432 32 rvr_bottle_cocaloca_01_empty_dropped bo_rvr_bottle_cocaloca_01_dropped 0
+
+
+spr_x_methylhydron_empty 33554432 32 rvr_methylhydron_01_empty_dropped bo_rvr_perhydron_01_dropped 0
+
+
+spr_x_perhydron_empty 33554432 32 rvr_perhydron_01_empty_dropped bo_rvr_perhydron_01_dropped 0
+
+
+spr_x_methylhydron 33554432 32 rvr_methylhydron_01_dropped bo_rvr_perhydron_01_dropped 0
+
+
+spr_x_perhydron 33554432 32 rvr_perhydron_01_dropped bo_rvr_perhydron_01_dropped 0
+
+
+spr_x_broom 33554432 32 rvr_broom_01_dropped bo_rvr_broom_01_dropped 0
+
+
+spr_x_aspirin 33554432 32 rvr_aspirin_01_dropped bo_rvr_aspirin_01_dropped 0
+
+
+spr_x_batton_cop 33554432 32 rvr_police_force_dropped bo_rvr_police_force_dropped 0
+
+
+spr_x_irontine 33554432 32 rvr_irontine_dropped bo_rvr_irontine_dropped 0
+
+
+spr_x_pills 33554432 32 rvr_pills_01_dropped bo_rvr_pills_01_dropped 0
+
+
+spr_x_wardrobe 33554432 32 rvr_wardrobe_01 bo_rvr_wardrobe_01 0
+
+
+spr_x_glass_empty 838860800 32 rvr_glass_empty_01_dropped bo_rvr_glass_01_dropped 0
+
+
+spr_x_glass_moonshine 838860800 32 rvr_glass_01_dropped bo_rvr_glass_01_dropped 0
+
+
+spr_x_bottle_moonshine_opened_1_4 33554432 32 rvr_bottle_moonshine_250_opened_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_bottle_moonshine_opened_2_4 33554432 32 rvr_bottle_moonshine_500_opened_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_bottle_moonshine_opened_3_4 33554432 32 rvr_bottle_moonshine_750_opened_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_bottle_moonshine_opened_4_4 33554432 32 rvr_bottle_moonshine_full_opened_dropped bo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_bills_armful 33554432 32 rvr_money_bills_1_01_dropped bo_rvr_money_bills_01_dropped 0
+
+
+spr_x_bills1 33554432 32 rvr_money_bills_1_01_dropped bo_rvr_money_bills_01_dropped 0
+
+
+spr_x_bills5 33554432 32 rvr_money_bills_5_01_dropped bo_rvr_money_bills_01_dropped 0
+
+
+spr_x_bills20 33554432 32 0 bo_rvr_money_bills_01_dropped 0
+
+
+spr_x_whiskey_01 33554432 32 rvr_bottle_moonshine_whiskey_01_dropped bo_rvr_bottle_moonshine_whiskey_01_dropped 0
+
+
+spr_x_whiskey_01_empty 33554432 32 rvr_bottle_moonshine_whiskey_empty_01_dropped bo_rvr_bottle_moonshine_whiskey_01_dropped 0
+
+
+spr_x_cent1 33554432 32 rvr_money_1cent_01_dropped bo_rvr_money_1cent_01_dropped 0
+
+
+spr_x_cent25 33554432 32 rvr_money_1cent_01_dropped bo_rvr_money_1cent_01_dropped 0
+
+
+spr_x_coupon_cent5 33554432 32 rvr_money_5coupon_01_dropped bo_rvr_money_5coupon_01_dropped 0
+
+
+spr_x_coupon_cent25 33554432 32 rvr_money_25coupon_01_dropped bo_rvr_money_5coupon_01_dropped 0
+
+
+spr_x_bulb_off 33554432 32 rvr_bulb_01 0 0
+
+
+spr_x_bulb_on 33554432 32 rvr_bulb_light_01 0 0
+
+
+spr_x_poster_cocaloca 33554432 32 rvr_poster_cocaloca_01 0 0
+
+
+spr_x_toilet_lyrics 33554432 32 rvr_toilet_lyrics_01 0 0
+
+
+spr_x_bulb_power 33554432 32 rvr_trigger_01 bo_rvr_trigger_01 0
+
+
+spr_x_fan_rotar 33554432 32 rvr_fan_rotar_01 0 0
+
+
+spr_x_fan 33554432 32 rvr_fan_01 0 0
+
+
+spr_x_fan_power 33554432 32 rvr_trigger_01 bo_rvr_trigger_01 0
+
+
+spr_x_steam 33554432 32 0 0 0
+
+
+spr_x_plunger 33554432 32 rvr_plunger_01_dropped bo_rvr_plunger_01_dropped 0
+
+
+spr_x_logic_deliver_crate 33554432 32 0 bo_lo_rvr_cratebox 0
+
+
+spr_x_logic_suitcase 33554432 32 0 bo_lo_rvr_suitcase_01_inhand_dropped 0
+
+
+spr_x_phone_tube 33554432 32 rvr_telephone_tube_dropped bo_rvr_telephone_tube_dropped 0
+
+
+spr_x_hunger 33554432 32 rvr_hanger_01 bo_rvr_hanger_01 0
+
+
+spr_x_poster_little_cesar 33554432 32 rvr_poster_little_cesar_01 0 0
+
+
+spr_x_poster_sono_un_criminale 33554432 32 rvr_poster_sono_un_criminale_01 0 0
+
+
+spr_x_poster_angels 33554432 32 rvr_poster_angels_01 0 0
+
+
+spr_x_poster_night 33554432 32 rvr_poster_night_01 0 0
+
+
+spr_x_poster_public_enemy 33554432 32 rvr_poster_public_enemy_01 0 0
+
+
+spr_x_table_02 33554432 32 rvr_table_02 bo_rvr_table_02 0
+
+
+spr_x_logic_bucket_01_dropped 33554432 32 0 bo_lo_rvr_bucket_01_dropped 0
+
+
+spr_x_logic_bottle_moonshine_whiskey_01_dropped 33554432 32 0 bo_lo_rvr_bottle_moonshine_whiskey_01_dropped 0
+
+
+spr_x_logic_glass_01_dropped 33554432 32 0 bo_lo_rvr_glass_01_dropped 0
+
+
+spr_x_logic_police_force_dropped 33554432 32 0 bo_lo_rvr_police_force_dropped 0
+
+
+spr_x_logic_pills_01_dropped 33554432 32 0 bo_lo_rvr_pills_01_dropped 0
+
+
+spr_x_logic_broom_01_dropped 33554432 32 0 bo_lo_rvr_broom_01_dropped 0
+
+
+spr_x_logic_plunger_01_dropped 33554432 32 0 bo_lo_rvr_plunger_01_dropped 0
+
+
+spr_x_logic_bottle_moonshine_full_dropped 33554432 32 0 bo_lo_rvr_bottle_moonshine_full_dropped 0
+
+
+spr_x_logic_aspirin_01_dropped 33554432 32 0 bo_lo_rvr_aspirin_01_dropped 0
+
+
+spr_x_logic_bottle_cocaloca_01_dropped 33554432 32 0 bo_lo_rvr_bottle_cocaloca_01_dropped 0
+
+
+spr_x_logic_catlitter_01_dropped 33554432 32 0 bo_lo_rvr_catlitter_01_dropped 0
+
+
+spr_x_logic_cologne_01_dropped 33554432 32 0 bo_lo_rvr_cologne_01_dropped 0
+
+
+spr_x_logic_dry_box_01_dropped 33554432 32 0 bo_lo_rvr_dry_box_01_dropped 0
+
+
+spr_x_logic_perhydron_01_dropped 33554432 32 0 bo_lo_rvr_perhydron_01_dropped 0
+
+
+spr_x_logic_soap_01_dropped 33554432 32 0 bo_lo_rvr_soap_01_dropped 0
+
+
+spr_x_logic_money_1cent_01_dropped 33554432 32 0 bo_lo_rvr_money_1cent_01_dropped 0
+
+
+spr_x_logic_money_5coupon_01_dropped 33554432 32 0 bo_lo_rvr_money_5coupon_01_dropped 0
+
+
+spr_x_logic_money_bills_01_dropped 33554432 32 0 bo_lo_rvr_money_bills_01_dropped 0
+
+
+spr_x_logic_telephone_tube 33554432 32 0 bo_lo_rvr_telephone_tube_dropped 0
+
+
+spr_x_logic_irontine 33554432 32 0 bo_lo_rvr_irontine_dropped 0
+
+
+spr_x_wardrobe_small 33554432 32 rvr_wardrobe_02 bo_rvr_wardrobe_02 0
+
+
+spr_x_shelving_01 33554432 32 rvr_shelving_01 bo_rvr_shelving_01 0
+
+
+spr_x_shelving_02 33554432 32 rvr_shelving_02 bo_rvr_shelving_02 0
+
+
+spr_x_shelving_03 33554432 32 rvr_shelving_03 bo_rvr_shelving_03 0
+
+
+spr_x_logic_broom_01_dropped_top 33554432 32 0 bo_lo_rvr_broom_01_dropped_top 0
+
+
+spr_x_doorlock_plank 33554432 32 rvr_door_lock_02 bo_rvr_life_button_01 0
+
+
+spr_x_revolver_01 33554432 32 rvr_revolver_01_dropped bo_rvr_revolver_01_dropped 0
+
+
+spr_x_logic_revolver_01 33554432 32 0 bo_lo_rvr_revolver_01_dropped 0
+
+
+spr_x_logic_bullets 33554432 32 0 bo_lo_rvr_ammo_revolver_01_dropped 0
+
+
+spr_x_bullets 33554432 32 rvr_ammo_revolver_01_dropped bo_rvr_ammo_revolver_01_dropped 0
+
+
+spr_x_hat_blade 33554432 32 rvr_hat_english_gray_02_razor_dropped bo_rvr_hat_english_gray_02_razor_dropped 0
+
+
+spr_x_logic_hat_blade 33554432 32 0 bo_lo_rvr_hat_english_gray_02_razor_dropped 0
+
+
+spr_x_zippo_closed 33554432 32 rvr_zippo_01_closed_dropped bo_rvr_zippo_01_closed_dropped 0
+
+
+spr_x_logic_zippo_closed 33554432 32 0 bo_lo_rvr_zippo_01_closed_dropped 0
+
+
+spr_x_cabinet_01 33554432 32 rvr_cabinet_01 bo_rvr_cabinet_01 0
+
+
+spr_x_newspaper_stack_01 33554432 32 rvr_newspaper_stack_01 bo_rvr_newspaper_stack_01 0
+
+
+spr_x_newspaper_folded_01 33554432 32 rvr_newspaper_folded_01 bo_rvr_irontine_dropped 0
+
+
+spr_x_logic_newspaper_folded_01 33554432 32 0 bo_lo_rvr_irontine_dropped 0
+
+
+spr_x_handcuffs 33554432 32 rvr_handcuffs_01_dropped bo_rvr_handcuffs_01_dropped 0
+
+
+spr_x_logic_handcuffs 33554432 32 0 bo_lo_rvr_handcuffs_01_dropped 0
+
+
+spr_x_biscuit_portion 33554432 32 rvr_biscuit_01_dropped bo_rvr_biscuit_01_dropped 0
+
+
+spr_x_logic_biscuit_portion 33554432 32 0 bo_lo_rvr_biscuit_01_dropped 0
+
+
+spr_x_padlock 33554432 32 rvr_padlock_01_dropped bo_rvr_padlock_01_dropped 0
+
+
+spr_x_logic_padlock 33554432 32 0 bo_lo_rvr_padlock_01_dropped 0
+
+
+spr_x_key 33554432 32 rvr_key_01_dropped bo_rvr_key_handcuffs_01_dropped 0
+
+
+spr_x_logic_key 33554432 32 0 bo_lo_rvr_key_handcuffs_01_dropped 0
+
+
+spr_x_doorlock_bracket 33554432 32 rvr_lock_bracket_01 bo_rvr_life_button_01 0
+
+
+spr_x_key_handcuffs 33554432 32 rvr_key_handcuffs_01_dropped bo_rvr_key_handcuffs_01_dropped 0
+
+
+spr_x_logic_key_handcuffs 33554432 32 0 bo_lo_rvr_key_handcuffs_01_dropped 0
+
+
+spr_x_crate_cover 33554432 32 rvr_crate_cover_01_dropped bo_rvr_crate_cover_01_dropped 0
+
+
+spr_x_logic_crate_cover 33554432 32 0 bo_lo_rvr_crate_cover_01_dropped 0
+
+
+spr_x_wardrobe_shop_01 33554432 32 rvr_wardrobe_shop_01 bo_rvr_wardrobe_shop_01 0
+
+
+spr_x_wardrobe_shop_02 33554432 32 rvr_wardrobe_shop_02 bo_rvr_wardrobe_shop_02 0
+
+
+spr_x_truck_01 838860800 32 rvr_truck_01 bo_rvr_truck_01 0
+
+
+spr_x_burger 33554432 32 rvr_cig_pack_burger_01_dropped bo_rvr_cig_pack_burger_01_dropped 0
+
+
+spr_x_logic_burger 33554432 32 0 bo_lo_rvr_glass_01_dropped 0
+
+
+spr_x_mailbox 33554432 32 rvr_mailbox_01 bo_rvr_mailbox_01 0
+
+
+spr_x_bed_01 33554432 32 rvr_bed_01 bo_rvr_bed_01 0
+
+
+spr_x_wardrobe_03 33554432 32 rvr_wardrobe_03 bo_rvr_wardrobe_03 0
+
+
+spr_x_poster_burger_01 33554432 32 rvr_poster_burger_01 0 0
+
+
+spr_x_machine_cocaloca 33554432 32 rvr_machine_cocaloca_01 bo_rvr_machine_cocaloca_01 0
+
+
+spr_x_sink 838860800 32 rvr_sink_01 bo_rvr_sink_01 0
+
+
+spr_x_sink_a 838860800 32 rvr_sink_02 bo_rvr_sink_02 0
+
+
+spr_x_clipboard 33554432 32 rvr_clipboard_01_dropped bo_rvr_clipboard_01_dropped 0
+
+
+spr_x_logic_clipboard 33554432 32 0 bo_lo_rvr_clipboard_01_dropped 0
+
+
+spr_x_shopsigner 33554432 32 rvr_shop_signer_01_dropped bo_rvr_shop_signer_01_dropped 0
+
+
+spr_x_logic_shopsigner 33554432 32 0 bo_lo_rvr_shop_signer_01_dropped 0
+
+
+spr_x_ammobox 33554432 32 rvr_ammo_box_01_dropped bo_rvr_ammo_box_01_dropped 0
+
+
+spr_x_logic_ammobox 33554432 32 0 bo_lo_rvr_ammo_box_01_dropped 0
+
+
+spr_x_poster_shop_01 33554432 32 rvr_poster_shop_01 0 0
+
+
+spr_x_poster_shop_02 33554432 32 rvr_poster_shop_02 0 0
+
+
+spr_x_lamp_red_on 33554432 32 rvr_lamp_red_01_on 0 0
+
+
+spr_x_lamp_red_off 33554432 32 rvr_lamp_red_01_off 0 0
+
+
+spr_x_machine_power_trigger 33554432 32 rvr_machine_cocaloca_trigger_01 bo_rvr_trigger_01 0
+
+
+spr_x_barrel_cocaloca 33554432 32 rvr_barrel_cocaloca_01 bo_rvr_barrel_cocaloca_01 0
+
+
+spr_x_barrel_cocaloca_open 33554432 32 rvr_barrel_cocaloca_open_01 bo_rvr_barrel_cocaloca_01 0
+
+
+spr_x_watch_wall 33554432 32 rvr_watch_wall_01 0 0
+
+
+spr_x_watch_wall_arrow 33554432 32 rvr_watch_wall_01_arrow 0 0
+
+
+spr_x_ladder 11 0 rvr_ladder_01 bo_rvr_ladder_01 0
+
+
+spr_x_paregoric 33554432 32 rvr_bottle_paregoric_01_dropped bo_rvr_bottle_paregoric_01_dropped 0
+
+
+spr_x_logic_paregoric 33554432 32 0 bo_lo_rvr_bottle_paregoric_01_dropped 0
+
+
+spr_x_sugar 33554432 32 rvr_sugar_01_dropped bo_rvr_sugar_01_dropped 0
+
+
+spr_x_logic_sugar 33554432 32 0 bo_lo_rvr_sugar_01_dropped 0
+
+
+spr_x_cabinet 838877184 32 rvr_life_button_01 bo_rvr_life_button_01 0
+
+
+spr_x_truck_wheels_front 33554432 32 0 0 0
+
+
+spr_x_truck_wheels_back 33554432 32 0 0 0
+
+
+spr_x_stair_cell 33554432 32 rvr_stair_cell_01 bo_rvr_stair_cell_01 0
+
+
+spr_x_pipe_01 33554432 32 rvr_pipe_01 bo_rvr_pipe_01 0
+
+
+spr_x_pipe_02 33554432 32 rvr_pipe_02 bo_rvr_pipe_02 0
+
+
+spr_x_dice 33554432 32 rvr_dice_01_dropped bo_rvr_dice_01_dropped 0
+
+
+spr_x_logic_dice 33554432 32 0 bo_lo_rvr_police_force_dropped 0
+
+
+spr_x_pipe_03 33554432 32 rvr_pipe_03 bo_rvr_pipe_03 0
+
+
+spr_x_pipe_03_turn 33554432 32 rvr_pipe_03_turn bo_rvr_pipe_03_turn 0
+
+
+spr_x_pipe_03_short 33554432 32 rvr_pipe_03_short bo_rvr_pipe_03_short 0
+
+
+spr_x_pipe_03_cross 33554432 32 rvr_pipe_03_cross bo_rvr_pipe_03_cross 0
+
+
+spr_x_pipe_03_cover 33554432 32 rvr_pipe_03_cover bo_rvr_pipe_03_cover 0
+
+
+spr_x_pipe_03_big 33554432 32 rvr_pipe_03_big bo_rvr_pipe_03_big 0
+
+
+spr_x_pipe_01_turn 33554432 32 rvr_pipe_01_turn bo_rvr_pipe_01_turn 0
+
+
+spr_x_pipe_04_turn 33554432 32 rvr_pipe_04_turn bo_rvr_pipe_04_turn 0
+
+
+spr_x_pipe_04_short 33554432 32 rvr_pipe_04_short bo_rvr_pipe_04_short 0
+
+
+spr_x_pipe_04_long 33554432 32 rvr_pipe_04_long bo_rvr_pipe_04_long 0
+
+
+spr_x_ventilation_01_turn 33554432 32 rvr_ventilation_01_turn bo_rvr_ventilation_01_turn 0
+
+
+spr_x_ventilation_01_short 33554432 32 rvr_ventilation_01_short bo_rvr_ventilation_01_short 0
+
+
+spr_x_ventilation_01_long 33554432 32 rvr_ventilation_01_long bo_rvr_ventilation_01_long 0
+
+
+spr_x_stair_cell_plane 33554432 32 rvr_stair_cell_plane_01 bo_rvr_stair_cell_plane_01 0
+
+
+spr_x_stair_cell_ladder 33554432 32 rvr_stair_cell_ladder_01 bo_rvr_stair_cell_ladder_01 0
+
+
+spr_x_window 33554432 32 rvr_window_01 0 0
+
+
+spr_x_forge 33554432 32 rvr_city_forge_01 bo_rvr_city_forge_01 0
+
+
+spr_x_forge_door_l 33554432 32 rvr_city_forge_01_door_l bo_rvr_city_forge_01_door_l 0
+
+
+spr_x_forge_door_r 33554432 32 rvr_city_forge_01_door_r bo_rvr_city_forge_01_door_r 0
+
+
+spr_x_switchblade_off 33554432 32 rvr_switchblade_01_off_dropped bo_rvr_switchblade_01_dropped 0
+
+
+spr_x_logic_switchblade 33554432 32 0 bo_lo_rvr_switchblade_01_dropped 0
+
+
+spr_x_switchblade 33554432 32 rvr_switchblade_01_dropped bo_rvr_switchblade_01_dropped 0
+
+
+spr_x_mask_red 33554432 32 rvr_cloth_mask_red_01_dropped bo_rvr_cloth_mask_red_01_dropped 0
+
+
+spr_x_logic_mask_red 33554432 32 0 bo_lo_rvr_cloth_mask_red_01_dropped 0
+
+
+spr_x_mask_green 33554432 32 rvr_cloth_mask_green_01_dropped bo_rvr_cloth_mask_red_01_dropped 0
+
+
+spr_x_police_order 33554432 32 rvr_money_5coupon_01_dropped bo_rvr_money_5coupon_01_dropped 0
+
+
+spr_x_burger_new 33554432 32 rvr_cig_pack_burger_01_dropped bo_rvr_cig_pack_burger_01_dropped 0
+
+
+spr_x_hacksaw 33554432 32 rvr_hacksaw_01_dropped bo_rvr_hacksaw_01_dropped 0
+
+
+spr_x_logic_hacksaw 33554432 32 0 bo_lo_rvr_hacksaw_01_dropped 0
+
+
+spr_x_washstand 33554432 32 rvr_washstand_01 0 0
+
+
+spr_x_search_warrant 33554432 32 rvr_search_warrant_01_dropped bo_rvr_search_warrant_01_dropped 0
+
+
+spr_x_logic_search_warrant 33554432 32 0 bo_lo_rvr_search_warrant_01_dropped 0
+
+
+spr_x_search_warrant_used 33554432 32 rvr_search_warrant_01_used_dropped bo_rvr_search_warrant_01_dropped 0
+
+
+spr_x_bills1_bill 33554432 32 rvr_money_bills_1_01_single_dropped bo_rvr_money_bills_01_dropped 0
+
+
+spr_x_bills5_bill 33554432 32 rvr_money_bills_5_01_single_dropped bo_rvr_money_bills_01_dropped 0
+
+
+spr_x_dresscase 838860800 32 rvr_dresscase_01 bo_lo_rvr_dresscase_01 0
+
+
+spr_x_cabinet_store_01 838860800 32 rvr_cabinet_store_01 bo_lo_rvr_cabinet_store_01 0
+
+
+spr_x_armchair_01 33554432 32 rvr_armchair_01 bo_rvr_armchair_01 0
+
+
+spr_x_photo_01 33554432 32 rvr_photo_01 0 0
+
+
+spr_x_photo_moses 33554432 32 rvr_photo_02_moses_dropped bo_rvr_photo_02_moses_dropped 0
+
+
+spr_x_photo_pecorino 33554432 32 rvr_photo_02_pecorino_dropped bo_rvr_photo_02_moses_dropped 0
+
+
+spr_x_logic_photo 33554432 32 0 bo_lo_rvr_photo_02_moses_dropped 0
+
+
+spr_x_screw 33554432 32 rvr_screw_01_dropped bo_rvr_screw_01_dropped 0
+
+
+spr_x_logic_screw 33554432 32 0 bo_lo_rvr_screw_01_dropped 0
+
+
+spr_x_calendar 33554432 32 rvr_calendar_01 bo_rvr_calendar_01 0
+
+
+spr_x_calendar_cylinder 33554432 32 rvr_calendar_01_cylinder bo_rvr_photo_02_moses_dropped 0
+
+
+spr_x_case 33554432 32 rvr_search_warrant_01_dropped bo_rvr_search_warrant_01_dropped 0
+
+
+spr_x_cabinet_police 838860800 32 rvr_newspaper_stack_01 bo_rvr_newspaper_stack_01 0
+
+
+spr_x_pizza_portion 33554432 32 rvr_pizza_01_dropped bo_rvr_pizza_01_dropped 0
+
+
+spr_x_logic_pizza_portion 33554432 32 0 bo_lo_rvr_pizza_01_dropped 0
+
+
+spr_x_photo_pepper 33554432 32 rvr_photo_02_pepper_dropped bo_rvr_photo_02_moses_dropped 0
+
+
+spr_x_photo_cliff 33554432 32 rvr_photo_02_cliff_dropped bo_rvr_photo_02_moses_dropped 0
+
+
+spr_x_map_01_italian 33554432 32 rvr_map_01_italian 0 0
+
+
+spr_x_map_01_irish 33554432 32 rvr_map_01_irish 0 0
+
+
+spr_city_flat_01 33554432 32 rvr_city_flat_01 bo_rvr_city_flat_01 0
+
+
+spr_city_flat_01_door_flat 33554432 32 rvr_city_flat_01_door_flat bo_rvr_city_flat_01_door 0
+
+
+spr_city_flat_01_door_street 35684352 34 rvr_city_flat_01_door_street bo_rvr_city_flat_01_door 0
+
+
+spr_city_flat_01_door_room 35684352 34 rvr_city_flat_01_door_room bo_rvr_city_flat_01_door 0
+
+
+spr_city_basement 33554432 32 rvr_city_basement_01 bo_rvr_city_basement_01 0
+
+
+spr_city_flat_freddy_door 35684352 34 rvr_city_flat_freddy_door_01 bo_rvr_city_flat_01_door 0
+
+
+spr_city_storehouse_01 33554432 32 rvr_city_storehouse_01 bo_rvr_city_storehouse_01 0
+
+
+spr_city_sunshield 33554432 32 rvr_city_sunshield_01 bo_rvr_city_sunshield_01 0
+
+
+spr_city_flat_02 33554432 32 rvr_city_flat_02 bo_rvr_city_flat_02 0
+
+
+spr_city_police_01 33554432 32 rvr_city_police_01 bo_rvr_city_police_01 0
+
+
+spr_city_door_cell_01 35684352 34 rvr_door_cell_01 bo_rvr_door_cell_01 0
+
+
+spr_city_door_metal_01 35684352 34 rvr_door_metal_01 bo_rvr_door_metal_01 0
+
+
+spr_city_door_glass_01 35684352 34 rvr_door_glass_01 bo_rvr_door_glass_01 0
+
+
+spr_city_door_noglass_01 35684352 34 rvr_door_noglass_01 bo_rvr_door_glass_01 0
+
+
+spr_city_door_glass_sign_01 35684352 34 rvr_door_glass_sign_01 bo_rvr_door_glass_01 0
+
+
+spr_city_global_map 33554432 32 rvr_world_01 bo_rvr_world_01 0
+
+
+spr_city_policeman 33554432 32 0 bo_rvr_world_piece_01 0
+
+
+spr_city_rover 33554432 32 rvr_world_piece_rover_01 bo_rvr_world_piece_01 0
+
+
+spr_city_world_main_plane 33554432 32 rvr_world_main_plane_02 bo_rvr_world_main_plane_02 0
+
+
+spr_city_world_building_stack_4 33554432 32 rvr_world_building_stack_4_01 bo_rvr_world_building_stack_4_01 0
+
+
+spr_city_world_building_small 33554432 32 rvr_world_building_small_01 bo_rvr_world_building_small_01 0
+
+
+spr_city_world_building_medium 33554432 32 rvr_world_building_medium_01 bo_rvr_world_building_medium_01 0
+
+
+spr_city_world_building_high 33554432 32 rvr_world_building_high_01 bo_rvr_world_building_high_01 0
+
+
+spr_city_world_road_cross 33554432 32 rvr_world_road_cross_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_road_turn 33554432 32 rvr_world_road_turn_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_road_cross_t 33554432 32 rvr_world_road_t_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_road_cross_side 33554432 32 rvr_world_road_joinside_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_road_line 33554432 32 rvr_world_road_line_01 bo_rvr_world_road_line_01 0
+
+
+spr_city_world_building_police 33554432 32 rvr_world_building_police_02 bo_rvr_world_building_police_02 0
+
+
+spr_city_world_building_short 33554432 32 rvr_world_building_short_01 bo_rvr_world_building_short_01 0
+
+
+spr_city_shop_01 33554432 32 rvr_city_shop_01 bo_rvr_city_shop_01 0
+
+
+spr_city_shop_table_01 33554432 32 rvr_city_shop_table_01 bo_rvr_city_shop_table_01 0
+
+
+spr_city_barracks 33554432 32 rvr_city_barracks_01 bo_rvr_city_barracks_01 0
+
+
+spr_city_barracks_door 33554432 32 rvr_city_barracks_door_01 bo_rvr_city_flat_01_door 0
+
+
+spr_city_factory_door_l 33554432 32 rvr_city_factory_door_01_left bo_rvr_city_factory_door_01_left 0
+
+
+spr_city_factory_door_r 33554432 32 rvr_city_factory_door_01_right bo_rvr_city_factory_door_01_right 0
+
+
+spr_city_factory 33554432 32 rvr_city_factory_03 bo_rvr_city_factory_03 0
+
+
+spr_city_garage_01 33554432 32 rvr_garage_01 bo_rvr_garage_01 0
+
+
+spr_city_factory_door_ramp 33554432 32 rvr_city_factory_door_01_ramp 0 0
+
+
+spr_world_amb_truck_01 33554432 32 rvr_world_amb_truck_01 bo_rvr_world_piece_car_01 0
+
+
+spr_city_rover_01 33554432 32 rvr_world_piece_rover_01 bo_rvr_world_piece_01 0
+
+
+spr_world_piece_irish 33554432 32 rvr_world_piece_irish_01 bo_rvr_world_piece_01 0
+
+
+spr_world_amb_lamp 33554432 32 rvr_world_amb_lamp_01 bo_rvr_world_amb_lamp_01 0
+
+
+spr_city_bld_british_factory_01 33554432 32 rvr_world_buildlng_british_factory_01 bo_rvr_world_buildlng_british_factory_01 0
+
+
+spr_world_building_british_01_new 33554432 32 rvr_world_building_british_01_new bo_rvr_world_building_british_01 0
+
+
+spr_world_building_british_02_new 33554432 32 rvr_world_building_british_02_new bo_rvr_world_building_british_02 0
+
+
+spr_world_amb_crate 33554432 32 rvr_world_amb_crate_01 bo_rvr_world_amb_crate_01 0
+
+
+spr_world_amb_sewer 33554432 32 rvr_world_amb_sewer_01 bo_rvr_world_amb_sewer_01 0
+
+
+spr_city_main_hemispere 33554432 32 rvr_world_main_hemisphere_01 bo_rvr_world_main_hemisphere_01 0
+
+
+spr_city_amb_sign 33554432 32 rvr_world_amb_sign_01 bo_rvr_world_amb_sign_01 0
+
+
+spr_city_world_main_plane_cell 33554432 32 rvr_world_main_cell_white_01 bo_rvr_world_main_plane_01 0
+
+
+spr_world_drunker_bottled 33554432 32 0 0 0
+
+
+spr_world_service_shop_01 33554432 32 rvr_world_building_british_shop_01 bo_rvr_world_building_british_01 0
+
+
+spr_city_amb_fence_wood_01 33554432 32 rvr_world_amb_fence_wood_01 bo_rvr_world_amb_fence_wood_01 0
+
+
+spr_world_amb_car_01 33554432 32 rvr_world_amb_car_01 bo_rvr_world_piece_car_01 0
+
+
+spr_world_building_storehouse_01 33554432 32 rvr_world_building_storehouse_01 bo_rvr_world_building_storehouse_01 0
+
+
+spr_world_amb_cat 33554432 32 rvr_world_amb_cat_01 0 0
+
+
+spr_world_service_auto 33554432 32 rvr_world_building_storehouse_01 bo_rvr_world_building_storehouse_01 0
+
+
+spr_world_man_rich_01 33554432 32 rvr_world_piece_rover_02 bo_rvr_world_piece_01 0
+
+
+spr_world_woman_rich_01 33554432 32 rvr_world_piece_rover_02 bo_rvr_world_piece_01 0
+
+
+spr_world_man_poor_01 33554432 32 rvr_world_piece_rover_01 bo_rvr_world_piece_01 0
+
+
+spr_world_woman_poor_01 33554432 32 rvr_world_piece_rover_01 bo_rvr_world_piece_01 0
+
+
+spr_world_entmt_salon_01 33554432 32 rvr_world_building_british_shop_01 bo_rvr_world_building_british_01 0
+
+
+spr_world_entmt_cinema_01 33554432 32 rvr_world_building_british_shop_01 bo_rvr_world_building_british_01 0
+
+
+spr_world_service_workshop 33554432 32 rvr_world_building_workshop_01 bo_rvr_world_building_workshop_01 0
+
+
+spr_world_drunker_worker 33554432 32 rvr_world_man_drunker_cap_01_stand 0 0
+
+
+spr_world_amb_bird_01 33554432 32 rvr_world_amb_bird_01 0 0
+
+
+spr_world_amb_pole_01 33554432 32 rvr_world_amb_pole_01 bo_rvr_world_amb_pole_01 0
+
+
+spr_world_amb_pole_02 33554432 32 rvr_world_amb_pole_02 bo_rvr_world_amb_pole_01 0
+
+
+spr_world_amb_car_incident_01 33554432 32 rvr_world_amb_car_01 bo_rvr_world_piece_car_01 0
+
+
+spr_world_amb_table 33554432 32 rvr_world_amb_table_01 0 0
+
+
+spr_world_amb_dog 33554432 32 rvr_world_amb_dog_01 bo_rvr_world_amb_dog_01 0
+
+
+spr_world_amb_scaffolding 33554432 32 rvr_world_amb_scaffolding_01 bo_rvr_world_amb_scaffolding_01 0
+
+
+spr_world_church 33554432 32 rvr_world_building_workshop_01 bo_rvr_world_building_workshop_01 0
+
+
+spr_world_policeman_attack 33554432 32 0 0 0
+
+
+spr_world_man_01 33554432 32 rvr_world_piece_rover_02 bo_rvr_world_piece_01 0
+
+
+spr_world_office_01 33554432 32 rvr_world_building_british_shop_01 bo_rvr_world_building_british_01 0
+
+
+spr_world_typography 33554432 32 rvr_world_building_british_shop_01 bo_rvr_world_building_british_01 0
+
+
+spr_world_tradeplace 33554432 32 rvr_world_building_british_shop_01 bo_rvr_world_building_british_01 0
+
+
+spr_world_musican 33554432 32 rvr_world_piece_rover_01 bo_rvr_world_piece_01 0
+
+
+spr_world_man_worker_hammer 33554432 32 rvr_world_man_worker_hammer_01 bo_rvr_world_piece_01 0
+
+
+spr_world_man_cleaner_cap 33554432 32 rvr_world_man_cleaner_cap_01 bo_rvr_world_piece_01 0
+
+
+spr_world_traffic 33570816 32 rvr_world_amb_car_01 0 0
+
+
+spr_world_traffic_crowd 33570816 32 rvr_world_piece_rover_01 0 0
+
+
+spr_world_amb_door 33554432 32 rvr_world_amb_door_01 0 0
+
+
+spr_world_appartments_01 33554432 32 rvr_world_building_appartments_01 bo_rvr_world_building_appartments_01 0
+
+
+spr_world_amb_sign_direction 33554432 32 rvr_world_amb_sign_direction_01 bo_rvr_world_amb_sign_direction_01 0
+
+
+spr_world_amb_forest_pines 33554432 32 rvr_world_amb_forest_pines_02 0 0
+
+
+spr_world_amb_pine_small 33554432 32 rvr_world_amb_pine_small_01 0 0
+
+
+spr_world_amb_pine_med 33554432 32 rvr_world_amb_pine_med_02 0 0
+
+
+spr_world_amb_pine_big 33554432 32 rvr_world_amb_pine_big_01 0 0
+
+
+spr_world_amb_dog_angry 33554432 32 rvr_world_amb_dog_01 bo_rvr_world_amb_dog_01 0
+
+
+spr_world_amb_ladder 33554432 32 rvr_world_amb_ladder_01_test bo_rvr_world_amb_ladder_01_test 0
+
+
+spr_world_amb_train 33554432 32 rvr_world_amb_train_01 bo_rvr_world_amb_train_01 0
+
+
+spr_world_amb_train_rails 33554432 32 rvr_world_amb_train_01_rails 0 0
+
+
+spr_world_road_rails 33554432 32 rvr_world_road_rails_01 bo_rvr_world_road_rails_01 0
+
+
+spr_world_amb_train_tunnel 33554432 32 rvr_world_amb_train_tunnel_01 bo_rvr_world_amb_train_tunnel_01 0
+
+
+spr_world_amb_suitcase 33554432 32 rvr_world_amb_suitcase_01 0 0
+
+
+spr_world_service_train_station 33554432 32 rvr_world_building_british_shop_01 bo_rvr_world_building_british_01 0
+
+
+spr_world_skybox_cloud 33554432 32 rvr_skybox_cloud_01 0 0
+
+
+spr_world_skybox_night 33554432 32 rvr_skybox_night_01 0 0
+
+
+spr_world_basement_01 33554432 32 rvr_world_building_basement_01 bo_rvr_world_building_basement_01 0
+
+
+spr_world_man_drunker_cap_stand 33554432 32 rvr_world_man_drunker_cap_01_stand 0 0
+
+
+spr_world_man_drunker_cap_drunked 33554432 32 rvr_world_man_drunker_cap_01_drunked 0 0
+
+
+spr_world_man_shoes_cleaner 33554432 32 rvr_world_man_shoes_cleaner_01 bo_rvr_world_npc 0
+
+
+spr_world_man_shoes_cleaner_off 33554432 32 rvr_world_man_shoes_cleaner_01_off bo_rvr_world_npc 0
+
+
+spr_world_man_face_control 33554432 32 0 0 0
+
+
+spr_world_bag 33554432 32 rvr_world_amb_crate_01 0 0
+
+
+spr_world_npc_landlord 33554432 32 rvr_world_man_dealer_01 bo_rvr_world_npc 0
+
+
+spr_world_man_street_trader 33554432 32 rvr_world_man_drunker_cap_01_stand 0 0
+
+
+spr_world_amb_dog_aggressive 33554432 32 rvr_world_amb_dog_01 bo_rvr_world_amb_dog_01 0
+
+
+spr_city_public_toilet_01 33554432 32 rvr_city_public_toilet_01 bo_rvr_city_public_toilet_01 0
+
+
+spr_world_amb_train_rails_long 34603008 33 rvr_world_rails_02_long 0 0
+
+
+spr_world_trader_roger 33554432 32 rvr_world_trader_roger_01 bo_rvr_world_npc 0
+
+
+spr_world_man_dealer 33554432 32 rvr_world_man_dealer_01 bo_rvr_world_npc 0
+
+
+spr_world_piece_italian 33554432 32 rvr_world_piece_italian_01 bo_rvr_world_piece_01 0
+
+
+spr_world_piece_cop 33554432 32 rvr_world_piece_cop_01 bo_rvr_world_piece_01 0
+
+
+spr_world_npc_gary 33554432 32 rvr_world_npc_gary_01 0 0
+
+
+spr_world_trader_pills 33554432 32 rvr_world_trader_pills_01 bo_rvr_world_npc 0
+
+
+spr_world_man_street_trader_off 33554432 32 rvr_world_man_shoes_cleaner_01_off bo_rvr_world_npc 0
+
+
+spr_world_trader_handyman 33554432 32 rvr_world_trader_harry_01 bo_rvr_world_npc 0
+
+
+spr_world_trader_hobo 33554432 32 rvr_world_trader_hobo_01 bo_rvr_world_npc 0
+
+
+spr_world_trader_shop 33554432 32 rvr_world_trader_shop_01 bo_rvr_world_npc 0
+
+
+spr_world_amb_rope_planes 33554432 32 rvr_world_amb_rope_planes_01 0 0
+
+
+spr_world_amb_rope_clothes 33554432 32 rvr_world_amb_rope_clothes_01 0 0
+
+
+spr_world_building_british_01_old 33554432 32 rvr_world_building_british_01_old bo_rvr_world_building_british_01 0
+
+
+spr_world_building_british_01_older 33554432 32 rvr_world_building_british_01_older bo_rvr_world_building_british_01 0
+
+
+spr_world_building_british_01_oldest 33554432 32 rvr_world_building_british_01_oldest bo_rvr_world_building_british_01 0
+
+
+spr_world_amb_fence_wood_01_long 33554432 32 rvr_world_amb_fence_wood_01_long bo_rvr_world_amb_fence_wood_long_01 0
+
+
+spr_city_world_roady_cross 33554432 32 rvr_world_roady_cross_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_roady_turn 33554432 32 rvr_world_roady_turn_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_roady_cross_t 33554432 32 rvr_world_roady_t_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_roady_cross_side 33554432 32 rvr_world_roady_joinside_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_roady_line 33554432 32 rvr_world_roady_line_01 bo_rvr_world_road_line_01 0
+
+
+spr_city_world_roady_connector 33554432 32 rvr_world_roady_connector_01 bo_rvr_world_road_cross_01 0
+
+
+spr_city_world_roady_joinside_hole_big 33554432 32 rvr_world_city_roady_joinside_01_hole_big bo_rvr_world_road_cross_01 0
+
+
+spr_world_man_drunker_cap_drink 33554432 32 rvr_world_man_drunker_cap_01_drink 0 0
+
+
+spr_world_amb_car_02 33554432 32 rvr_world_amb_car_02 bo_rvr_world_amb_car_02 0
+
+
+spr_world_amb_log 33554432 32 rvr_world_amb_log_01 0 0
+
+
+spr_world_amb_wallpaper_01 33554432 32 rvr_world_amb_wallpaper_01 0 0
+
+
+spr_world_amb_planks_01 33554432 32 rvr_world_amb_planks_01 0 0
+
+
+spr_world_amb_matress 33554432 32 rvr_world_amb_matress_01 0 0
+
+
+spr_world_amb_box 33554432 32 rvr_world_amb_box_01 0 0
+
+
+spr_world_amb_bottle 33554432 32 rvr_world_amb_bottle_01 0 0
+
+
+spr_world_amb_bottles 33554432 32 rvr_world_amb_bottles_01 0 0
+
+
+spr_world_amb_barrel 33554432 32 rvr_world_amb_barrel_01 bo_rvr_world_amb_barrel_01 0
+
+
+spr_world_npc_pat 33554432 32 rvr_world_npc_pepper_01 0 0
+
+
+spr_world_man_beggar_01 33554432 32 rvr_world_man_beggar_01 bo_rvr_world_npc 0
+
+
+spr_world_amb_bricks_01 33554432 32 rvr_world_amb_bricks_01 0 0
+
+
+spr_world_amb_wall_bricks_01 33554432 32 rvr_world_amb_wall_bricks_01 bo_rvr_world_amb_wall_bricks_01 0
+
+
+spr_world_amb_puddle_01 33554432 32 rvr_world_amb_puddle_01 0 0
+
+
+spr_world_amb_bucket_01 33554432 32 rvr_world_amb_bucket_01 0 0
+
+
+spr_world_man_worker_shovel_up 33554432 32 rvr_world_man_worker_shovel_up_01 bo_rvr_world_piece_01 0
+
+
+spr_world_man_worker_shovel_down 33554432 32 rvr_world_man_worker_shovel_down_01 bo_rvr_world_piece_01 0
+
+
+spr_world_building_british_02_courthhouse 33554432 32 rvr_world_building_british_02_courthhouse_01 bo_rvr_world_building_british_02_courthhouse_01 0
+
+
+spr_world_npc_sgt_wallis 33554432 32 rvr_world_npc_wallis_01 bo_rvr_world_piece_01 0
+
+
+spr_world_amb_courthhouse_monument 33554432 32 rvr_world_amb_courthhouse_monument_01 bo_rvr_world_amb_courthhouse_monument_01 0
+
+
+spr_world_building_british_02_old 33554432 32 rvr_world_building_british_02_old bo_rvr_world_building_british_02 0
+
+
+spr_world_building_british_02_older 33554432 32 rvr_world_building_british_02_older bo_rvr_world_building_british_02 0
+
+
+spr_world_building_british_02_oldest 33554432 32 rvr_world_building_british_02_oldest bo_rvr_world_building_british_02 0
+
+
+spr_world_amb_fence_wall_01 33554432 32 rvr_world_amb_fence_wall_01 bo_rvr_world_amb_fence_wall_01 0
+
+
+spr_world_amb_fence_wall_01_end 33554432 32 rvr_world_amb_fence_wall_01_end bo_rvr_world_amb_fence_wall_01_end 0
+
+
+spr_world_amb_fence_wall_01_long 33554432 32 rvr_world_amb_fence_wall_01_long bo_rvr_world_amb_fence_wall_01_long 0
+
+
+spr_world_amb_fence_metal_01 33554432 32 rvr_world_amb_fence_metal_01 bo_rvr_world_amb_fence_metal_01 0
+
+
+spr_world_amb_fence_metal_01_end 33554432 32 rvr_world_amb_fence_metal_01_end bo_rvr_world_amb_fence_metal_01_end 0
+
+
+spr_world_amb_fence_metal_01_gate_l 33554432 32 rvr_world_amb_fence_metal_01_gate_l bo_rvr_world_amb_fence_metal_01_gate_l 0
+
+
+spr_world_amb_fence_metal_01_gate_r 33554432 32 rvr_world_amb_fence_metal_01_gate_r bo_rvr_world_amb_fence_metal_01_gate_r 0
+
+
+spr_world_building_toilet_01 33554432 32 rvr_world_building_toilet_01 bo_rvr_world_building_toilet_01 0
+
+
+spr_world_npc_pecorino 33554432 32 rvr_world_man_dealer_01 bo_rvr_world_npc 0
+
+
+spr_world_npc_moses 33554432 32 rvr_world_man_dealer_01_cap bo_rvr_world_npc 0
+
+
+spr_city_shelter_01 33554432 32 rvr_city_shelter_01 bo_rvr_city_shelter_01 0
+
+
+spr_world_npc_cliff 33554432 32 rvr_world_npc_cliff_01 0 0
+
+
+spr_world_amb_truck_01_carbon 33554432 32 rvr_world_amb_truck_01_carbon bo_rvr_world_piece_car_01 0
+
+
+spr_world_amb_carbon_01 33554432 32 rvr_world_amb_carbon_01 0 0
+
+
+spr_world_amb_poster_prohibition_01 33554432 32 rvr_world_amb_poster_prohibition_01 0 0
+
+
+spr_world_building_storehouse_02 33554432 32 rvr_world_building_storehouse_02 bo_rvr_world_building_storehouse_02 0
+
+
+spr_world_npc_judge 33554432 32 rvr_world_npc_wallis_01 bo_rvr_world_npc 0
+
+
+spr_city_fight_club_01 33554432 32 rvr_city_fight_club_01 bo_rvr_city_fight_club_01 0
+
+
+spr_world_building_fight_club_01 33554432 32 rvr_world_building_fight_club_01 bo_rvr_world_building_fight_club_01 0
+
+
+spr_world_npc_worker 33554432 32 rvr_world_man_drunker_cap_01_stand bo_rvr_world_npc 0
+
+
+spr_life_scene_time 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_cloud 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_haze 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_rain 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_fog 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_fog_r 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_fog_g 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_fog_b 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_skybox 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_postfx 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_relations 16384 0 Share_life_point_area 0 0
+
+
+spr_life_scene_season 16384 0 Share_life_point_area 0 0
+
+
+spr_life_coca_loca_intersect 33554432 32 rvr_life_bottle_cocaloca_01_intersect bo_lo_rvr_bottle_cocaloca_01_dropped 0
+
+
+spr_life_city_way_walk 16384 0 rvr_world_piece_rover_01 0 0
+
+
+spr_life_city_populate 16384 0 rvr_world_amb_lamp_01 0 0
+
+
+spr_life_populate_trader 16384 0 rvr_life_world_trader_01 0 0
+
+
+spr_life_populate_citizen 16384 0 rvr_life_world_npc_01 0 0
+
+
+spr_life_populate_animal 16384 0 rvr_life_world_animal_01 0 0
+
+
+spr_life_knocked_area 16384 0 rvr_world_amb_lamp_01 0 0
+
+
+spr_life_world_hidden_wall 33554432 32 rvr_life_world_hidden_wall_01 bo_rvr_life_world_hidden_wall_01 0
+
+
+spr_life_shot_hit 16384 0 rvr_life_shot_01 0 0
+
+
+spr_life_shot_way 16384 0 rvr_life_shot_way_01 0 0
+
+
+spr_life_bulgar 16384 0 rvr_life_man_angry_01 0 0
+
+
+spr_life_tomove_01 16384 0 rvr_life_tomove_01 bo_rvr_life_tomove_01 0
+
+
+spr_life_ins_begin 0 0 Share_life_in 0 0
+
+
+spr_life_in 268451840 0 Share_life_in 0 0
+
+
+spr_life_in_reserve_01 268451840 0 Share_life_in 0 0
+
+
+spr_life_in_reserve_02 268451840 0 Share_life_in 0 0
+
+
+spr_life_in_area 16384 0 Share_life_in bo_Share_life_in 0
+
+
+spr_life_ins_end 16384 0 Share_life_in 0 0
+
+
+spr_life_outs_begin 16384 0 Share_life_out 0 0
+
+
+spr_life_out 16384 0 Share_life_out 0 0
+
+
+spr_life_out_reserve_01 16384 0 Share_life_out 0 0
+
+
+spr_life_out_reserve_02 16384 0 Share_life_out 0 0
+
+
+spr_life_out_reserve_03 16384 0 Share_life_out 0 0
+
+
+spr_life_outs_end 16384 0 Share_life_out 0 0
+
+
+spr_life_waypoint 49152 0 Share_life_waypoint 0 0
+
+
+spr_life_door_enter 16384 0 0 0 0
+
+
+spr_life_flatbox 16384 0 0 0 0
+
+
+spr_life_int_door 16384 0 0 0 0
+
+
+spr_life_int_board 16384 0 0 0 0
+
+
+spr_life_int_bed 16384 0 0 0 0
+
+
+spr_life_bmind 0 0 Share_life_brain 0 0
+
+
+spr_life_phone 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_deliver_place 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_guest_place 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_zone_outlaw 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_zone_police 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_stove 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_talk 0 0 Share_life_logic_fire bo_rvr_life_button_01 0
+
+
+spr_life_talker 0 0 Share_life_logic_fire 0 0
+
+
+spr_life_barrier_01 33570824 32 rvr_life_barrier_01 bo_rvr_life_barrier_01 0
+
+
+spr_life_lock 16384 0 rvr_life_button_01 0 0
+
+
+spr_life_room 16384 0 Share_life_logic_fire bo_rvr_life_button_01 0
+
+
+spr_life_area 0 0 Share_life_logic_fire 0 0
+
+
+spr_life_area_entry 16384 0 rvr_life_world_location_01 0 0
+
+
+spr_life_area_box 16384 0 Share_lfe_area_box_inside bo_Share_life_area_box_inside 0
+
+
+spr_life_layot_box 33554432 32 rvr_life_box_player_01 bo_rvr_life_box_player_01 0
+
+
+spr_life_layot_floor 16384 0 rvr_life_layot_floor_01 bo_rvr_life_layot_floor_01 0
+
+
+spr_life_window_area 16384 0 Share_life_in bo_rvr_city_flat_01_door 0
+
+
+spr_life_machine_cocaloca 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_truck 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_window_area_out 16384 0 rvr_world_amb_lamp_01 0 0
+
+
+spr_life_world_place 16384 0 Share_life_logic_fire 0 0
+
+
+spr_life_entry_point 16384 0 Share_life_logic_fire 0 0
+
+
+spr_uni_coca_loca_fresh 33554432 32 rvr_bottle_cocaloca_01_dropped bo_rvr_bottle_cocaloca_01_dropped 0
+
+
+spr_scene_props_end 0 0 0 0 0
 
 

@@ -1,5 +1,5 @@
 itemsfile version 3
-1454
+1664
  itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 0 103 0 90 0 522 528
  0
 0
@@ -6197,6 +6197,846 @@ itemsfile version 3
 0
 
  itm_qianming Velvet Velvet 1  qianming 0  4107 0 0 0 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_irontine Irontine Irontine 2  rvr_irontine 0  rvr_irontine_dropped 3458764513820540928  4210690 9223372036854775810 210 155668 1.500000 100 0 0 0 0 0 98 0 90 0 256 532
+ 0
+0
+
+ itm_batton_cop Cop's_Batton Cop's_Batton 2  rvr_police_force 0  rvr_police_force_dropped 3458764513820540928  274882117634 9223372037123211266 210 0 3.500000 100 0 0 0 0 0 103 0 30 0 256 275
+ 0
+0
+
+ itm_smith_wesson_36 Revolver_.36 Revolver_.36 1  rvr_revolver_01 0  4210690 9223372036854775810 210 0 0.000000 100 0 0 0 0 0 93 0 30 0 256 275
+ 0
+0
+
+ itm_bullets Bullets Bullets 2  rvr_ammo_revolver_01 0  rvr_ammo_revolver_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_hat_blade Hat_Blade Hat_Blade 1  rvr_weapon_hat_english_gray_razor_01 0  4210690 9223372037123211276 210 155668 1.500000 100 0 0 0 0 0 105 0 20 0 256 50
+ 0
+0
+
+ itm_switchblade_off Switch_Blade Switch_Blade 1  rvr_switchblade_01_off 0  4456450 0 210 155668 1.500000 100 0 0 0 0 0 105 0 20 0 256 50
+ 0
+0
+
+ itm_switchblade Switch_Blade Switch_Blade 1  rvr_switchblade_01 0  4210690 9223372036854775809 210 155668 1.500000 100 0 0 0 0 0 105 0 50 0 356 50
+ 0
+0
+
+ itm_smith_wesson_36_open_empty Revolver_.36 Revolver_.36 1  rvr_revolver_01_open_empty 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_smith_wesson_36_open_01 Revolver_.36 Revolver_.36 1  rvr_revolver_01_open_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_smith_wesson_36_open_02 Revolver_.36 Revolver_.36 1  rvr_revolver_01_open_02 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_smith_wesson_36_open_03 Revolver_.36 Revolver_.36 1  rvr_revolver_01_open_03 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_smith_wesson_36_open_04 Revolver_.36 Revolver_.36 1  rvr_revolver_01_open_04 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_smith_wesson_36_open_05 Revolver_.36 Revolver_.36 1  rvr_revolver_01_open_05 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_smith_wesson_36_open_06 Revolver_.36 Revolver_.36 1  rvr_revolver_01_open_06 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_dry_alco Dry_Alcohol Dry_Alcohol 1  rvr_dry_box_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_coca_loca Coca-Loca Coca-Loca 2  rvr_bottle_cocaloca_01 0  rvr_bottle_cocaloca_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bottle_moonshine_empty Empty_Bottle Empty_Bottle 2  rvr_bottle_moonshine_empty 0  rvr_bottle_moonshine_empty_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01 Burger Burger 1  rvr_cig_pack_burger_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_new_01 Burger_New_Pack Burger_New_Pack 1  rvr_cig_pack_burger_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_hacksaw Hacksaw Hacksaw 1  rvr_hacksaw_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_screw Screw Screw 1  rvr_screw_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_ammobox Ammobox Ammobox 1  rvr_ammo_box_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_photo_moses Moses Moses 1  rvr_photo_02_moses 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_photo_pecorino Pecorino Pecorino 1  rvr_photo_02_pecorino 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_photo_pepper Pepper Pepper 1  rvr_photo_02_pepper 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_photo_cliff Cliff Cliff 1  rvr_photo_02_cliff 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_case Case Case 1  rvr_search_warrant_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_search_warrant Search_Warrant Search_Warrant 1  rvr_search_warrant_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_search_warrant_used Used_Search_Warrant Used_Search_Warrant 1  rvr_search_warrant_01_used 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_paregoric Paregoric Paregoric 1  rvr_bottle_paregoric_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_dice Dice Dice 1  rvr_dice_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_mask_red Red_Mask Red_Mask 1  rvr_cloth_mask_red_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_mask_green Green_Mask Green_Mask 1  rvr_cloth_mask_green_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_sugar Sugar Sugar 1  rvr_sugar_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_clipboard Clipboard Clipboard 1  rvr_clipboard_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_shopsigner Shop_Sign Shop_Sign 1  rvr_shop_signer_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cocaloca_empty Empty_Coca-Loca_Bottle Empty_Coca-Loca_Bottle 2  rvr_bottle_cocaloca_01_empty 0  rvr_bottle_cocaloca_01_empty_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_methylhydron_empty Empty_Methyl-Hydron_Bottle Empty_Methyl-Hydron_Bottle 2  rvr_methylhydron_01_empty 0  rvr_methylhydron_01_empty_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_perhydron_empty Empty_Per-Hydron_Bottle Empty_Per-Hydron_Bottle 2  rvr_perhydron_01_empty 0  rvr_perhydron_01_empty_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_deliver_crate_closed Crate Crate 2  rvr_crate_plane_closed_01 0  rvr_crate_plane_closed_01_dropped 3458764513820540928  6553604 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_phone_tube Phone_Tube Phone_Tube 2  rvr_telephone_tube 0  rvr_telephone_tube_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cologne Cologne Cologne 2  rvr_cologne_01 0  rvr_cologne_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_soap Rose_Soap Rose_Soap 1  rvr_soap_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_catlitter Cat_Litter Cat_Litter 2  rvr_catlitter_01 0  rvr_catlitter_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_aspirin Aspirin Aspirin 2  rvr_aspirin_01 0  rvr_aspirin_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_perhydron Perhydron Perhydron 2  rvr_perhydron_01 0  rvr_perhydron_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_methylhydron Methyl-Hydron Methyl-Hydron 2  rvr_methylhydron_01 0  rvr_methylhydron_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_glass_empty Glass Glass 2  rvr_glass_empty_01 0  rvr_glass_empty_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_glass_moonshine Glass_with_Alco Glass_with_Alco 2  rvr_glass_01 0  rvr_glass_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_biscuit_portion Biscuit_Portion Biscuit_Portion 1  rvr_biscuit_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_pizza_portion Pizza_Portion Pizza_Portion 1  rvr_pizza_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cigarette Cigarette Cigarette 2  rvr_cigarette_01 0  rvr_cigarette_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cigarette_fired_full Cigarette_Fired_Full Cigarette_Fired_Full 1  rvr_cigarette_01_firefull 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cigarette_fired_half Cigarette_Fired_Half Cigarette_Fired_Half 1  rvr_cigarette_01_firehalf 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cigarette_small Cigarette_Small Cigarette_Small 1  rvr_cigarette_01_small 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_zippo_closed Zippo_Closed Zippo_Closed 1  rvr_zippo_01_closed 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_zippo_opened Zippo_Opened Zippo_Opened 1  rvr_zippo_01_opened_nofire 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_zippo_opened_fire Zippo_Opened_Fire Zippo_Opened_Fire 1  rvr_zippo_01_opened 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_newspaper Too_much_words Too_much_words 1  rvr_newspaper_folded_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_handcuffs Handcuffs Handcuffs 1  rvr_handcuffs_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_padlock Padlock Padlock 1  rvr_padlock_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_key Key Key 1  rvr_key_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_key_handcuffs Key_for_Handcuffs Key_for_Handcuffs 1  rvr_key_handcuffs_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_pills Pills Pills 2  rvr_pills_01 0  rvr_pills_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_suitcase Suitcase Suitcase 2  rvr_suitcase_01_inhand 0  rvr_suitcase_01_inhand_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_crate_cover For_Crate For_Crate 1  rvr_crate_cover_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_plunger Plunger Plunger 2  rvr_plunger_01 0  rvr_plunger_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_coupon_cent5 Coupon_5_Cent Coupon_5_Cent 2  rvr_money_5coupon_01 0  rvr_money_5coupon_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_coupon_cent25 Coupon_25_Cent Coupon_25_Cent 2  rvr_money_25coupon_01 0  rvr_money_25coupon_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cent1 1_Cent 1_Cent 2  rvr_money_1cent_01 0  rvr_money_1cent_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 257 0
+ 0
+0
+
+ itm_cent25 Small_Change Small_Change 2  rvr_money_25cent_01 0  rvr_money_25cent_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 257 0
+ 0
+0
+
+ itm_armful1 Usual_Money Usual_Money 2  rvr_money_bills_1_01 0  rvr_money_bills_1_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 257 0
+ 0
+0
+
+ itm_armful5 Tasty_Money Tasty_Money 2  rvr_money_bills_5_01 0  rvr_money_bills_5_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 257 0
+ 0
+0
+
+ itm_armful1_bill Buck Buck 1  rvr_money_bills_1_01_single 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 257 0
+ 0
+0
+
+ itm_armful5_bill Taxi Taxi 1  rvr_money_bills_5_01_single 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 257 0
+ 0
+0
+
+ itm_bucket_empty Empty_Bucket Empty_Bucket 2  rvr_bucket_01 0  rvr_bucket_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bucket_trash Bucket_with_something Bucket_with_something 2  rvr_bucket_01_trash 0  rvr_bucket_01_trash_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_rvr_broom Broom Broom 2  rvr_broom_01 0  rvr_broom_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bottle_moonshine_opened_1_4 Moonshine Moonshine 2  rvr_bottle_moonshine_250_opened 0  rvr_bottle_moonshine_250_opened_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bottle_moonshine_opened_2_4 Moonshine Moonshine 2  rvr_bottle_moonshine_500_opened 0  rvr_bottle_moonshine_500_opened_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bottle_moonshine_opened_3_4 Moonshine Moonshine 2  rvr_bottle_moonshine_750_opened 0  rvr_bottle_moonshine_750_opened_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bottle_moonshine_opened_4_4 Moonshine Moonshine 2  rvr_bottle_moonshine_full_opened 0  rvr_bottle_moonshine_full_opened_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bottle_water_dirty Dirty_Water Dirty_Water 2  rvr_bottle_water_dirty_full 0  rvr_bottle_water_dirty_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_bottle_water_pure Pure_Water Pure_Water 2  rvr_bottle_water_pure_full 0  rvr_bottle_water_pure_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_red_buffalo Red_Buffalo Red_Buffalo 2  rvr_bottle_moonshine_whiskey_01 0  rvr_bottle_moonshine_whiskey_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_red_buffalo_empty Empty_Red_Buffalo Empty_Red_Buffalo 2  rvr_bottle_moonshine_whiskey_empty_01 0  rvr_bottle_moonshine_whiskey_empty_01_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_top_very_light Moonshine_Top_Very_Light Moonshine_Top_Very_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_good_very_light Moonshine_Good_Very_Light Moonshine_Good_Very_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_bad_very_light Moonshine_Bad_Very_Light Moonshine_Bad_Very_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_shit_very_light Moonshine_Shit_Very_Light Moonshine_Shit_Very_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_top_light Moonshine_Top_Light Moonshine_Top_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_good_light Moonshine_Good_Light Moonshine_Good_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_bad_light Moonshine_Bad_Light Moonshine_Bad_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_shit_light Moonshine_Shit_Light Moonshine_Shit_Light 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_top_strong Moonshine_Top_Strong Moonshine_Top_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_good_strong Moonshine_Good_Strong Moonshine_Good_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_bad_strong Moonshine_Bad_Strong Moonshine_Bad_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_shit_strong Moonshine_Shit_Strong Moonshine_Shit_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_top_very_strong Moonshine_Top_Very_Strong Moonshine_Top_Very_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_good_very_strong Moonshine_Good_Very_Strong Moonshine_Good_Very_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_bad_very_strong Moonshine_Bad_Very_Strong Moonshine_Bad_Very_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_shit_very_strong Moonshine_Shit_Very_Strong Moonshine_Shit_Very_Strong 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_ugly RANGE_ITEM RANGE_ITEM 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_good RANGE_ITEM RANGE_ITEM 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_best RANGE_ITEM RANGE_ITEM 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_moonshine_any RANGE_ITEM RANGE_ITEM 2  rvr_bottle_moonshine_full 0  rvr_bottle_moonshine_full_dropped 3458764513820540928  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_shoe_marks Shoe_Marks Shoe_Marks 1  rvr_shoe_marks_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_cigarette Broken_Cigarette Broken_Cigarette 1  rvr_broken_cigarette_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_papers_01 Broken_Papers Broken_Papers 1  rvr_broken_papers_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_bucket_empty Broken_Bucket Broken_Bucket 1  rvr_broken_bucket_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_bucket_trash Broken_Bucket Broken_Bucket 1  rvr_broken_bucket_01_trash 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_broom Broken_Broom Broken_Broom 1  rvr_broken_broom_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_bottle Broken_Bottle Broken_Bottle 1  rvr_broken_bottle_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_water_black Broken_Water_Black Broken_Water_Black 1  rvr_broken_water_black_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_bottle_white_dry Broken_Glass Broken_Glass 1  rvr_broken_bottle_glass_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_bottle_brown_dry Broken_Glass Broken_Glass 1  rvr_broken_bottle_glass_02 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_powder_white Broken_Powder Broken_Powder 1  rvr_broken_powder_white_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_dry_alco Broken_Dry_Alco Broken_Dry_Alco 1  rvr_broken_dry_box_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_crate Broken_Crate Broken_Crate 1  rvr_broken_crate_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_suitcase Broken_Crate Broken_Crate 1  rvr_broken_suitcase_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_money_bill1 Broken_Crate Broken_Crate 1  rvr_broken_money_bills_1_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_irontine Broken_Crate Broken_Crate 1  rvr_broken_irontine 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_money_25cent Broken_Crate Broken_Crate 1  rvr_broken_money_25cent_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_bullets Broken_Bullet Broken_Bullet 1  rvr_broken_ammo_revolver_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_zippo Broken_Zippo Broken_Zippo 1  rvr_broken_zippo_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_handcuffs Broken_Handcuffs Broken_Handcuffs 1  rvr_broken_handcuffs_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_biscuit Broken_Pizza Broken_Pizza 1  rvr_broken_pizza_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_pizza Broken_Pizza Broken_Pizza 1  rvr_broken_pizza_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_key Broken_Key Broken_Key 1  rvr_broken_key_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_key_handcuffs Broken_Key_Handcuffs Broken_Key_Handcuffs 1  rvr_broken_key_handcuffs_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_revolver Broken_Key_Handcuffs Broken_Key_Handcuffs 1  rvr_broken_revolver_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_hat_blade Broken_Hat_Blade Broken_Hat_Blade 1  rvr_broken_hat_english_gray_02_razor_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_clipboard Broken_Clipboard Broken_Clipboard 1  rvr_broken_clipboard_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_hat_40s Broken_Hat Broken_Hat 1  rvr_broken_hat_40s_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_hat_police Broken_Hat Broken_Hat 1  rvr_broken_hat_police 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_sugar Broken_Sugar Broken_Sugar 1  rvr_broken_sugar_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_shop_signer Broken_Shop_Signer Broken_Shop_Signer 1  rvr_broken_shop_signer_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_burger Broken_Burger Broken_Burger 1  rvr_broken_cig_pack_burger_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_ammobox Broken_Ammobox Broken_Ammobox 1  rvr_broken_ammo_box_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_dice Broken_Dice Broken_Dice 1  rvr_broken_dice_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_switchblade Broken_Switchblade Broken_Switchblade 1  rvr_broken_switchblade_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_police_force Broken_Batton_Cops Broken_Batton_Cops 1  rvr_broken_police_force 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_hacksaw Broken_Hacksaw Broken_Hacksaw 1  rvr_broken_hacksaw_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_screw Broken_Screw Broken_Screw 1  rvr_broken_screw_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_puddle_blood Blood Blood 1  rvr_puddle_blood_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_search_warrant Broken_Search_Warrant Broken_Search_Warrant 1  rvr_broken_search_warrant_01 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_broken_photo Broken_Photo Broken_Photo 1  rvr_broken_photo_02 0  137443409922 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_empty Burger Burger 1  rvr_cig_pack_burger_01_open_empty 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_01 Burger Burger 1  rvr_cig_pack_burger_01_open_01 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_02 Burger Burger 1  rvr_cig_pack_burger_01_open_02 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_03 Burger Burger 1  rvr_cig_pack_burger_01_open_03 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_04 Burger Burger 1  rvr_cig_pack_burger_01_open_04 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_05 Burger Burger 1  rvr_cig_pack_burger_01_open_05 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_06 Burger Burger 1  rvr_cig_pack_burger_01_open_06 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_07 Burger Burger 1  rvr_cig_pack_burger_01_open_07 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_cig_burger_01_open_08 Burger Burger 1  rvr_cig_pack_burger_01_open_08 0  4456450 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_fresh_coca_loca Fresh_Coca_Loca Fresh_Coca_Loca 1  rvr_bottle_cocaloca_01 0  4456706 0 210 0 0.000000 100 0 0 0 0 0 93 0 102 0 286 30
+ 0
+0
+
+ itm_hat_40s Old_hat_40s_style Old_hat_40s_style 1  rvr_hat_40s_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_40s_cool Old_hat_40s_style_cool Old_hat_40s_style_cool 1  rvr_hat_40s_02 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_50s Old_hat_50s_style Old_hat_50s_style 1  rvr_hat_50s_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_green_01 Green_hat_1 Green_hat_1 1  rvr_hat_english_green_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_green_02 Green_hat_2 Green_hat_2 1  rvr_hat_english_green_02 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_gray Old_hat Old_hat 1  rvr_hat_english_gray_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_gray_02 Old_Gray_hat Old_Gray_hat 1  rvr_hat_english_gray_02 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_gray_up_01 Old_Gray_hat_Up Old_Gray_hat_Up 1  rvr_hat_english_gray_up_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_gray_blade Blade_Gray_hat Blade_Gray_hat 1  rvr_hat_english_gray_razor_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_police Police_Hat Police_Hat 1  rvr_hat_police 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_pot Pot_Hat Pot_Hat 1  rvr_hat_pot_metal_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blindfold Blindfold Blindfold 1  rvr_hat_blindfold_red_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_gray_mask_red English_Hat_Mask English_Hat_Mask 1  rvr_hat_mask_red_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_gray_mask_green English_Hat_Mask English_Hat_Mask 1  rvr_hat_mask_green_01 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_40s_mask Hat_40s_style_Mask Hat_40s_style_Mask 1  rvr_hat_40s_01_mask 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_hat_english_gray_mask_dirty English_Hat_Dirty_Mask English_Hat_Dirty_Mask 1  rvr_hat_english_dirty_01_mask 0  12 0 70 123731968 0.500000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_red_01 Red_Shirt Red_Shirt 1  rvr_body_shirt_red_01_s 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_red_01_w Red_Shirt_with_White_Suspenders Red_Shirt_with_White_Suspenders 1  rvr_body_shirt_red_01_w 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_red_01_g Red_Shirt_with_Red_Suspenders Red_Shirt_with_Red_Suspenders 1  rvr_body_shirt_red_01_g 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_red_01_b Red_Shirt_with_Brown_Suspenders Red_Shirt_with_Brown_Suspenders 1  rvr_body_shirt_red_01_b 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_green_01 Green_Shirt Green_Shirt 1  rvr_body_shirt_green_01_s 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_green_01_w Green_Shirt_with_White_Suspenders Green_Shirt_with_White_Suspenders 1  rvr_body_shirt_green_01_w 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_green_01_g Green_Shirt_with_Green_Suspenders Green_Shirt_with_Green_Suspenders 1  rvr_body_shirt_green_01_g 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_green_01_b Green_Shirt_with_Brown_Suspenders Green_Shirt_with_Brown_Suspenders 1  rvr_body_shirt_green_01_b 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_blue_01 Blue_Shirt Blue_Shirt 1  rvr_body_shirt_blue_01_s 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_blue_01_w Blue_Shirt_with_White_Suspenders Blue_Shirt_with_White_Suspenders 1  rvr_body_shirt_blue_01_w 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_blue_01_g Blue_Shirt_with_Blue_Suspenders Blue_Shirt_with_Blue_Suspenders 1  rvr_body_shirt_blue_01_g 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_blue_01_b Blue_Shirt_with_Brown_Suspenders Blue_Shirt_with_Brown_Suspenders 1  rvr_body_shirt_blue_01_b 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_blue_jacket Blue_Jacket Blue_Jacket 1  rvr_body_jacket_01 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_worker_jacket Worker_Jacket Worker_Jacket 1  rvr_body_jacket_02 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_rollup_shirt_jacket Roll_up_Shirt_Jacket Roll_up_Shirt_Jacket 1  rvr_body_jacket_short_03 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_rollup_shirt_jacket_clean Clean_Roll_up_Shirt_Jacket Clean_Roll_up_Shirt_Jacket 1  rvr_body_jacket_short_04 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_coat_gray Gray_Coat Gray_Coat 1  rvr_body_coat_gray_01 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_coat_black Black_Coat Black_Coat 1  rvr_body_coat_black_01 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_body_police Police_Body Police_Body 1  rvr_body_police_01 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_coat_yellow Poor_Yellow_Coat Poor_Yellow_Coat 1  rvr_body_coat_yellow_01 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_coat_gangster Gangster_coat Gangster_coat 1  rvr_body_coat_gangster_01 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jacket_gray Gray_Jacket Gray_Jacket 1  rvr_body_jacket_gray_01 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_shirt_dirty_01 Dirty_Shirt Dirty_Shirt 1  rvr_body_shirt_dirty_01_s 0  13 0 500 123731968 3.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jeans_01 Jeans_1 Jeans_1 1  rvr_pants_jeans_01 0  3854 0 465 123731968 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jeans_03 Jeans_3 Jeans_3 1  rvr_pants_jeans_03 0  3854 0 465 123731968 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_pants_black Black_Pants Black_Pants 1  rvr_pants_black_01 0  3854 0 465 123731968 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_pants_police Pants_Police Pants_Police 1  rvr_pants_police_01 0  3854 0 465 123731968 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jeans_04 Jeans_4 Jeans_4 1  rvr_pants_jeans_04 0  3854 0 465 123731968 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_jeans_irish Jeans Jeans 1  rvr_pants_jeans_01_irish 0  3854 0 465 123731968 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gloves_hobo Hobo_Gloves Hobo_Gloves 1  rvr_gloves_hobo_01_L 0  65551 0 90 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gloves_black Black_Gloves Black_Gloves 1  rvr_gloves_black_01_L 0  65551 0 90 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gloves_knuckles Gloves_Knuckles Gloves_Knuckles 1  rvr_gloves_black_knuckles_01_L 0  65551 0 90 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gloves_box Gloves_for_Boxing Gloves_for_Boxing 1  rvr_gloves_box_01_L 0  65551 0 90 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_knuckles Knuckles Knuckles 1  rvr_knuckles_01_L 0  65551 0 90 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_knuckles_italy Knuckles_Italy Knuckles_Italy 1  rvr_knuckles_01_italy_L 0  65551 0 90 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_gloves_handcuffs Handcuffs Handcuffs 1  rvr_gloves_handcuffs_01_L 0  65551 0 90 123731968 0.000000 100 0 0 0 0 0 0 0 0 0 0 0
+ 0
+0
+
+ itm_world_figure World_Figure World_Figure 1  rvr_world_piece_police_01 0  65537 0 400 110595670016 0.000000 70 0 6 0 0 80 41 41 10 0 17 0
  0
 0
 

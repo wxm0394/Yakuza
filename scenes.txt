@@ -272,7 +272,7 @@ scn_town_14_center town_14_center 256 none none 0.000000 0.000000 100.000000 100
   0 
   0 
  0 
-scn_town_15_center town_15_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030024e108003fd0100007bd300006c31000061aa 
+scn_town_15_center town_15_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000000000fafaf7fffffff000000005ea00000 
   0 
   0 
  outer_terrain_plain 
@@ -364,7 +364,7 @@ scn_town_14_castle town_14_castle 1 policechiefsroomdone bo_policechiefsroomdone
   1  100000 
   1  538 
  0 
-scn_town_15_castle town_15_castle 1 castle_h_interior_a bo_castle_h_interior_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_15_castle town_15_castle 1 viking_interior_keep_a bo_viking_interior_keep_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  539 
  0 
@@ -456,7 +456,7 @@ scn_town_14_tavern town_14_tavern 1 re2meetingroom bo_re2meetingroom -100.000000
   1  100000 
   0 
  0 
-scn_town_15_tavern town_15_tavern 1 interior_rhodok_houses_d bo_interior_rhodok_houses_d -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_15_tavern town_15_tavern 1 viking_interior_keep_a bo_viking_interior_keep_a -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -548,7 +548,7 @@ scn_town_14_store town_14_store 1 policedeptfoodstorage bo_policedeptfoodstorage
   1  100000 
   0 
  0 
-scn_town_15_store town_15_store 1 interior_rhodok_houses_b bo_interior_rhodok_houses_b -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_15_store town_15_store 1 policedeptfoodstorage bo_policedeptfoodstorage -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -732,7 +732,7 @@ scn_town_14_prison town_14_prison 1 policedeptcellsdone bo_policedeptcellsdone -
   1  100000 
   0 
  0 
-scn_town_15_prison town_15_prison 1 interior_prison_f bo_interior_prison_f -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_15_prison town_15_prison 1 policedeptcellsdone bo_policedeptcellsdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -824,7 +824,7 @@ scn_town_14_walls town_14_walls 256 none none 0.000000 0.000000 100.000000 100.0
   0 
   0 
  outer_terrain_snow 
-scn_town_15_walls town_15_walls 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030024e108003fd0100007bd300006c31000061aa 
+scn_town_15_walls town_15_walls 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300010c800054d5c00004af000005d3f00002ca0 
   0 
   0 
  outer_terrain_plain 
@@ -916,10 +916,10 @@ scn_town_14_alley town_14_alley 256 none none 0.000000 0.000000 100.000000 100.0
   0 
   0 
  0 
-scn_town_15_alley town_15_alley 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x300bc5430001e0780000448a0000049f00007932 
+scn_town_15_alley town_15_alley 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000000000fafaf7fffffff000000005ea00000 
   0 
   0 
- outer_terrain_steppe 
+ outer_terrain_plain 
 scn_town_16_alley town_16_alley 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x300bc5430001e0780000448a0000049f00007932 
   0 
   0 
