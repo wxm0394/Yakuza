@@ -681,3 +681,50 @@ qstr_STORYLINE_COMPLETE:_Ya|【开局主线完成】闇金债务已彻底清零�
 qstr_STORYLINE_COMPLETE:_Yam|【开局主线完成】闇金债务已彻底清零！获得 5,000 日元、+15 声望、莫斯伯格 930 + 弹药、工装棉服，西成自警团关系 +10。
 qstr_OSAKA_1993:_Crew_ass|【1993大阪】人手集结完毕！（+800 经验，+1,000 日元）。警报：黑金金融追杀组已经在公路上锁定你的行踪！
 qstr_OSAKA_1993:_Kurogane|【1993大阪】黑金金融追杀组全灭！（+2,000 经验）。你夺回了十日一割账本——前往任意城镇居酒屋向健二兄长复命！
+qstr_Done|完成
+qstr_Cancel|取消
+qstr_Dickplomacy_Reloaded|极道大阪 1993（扩展外交系统）
+qstr_Welcome_adventurer|欢迎来到 1993 泡沫崩坏后的大阪。^开始新档前，请先配置下方系统与玩法选项，完成后点击右下角「完成」即可进入游戏。
+qstr_Disabled|禁用
+qstr_Consensual_Only|仅限自愿
+qstr_All_Enabled|全部启用
+qstr_Sexual_Content:|成人内容：
+qstr_Historical|历史真实
+qstr_Tolerant|宽松
+qstr_Utopian|理想化
+qstr_Diplomacy___Prejudic|外交 - 性别偏见：
+qstr_Polygamy:|一夫多妻 / 多配偶：
+qstr_Disable_Gay:|禁用同性恋选项：
+qstr_Feast_Dancers:|宴会舞者：
+qstr_Black_Khergits_and_D|暴走族黑衣突击队与暗夜猎手：
+qstr_Keep_Companions:|禁止同伴离队：
+qstr_Disable_Complaints:|禁用同伴互相抱怨：
+qstr_Disable_Bodyguards:|禁用城镇保镖：
+qstr_Realistic_Casualties|真实伤亡系统：
+qstr_Player_Only|仅限玩家
+qstr_All_Combatants|所有参战人员
+qstr_Shield_Bash:|盾击：
+qstr_Diplomacy___Horse_Sp|外交 - 坐骑速度平衡：
+qstr_Diplomacy___Battle_C|外交 - 倒地后继续战斗：
+qstr_Diplomacy___Disguise|外交 - 潜入伪装系统：
+qstr_Diplomacy___Autocalc|外交 - 自动战斗地形加成：
+qstr_Diplomacy___Returnin|外交 - 流放领主回归：
+qstr_Low|低
+qstr_Medium|中
+qstr_High|高
+qstr_Diplomacy___AI_Chang|外交 - AI 战略增强：
+qstr_Diplomacy___Economy_|外交 - 经济系统增强：
+qstr_Compass_Style|指南针样式
+qstr_Small_Minimap|小型小地图
+qstr_Medium_Minimap|中型小地图
+qstr_Large_Minimap|大型小地图
+qstr_Battle_Minimap_Overl|战场小地图显示：
+qstr_Only_Allies|仅友军
+qstr_Only_Enemies|仅敌军
+qstr_All_Troops|全部部队
+qstr_Troop_HP_Bars:|部队血条显示：
+qstr_HP_Bar_Distance_Limi|血条显示距离上限：
+qstr_Troop_ratio_bar:|战场兵力对比条：
+qstr_Decapitation:|斩首特效：
+qstr_Cheat_mode:|作弊菜单模式：
+qstr_{reg0}_parties_remov|已从大地图移除 {reg0} 支队伍。
