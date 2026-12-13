@@ -470,8 +470,8 @@ itm_padded_cloth|带衬垫棉质工作夹克
 itm_padded_cloth_pl|带衬垫棉质工作夹克
 itm_aketon_green|棉 袍 
 itm_aketon_green_pl|棉 袍 
-itm_leather_jerkin|90 年代复古骑士夹克
-itm_leather_jerkin_pl|90 年代复古骑士夹克
+itm_leather_jerkin|90 年代复古精英打手夹克
+itm_leather_jerkin_pl|90 年代复古精英打手夹克
 itm_nomad_vest|深色商务套装
 itm_nomad_vest_pl|深色商务套装
 itm_ragged_outfit|破烂的衣服
@@ -964,12 +964,12 @@ itm_leather_covered_round_shield|警告标志
 itm_leather_covered_round_shield_pl|警告标志
 itm_hide_covered_round_shield|轮胎胎面圆形防护罩
 itm_hide_covered_round_shield_pl|轮胎胎面圆形防护罩
-itm_shield_heater_c|弯曲路牌盾牌
-itm_shield_heater_c_pl|弯曲路牌盾牌
+itm_shield_heater_c|弯曲路牌防暴盾
+itm_shield_heater_c_pl|弯曲路牌防暴盾
 itm_norman_shield_1|波纹铁皮屏蔽
 itm_norman_shield_1_pl|波纹铁皮屏蔽
-itm_norman_shield_2|金属板防暴盾牌
-itm_norman_shield_2_pl|金属板防暴盾牌
+itm_norman_shield_2|金属板防暴防暴盾
+itm_norman_shield_2_pl|金属板防暴防暴盾
 itm_norman_shield_3|车门防护罩
 itm_norman_shield_3_pl|车门防护罩
 itm_norman_shield_4|强化标志盾
@@ -1008,20 +1008,20 @@ itm_tab_shield_heater_a|磨损的有机玻璃防护罩
 itm_tab_shield_heater_a_pl|磨损的有机玻璃防护罩
 itm_tab_shield_heater_b|标准有机玻璃屏蔽
 itm_tab_shield_heater_b_pl|标准有机玻璃屏蔽
-itm_tab_shield_heater_c|安全防暴盾牌
-itm_tab_shield_heater_c_pl|安全防暴盾牌
-itm_tab_shield_heater_d|重型 Kidotai 防暴盾牌
-itm_tab_shield_heater_d_pl|重型 Kidotai 防暴盾牌
+itm_tab_shield_heater_c|安全防暴防暴盾
+itm_tab_shield_heater_c_pl|安全防暴防暴盾
+itm_tab_shield_heater_d|重型 Kidotai 防暴防暴盾
+itm_tab_shield_heater_d_pl|重型 Kidotai 防暴防暴盾
 itm_tab_shield_heater_cav_a|紧凑型安全防护罩
 itm_tab_shield_heater_cav_a_pl|紧凑型安全防护罩
-itm_tab_shield_heater_cav_b|弹道战术盾牌
-itm_tab_shield_heater_cav_b_pl|弹道战术盾牌
+itm_tab_shield_heater_cav_b|弹道战术防暴盾
+itm_tab_shield_heater_cav_b_pl|弹道战术防暴盾
 itm_tab_shield_pavise_a|胶合板建筑板
 itm_tab_shield_pavise_a_pl|胶合板建筑板
 itm_tab_shield_pavise_b|强化百叶窗面板
 itm_tab_shield_pavise_b_pl|强化百叶窗面板
-itm_tab_shield_pavise_c|全身防暴盾牌
-itm_tab_shield_pavise_c_pl|全身防暴盾牌
+itm_tab_shield_pavise_c|全身防暴防暴盾
+itm_tab_shield_pavise_c_pl|全身防暴防暴盾
 itm_tab_shield_pavise_d|重型弹道突破护盾
 itm_tab_shield_pavise_d_pl|重型弹道突破护盾
 itm_tab_shield_small_round_a|轮毂圆盾
@@ -1096,8 +1096,8 @@ itm_lyre|里 拉 琴
 itm_lyre_pl|里 拉 琴 
 itm_lute|鲁 特 琴 
 itm_lute_pl|鲁 特 琴 
-itm_strange_armor|古董武士展示盔甲
-itm_strange_armor_pl|古董武士展示盔甲
+itm_strange_armor|古董武士展示防弹衣
+itm_strange_armor_pl|古董武士展示防弹衣
 itm_strange_boots|古董 Jikatabi 护腿
 itm_strange_boots_pl|古董 Jikatabi 护腿
 itm_strange_helmet|古董武士甲武斗

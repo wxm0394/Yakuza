@@ -9,7 +9,7 @@ qstr_{s3}_of_{s4}_wishes_|{s4}的{s3}希望选出新的元帅，并邀请他的�
 qstr_Who_do_you_wish_to_s|你想支持谁？
 qstr_{s1}_gives_his_suppo|{s1}支持{s2}。
 qstr_Number_of_Supporters|支持人数：{reg0}
-qstr_{s2}_has_heard_his_v|{s2}听取了他的封臣的忠告。他选择{s1}作为{s3}的元帅。
+qstr_{s2}_has_heard_his_v|{s2}听取了他的直参干部的忠告。他选择{s1}作为{s3}的元帅。
 qstr_Action|行动
 qstr_Mount|坐骑
 qstr_Attack_Type|攻击类型
@@ -40,8 +40,8 @@ qstr_Effect_on_Score|对分数的影响
 qstr_Settlements_owned_by|您拥有的定居点：{reg0}
 qstr_Friendly_Settlements|友好聚居地：{reg0}
 qstr_Hostile_Settlements:|敌对定居点：{reg0}
-qstr_Friendly_Lords:_{reg|友好领主：{reg0}
-qstr_Enemy_Lords:_{reg0}|敌方领主：{reg0}
+qstr_Friendly_Lords:_{reg|友好干部：{reg0}
+qstr_Enemy_Lords:_{reg0}|敌方干部：{reg0}
 qstr_Victories:_{reg0}|胜利次数：{reg0}
 qstr_Defeats:_{reg0}|失败次数：{reg0}
 qstr_Quests_Completed:_{r|已完成任务：{reg0}
@@ -64,7 +64,7 @@ qstr_The_town_of_{s50}|{s50}镇
 qstr_The_village_of_{s50}|{s52}附近的{s50}村
 qstr_{s51}_belongs_to_{s1|{s51}属于{s2}的{s1}。^
 qstr_{s7}_and_{s8}|{s7}和{s8}
-qstr_{s2}It_has_no_villag|{s2}它没有村庄。^
+qstr_{s2}It_has_no_villag|{s2}它没有街区。^
 qstr_{s2}{reg0?Its_villag|{s2}{reg0?Its villages are:Its village is} {s8}.^
 qstr_{s2}Its_prosperity_i|{s2}其繁荣度为：{s50}
 qstr_noone|无人
@@ -87,9 +87,9 @@ qstr_wounded|受伤的
 qstr_{s0}^TOTAL:_{reg3}__|{s0}^总计：{reg3}({s2})
 qstr_^None|^无
 qstr_nothing|什么都没有
-qstr_{reg0}_village{reg1?|{reg0}村庄{reg1?s:}
-qstr_{reg0}_castle{reg1?s|{reg0}城堡{reg1?s:}
-qstr_{reg0}_castle{reg1?s:|{reg0}城堡{reg1?s:}和{s0}
+qstr_{reg0}_village{reg1?|{reg0}街区{reg1?s:}
+qstr_{reg0}_castle{reg1?s|{reg0}据点{reg1?s:}
+qstr_{reg0}_castle{reg1?s:|{reg0}据点{reg1?s:}和{s0}
 qstr_{reg0}_town{reg1?s:}|{reg0}城镇{reg1?s:}
 qstr_{reg0}_town{reg1?s:}_|{reg0}镇{reg1?s:}和{s0}
 qstr_{reg0}_town{reg1?s:}_{|{reg0}镇{reg1?s:}、{s0}
@@ -101,7 +101,7 @@ qstr_{s9}_wants_you_to_re|{s9}希望你继续跟随他的军队，直至另行�
 qstr__Being_Raided_|（被突袭）
 qstr__Looted_|(Looted)
 qstr__Under_Siege_|(Under Siege)
-qstr_The_village_of_{s1}_|{s1}的村庄已被{s2}洗劫一空。
+qstr_The_village_of_{s1}_|{s1}的街区已被{s2}洗劫一空。
 qstr_{s3}_is_no_longer_un|{s3}不再被围攻。
 qstr_Small_bands_of_enemi|{s1}附 近 发 现 小 股 敌 军 。 
 qstr_Enemy_patrols_spotte|{s1}附 近 发 现 敌 军 巡 逻 。 
@@ -163,11 +163,11 @@ qstr_Average|平均
 qstr_Rich|丰富
 qstr_Very_Rich|非常富有
 qstr_Manor|庄园
-qstr_A_manor_lets_you_res|庄园可以让你在村庄里休息，并在休息期间向你的部队支付一半的工资。
+qstr_A_manor_lets_you_res|庄园可以让你在街区里休息，并在休息期间向你的部队支付一半的工资。
 qstr_Mill|磨坊
-qstr_A_mill_increases_vil|磨坊使村庄的繁荣度提高了 5%。
+qstr_A_mill_increases_vil|磨坊使街区的繁荣度提高了 5%。
 qstr_Watch_Tower|守望台
-qstr_A_watch_tower_lets_t|瞭望塔可以让村民提前发出警报。敌人洗劫村庄所需的时间增加 25%。
+qstr_A_watch_tower_lets_t|瞭望塔可以让村民提前发出警报。敌人洗劫街区所需的时间增加 25%。
 qstr_School|学校
 qstr_A_shool_increases_th|学校每月会让村民对你的忠诚度+1。
 qstr_Messenger_Post|信使邮报
@@ -308,9 +308,9 @@ qstr_No_one_here_seems_to|这里似乎没有人愿意加入你们的队伍。他
 qstr_One_{s3}_volunteers_|一名{s3}自愿跟随您。
 qstr_{reg5}_{s3}_voluntee|{reg5}{s3}自愿跟随您。
 qstr_Try_as_you_might_you|不管你怎么努力，你都无法将这群混蛋赶出酒吧。事实上，你被狠狠地踢了一脚，他们还烧毁了酒吧。  混蛋，是吗？他们让你倒在自己的血和尿里，然后笑着跑开。
-qstr_village|村庄
+qstr_village|街区
 qstr_town|镇
-qstr_castle|城堡
+qstr_castle|据点
 qstr_The_{s17}_has_no_imp|{s17}没有任何改进。
 qstr_The_{s17}_has_the_fo|{s17}有以下改进：{s18}。
 qstr_The_assasins_beat_yo|刺客们将你打倒，然后让你自生自灭。 。
@@ -374,7 +374,7 @@ qstr_{reg65?My_Lady:My_Lo|{reg65?My Lady:My Lord}
 qstr_{reg65?madame:sir}|{reg65?madame:sir}
 qstr_{reg65?Madame:Sir}|{reg65?Madame:Sir}
 qstr__no_fiefs_|(no fiefs)
-qstr__fiefs:_{s0}_|（封地：{s0}）
+qstr__fiefs:_{s0}_|（地盘：{s0}）
 qstr_It_s_your_money_or_y|要 钱 还 是 要 命 ， {小 伙 子 /小 姑 娘 }。 不 快 跑 的 话 ， 我 将 折 磨 死 你 。 
 qstr_Lucky_for_you_you_ca|你很幸运，你让我心情很好。啊，你走完之后，我不会跳到你的头上。
 qstr_This_a_robbery_eh?_I|这 是 一 次 抢 劫 ， 明 白 不 ？ 我 给 你 一 个 机 会 交 出 你 所 有 的 东 西 ， 否 则 我 和 我 的 兄 弟 们 将 杀 了 你 ， 明 白 不 ？ 
@@ -415,13 +415,13 @@ qstr_{s9}_asked_you_to_hu|{s9}让你追捕一个名叫{s4}的逃犯。据信他�
 qstr_{s9}_asked_you_to_as|{s9}要求你刺杀{s3}当地的商人。
 qstr_{s9}_has_asked_you_t|{s9}要求你去见{s13}的间谍。
 qstr_{s11}_asked_you_to_f|{s11}让你跟踪即将离开{s12}的间谍。路上小心不要让间谍看到你，否则他可能会起疑而回头。一旦间谍与他的同伙见面，你就要抓住他们并将他们带回{s11}。
-qstr_{s11}_asked_you_to_c|{s11}要求你从{s13}捕获一名领主，任何领主，然后将你的受害者拖回{s11}妥善保管。
+qstr_{s11}_asked_you_to_c|{s11}要求你从{s13}捕获一名干部，任何干部，然后将你的受害者拖回{s11}妥善保管。
 qstr_{s9}_asked_you_to_le|{s9}让你把你的同伴{s3}借给他一周。
 qstr_{s9}_asked_you_to_col|{s9} asked you to collect the debt of {reg4} yen {s3} owes to him. {s3} was at {s4} when you were given this quest.
-qstr_{s11}_gave_you_a_fak|{s11}给了你一封假信来愚弄{s13}放逐他的封臣{s16}。你要靠近{s14}，把这封信交给你的一个{s15}，并派他作为信使进城，相信他的命令是真实的。
+qstr_{s11}_gave_you_a_fak|{s11}给了你一封假信来愚弄{s13}放逐他的直参干部{s16}。你要靠近{s14}，把这封信交给你的一个{s15}，并派他作为信使进城，相信他的命令是真实的。
 qstr_{s9}_has_requested_y|{s9}要求你将他{reg1}{s3}作为囚犯。
 qstr_Lend_your_experience|借给您经验丰富的外科医生{s3}至{s1}。
-qstr_Then_take_it_with_my|然后接受它，并表达我永远的感谢。你是一个贵族{man/woman}。我永远不会忘记你在我需要的时候帮助了我。
+qstr_Then_take_it_with_my|然后接受它，并表达我永远的感谢。你是一个高层{man/woman}。我永远不会忘记你在我需要的时候帮助了我。
 qstr_Forgive_me_{playerna|请原谅我，{playername}，但我必须坚持让你接受。钱对我来说意义不大，而我欠你的却太多了。给你，拿着吧，我们不再谈这个了。
 qstr_{playername}_what_a_|{playername}，你是多么亲爱的{man/woman}，但我不会允许你拒绝这一点。我欠你的远远超过我能说的，我相信你能比我更好地利用这笔钱。
 qstr_{s11}_asked_you_to_r|{s11}让你从{s17}、{s13}、{s14}救出她{s17}、{s13}，换衣服并代替他入狱。
@@ -430,12 +430,12 @@ qstr_{s11}_asked_you_to_d|{s11}请你给被关押在{s14}的{s13}传递消息。
 qstr_You_agreed_to_challe|你同意挑战{s13}以捍卫{s11}的荣誉。
 qstr_{s5}__Persuasion_str|{s5}（说服力：{reg5}）
 qstr_Persuasion_Attempt|说服尝试
-qstr_A_villager_from_{s7}|一位来自{s7}的村民恳求你从避难的强盗手中拯救他们的村庄。
+qstr_A_villager_from_{s7}|一位来自{s7}的村民恳求你从避难的强盗手中拯救他们的街区。
 qstr_You_chose_well_{sir/|你选得好，{sir/madam}。我的小伙子们知道如何信守诺言并赚取报酬。
 qstr_Well_done_{sir/madam|干得好，{sir/madam}。让金钱和酒源源不断地流向我们，大阪就没有你需要恐惧的敌人了。
 qstr_We_are_at_your_servi|我们竭诚为您服务，{sir/madam}。为我们指明那些需要伤害的人的方向，剩下的就由我们来完成。
 qstr_The_Guildmaster_of_{|{s14}的公会会长要求你对付一群在{s14}街道上制造恐怖的强盗。它们只在晚上出来，并且只攻击街上孤独的旅行者。
-qstr_{s9}_of_{s3}_asked_y|{s3}的{s9}要求您在7天内将{reg5}份{s6}送到{s4}的酒馆。
+qstr_{s9}_of_{s3}_asked_y|{s3}的{s9}要求您在7天内将{reg5}份{s6}送到{s4}的居酒屋。
 qstr_Escort_the_merchant_|护送商队前往{s8}镇。
 qstr_Merchant_{s9}_of_{s4|{s4}的商人{s9}要求你追捕城镇附近的麻烦强盗。
 qstr_Guildmaster_of_{s4}_|{s4}的公会长给了你{reg12}日元来支付被强盗绑架的女孩的赎金。你要在{s3}附近遇见强盗并向他们支付赎金。之后你要把女孩带回{s4}。
@@ -492,7 +492,7 @@ qstr_{s1}_decided_to_atta|{s1}决定攻击{s2}。
 qstr_{s1}_decided_to_attac|{s1}决定攻击{s2}周围的敌人。
 qstr_You_now_owe_{reg2}_y|您现在欠{s1}{reg2}日元。
 qstr_Infantry__{reg1}_|步兵 ({reg1})
-qstr_Archers__{reg2}_|弓箭手 ({reg2})
+qstr_Archers__{reg2}_|枪手 ({reg2})
 qstr_Cavalry__{reg3}_|骑兵 ({reg3})
 qstr_{reg4}|{reg4}
 qstr_{reg5}|{reg5}
@@ -508,10 +508,10 @@ qstr_{s1}_is_infested_by_|{s1}土匪出没。
 qstr_{s7}_{s8}|{s7}, {s8}
 qstr_{s9}_{s10}|{s9}, {s10}
 qstr_{s11}_{s12}|{s11}, {s12}
-qstr_{s5}_is_ruled_by_{s6|{s5}由{s6}统治。^占据{s8}。^它的封臣是{s10}。^{s5}正在与{s12}交战。
+qstr_{s5}_is_ruled_by_{s6|{s5}由{s6}统治。^占据{s8}。^它的直参干部是{s10}。^{s5}正在与{s12}交战。
 qstr_{s57}_{s58}|{s57}, {s58}
 qstr_^{s59}|^{s59}
-qstr_{reg6?:{reg4?{s54}_i|{reg6?:{reg4?{s54}是{s56}的统治者。^：{s54}是{s56}的{s55}的附庸。^}}声望：{reg5}.^{reg9?{reg3?She:He}是{s58}的{reg3?lady:lord}.:{reg3?She:He}没有封地。}{s59}
+qstr_{reg6?:{reg4?{s54}_i|{reg6?:{reg4?{s54}是{s56}的统治者。^：{s54}是{s56}的{s55}的附庸。^}}声望：{reg5}.^{reg9?{reg3?She:He}是{s58}的{reg3?lady:lord}.:{reg3?She:He}没有地盘。}{s59}
 qstr_{s50}|{s50}
 qstr_Log_entry_{reg3}:_ty|日志条目{reg3}：类型{reg4}
 qstr_Center:_{s4}|中心：{s4}
@@ -519,10 +519,10 @@ qstr_Troop:_{s4}|部队：{s4}
 qstr_Lord:_{s4}|主：{s4}
 qstr_Ally_party_is_presen|盟友在场
 qstr_{s4}_is_present_at_e|{s4}出席活动
-qstr_Event_#{reg5}_type_{|事件#{reg5}，类型{reg6}，时间{reg8}：玩家王国与部队对象的关系={reg7}
-qstr_Event_#{reg5}_type_{r|事件#{reg5}，类型{reg6}，时间{reg8}：玩家王国与中心对象派系的关系={reg7}
-qstr_Event_#{reg5}_type_{re|事件#{reg5}，类型{reg6}，时间{reg8}：玩家王国与派系对象的关系={reg7}
-qstr_Event_#{reg5}_type_{reg|事件#{reg5}，类型{reg6}，时间{reg8}。无相关王国关系
+qstr_Event_#{reg5}_type_{|事件#{reg5}，类型{reg6}，时间{reg8}：玩家组织与部队对象的关系={reg7}
+qstr_Event_#{reg5}_type_{r|事件#{reg5}，类型{reg6}，时间{reg8}：玩家组织与中心对象派系的关系={reg7}
+qstr_Event_#{reg5}_type_{re|事件#{reg5}，类型{reg6}，时间{reg8}：玩家组织与派系对象的关系={reg7}
+qstr_Event_#{reg5}_type_{reg|事件#{reg5}，类型{reg6}，时间{reg8}。无相关组织关系
 qstr_Event_#{reg5}_type_{reg6|事件#{reg5}，类型{reg6}，时间{reg8}。玩家无隶属关系
 qstr_Elapsed_hours:_{reg7|已用时间：{reg7}
 qstr_Reputation_type:_{s1|声誉类型：{s15}
@@ -544,7 +544,7 @@ qstr_Juso_Stronghold_Sieg|十三要塞攻城战
 qstr_Osaka_Port_Docks|大阪港码头
 qstr_Namba_All_Out_Riot|难波全面骚乱
 qstr_{s4}:_M{reg3}_2M{reg|{s4}: 男{reg3}, 2M{reg4}, PC{reg5}, 2PC{reg6}, 下午{reg7}
-qstr_Ready_to_deploy:_{s1|准备部署：{s1}与{s2}({s3}) 在{s4}。^所有部队均使用大阪战役中的实弹武器、枪械和盔甲。
+qstr_Ready_to_deploy:_{s1|准备部署：{s1}与{s2}({s3}) 在{s4}。^所有部队均使用大阪战役中的实弹武器、枪械和防弹衣。
 qstr_You_grew_up_behind_t|您是在大阪有顶拱廊内一家家庭商店的柜台后面长大的。泡沫时期，你的父母抵押了商店以扩张；当崩盘发生时，城市银行毫不留情地收回了贷款。
 qstr_Your_father_worked_t|你的父亲在大阪府警察的有组织犯罪部门工作。你从小就知道新的反暴力团法的条文，以及防止守卫被烧毁的不言而喻的幕后交易。
 qstr_You_were_raised_near|你是在西成镰崎的劳务雇佣大厅附近长大的。每一个黎明都会告诉你，当建筑起重机停止转动、现金枯竭时，一个人的身体会消耗得有多快。
@@ -579,7 +579,7 @@ qstr_Attacking_enemies_ar|攻击{s11}周围的敌人
 qstr_{s9}{s10}^Current_st|{s9}{s10}^当前状态：{s11}^马歇尔：{s12}^自上次进攻以来：{reg1}小时^进攻最大追随者：{reg2}^^
 qstr_{s5}_{s6}|{s5}, {s6}
 qstr_Renown:_{reg2}.^Hono|声望：{reg2}。^荣誉评分：{reg3}。^朋友：{s8}。^敌人：{s6}。^{s9}
-qstr_You_are_a_lord_of_{s|你是{s8}的领主。^{s9}
+qstr_You_are_a_lord_of_{s|你是{s8}的干部。^{s9}
 qstr_{s2}^{s4}:_{reg1}__{|{s2}^{s4}: {reg1} ({s3})
 qstr_You_paid_{reg3}_of_y|您向小伙子们支付了{reg4}救济金中的{reg3}。您还剩{reg5}日元。
 qstr_Your_debt_to_the_lad|你欠小伙子们的债是{reg3}日元，但你只有{reg4}。未付金额{reg5}日元将添加到您的信用卡债务中。你的朋友对你很生气。

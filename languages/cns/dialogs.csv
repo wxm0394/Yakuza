@@ -103,13 +103,13 @@ dlga_ramun_sell_prisoners:ramun_sell_prisoners_2|让我看看你有什么...
 dlga_ramun_sell_prisoners_2:close_window|很高兴与您开展业务。
 dlga_ramun_talk:ramun_ask_about_capturing|我该如何俘虏某人？
 dlga_ramun_talk:ramun_ask_about_capturing.1|你能再告诉我一次关于俘虏的事吗？
-dlga_ramun_ask_about_capturing:ramun_have_blunt_weapon|你是新手，不是吗？让我简单地解释一下。俘虏某人的基本规则是用钝器（例如狼牙棒或棍棒）将其击倒，而不是用剑将其切开。这样他就可以睡一会儿，而不是失血过多而死，你明白吗？我假设你随身带着一把钝器。 。 。
+dlga_ramun_ask_about_capturing:ramun_have_blunt_weapon|你是新手，不是吗？让我简单地解释一下。俘虏某人的基本规则是用钝器（例如铁管或警棍或棍棒）将其击倒，而不是用剑将其切开。这样他就可以睡一会儿，而不是失血过多而死，你明白吗？我假设你随身带着一把钝器。 。 。
 dlga_ramun_have_blunt_weapon:ramun_have_blunt_weapon_yes|当然。
 dlga_ramun_have_blunt_weapon:ramun_have_blunt_weapon_no|事实上，我不这么认为。
-dlga_ramun_have_blunt_weapon_yes:ramun_ask_about_capturing_2|好的。然后你需要做的就是用你的武器打败这个混蛋，战斗结束后你给他戴上铁镣。对于贵族之类的人来说有点不同，他们往往受到足够的保护，无论你使用哪种武器都没关系，但如果你用尖锐的东西攻击你的普通煽动者，他会像被困的猪一样流血。我对我的商品没有太多要求，但我坚持购买时它们会呼吸。
+dlga_ramun_have_blunt_weapon_yes:ramun_ask_about_capturing_2|好的。然后你需要做的就是用你的武器打败这个混蛋，战斗结束后你给他戴上铁镣。对于高层之类的人来说有点不同，他们往往受到足够的保护，无论你使用哪种武器都没关系，但如果你用尖锐的东西攻击你的普通煽动者，他会像被困的猪一样流血。我对我的商品没有太多要求，但我坚持购买时它们会呼吸。
 dlga_ramun_have_blunt_weapon_no:ramun_have_blunt_weapon_no_2|不？呵呵，好吧，今天一定是你的幸运日。我周围有一根旧球杆，我打算把它扔掉。它有点破旧，但仍然足以击打某人直到他停止移动。在这里，拿走吧。
 dlga_ramun_have_blunt_weapon_no_2:ramun_have_blunt_weapon_yes|谢谢，拉蒙。也许我可以尝试一下。
-dlga_ramun_ask_about_capturing:ramun_ask_about_capturing_2|好吧，我会尝试用简单的语言再次解释它。俘虏某人的基本规则是用钝器（例如狼牙棒或棍棒）将其击倒，而不是用剑将其切开。这样他就可以睡一会儿，而不是失血过多而死，你明白吗？对于贵族之类的人来说有点不同，他们往往受到足够的保护，无论你使用哪种武器都没关系，但如果你用尖锐的东西攻击你的普通煽动者，他会像被困的猪一样流血。
+dlga_ramun_ask_about_capturing:ramun_ask_about_capturing_2|好吧，我会尝试用简单的语言再次解释它。俘虏某人的基本规则是用钝器（例如铁管或警棍或棍棒）将其击倒，而不是用剑将其切开。这样他就可以睡一会儿，而不是失血过多而死，你明白吗？对于高层之类的人来说有点不同，他们往往受到足够的保护，无论你使用哪种武器都没关系，但如果你用尖锐的东西攻击你的普通煽动者，他会像被困的猪一样流血。
 dlga_ramun_ask_about_capturing_2:ramun_ask_about_capturing_3|好吧，我想我明白了。还要别的吗？
 dlga_ramun_ask_about_capturing_3:ramun_ask_about_capturing_4|嗯，事情并不那么简单。钝器的伤害不如锋利的武器那么大，所以它们不会那么快地击倒你的敌人。相信我，只要有机会，你遇到的大多数人渣都会一看到你就杀了你，所以当你拔出棍子而不是剑时，不要指望有任何礼貌。此外，拖来拖去的囚犯会减慢你的队伍的速度，这就是为什么有些人只是在战斗结束后释放他们的囚犯。这太疯狂了。怎么会有人拒绝这么多银子，嗯？
 dlga_ramun_ask_about_capturing_4:ramun_ask_about_capturing_5|这就是全部吗？
@@ -135,11 +135,11 @@ dlga_start:minister_issues|我 愿 意 为 你 效 劳 ， {陛 下 /尊 敬 的
 dlga_start:close_window.4|别再浪费我的时间了。也许我们会再次见面，但我希望不会。
 dlga_start:member_castellan_talk|这是什么，{playername}？你想要什么？
 dlga_member_castellan_pretalk:member_castellan_talk|还要别的吗？
-dlga_member_castellan_talk:member_review_castle_garrison|我想回顾一下城堡驻军。
+dlga_member_castellan_talk:member_review_castle_garrison|我想回顾一下据点驻守人员。
 dlga_member_review_castle_garrison:member_castellan_pretalk|当然。这是我们的列表，如果您需要任何更改，请告诉我...
 dlga_member_castellan_talk:member_review_castellan_equipment|让我们来看看您的装备。
 dlga_member_review_castellan_equipment:member_castellan_pretalk|很好，都在这里了……
-dlga_member_castellan_talk:member_castellan_join|我要你放弃城堡并加入我的队伍。
+dlga_member_castellan_talk:member_castellan_join|我要你放弃据点并加入我的队伍。
 dlga_member_castellan_join:close_window|我已经很喜欢这个地方了...但是如果这是你的愿望，{playername}，我会和你一起去。
 dlga_member_castellan_join:member_castellan_pretalk|我们会睡在哪里？你拖着一整支军队，{playername}，我们所有人都没有空间了。
 dlga_member_castellan_talk:close_window|[离开]
@@ -149,12 +149,12 @@ dlga_kidnapped_girl_chat_2:close_window|我等不及要回来了。我非常想�
 dlga_member_chat:member_lady_1|{playername}，你觉得我们什么时候能到达目的地？
 dlga_member_lady_1:member_lady_2a|我们还有很长的路要走。
 dlga_member_lady_1:member_lady_2b|很快。我们快到了。
-dlga_member_lady_2a:close_window|啊，那我还要多享受一段路呢。我不会抱怨。我发现在户外骑马比整天坐在城堡里要愉快得多。你知道吗，我很羡慕你。你可以一直这样生活。
+dlga_member_lady_2a:close_window|啊，那我还要多享受一段路呢。我不会抱怨。我发现在户外骑马比整天坐在据点里要愉快得多。你知道吗，我很羡慕你。你可以一直这样生活。
 dlga_member_lady_2b:close_window|这是个好消息。并不是我不喜欢你的陪伴，而是我确实怀念我的小奢侈。但我还是很抱歉我很快就会离开你。你必须答应我，只要有时间你就会来看我。
-dlga_member_chat:supported_pretender_talk|你好，{playername}，我的第一个也是最重要的封臣。我等待你的建议。
+dlga_member_chat:supported_pretender_talk|你好，{playername}，我的第一个也是最重要的直参干部。我等待你的建议。
 dlga_supported_pretender_pretalk:supported_pretender_talk|还要别的吗？
 dlga_supported_pretender_talk:pretender_progress|您对我们迄今为止取得的进展有何看法？
-dlga_pretender_progress:pretender_progress_2|{reg11?We have {reg11}己方领主：我们还没有领主在身边}，而{reg21?{s9}还有{reg21}领主支持：{s9}没有忠诚的领主了}。{reg19?We control {reg13?{reg13}城镇：}{reg14?{reg14}城堡：}{reg15?and {reg15}村庄：}：我们不控制任何定居点}，而{reg29?they have {reg23?{reg23}城镇：}{reg24?{reg24}城堡：}{reg25?and {reg25}村庄：}：他们没有剩余的定居点}。总的来说，{s30}。
+dlga_pretender_progress:pretender_progress_2|{reg11?We have {reg11}己方干部：我们还没有干部在身边}，而{reg21?{s9}还有{reg21}干部支持：{s9}没有忠诚的干部了}。{reg19?We control {reg13?{reg13}城镇：}{reg14?{reg14}据点：}{reg15?and {reg15}街区：}：我们不控制任何定居点}，而{reg29?they have {reg23?{reg23}城镇：}{reg24?{reg24}据点：}{reg25?and {reg25}街区：}：他们没有剩余的定居点}。总的来说，{s30}。
 dlga_pretender_progress_2:supported_pretender_pretalk|那么，我们就必须继续战斗，团结我们的支持者！
 dlga_pretender_progress_2:pretender_quit_rebel_confirm|看来这场叛乱不会有任何结果。我们必须放弃。
 dlga_pretender_quit_rebel_confirm:pretender_quit_rebel_confirm_2|{playername}，你现在不能抛弃我。你是认真的？
@@ -390,8 +390,8 @@ dlga_minister_indict_confirm_answer:minister_indict_conclude|我 已 经 想 得
 dlga_minister_indict_confirm_answer:minister_pretalk|也 许 我 应 该 等 上 一 段 时 间 … … 
 dlga_minister_indict_conclude:minister_pretalk|这 块 封 地 已 经 送 出 去 了 ， {陛 下 /尊 敬 的 女 士 }。 
 dlga_center_captured_lord_advice:center_captured_lord_advice_2|{s11}. {s1}
-dlga_center_captured_lord_advice:center_captured_lord_advice_2.1|{s65}，我想为自己拥有{s1}。 （封地：{s0}）
-dlga_center_captured_lord_advice:center_captured_lord_advice_2.2|{s66}，你应该为自己拥有{s1}。 （封地：{s0}）
+dlga_center_captured_lord_advice:center_captured_lord_advice_2.1|{s65}，我想为自己拥有{s1}。 （地盘：{s0}）
+dlga_center_captured_lord_advice:center_captured_lord_advice_2.2|{s66}，你应该为自己拥有{s1}。 （地盘：{s0}）
 dlga_center_captured_lord_advice_2:minister_issues|如 你 所 愿 ， {陛 下 /尊 敬 的 女 士 }。 {reg6?我 :{reg7?你 :{s11}}}将 成 为 {s1}的 新 {reg3?主 人 :主 人 }。 
 dlga_center_captured_lord_advice_2:close_window|嗯。好吧，{playername}。我想你并不厚重，你可以战斗。{reg6?I:{reg7?You:{s11}}} 将成为{s1}的新 Boss。
 dlga_event_triggered:companion_quitting|{s5}-- 有件事我需要告诉你。
@@ -527,7 +527,7 @@ dlga_pretender_intro_1:pretender_intro_2|我的名字是{playername}。竭诚为
 dlga_pretender_intro_1:pretender_intro_2.1|我是{playername}。也许你听说过我的事迹。
 dlga_pretender_intro_2:pretender_intro_3|{s48}
 dlga_pretender_intro_3:pretender_rebellion_cause_1|我以为{s12}是由{s11}统治的？
-dlga_start:pretender_start|【我们的首要任务是夺取要塞。然后其他领主就会加入我们。]
+dlga_start:pretender_start|【我们的首要任务是夺取要塞。然后其他干部就会加入我们。]
 dlga_pretender_start:pretender_rebellion_cause_prelim|你又讲了什么故事，{reg65?my lady:sir}？
 dlga_pretender_rebellion_cause_prelim:pretender_rebellion_cause_1|我会告诉你。
 dlga_pretender_rebellion_cause_1:pretender_rebellion_cause_2|{s48}
@@ -543,10 +543,10 @@ dlga_pretender_discuss_rebellion_3:close_window|我毫不怀疑您对我事业�
 dlga_pretender_discuss_rebellion_3:close_window.1|你不是已经开始承担{s17}的事业了吗？确实，你一定有很强的正义感。但不，谢谢。我不会参与你的游戏。
 dlga_pretender_discuss_rebellion_3:close_window.2|{playername}，你已经宣誓服务{s15}。所以，我不能让你替我代言，而让我的敌人说我只是{s16}的傀儡。不，如果我要拥有{s17}的王位，我必须单凭我事业的正义和臣民的支持。如果你想帮助我，你首先要摆脱{s15}的誓言。
 dlga_pretender_discuss_rebellion_3:close_window.3|你 是 一 个 拥 有 自 己 主 权 的 君 主 ， {先 生 /尊 敬 的 女 士 }。 如 果 你 要 支 持 我 ， 我 将 仅 仅 会 成 为 你 的 傀 儡 。 
-dlga_pretender_discuss_rebellion_3:pretender_rebellion_ready|你是一位有能力的战士，{playername}，我相信，凭借你作为指挥官的声誉，以及我的正义事业，{s12}的贵族和善良人民将蜂拥而至支持我们。我们行动的时机已经成熟！我会和你们一起，一起推翻篡位者{s11}，从他血淋淋的手中夺回王位。但首先，你必须向我宣誓效忠，并接受我作为你的君主{reg65?lady:lord}。
+dlga_pretender_discuss_rebellion_3:pretender_rebellion_ready|你是一位有能力的战士，{playername}，我相信，凭借你作为指挥官的声誉，以及我的正义事业，{s12}的高层和善良人民将蜂拥而至支持我们。我们行动的时机已经成熟！我会和你们一起，一起推翻篡位者{s11}，从他血淋淋的手中夺回王位。但首先，你必须向我宣誓效忠，并接受我作为你的总长{reg65?lady:lord}。
 dlga_pretender_rebellion_ready:lord_give_oath_2|我已准备好为您的事业做出承诺，{reg3?my lady:sir}。
 dlga_pretender_rebellion_ready:pretender_end|让我们再等待一段时间。
-dlga_lord_give_conclude_2:close_window|那就前进吧！我们的首要任务是占领一座堡垒并说服其他领主加入我们。你带路！
+dlga_lord_give_conclude_2:close_window|那就前进吧！我们的首要任务是占领一座堡垒并说服其他干部加入我们。你带路！
 dlga_pretender_end:close_window|那就暂时告别吧。
 dlga_start:lord_event_choose_friend|听说你已经和那个叫{s6}的{s43}成为朋友了。相信我，你不能相信那个人。你应该结束和他的来往。
 dlga_lord_event_choose_friend:lord_event_choose_friend_renounce|我向你保证，{s65}，我不是{s6}的朋友。
@@ -649,7 +649,7 @@ dlga_lord_mission_told_deliver_cattle_to_army:lord_mission_told_deliver_cattle_t
 dlga_lord_mission_told_deliver_cattle_to_army:lord_mission_told_deliver_cattle_to_army_rejected|抱歉，先生，我还有其他计划。
 dlga_lord_mission_told_deliver_cattle_to_army_accepted:close_window|出色的！你知道该怎么做，{playername}，现在就开始吧。我需要那头牛宜早不宜迟。
 dlga_lord_mission_told_deliver_cattle_to_army_rejected:close_window|那 。 。 。很不幸，{playername}。我必须找到能胜任这项任务的人。请走吧，我还有工作要做。
-dlga_lord_start:lord_pretalk.2|可恶，{playername}。听说你没能赶走我{s5}村的土匪，多亏了你，我的村子现在变成了废墟。每个人都说你是一个有能力的战士，但看来他们错了。
+dlga_lord_start:lord_pretalk.2|可恶，{playername}。听说你没能赶走我{s5}村的土匪，多亏了你，我的街区现在变成了废墟。每个人都说你是一个有能力的战士，但看来他们错了。
 dlga_lord_start:lord_report_to_army_asked|啊，你终于来了，{playername}。我们一直在等你。我希望你带来了数量充足、经验丰富的部队。
 dlga_lord_report_to_army_asked:lord_report_to_army_completed|我身边有一群优秀、顽强的士兵。我们已准备好加入您。
 dlga_lord_report_to_army_asked:lord_report_to_army_continue|我还没有足够的兵力。我还需要一些时间。
@@ -889,7 +889,7 @@ dlga_lord_deliver_message_prisoner_2:lord_deliver_message_prisoner_2b|别担心�
 dlga_lord_deliver_message_prisoner_2b:close_window|哈哈，当然是{playername}。我永远的感谢与你同在。
 dlga_lord_talk:lord_rescue_by_replace_offer|别怕，我是来救你的。
 dlga_lord_rescue_by_replace_offer:lord_rescue_by_replace_offer_2|天啊，你是认真的吗？你的计划是什么？
-dlga_lord_rescue_by_replace_offer_2:lord_rescue_by_replace_offer_3|一个简单的诡计，{s65}。如果我们交换衣服，我将代替你在监狱里的位置，而你则伪装成我自己越狱。我向守卫们行了一大笔贿赂，我确信他们已经用这笔钱购买了最近酒馆一半的库存酒。运气好的话，他们很快就会喝得酩酊大醉，认不出自己的母亲，更不用说区分我们中的一个和另一个了。至少在您安全离开之前不会。
+dlga_lord_rescue_by_replace_offer_2:lord_rescue_by_replace_offer_3|一个简单的诡计，{s65}。如果我们交换衣服，我将代替你在监狱里的位置，而你则伪装成我自己越狱。我向守卫们行了一大笔贿赂，我确信他们已经用这笔钱购买了最近居酒屋一半的库存酒。运气好的话，他们很快就会喝得酩酊大醉，认不出自己的母亲，更不用说区分我们中的一个和另一个了。至少在您安全离开之前不会。
 dlga_lord_rescue_by_replace_offer_3:lord_rescue_by_replace_offer_4|嗯，它可能会起作用......但是你呢，我的{friend/lady}？守卫不会善待这种诡计。您最终可能会自己在这个牢房里呆上一段时间。
 dlga_lord_rescue_by_replace_offer_4:lord_rescue_by_replace_offer_5a|别担心，{s65}。这个地方已经开始让我着迷了。
 dlga_lord_rescue_by_replace_offer_4:lord_rescue_by_replace_offer_5b|只要最后有丰厚的奖励在等着我就好了。
@@ -910,7 +910,7 @@ dlga_lord_ask_pardon_after_renounce_peace:lord_pretalk|出色的。虽然你迷�
 dlga_lord_ask_pardon_terms_rejected:close_window|那就滚出我的视线吧，叛徒！和你一起走吧，不要回来！
 dlga_lord_talk:lord_ask_pardon|我希望与{s4}和解。
 dlga_lord_ask_pardon:lord_pretalk|你真的吗，{playername}？然后去用你的剑绊倒吧。给我们大家平安。
-dlga_lord_ask_pardon:lord_pretalk.1|{playername}，你是一个没有主人的{lord/lady}，以你的名义拥有土地，不效忠任何王国。只要这种情况持续下去，大阪的任何国王都不会接受与你的持久和平。
+dlga_lord_ask_pardon:lord_pretalk.1|{playername}，你是一个没有主人的{lord/lady}，以你的名义拥有土地，不效忠任何组织。只要这种情况持续下去，大阪的任何会长都不会接受与你的持久和平。
 dlga_lord_ask_pardon:lord_pretalk.2|在 我 有 优 势 的 时 候 谈 和 ？ 我 才 不 这 么 干 。 
 dlga_lord_ask_pardon:lord_pretalk.3|我 觉 得 现 在 和 谈 不 符 合 我 的 利 益 。 
 dlga_lord_ask_pardon:lord_truce_offer|对 … … 我 已 经 厌 倦 和 你 打 仗 了 。 我 可 以 提 供 一 个 四 十 天 的 停 战 协 议 ， 只 要 你 遵 守 你 的 诺 言 并 且 不 再 侵 略 我 的 领 地 干 扰 我 的 行 程 ， 我 们 什 么 都 可 以 谈 … … 
@@ -951,7 +951,7 @@ dlga_lord_give_suggestion_ask:lord_give_order.1|什 么 事 ？
 dlga_lord_give_order:lord_give_order_answer|跟我来。
 dlga_lord_give_order:lord_give_order_answer.1|你 愿 意 跟 着 我 吗 ？ 我 有 个 计 划 … … 
 dlga_lord_give_order:lord_give_order_details_ask|去...
-dlga_lord_give_order:lord_give_order_details_ask.1|袭击村庄...
+dlga_lord_give_order:lord_give_order_details_ask.1|袭击街区...
 dlga_lord_give_order:lord_give_order_details_ask.2|周围巡逻...
 dlga_lord_give_order:lord_give_order_assault|我 们 可 以 一 起 拿 下 {s11}。 你 应 该 马 上 进 攻 … … 
 dlga_lord_give_order:lord_give_order_details_ask.3|我 们 遭 到 攻 击 ， 我 们 有 能 力 击 退 敌 人 。 你 应 赶 往 … … 
@@ -975,12 +975,12 @@ dlga_lord_give_order_answer:lord_pretalk|对不起。我现在需要处理自己
 dlga_lord_give_order_answer:lord_pretalk.1|很 抱 歉 ， 现 在 我 还 有 事 要 办 。 
 dlga_lord_start:lord_talk.5|什 么 事 ？ 
 dlga_lord_talk:lord_give_order_call_to_arms_verify|我想开始一个新的活动。让我们在这里集结军队吧。
-dlga_lord_give_order_call_to_arms_verify:lord_give_order_call_to_arms_verify_2|您想召集所有领主进行新的战役吗？
+dlga_lord_give_order_call_to_arms_verify:lord_give_order_call_to_arms_verify_2|您想召集所有干部进行新的战役吗？
 dlga_lord_give_order_call_to_arms_verify_2:lord_give_order_call_to_arms|是的。在向敌人进军之前，我们必须集结所有的兵力。
 dlga_lord_give_order_call_to_arms_verify_2:lord_pretalk|转念一想，没必要把所有人都召集起来。
 dlga_lord_give_order_call_to_arms:lord_pretalk|那就好吧。我会派使者，叫大家到这里来。
 dlga_lord_talk:lord_give_order_disband_army_verify|我想结束竞选并让每个人都回家。
-dlga_lord_give_order_disband_army_verify:lord_give_order_disband_army_2|您想结束当前的战役并解除所有领主的职责吗？
+dlga_lord_give_order_disband_army_verify:lord_give_order_disband_army_2|您想结束当前的战役并解除所有干部的职责吗？
 dlga_lord_give_order_disband_army_2:lord_give_order_disband_army|是的。我们不再需要这里的所有力量。
 dlga_lord_give_order_disband_army_2:lord_pretalk|转念一想，还是暂时在一起比较好。
 dlga_lord_give_order_disband_army:lord_pretalk|好的。我会让大家知道他们已被解除职务。
@@ -1131,7 +1131,7 @@ dlga_knight_offer_join_accept_party:knight_join_party_lead_out.1|继续做你正
 dlga_knight_join_party_disband:close_window|啊。 。 。很好，{playername}。尽管我不喜欢失去好人，但决定权在你。我会解散我的部队并加入你们。
 dlga_knight_join_party_join:close_window|出色的。我和我的小伙子们将和你一起骑行。
 dlga_knight_join_party_lead_out:close_window|那么很好。我将在该地区保持巡逻。如果您对我有进一步的订单，请返回。
-dlga_lord_enter_service_reject:close_window|什么猪意志啊！想想我会给你在我的贵族中占有一席之地。走吧，乞丐，在我发脾气之前！
+dlga_lord_enter_service_reject:close_window|什么猪意志啊！想想我会给你在我的高层中占有一席之地。走吧，乞丐，在我发脾气之前！
 dlga_lord_give_oath_give_up:close_window|你在玩什么，{playername}？你去拿主意吧，别再浪费我的时间了。
 dlga_lord_enter_service_reject:close_window.1|少 痴 人 说 梦 了 ！ 你 认 为 我 会 封 你 为 贵 族 ？ 趁 我 还 没 发 火 快 滚 吧 ， 乞 丐 ！ 
 dlga_lord_ask_enter_service:lord_give_oath_under_oath_already|你已经宣誓服务{s5}，不是吗？
@@ -1176,7 +1176,7 @@ dlga_lord_enter_service_swear:lord_enter_service_swear_accepted|我发誓，{s65
 dlga_lord_enter_service_swear:lord_enter_service_swear_denied|我需要一些时间来考虑这个问题。
 dlga_lord_enter_service_swear_denied:close_window|你让我上场吗？我没时间玩游戏，{playername}。你下定决心吧，别再浪费我的时间了。
 dlga_lord_enter_service_swear_accepted:lord_enter_service_swear_accepted_2|那么我很高兴欢迎您来到我家为您提供服务。从今天起，{playername}，你就是{s5}的一名士兵，并享有随之而来的所有职责和特权。
-dlga_lord_enter_service_swear_accepted_2:close_window|我责成你无论在哪里发现我们的敌人的力量，都要铲除并消灭他们。此外，我会时不时地给你一些特殊的任务，就像我的其他一些封臣领主一样。服务、战斗并兑现你的誓言。如果你有晋升的念头，这些事情将会带你走得更远。愿上帝赐予我们长寿和许多胜利，让我们在我的大厅里举杯！
+dlga_lord_enter_service_swear_accepted_2:close_window|我责成你无论在哪里发现我们的敌人的力量，都要铲除并消灭他们。此外，我会时不时地给你一些特殊的任务，就像我的其他一些直参干部干部一样。服务、战斗并兑现你的誓言。如果你有晋升的念头，这些事情将会带你走得更远。愿上帝赐予我们长寿和许多胜利，让我们在我的大厅里举杯！
 dlga_lord_ask_leave_service:lord_ask_leave_service_verify|嗯。你的誓言是否已成为负担，{playername}？请求释放参拜是很不寻常的，但考虑到你的出色服务，如果你真的想结束它，我不会留住你。尽管我们会非常想念你。
 dlga_lord_ask_leave_service:lord_ask_leave_service_verify.1|摆脱崇拜？嗯，也许这是最好的……但是，{playername}，你必须确定释放是你想要的。这不是一件轻而易举的事。
 dlga_lord_ask_leave_service_verify:lord_ask_leave_service_2|这是我必须做的事情，{s65}。
@@ -1193,7 +1193,7 @@ dlga_lord_active_mission_1:lord_lend_companion_end|哦，你想要你的同伴�
 dlga_lord_active_mission_1:lord_pretalk|{playername}，请你耐心等待，我还需要你的陪伴。事情解决后请稍后返回。
 dlga_lord_active_mission_1:lord_active_mission_2|是的，你在这方面有什么进展吗？
 dlga_lord_active_mission_2:lord_generic_mission_thank|Indeed. I brought you {reg1} {s1} as prisoners.
-dlga_lord_active_mission_2:capture_enemy_hero_thank|哦，确实如此。我已经为你俘虏了{s13}的领主。
+dlga_lord_active_mission_2:capture_enemy_hero_thank|哦，确实如此。我已经为你俘虏了{s13}的干部。
 dlga_capture_enemy_hero_thank:capture_enemy_hero_thank_2|非常感谢，我的朋友。他会为讨价还价提供很好的服务。你在这里做得很好。请接受这些{reg5}日元的帮助。
 dlga_capture_enemy_hero_thank_2:lord_pretalk|当然，{s65}。
 dlga_capture_enemy_hero_thank_2:lord_pretalk.1|没什么。
@@ -1231,19 +1231,19 @@ dlga_lord_mercenary_service_verify_2:lord_mercenary_service_accept_3|这样就�
 dlga_lord_mercenary_service_accept_3:lord_pretalk|现在，我建议你准备一场严肃的竞选活动。同时尽最大努力训练和装备你的士兵，并在被召唤执行任务时迅速做出反应。
 dlga_lord_mercenary_service_reject:lord_pretalk|听到这个消息我感到非常遗憾。你会发现没有比{s9}更好的地方了，请确定这一点。
 dlga_lord_mercenary_elaborate_pay:lord_mercenary_elaborate_1|我可以给你一份三个月的合同。这三期结束后，可以逐月延长。签订合同时将支付{reg12}日元的初始金额。之后，根据连队士兵的数量和素质，你每周将获得{s10}起的工资。你仍然拥有战场上的战利品和抢救权，以及你捕获的任何囚犯的权利。战争有时是非常有利可图的……
-dlga_lord_mercenary_service_elaborate_duty:lord_mercenary_elaborate_1|职责……只有几个，而且都不难。首先要做的就是宣布你的效忠。忠诚于我们事业的誓言。一旦完成，您将需要履行某些责任。你将参加军事行动，履行指挥官赋予你的任何职责，最重要的是，你将攻击我们王国的敌人，无论他们在哪里。
+dlga_lord_mercenary_service_elaborate_duty:lord_mercenary_elaborate_1|职责……只有几个，而且都不难。首先要做的就是宣布你的效忠。忠诚于我们事业的誓言。一旦完成，您将需要履行某些责任。你将参加军事行动，履行指挥官赋予你的任何职责，最重要的是，你将攻击我们组织的敌人，无论他们在哪里。
 dlga_lord_mercenary_elaborate_1:lord_mercenary_service_elaborate_duty|那么我作为雇佣兵的职责呢？
-dlga_lord_mercenary_elaborate_1:lord_mercenary_elaborate_castle|我可以保留我占领的任何城堡吗？
+dlga_lord_mercenary_elaborate_1:lord_mercenary_elaborate_castle|我可以保留我占领的任何据点吗？
 dlga_lord_mercenary_elaborate_1:lord_mercenary_elaborate_banner|我可以悬挂自己的旗帜吗？
 dlga_lord_mercenary_elaborate_1:lord_mercenary_elaborate_pay|您愿意为我的服务付多少钱？
 dlga_lord_mercenary_elaborate_1:lord_mercenary_service_accept|听起来不错。我希望以雇佣兵的身份加入你们的行列。
 dlga_lord_mercenary_elaborate_1:lord_mercenary_service_reject|抱歉，我的剑不出租。
-dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1|只有我忠诚的封臣才能拥有我王国的土地和城堡。雇佣兵不能被信任承担这样的责任。不过，服役一段时间后，你就可以向我宣誓效忠，成为我的附庸。然后你将获得封地的奖励。
-dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.1|只有{s10}忠诚的封臣才能拥有土地和城堡。你明白，一个简单的雇佣兵不能承担这样的责任。然而，服役一段时间后，你可能会获得向{s10}宣誓效忠并成为他的附庸的权利。然后你会得到封地的奖励。
+dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1|只有我忠诚的直参干部才能拥有我组织的土地和据点。雇佣兵不能被信任承担这样的责任。不过，服役一段时间后，你就可以向我宣誓效忠，成为我的附庸。然后你将获得地盘的奖励。
+dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.1|只有{s10}忠诚的直参干部才能拥有土地和据点。你明白，一个简单的雇佣兵不能承担这样的责任。然而，服役一段时间后，你可能会获得向{s10}宣誓效忠并成为他的附庸的权利。然后你会得到地盘的奖励。
 dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.2|只 有 我 忠 心 的 封 臣 可 以 在 我 的 治 下 拥 有 自 己 的 领 地 和 城 堡 。 而 雇 佣 军 不 会 得 到 如 此 信 任 。 无 论 如 何 ， 经 过 一 段 时 间 的 效 力 ， 你 可 以 宣 誓 对 我 的 敬 意 并 且 成 为 我 的 封 臣 。 那 时 你 将 得 到 封 地 的 奖 赏 。 
 dlga_lord_mercenary_elaborate_castle:lord_mercenary_elaborate_1.3|只 有 {s10}忠 实 的 封 臣 才 能 拥 有 城 堡 和 领 地 。 你 知 道 ， 一 个 雇 佣 兵 不 能 委 以 如 此 重 托 。 不 过 ， 等 你 服 务 一 段 时 间 以 后 ， 也 许 你 能 够 获 得 向 {s10}效 忠 的 机 会 并 成 为 他 的 封 臣 ， 这 样 你 就 会 得 到 一 片 封 地 作 为 奖 励 。 
-dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1|只有我的高贵封臣才有幸举起自己的旗帜。不过，在服役一段时间后，你可能会获得向我宣誓效忠并成为我的附庸的机会，并获得选择自己旗帜并在战斗中战斗的权利。
-dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1.1|只有{s10}的贵族封臣才有幸举起自己的旗帜。不过，当一段时间的雇佣兵后，也许你可以获得向{s10}宣誓效忠并成为他的附庸的机会，获得选择自己旗帜并在战斗中战斗的权利。
+dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1|只有我的高贵直参干部才有幸举起自己的旗帜。不过，在服役一段时间后，你可能会获得向我宣誓效忠并成为我的附庸的机会，并获得选择自己旗帜并在战斗中战斗的权利。
+dlga_lord_mercenary_elaborate_banner:lord_mercenary_elaborate_1.1|只有{s10}的高层直参干部才有幸举起自己的旗帜。不过，当一段时间的雇佣兵后，也许你可以获得向{s10}宣誓效忠并成为他的附庸的机会，获得选择自己旗帜并在战斗中战斗的权利。
 dlga_lord_request_mission_ask:lord_pretalk|我交给你的最后一项任务你还没有完成，{playername}。你应该做这件事，而不是要求我做其他事情。
 dlga_lord_request_mission_ask:lord_pretalk.1|我现在没有其他工作可以给你。
 dlga_lord_request_mission_ask:lord_tell_mission|任务？
@@ -1285,14 +1285,14 @@ dlga_lord_mission_deal_with_bandits_told:lord_mission_deal_with_bandits_accepted
 dlga_lord_mission_deal_with_bandits_told:lord_mission_deal_with_bandits_rejected|你得去别处寻求帮助，我太忙了。
 dlga_lord_mission_deal_with_bandits_accepted:close_window|你会这么做吗？知道了这一点，我会很感激你的。这是一些用于您的竞选费用的钱。举一个{s44}的例子。
 dlga_lord_mission_deal_with_bandits_rejected:lord_pretalk|啊……好吧，忘了我提起过吧。
-dlga_lord_tell_mission:lord_tell_mission_raise_troops|任何领主都不应该承认这一点，{playername}，但前几天我在检查我的士兵时，这里有些人不知道该握剑的哪一端。{s44}你是一位有名的战士，{playername}。你愿意为我训练一些军队吗？我会很感激你的。
+dlga_lord_tell_mission:lord_tell_mission_raise_troops|任何干部都不应该承认这一点，{playername}，但前几天我在检查我的士兵时，这里有些人不知道该握剑的哪一端。{s44}你是一位有名的战士，{playername}。你愿意为我训练一些军队吗？我会很感激你的。
 dlga_lord_tell_mission_raise_troops:lord_tell_mission_raise_troops_2|你需要多少男人？
 dlga_lord_tell_mission_raise_troops_2:lord_mission_raise_troops_told|如果你能筹集到{reg1}{s14}并把它们带给我，那可能就足够了。
 dlga_lord_mission_raise_troops_told:lord_mission_raise_troops_accepted|当然，{s65}。给我{reg1}新兵，我会把他们训练成{s14}。
 dlga_lord_mission_raise_troops_told:lord_mission_raise_troops_rejected|这些天我太忙了，没有时间培训任何人。
 dlga_lord_mission_raise_troops_accepted:close_window|你减轻了我肩上的负担，{playername}。我会告诉我的军士们把新兵送到你那里，让他们听从你的指挥。另外，我会预支一些钱来帮助您支付费用。在这里，这个钱包应该可以做到。感谢您的帮助。
 dlga_lord_mission_raise_troops_rejected:lord_pretalk|哦，当然。我也曾这么期待过。那么，祝你好运。
-dlga_lord_tell_mission:lord_mission_collect_taxes_told|你大概知道我是{s3}的{reg9?town:village}的领主。然而，距离{s3}作为它的合法领主交付我应得的税款和租金已经有几个月了。显然那里的民众最近变得不守规矩，我需要有人去那里提醒他们他们的义务。并到。 。 。如果他们不听，就说服他们。如果你去那里提高他们欠我的税款，我将给你你所征收的一切的五分之一。
+dlga_lord_tell_mission:lord_mission_collect_taxes_told|你大概知道我是{s3}的{reg9?town:village}的干部。然而，距离{s3}作为它的合法干部交付我应得的税款和租金已经有几个月了。显然那里的民众最近变得不守规矩，我需要有人去那里提醒他们他们的义务。并到。 。 。如果他们不听，就说服他们。如果你去那里提高他们欠我的税款，我将给你你所征收的一切的五分之一。
 dlga_lord_mission_collect_taxes_told:lord_mission_collect_taxes_accepted|A fair offer,{s65}.我们有一个协议。
 dlga_lord_mission_collect_taxes_told:lord_mission_collect_taxes_rejected|原谅我，我没有时间。
 dlga_lord_mission_collect_taxes_accepted:close_window|欢迎消息，{playername}。我就把这件事托付给你了。请记住，那些{reg9?townsmen:peasants}是狡猾的野兽，他们会千方百计地找借口不支付我应有的收入。不要让他们欺骗你。
@@ -1311,7 +1311,7 @@ dlga_lord_mission_told_meet_spy_in_enemy_town:quest_meet_spy_in_enemy_town_accep
 dlga_lord_mission_told_meet_spy_in_enemy_town:quest_meet_spy_in_enemy_town_rejected|我必须拒绝。这种隐秘的工作不适合我。
 dlga_quest_meet_spy_in_enemy_town_accepted:quest_meet_spy_in_enemy_town_accepted_response|出色的！尽快前往{s13}，间谍会等着你。
 dlga_quest_meet_spy_in_enemy_town_accepted_response:quest_meet_spy_in_enemy_town_accepted_2|{s13}防守严密。怎样才能靠近而不被发现？
-dlga_quest_meet_spy_in_enemy_town_accepted_2:quest_meet_spy_in_enemy_town_accepted_response|你必须使用隐身术。注意避开敌方据点、村庄和巡逻队，不要带太多人。如果你第一次潜入失败，请等待一段时间，让驻军再次放松警惕，否则你可能会很难潜入城镇。
+dlga_quest_meet_spy_in_enemy_town_accepted_2:quest_meet_spy_in_enemy_town_accepted_response|你必须使用隐身术。注意避开敌方据点、街区和巡逻队，不要带太多人。如果你第一次潜入失败，请等待一段时间，让驻军再次放松警惕，否则你可能会很难潜入城镇。
 dlga_quest_meet_spy_in_enemy_town_accepted_response:quest_meet_spy_in_enemy_town_accepted_3|我如何识别间谍？
 dlga_quest_meet_spy_in_enemy_town_accepted_3:quest_meet_spy_in_enemy_town_accepted_response|一旦你到达{s13}，你必须与当地人交谈，间谍将是其中之一。如果你认为你已经找到了间谍，请说出短语“{s11}”，间谍将用短语“{s12}”进行响应，这样你就会认识对方，并且{reg7?she:he}将为你提供在我的服务中收集的任何信息{reg7?she:he}。
 dlga_quest_meet_spy_in_enemy_town_accepted_response:quest_meet_spy_in_enemy_town_accepted_4|我会得到报酬吗？
@@ -1319,13 +1319,13 @@ dlga_quest_meet_spy_in_enemy_town_accepted_4:quest_meet_spy_in_enemy_town_accept
 dlga_quest_meet_spy_in_enemy_town_accepted_response:quest_meet_spy_in_enemy_town_accepted_end|我知道该怎么做。再见，陛下。
 dlga_quest_meet_spy_in_enemy_town_accepted_end:lord_pretalk|祝你好运，{playername}。请记住，秘密短语是“{s11}”，反短语是“{s12}”，将任何报告带回给我，我会补偿你的麻烦。
 dlga_quest_meet_spy_in_enemy_town_rejected:lord_pretalk|如你所愿，{playername}，但我强烈建议你忘记我告诉你的任何关于间谍的事情。它们不存在，从未存在过，也没有人会找到它们。请记住这一点。
-dlga_lord_tell_mission:lord_mission_told_raid_caravan_to_start_war|与{s13}的和平不适合我，{playername}。我们让这些猪为所欲为已经太久了。现在，他们每一次经过都变得更加强大，他们的傲慢无止境。我说，我们必须向他们发动战争，以免为时已晚！不幸的是，我们王国领主中的一些心碎的人正在阻止可能的宣战。没有智慧的懦夫，没有胃口鲜血。
+dlga_lord_tell_mission:lord_mission_told_raid_caravan_to_start_war|与{s13}的和平不适合我，{playername}。我们让这些猪为所欲为已经太久了。现在，他们每一次经过都变得更加强大，他们的傲慢无止境。我说，我们必须向他们发动战争，以免为时已晚！不幸的是，我们组织干部中的一些心碎的人正在阻止可能的宣战。没有智慧的懦夫，没有胃口鲜血。
 dlga_lord_mission_told_raid_caravan_to_start_war:lord_mission_tell_raid_caravan_to_start_war_2|你说得对，{s65}，但是我们能做什么呢？
 dlga_lord_mission_told_raid_caravan_to_start_war:quest_raid_caravan_to_start_war_rejected_1|我不同意，先生。和平优于战争。
-dlga_lord_mission_tell_raid_caravan_to_start_war_2:lord_mission_tell_raid_caravan_to_start_war_3|啊，很高兴听到有人理解！事实上，我们可以做一些事情，{playername}。有点挑衅。{s13}中的狗非常喜欢他们的商队，并且过度依赖他们。如果我们的一支战队设法进入他们的领土并掠夺他们的一些商队，他们就有充分的理由向我们的王国宣战。然后，好吧，即使是我们当中的胆小鬼也必须站出来保卫自己。那你说呢？你有兴趣吗？
+dlga_lord_mission_tell_raid_caravan_to_start_war_2:lord_mission_tell_raid_caravan_to_start_war_3|啊，很高兴听到有人理解！事实上，我们可以做一些事情，{playername}。有点挑衅。{s13}中的狗非常喜欢他们的商队，并且过度依赖他们。如果我们的一支战队设法进入他们的领土并掠夺他们的一些商队，他们就有充分的理由向我们的组织宣战。然后，好吧，即使是我们当中的胆小鬼也必须站出来保卫自己。那你说呢？你有兴趣吗？
 dlga_lord_mission_tell_raid_caravan_to_start_war_3:quest_raid_caravan_to_start_war_accepted|一个很棒的计划。算我一个吧。
 dlga_lord_mission_tell_raid_caravan_to_start_war_3:lord_mission_tell_raid_caravan_to_start_war_4|你为什么不亲自袭击商队呢？
-dlga_lord_mission_tell_raid_caravan_to_start_war_4:lord_mission_tell_raid_caravan_to_start_war_5|好吧，{playername}，我们王国的一些领主不喜欢有人未经他们同意就煽动战争。他们已经在找借口来对付我了，如果我这么做了，他们可能会让我付出惨重的代价。另一方面，你很年轻，很受欢迎，也很大胆，所以你可能会侥幸逃脱。当然，我会支持你并为你的对手辩护。总而言之，一些领主可能会对你的努力感到不安，但我相信你不会为此烦恼。
+dlga_lord_mission_tell_raid_caravan_to_start_war_4:lord_mission_tell_raid_caravan_to_start_war_5|好吧，{playername}，我们组织的一些干部不喜欢有人未经他们同意就煽动战争。他们已经在找借口来对付我了，如果我这么做了，他们可能会让我付出惨重的代价。另一方面，你很年轻，很受欢迎，也很大胆，所以你可能会侥幸逃脱。当然，我会支持你并为你的对手辩护。总而言之，一些干部可能会对你的努力感到不安，但我相信你不会为此烦恼。
 dlga_lord_mission_tell_raid_caravan_to_start_war_5:quest_raid_caravan_to_start_war_accepted|那我就去突袭那些商队！
 dlga_lord_mission_tell_raid_caravan_to_start_war_5:quest_raid_caravan_to_start_war_rejected_2|我不喜欢这个。找一个别人来为你的计划承担责任。
 dlga_quest_raid_caravan_to_start_war_accepted:close_window|非常好！现在，不要忘记，你必须捕获并掠夺至少{reg13}商队，才能确保{s13}中的那些傻瓜真正被激怒。一旦你这样做了，就回到我身边并确保你没有被他们的巡逻队抓获。如果他们抓住你，我们的计划毫无疑问就会失败，你将面临长期监禁。现在，祝你好运，狩猎愉快。
@@ -1338,7 +1338,7 @@ dlga_lord_tell_mission_follow_spy_2:lord_tell_mission_follow_spy_accepted|我会
 dlga_lord_tell_mission_follow_spy_2:lord_tell_mission_follow_spy_rejected|不，这种鬼鬼祟祟不适合我。
 dlga_lord_tell_mission_follow_spy_accepted:close_window|很好，我相信你会做得很好。当间谍离开时，我的一名手下会把他指给你，这样你就会知道要跟踪的人。记住，我想要他们两个，而且我希望他们都活着。
 dlga_lord_tell_mission_follow_spy_rejected:lord_pretalk|丢人现眼。好吧，就这样吧，{playername}...
-dlga_lord_tell_mission:lord_tell_mission_capture_enemy_hero|我有一项艰巨的工作需要完成，{playername}，而你可能是那个能够完成它的{man/one}。我需要有人抓住{s13}的一位贵族领主并把他带到我这里。以后我就可以用他来换取{s13}的一个亲戚了。这是一项足够简单的工作，但无论你选择谁，都会受到一群精英私人侍从的保护。你准备好打架了吗？
+dlga_lord_tell_mission:lord_tell_mission_capture_enemy_hero|我有一项艰巨的工作需要完成，{playername}，而你可能是那个能够完成它的{man/one}。我需要有人抓住{s13}的一位高层干部并把他带到我这里。以后我就可以用他来换取{s13}的一个亲戚了。这是一项足够简单的工作，但无论你选择谁，都会受到一群精英私人侍从的保护。你准备好打架了吗？
 dlga_lord_tell_mission_capture_enemy_hero:lord_tell_mission_capture_enemy_hero_accepted|认为它完成了，{s65}。
 dlga_lord_tell_mission_capture_enemy_hero:lord_tell_mission_capture_enemy_hero_rejected|我必须拒绝，{s65}。我不是绑匪。
 dlga_lord_tell_mission_capture_enemy_hero_accepted:close_window|我喜欢你的精神！去给我带来一位我们的敌人，当你回来时我会在我的大厅里为你的名字举杯！当然，也会奖励你的努力……
@@ -1357,7 +1357,7 @@ dlga_lord_tell_mission_collect_debt_3:lord_tell_mission_collect_debt_accepted|�
 dlga_lord_tell_mission_collect_debt_3:lord_tell_mission_collect_debt_rejected|请原谅我，{s65}，但我怀疑我会比你更成功。
 dlga_lord_tell_mission_collect_debt_accepted:close_window|你接受这个让我很高兴{playername}。请和{s3}谈谈，不要让他没有我的钱。
 dlga_lord_tell_mission_collect_debt_rejected:lord_pretalk|也许不是，{playername}。我想我这辈子都拿不回那笔钱了……
-dlga_lord_tell_mission:lord_tell_mission_incriminate_commander|我告诉你，那个哭哭啼啼的傻瓜{s13}不适合规则{s14}。天知道，如果不是他忠诚的封臣之一，{s15}，他的土地很快就会被剥夺。只要有他的属下协助，想要击败他就很困难。所以我需要把{s15}从画面中剔除，我有一个计划就是为了做到这一点......当然，在你的帮助下。
+dlga_lord_tell_mission:lord_tell_mission_incriminate_commander|我告诉你，那个哭哭啼啼的傻瓜{s13}不适合规则{s14}。天知道，如果不是他忠诚的直参干部之一，{s15}，他的土地很快就会被剥夺。只要有他的属下协助，想要击败他就很困难。所以我需要把{s15}从画面中剔除，我有一个计划就是为了做到这一点......当然，在你的帮助下。
 dlga_lord_tell_mission_incriminate_commander:lord_tell_mission_incriminate_commander_2|{s66}，我洗耳恭听。
 dlga_lord_tell_mission_incriminate_commander:lord_tell_mission_incriminate_commander_rejected|我不想让自己卷入任何不利于{s15}的事情。
 dlga_lord_tell_mission_incriminate_commander_rejected:lord_pretalk|不光彩？呸!我希望我可以依靠你，{playername}，但你让我知道我是多么的傻瓜。我必须找到一个我可以信任的忠诚的人。
@@ -1576,13 +1576,13 @@ dlga_lady_quest_duel_for_lady_2:lady_quest_duel_for_lady_3|很好，如你所愿
 dlga_lady_quest_duel_for_lady_3:lady_quest_duel_for_lady_3_accepted|我不怕他，{s65}。我会让他收回他的谎言。
 dlga_lady_quest_duel_for_lady_3_accepted:close_window|哦！我不能要求你这么做，{playername}，但是……我将永远感激你，你是如此确定。如果你能捍卫我的荣誉，那就意义重大了。感谢您一千次，我所有的祈祷和恩惠都与您同在。
 dlga_lady_quest_duel_for_lady_3:lady_quest_duel_for_lady_3_rejected|如果他有那么危险，也许无视他会更好……
-dlga_lady_quest_duel_for_lady_3_rejected:close_window|哦...也许你是对的，{playername}。我应该放弃这些愚蠢的童年观念，关于骑士精神和勇气。{Men/People}不再是那样了。祝你有美好的一天。
+dlga_lady_quest_duel_for_lady_3_rejected:close_window|哦...也许你是对的，{playername}。我应该放弃这些愚蠢的童年观念，关于精英打手精神和勇气。{Men/People}不再是那样了。祝你有美好的一天。
 dlga_lady_ask_for_quest:lady_pretalk.1|不，{playername}，我现在不需要冠军。
 dlga_lady_mission_told:lady_mission_accepted|如你所愿，{s65}，一定会完成。
 dlga_lady_mission_told:lady_mission_rejected|{s66}，恐怕我现在无法帮助你。
 dlga_lady_mission_accepted:close_window|你是一个真正的{gentleman/lady}，{playername}。非常感谢你对我的帮助
 dlga_lady_mission_rejected:close_window|你不会帮助有需要的女人吗？你应该感到羞耻，{playername}...请离开我，我有一些重要的刺绣要赶。
-dlga_lady_talk:lady_restore_relation|我想改善与领主的关系。你能帮助我吗？
+dlga_lady_talk:lady_restore_relation|我想改善与干部的关系。你能帮助我吗？
 dlga_lady_restore_relation:lady_pretalk|{playername}，我不太了解你，无法代表你行事。对不起。
 dlga_lady_restore_relation:lady_restore_relation_2|唔。我猜你站在了某人的错误一边。好吧，你想和谁恢复关系呢？
 dlga_lady_restore_relation_2:lady_restore_relation_2b|{s1}
@@ -1623,25 +1623,25 @@ dlga_convince_persuade:convince_accept|好吧，好吧。你已经说服了我�
 dlga_convince_persuade:convince_options|你说得有道理，{playername}，我承认这一点。然而，我还不确信我应该按照你的要求去做。
 dlga_convince_persuade:convince_options.1|够了，{playername}。你有很多论点，但我认为没有一个真正令人信服。我坚持我之前所说的。
 dlga_convince_persuade:convince_options.2|说实话，{playername}，我看不出你的推理有什么好处。你所要求的现在比以前更没有意义了。
-dlga_start:siege_won_seneschal_1|我必须祝贺你的胜利，我的{lord/lady}。欢迎来到{s1}。我们，这座城堡的管家，随时为您服务。
+dlga_start:siege_won_seneschal_1|我必须祝贺你的胜利，我的{lord/lady}。欢迎来到{s1}。我们，这座据点的管家，随时为您服务。
 dlga_siege_won_seneschal_1:siege_won_seneschal_2|Are you the seneschal?
 dlga_siege_won_seneschal_2:siege_won_seneschal_3|确实是我，我的{lord/lady}。我一直竭尽全力为{s1}的主人服务，无论他们站在哪一边。因此，只要你是这个地方的{lord/lady}，你就可以信赖我最大的忠诚。现在，你打算让我继续担任总管吗？我保证你不会失望的。
 dlga_siege_won_seneschal_3:siege_won_seneschal_4|很好，你可以暂时保留你的帖子。
 dlga_siege_won_seneschal_3:siege_won_seneschal_4.1|你可以留下来，但我会密切监视你。
-dlga_siege_won_seneschal_4:siege_won_seneschal_5|谢谢你，我的{lord/lady}。如果你不介意我的无礼的话，我可以问一下你想对这座城堡做什么吗？
-dlga_siege_won_seneschal_5:siege_won_seneschal_6|我会把它卖给另一个领主。
+dlga_siege_won_seneschal_4:siege_won_seneschal_5|谢谢你，我的{lord/lady}。如果你不介意我的无礼的话，我可以问一下你想对这座据点做什么吗？
+dlga_siege_won_seneschal_5:siege_won_seneschal_6|我会把它卖给另一个干部。
 dlga_siege_won_seneschal_5:siege_won_seneschal_6.1|我打算为自己主张。
 dlga_siege_won_seneschal_5:siege_won_seneschal_list_options|我没有考虑太多。我有什么选择？
-dlga_siege_won_seneschal_list_options:siege_won_seneschal_list_options_2|根据我们的法律和传统，您可以做以下几件事之一。首先，你可以在这里驻扎一支驻军，保护城堡免受任何立即的反击，然后请求觐见一些富有的领主，并请他向你提出要约。相信我，这将是一笔可观的金额。如果您不想出售，那么您将必须为自己找到一位愿意接受您效忠的领主和保护者。如果没有皇家授勋和军队支持，你将很难守住城堡。对于任何拥有少量士兵和一点野心的人来说，你和{s1}都会成为巨大的目标。
-dlga_siege_won_seneschal_list_options_2:siege_won_seneschal_list_options_3|领主和保护者是什么意思？这个地方是我亲手赢得的，不需要别人！
-dlga_siege_won_seneschal_list_options_3:siege_won_seneschal_list_options_4|你当然不知道，我的{lord/lady}。然而，除非得到皇家法令的验证，否则这片土地上的任何领主都不会承认您对城堡的所有权。他们会把{s1}称为非法据点，并尽早从你手中夺走它。当然，即使是你也无法对抗整支军队。
+dlga_siege_won_seneschal_list_options:siege_won_seneschal_list_options_2|根据我们的法律和传统，您可以做以下几件事之一。首先，你可以在这里驻扎一支驻军，保护据点免受任何立即的反击，然后请求觐见一些富有的干部，并请他向你提出要约。相信我，这将是一笔可观的金额。如果您不想出售，那么您将必须为自己找到一位愿意接受您效忠的干部和保护者。如果没有皇家授勋和军队支持，你将很难守住据点。对于任何拥有少量士兵和一点野心的人来说，你和{s1}都会成为巨大的目标。
+dlga_siege_won_seneschal_list_options_2:siege_won_seneschal_list_options_3|干部和保护者是什么意思？这个地方是我亲手赢得的，不需要别人！
+dlga_siege_won_seneschal_list_options_3:siege_won_seneschal_list_options_4|你当然不知道，我的{lord/lady}。然而，除非得到皇家法令的验证，否则这片土地上的任何干部都不会承认您对据点的所有权。他们会把{s1}称为非法据点，并尽早从你手中夺走它。当然，即使是你也无法对抗整支军队。
 dlga_siege_won_seneschal_list_options_4:siege_won_seneschal_6|唔。我会考虑一下。
-dlga_siege_won_seneschal_6:close_window|我很高兴听到这个消息，我的{lord/lady}。我只是尽我所能为您服务。现在，如果您发现任何时候需要我，我都会在大厅里安排将城堡顺利移交给您的部队。
+dlga_siege_won_seneschal_6:close_window|我很高兴听到这个消息，我的{lord/lady}。我只是尽我所能为您服务。现在，如果您发现任何时候需要我，我都会在大厅里安排将据点顺利移交给您的部队。
 dlga_start:seneschal_intro_1|美好的一天，{sir/madam}。我不相信我以前在这里见过你。让我以{s1}总管的身份对您表示欢迎。
 dlga_seneschal_intro_1:seneschal_intro_1a|很高兴认识你，{s65}。
 dlga_seneschal_intro_1a:seneschal_talk|我怎么帮你？
 dlga_seneschal_intro_1:seneschal_intro_1b|你在这里具体做什么？
-dlga_seneschal_intro_1b:seneschal_talk|啊，总管的职责很多，好{sire/woman}。比如，我向领主的庄园收取租金，我管理城堡的库房，我与当地的农民打交道，我照顾城堡的工作人员，我为驻军安排物资……这个封地里的一切日常事务都是我代表领主负责的。除了亲自指挥士兵之外的一切。
+dlga_seneschal_intro_1b:seneschal_talk|啊，总管的职责很多，好{sire/woman}。比如，我向干部的庄园收取租金，我管理据点的库房，我与当地的农民打交道，我照顾据点的工作人员，我为驻军安排物资……这个地盘里的一切日常事务都是我代表干部负责的。除了亲自指挥士兵之外的一切。
 dlga_start:seneschal_talk|美好的一天，{sir/madam}。
 dlga_seneschal_pretalk:seneschal_talk|还要别的吗？
 dlga_seneschal_talk:seneschal_ask_something|我想问你一个问题...
@@ -1747,7 +1747,7 @@ dlga_castle_guard_intro_2b:close_window|然后你就不能进去了。当然，�
 dlga_start:castle_gate_guard_talk|你想要什么？
 dlga_castle_gate_guard_pretalk:castle_gate_guard_talk|是的？
 dlga_castle_gate_guard_talk:castle_gate_open|我们需要过夜的地方。你会让我们进去吗？
-dlga_castle_gate_guard_talk:request_meeting_castle_lord|我想和城堡的领主谈谈。
+dlga_castle_gate_guard_talk:request_meeting_castle_lord|我想和据点的干部谈谈。
 dlga_castle_gate_guard_talk:request_meeting_other|我想和里面的人说话。
 dlga_castle_gate_guard_talk:close_window|[离开]
 dlga_request_meeting_castle_lord:close_window|在这里等一下。{s2}会见到你。
@@ -1760,7 +1760,7 @@ dlga_request_meeting_5:request_meeting_6|快点，我正忙着去垃圾场……
 dlga_request_meeting_6:close_window|好的。{s2}现在就和你说话。
 dlga_request_meeting_6:close_window.1|{s2}说你该滚蛋了。他宿醉了。
 dlga_castle_gate_open:close_window|我的主人{s2}会很高兴见到你{sir/madam}。进来吧，我为你开门。
-dlga_castle_gate_open:close_window.1|我的大人{s2}现在不在城堡里。但我想他会同意你在这里避难。进来吧，我为你开门。
+dlga_castle_gate_open:close_window.1|我的大人{s2}现在不在据点里。但我想他会同意你在这里避难。进来吧，我为你开门。
 dlga_castle_gate_open:close_window.2|进来吧，我为你开门。
 dlga_castle_gate_open:close_window.3|进来吧。但要确保你的人在墙内表现得明智。我的大人{s2}不想在这里惹麻烦。
 dlga_castle_gate_open:close_window.4|我的主人{s2}不想让你在这里。现在就走吧。
@@ -1854,13 +1854,13 @@ dlga_spy_partners_talk_2:close_window|你必须先与我们战斗！
 dlga_spy_partners_talk:close_window|别管我。我只是路过而已。
 dlga_start:runaway_serf_intro_1|美好的一天{sir/madam}。
 dlga_runaway_serf_intro_1:runaway_serf_intro_2|我是你正在逃避的{s4}派来的。如果你现在回来，他不会惩罚你。
-dlga_runaway_serf_intro_2:runaway_serf_intro_3|我的好{sir/madam}。我们在村子{s1}的生活是难以忍受的。我们工作了一整天，但还是饿着肚子上床睡觉。我们要去{s6}开始新的生活，在那里我们将被像人类一样对待。
+dlga_runaway_serf_intro_2:runaway_serf_intro_3|我的好{sir/madam}。我们在街区{s1}的生活是难以忍受的。我们工作了一整天，但还是饿着肚子上床睡觉。我们要去{s6}开始新的生活，在那里我们将被像人类一样对待。
 dlga_runaway_serf_intro_3:runaway_serf_go_back|你逃离束缚已经违反了我们的法律。现在你将回到{s1}！
 dlga_runaway_serf_intro_3:runaway_serf_let_go|好吧，也许你是对的。那就好吧。如果有人问，我没见过你。
 dlga_runaway_serf_go_back:close_window|好吧{sir/madam}。如你所愿。我们现在回到{s5}。
 dlga_runaway_serf_let_go:close_window|上帝保佑你，{sir/madam}。我们不会忘记您的帮助。
 dlga_start:runaway_serf_reconsider|美好的一天{sir/madam}。不用担心。如果有人问起，我们还没有见过你。
-dlga_runaway_serf_reconsider:runaway_serf_go_back|我改变了主意。你必须回你的村庄！
+dlga_runaway_serf_reconsider:runaway_serf_go_back|我改变了主意。你必须回你的街区！
 dlga_runaway_serf_reconsider:runaway_serf_let_go|好的。在我改变主意之前快点走吧。
 dlga_start:runaway_serf_talk_caught|美好的一天{sir/madam}。我们正要返回{s5}，但恐怕我们迷路了。
 dlga_runaway_serf_talk_caught:runaway_serf_go_back|不要考验我的耐心。你现在就回去吧！
@@ -2057,8 +2057,8 @@ dlga_farmer_from_bandit_village_1:farmer_from_bandit_village_2|怎么了，我�
 dlga_farmer_from_bandit_village_1:farmer_from_bandit_village_2.1|你对农民有什么误解？说出来。
 dlga_farmer_from_bandit_village_2:farmer_from_bandit_village_3|一伙强盗在我们村避难。他们夺走我们拥有的一切，强迫我们为他们服务，并对我们做了很多坏事。如果我们中的任何一个人发出一声抗议，他们就会当场杀死这个可怜的灵魂。我们的生活已经变得难以忍受。我冒着生命危险跑出去寻找可以帮助我们的人。
 dlga_farmer_from_bandit_village_3:farmer_from_bandit_village_4|你为什么不去找村长呢？他应该照顾害虫。
-dlga_farmer_from_bandit_village_4:farmer_from_bandit_village_5|我做到了，{sir/madam}，但是我们领主的手下不让我见他，并说他正忙着更重要的事情，我们应该自己处理我们自己的问题。拜托{sir/madam}，你看起来像一个{man/lady}勇敢和可怕的战士，毫无疑问，你有很多朋友和士兵为你服务。如果有谁可以帮助我们，那就是你。
-dlga_farmer_from_bandit_village_5:farmer_from_bandit_village_accepted|很好，我会帮助你的。这个村子在哪里？
+dlga_farmer_from_bandit_village_4:farmer_from_bandit_village_5|我做到了，{sir/madam}，但是我们干部的手下不让我见他，并说他正忙着更重要的事情，我们应该自己处理我们自己的问题。拜托{sir/madam}，你看起来像一个{man/lady}勇敢和可怕的战士，毫无疑问，你有很多朋友和士兵为你服务。如果有谁可以帮助我们，那就是你。
+dlga_farmer_from_bandit_village_5:farmer_from_bandit_village_accepted|很好，我会帮助你的。这个街区在哪里？
 dlga_farmer_from_bandit_village_5:farmer_from_bandit_village_denied|我现在不能为这个烦恼。
 dlga_farmer_from_bandit_village_5:farmer_from_bandit_village_barter|我为什么要和这些强盗战斗？这对我有什么好处？
 dlga_farmer_from_bandit_village_accepted:close_window|上帝保佑你，{sir/madam}。我们村是{s7}。离这里不太远。
@@ -2098,9 +2098,9 @@ dlga_trainer_talk_combat:trainer_explain_attack|告诉我有关使用武器攻�
 dlga_trainer_talk_combat:trainer_explain_horseback|告诉我关于马背上战斗的事。
 dlga_trainer_talk_combat:trainer_pretalk|我想我知道我需要的所有理论。我们来谈谈别的事情吧。
 dlga_trainer_explain_defense:trainer_explain_defense_2|防御是毛皮姑娘，所以你可能会需要它。
-dlga_trainer_explain_defense_2:trainer_explain_defense_3|拿个盾牌吧？努把它举起来。我说快点！他妈的搞砸了，你这个家伙！ [按住鼠标右键，用盾牌保护自己。] 你他妈没用。
+dlga_trainer_explain_defense_2:trainer_explain_defense_3|拿个防暴盾吧？努把它举起来。我说快点！他妈的搞砸了，你这个家伙！ [按住鼠标右键，用防暴盾保护自己。] 你他妈没用。
 dlga_trainer_explain_defense_3:trainer_explain_defense_4|如果我没有盾怎么办？
-dlga_trainer_explain_defense_4:trainer_combat_pretalk|如果你没有山羊盾牌，你他妈的还问靴子盾牌毛皮吗？使用路标或桌子或其他东西。或者用你的武器格挡。
+dlga_trainer_explain_defense_4:trainer_combat_pretalk|如果你没有山羊防暴盾，你他妈的还问靴子防暴盾毛皮吗？使用路标或桌子或其他东西。或者用你的武器格挡。
 dlga_trainer_explain_attack:trainer_explain_attack_2|进攻就是踢对方的。准备好踢他妈的奥特他 - 然后踢他妈的奥特他。 [按住鼠标左键即可准备武器进行攻击。]
 dlga_trainer_explain_attack_2:trainer_explain_attack_3|听起来很有用。
 dlga_trainer_explain_attack_3:trainer_explain_attack_4|是的，这对我有用。但请记住，你的对手可能会表现得像个小姑娘并采取防御姿态。如果发生这种情况，当他处于防御姿态时，你们就踢他妈的吧。 [快速点击鼠标右键可以取消当前的攻击]。
@@ -2110,7 +2110,7 @@ dlga_trainer_explain_horseback:trainer_combat_pretalk|HorseBack 到底是啥？�
 dlga_trainer_practice_1:trainer_practice_1|哈哈。这会很有趣。你必须连续赢三场比赛。他妈的没有机会，你这个笨蛋。
 dlga_trainer_practice_1:novicemaster_are_you_ready|嗯，我想你还不错。但我会告诉你它是如何完成的。你们准备好了吗？
 dlga_trainer_practice_1:trainer_practice_1.1|可怜。从那时起，你的对手将是胖子，不是街上的小姑娘，好吗？让我们来吧！
-dlga_trainer_practice_1:trainer_practice_1.2|我想你就是那个大人物吧？  被打了三下，你以为你是国王吗？  让我们来看看你们对抗真正的 MEN noo。
+dlga_trainer_practice_1:trainer_practice_1.2|我想你就是那个大人物吧？  被打了三下，你以为你是会长吗？  让我们来看看你们对抗真正的 MEN noo。
 dlga_trainer_practice_1:trainer_practice_1.3|我一直在观察你出击的速度。你可能有潜力。作为一名打字员。
 dlga_trainer_practice_1:novicemaster_finish_training|你现在可以告诉每一个混蛋，你已经接受了来自康索瓦尼亚的肯尼的训练。
 dlga_novicemaster_finish_training:novicemaster_finish_training_2|谢谢大师。
@@ -2265,7 +2265,7 @@ dlga_merchant_quest_track_bandits_choice:merchant_quest_track_bandits_brief|是 
 dlga_merchant_quest_track_bandits_brief:close_window|很 好 ， 虽 然 那 群 恶 棍 不 会 在 这 个 地 区 逗 留 很 久 ， 不 过 我 们 仍 然 有 机 会 从 过 路 的 旅 人 口 中 得 到 有 关 他 们 去 向 的 讯 息 。 
 dlga_merchant_quest_track_bandits_choice:merchant_quest_stall|恐 怕 我 现 在 不 能 帮 你 的 忙 。 
 dlga_merchant_quest_requested:merchant_quest_brief.2|你在找工作吗？事实上我是在找人护送车队。也许你可以做到这一点...
-dlga_merchant_quest_brief:merchant_quest_brief_deliver_wine|我有一批{s6}的货物需要在{s4}运送到酒馆。如果您能在7天内服用{reg5}份{s6}到{s4}，您就可以赚取{reg8}日元。你怎么说？
+dlga_merchant_quest_brief:merchant_quest_brief_deliver_wine|我有一批{s6}的货物需要在{s4}运送到居酒屋。如果您能在7天内服用{reg5}份{s6}到{s4}，您就可以赚取{reg8}日元。你怎么说？
 dlga_merchant_quest_brief_deliver_wine:merchant_quest_taken|好吧。我会送货。
 dlga_merchant_quest_brief_deliver_wine:merchant_quest_stall|恐怕我现在无法运载所有货物。
 dlga_merchant_quest_requested:merchant_quest_brief.3|事实上，我一直在寻找像你这样的疯子。有一群特别麻烦的 小混混。他们出没在我们酒吧附近，正在捕食我的女人。到目前为止，他们已经避开了所有的城邦和抢夺小队。如果有人不尽快阻止他们的话……
@@ -2337,15 +2337,15 @@ dlga_lost_kidnapped_girl_4:merchant_quest_about_job_5b|对不起。我身上没�
 dlga_merchant_quest_about_job_5b:close_window|你希望我相信这一点吗？您将偿还赎金！现在就去带钱来吧！
 dlga_merchant_quest_requested:merchant_quest_persuade_peace_1|这场{s15}和{s14}之间的战争使我们的小镇濒临毁灭。我们的商队在到达目的地之前就遭到袭击。我们的商人不敢离开安全的城墙。好像这些还不够，维持战争的税收耗尽了我们最后的积蓄。如果和平不尽快到来，我们就坚持不了多久了。
 dlga_merchant_quest_persuade_peace_1:merchant_quest_brief|你是对的。但谁能阻止这种称为战争的疯狂呢？
-dlga_merchant_quest_persuade_peace_1:merchant_quest_persuade_peace_reject|帮助贵族进行战争是你的责任。你不应该抱怨它。
-dlga_merchant_quest_persuade_peace_reject:close_window|哈。贵族们为了自己的贪婪和荣耀梦想而进行战争。而真正的负担却是像我们这样贫穷而诚实的人承担的。但你显然不想听到这个。
-dlga_merchant_quest_brief:merchant_quest_persuade_peace_3|双方一直在尝试调解并达成和解。然而，双方都有强大的领主，他们的利益在于继续战争。这些人敦促所有其他人不要听从明智之人的话，而要继续战斗。尽管这些领导人仍然具有影响力，但无法达成和平解决方案。
+dlga_merchant_quest_persuade_peace_1:merchant_quest_persuade_peace_reject|帮助高层进行战争是你的责任。你不应该抱怨它。
+dlga_merchant_quest_persuade_peace_reject:close_window|哈。高层们为了自己的贪婪和荣耀梦想而进行战争。而真正的负担却是像我们这样贫穷而诚实的人承担的。但你显然不想听到这个。
+dlga_merchant_quest_brief:merchant_quest_persuade_peace_3|双方一直在尝试调解并达成和解。然而，双方都有强大的干部，他们的利益在于继续战争。这些人敦促所有其他人不要听从明智之人的话，而要继续战斗。尽管这些领导人仍然具有影响力，但无法达成和平解决方案。
 dlga_merchant_quest_persuade_peace_3:merchant_quest_persuade_peace_4|这些阻碍和平之路的战争贩子是谁？
-dlga_merchant_quest_persuade_peace_3:merchant_quest_persuade_peace_4.1|你所说的这些领主是谁？
+dlga_merchant_quest_persuade_peace_3:merchant_quest_persuade_peace_4.1|你所说的这些干部是谁？
 dlga_merchant_quest_persuade_peace_4:merchant_quest_persuade_peace_5|它们是来自{s15}的{s12}和来自{s14}的{s13}。除非他们改变主意或失去影响力，否则双方就没有和平的机会。
 dlga_merchant_quest_persuade_peace_5:merchant_quest_persuade_peace_6|对此我们能做些什么呢？
 dlga_merchant_quest_persuade_peace_5:merchant_quest_persuade_peace_6.1|唉，看来对此无能为力。
-dlga_merchant_quest_persuade_peace_6:merchant_quest_persuade_peace_7|有一种方法可以解决这个问题。一个意志特别坚定的人或许可以说服其中一位或两位领主接受讲和。而即使失败，也能看到这些领主被武力击败并被俘虏。如果他们被俘虏，他们就会失去影响力，也无法再反对和解……你觉得呢？你能做到吗？
+dlga_merchant_quest_persuade_peace_6:merchant_quest_persuade_peace_7|有一种方法可以解决这个问题。一个意志特别坚定的人或许可以说服其中一位或两位干部接受讲和。而即使失败，也能看到这些干部被武力击败并被俘虏。如果他们被俘虏，他们就会失去影响力，也无法再反对和解……你觉得呢？你能做到吗？
 dlga_merchant_quest_persuade_peace_7:merchant_quest_persuade_peace_8|看来很难。但我会尝试。
 dlga_merchant_quest_persuade_peace_7:merchant_quest_persuade_peace_8.1|如果价格合适的话我可以。
 dlga_merchant_quest_persuade_peace_7:merchant_quest_persuade_peace_8.2|忘了它。这不是我的问题。
@@ -2368,13 +2368,13 @@ dlga_merchant_quest_requested:mayor_pretalk|恐怕我现在不能给你提供工
 dlga_start:village_elder_deliver_cattle_thank|我的好{sir/madam}。我们村非常感谢您的帮助。感谢您带来的{reg5}头牛，我们现在可以饲养自己的牛群了。
 dlga_village_elder_deliver_cattle_thank:village_elder_talk|我的好{lord/lady}，请问有什么可以为您效劳的吗？
 dlga_start:village_elder_talk|好吧，伙计，欢迎来到{s9}。我是这家酒吧的保镖。
-dlga_start:village_elder_talk.1|欢迎来到{s9}，我的{lord/lady}。得知您成为我们这个简陋村庄的新{lord/lady}的消息，我们感到很高兴。我是村长，我将很荣幸尽我所能为您服务。
+dlga_start:village_elder_talk.1|欢迎来到{s9}，我的{lord/lady}。得知您成为我们这个简陋街区的新{lord/lady}的消息，我们感到很高兴。我是村长，我将很荣幸尽我所能为您服务。
 dlga_start:village_elder_talk.2|啊，朋友，你的光临让我们简陋的酒吧感到荣幸。
 dlga_start:village_elder_talk.3|好吧，伙计。
 dlga_village_elder_pretalk:village_elder_talk|我还能为您做些什么吗？
 dlga_village_elder_talk:village_elder_ask_fugitive|我正在寻找一个名叫{s4}的男人。有人告诉我他可能藏在这里。
-dlga_village_elder_ask_fugitive:village_elder_pretalk|陌生人来来去去我们村子，{sir/madam}。但我怀疑你会在深夜这个时候遇到他。白天你会有更好的运气。
-dlga_village_elder_ask_fugitive:close_window|陌生人来来去去我们村子，{sir/madam}。如果他藏在这里，你四处张望就一定能找到他。
+dlga_village_elder_ask_fugitive:village_elder_pretalk|陌生人来来去去我们街区，{sir/madam}。但我怀疑你会在深夜这个时候遇到他。白天你会有更好的运气。
+dlga_village_elder_ask_fugitive:close_window|陌生人来来去去我们街区，{sir/madam}。如果他藏在这里，你四处张望就一定能找到他。
 dlga_village_elder_talk:village_elder_active_mission_1|关于你交给我的任务...
 dlga_village_elder_talk:village_elder_request_mission_ask|需要帮助吗，伙计？
 dlga_village_elder_talk:village_elder_trade_begin|我想花点钱。我他妈已经满载了！
@@ -2476,9 +2476,9 @@ dlga_trade_info_request_2:close_window|看 来 我 要 马 上 动 身 去 找 �
 dlga_trade_info_request_2:goods_merchant_pretalk|真是一大堆狗屎……
 dlga_start:arena_intro_1.1|美好的一天朋友。如果你是来看比赛的，那你就白来了。短期内不会在这里举办比赛。
 dlga_arena_intro_1:arena_intro_2|锦标赛？所以他们在这里举办比赛......
-dlga_arena_intro_2:arena_intro_3|是的。您应该在一场比赛中看到这个地方。镇上和附近村庄的每个人都来到这里。人群兴奋得发狂。无论如何，正如我所说，这里很快不会有任何活动，所以没什么可看的。不过，时不时会有一场正式的对决，当然我们几乎每天都会有混战。
+dlga_arena_intro_2:arena_intro_3|是的。您应该在一场比赛中看到这个地方。镇上和附近街区的每个人都来到这里。人群兴奋得发狂。无论如何，正如我所说，这里很快不会有任何活动，所以没什么可看的。不过，时不时会有一场正式的对决，当然我们几乎每天都会有混战。
 dlga_arena_intro_3:arena_training_melee_intro|告诉我近战的事。
-dlga_arena_training_melee_intro:arena_training_melee_intro_2|战士和骑士厌倦了等待下一场比赛，所以他们发明了训练混战。这确实是一个简单的想法。战士们带着武器跳进竞技场。没有规则，没有团队。每个人都互相殴打，直到只剩下一名战士还站着。听起来很有趣，是吗？
+dlga_arena_training_melee_intro:arena_training_melee_intro_2|战士和精英打手厌倦了等待下一场比赛，所以他们发明了训练混战。这确实是一个简单的想法。战士们带着武器跳进竞技场。没有规则，没有团队。每个人都互相殴打，直到只剩下一名战士还站着。听起来很有趣，是吗？
 dlga_arena_training_melee_intro_2:arena_training_melee_intro_reward|有奖励吗？
 dlga_arena_training_melee_intro_reward:arena_training_melee_intro_2|实际上是有的。一些富有的城镇居民为那些在战斗中表现出色的战士提供奖品。如果你能在倒下之前击败{reg1}个对手，你将获得{reg11}日元。击倒至少{reg2}个对手，你将获得{reg12}日元，如果你能击败{reg3}个对手，你将获得{reg13}日元，如果你能生存足够长的时间并击败{reg4}个对手，你将获得{reg14}日元。如果你能成为最后{man/fighter}，你将获得战斗大奖{reg15}日元。听起来不错，是吗？
 dlga_arena_training_melee_explain_reward:arena_master_melee_pretalk|一些富有的城镇居民为那些在战斗中表现出色的战士提供奖品。如果你能在倒下之前击败{reg1}个对手，你将获得{reg11}日元。击倒至少{reg2}个对手，你将获得{reg12}日元，如果你能击败{reg3}个对手，你将获得{reg13}日元，如果你能生存足够长的时间并击败{reg4}个对手，你将获得{reg14}日元。如果你能成为最后{man/fighter}，你将获得战斗大奖{reg15}日元。听起来不错，是吗？
@@ -2558,7 +2558,7 @@ dlga_town_merchant_talk:close_window|谢里奥。
 dlga_start:town_dweller_talk|惠特？
 dlga_start:town_dweller_talk.1|他妈的你想要吗？
 dlga_town_dweller_talk:town_dweller_ask_fugitive|我正在寻找一个名叫{s4}的男人。有人告诉我他可能藏在这里。
-dlga_town_dweller_ask_fugitive:close_window|陌生人来来去去我们村子，{sir/madam}。如果他藏在这里，你四处张望就一定能找到他。
+dlga_town_dweller_ask_fugitive:close_window|陌生人来来去去我们街区，{sir/madam}。如果他藏在这里，你四处张望就一定能找到他。
 dlga_town_dweller_talk:town_dweller_quest_meet_spy_in_enemy_town_ask_item|对不起，你穿的是{s5}吗？
 dlga_town_dweller_quest_meet_spy_in_enemy_town_ask_item:town_dweller_talk|{s6}
 dlga_town_dweller_talk:town_dweller_quest_meet_spy_in_enemy_town|{s4}
@@ -2674,11 +2674,11 @@ dlga_start:close_window.1|你想让我重新加入你吗？
 dlga_start:close_window.2|你想让我重新加入你吗？
 dlga_event_triggered:center_captured_lord_advice|{s1}没有 Boss 来横行街头。我将让谁来负责？
 dlga_start:pretender_start.1|你好，{playername}
-dlga_pretender_discuss_rebellion_1:pretender_discuss_rebellion_2|你确定你能胜任这项任务吗，{playername}？夺回我的王位绝非易事。我们王国的领主都宣誓效忠{s11}。这种对篡位者的誓言当然是无效的，我们可以预期一些领主会站在我们一边，但这将是一场非常艰难和具有挑战性的斗争。
+dlga_pretender_discuss_rebellion_1:pretender_discuss_rebellion_2|你确定你能胜任这项任务吗，{playername}？夺回我的王位绝非易事。我们组织的干部都宣誓效忠{s11}。这种对篡位者的誓言当然是无效的，我们可以预期一些干部会站在我们一边，但这将是一场非常艰难和具有挑战性的斗争。
 dlga_pretender_discuss_rebellion:pretender_town_quest|[在我们反抗之前，我希望你们为我的事业提供支持。我一直有{s4}镇的强大支持，但你在其他地方可能也有很好的联系。你准备好了吗？]
 dlga_pretender_discuss_rebellion:pretender_town_quest.1|[在我们反抗之前，我希望你们为我的事业提供支持。如果您与任何城镇有良好的关系，您应该去那里尝试。你准备好了吗？]
 dlga_pretender_discuss_rebellion:pretender_start|[现在的情况不太适合叛乱。让我们暂时低调]
-dlga_pretender_discuss_rebellion:pretender_start.1|[你已经为叛乱奠定了基础，但你隶属于另一个领主]
+dlga_pretender_discuss_rebellion:pretender_start.1|[你已经为叛乱奠定了基础，但你隶属于另一个干部]
 dlga_pretender_discuss_rebellion:pretender_rebellion_ready|你做得很好。{s4}可能还有其他城镇已经准备好反抗。只要你准备好了，就让我们驰骋战场吧。
 dlga_pretender_town_quest:pretender_discuss_rebellion|[阿布拉卡达布拉-小镇已准备就绪]
 dlga_pretender_town_quest:pretender_end|[不感兴趣，谢谢]
@@ -2711,7 +2711,7 @@ dlga_lord_join_rebellion_suggest_3:lord_join_rebellion_suggest_4.3|自利——{
 dlga_lord_join_rebellion_suggest_3:lord_join_rebellion_suggest_4.4|没有一个常见的原因。我的想法有点不同。
 dlga_lord_join_rebellion_suggest_3:lord_join_rebellion_suggest_4.5|原因不止一个。我会让你自己做决定。
 dlga_lord_join_rebellion_suggest_3:lord_join_rebellion_suggest_5|如果这是你的理由，也许你应该继续忠于{s46}。
-dlga_lord_join_rebellion_suggest_4:lord_join_rebellion_suggest_4|唔。你是否会告诉每位领主不同的事情，这取决于你认为他最想听到的是什么？
+dlga_lord_join_rebellion_suggest_4:lord_join_rebellion_suggest_4|唔。你是否会告诉每位干部不同的事情，这取决于你认为他最想听到的是什么？
 dlga_lord_join_rebellion_suggest_4:lord_join_rebellion_suggest_5|很好。{s51}{s52}{s53}{s54}{s55}
 dlga_lord_join_rebellion_suggest_5:lord_join_rebellion_ask_for_order|{s43}
 dlga_lord_join_rebellion_suggest_5:party_encounter_lord_hostile_attacker_2|{s43}
@@ -2723,18 +2723,18 @@ dlga_lord_suggest_action:lord_suggest_join_faction|我想加入你们的阵营�
 dlga_lord_suggest_join_faction:lord_give_oath_5|那么好吧。
 dlga_lord_suggest_action:lord_suggest_learn_party_id|Cheat：我想知道你领导的队伍ID。
 dlga_lord_suggest_learn_party_id:lord_pretalk|是{reg0}。
-dlga_lord_suggest_action:lord_suggest_become_marshall|我想成为你们王国的元帅。
+dlga_lord_suggest_action:lord_suggest_become_marshall|我想成为你们组织的元帅。
 dlga_lord_suggest_become_marshall:lord_pretalk|那么好吧。
-dlga_lord_suggest_action:lord_suggest_attack_enemy_castle|让我们攻击敌人的城镇或城堡。
+dlga_lord_suggest_action:lord_suggest_attack_enemy_castle|让我们攻击敌人的城镇或据点。
 dlga_lord_suggest_action:lord_suggest_go_to_friendly_town|让我们回到友好的小镇吧。
 dlga_lord_suggest_action:lord_suggest_attack_enemy_party|让我们攻击敌方军队。
 dlga_lord_suggest_action:lord_suggest_lift_siege|让我们解除这场围困。
 dlga_lord_suggest_action:lord_suggest_follow_me|跟我来。
 dlga_lord_suggest_action:lord_suggest_follow_other|跟随某人。
-dlga_lord_suggest_action:lord_suggest_raid_village|袭击一个村庄。
+dlga_lord_suggest_action:lord_suggest_raid_village|袭击一个街区。
 dlga_lord_suggest_action:lord_pretalk|就像我一样。
 dlga_lord_suggest_lift_siege:close_window|如你所愿，{playername}。
-dlga_lord_suggest_go_to_friendly_town:lord_suggest_go_to_friendly_town2|唔。您建议我们去哪个城镇或城堡？
+dlga_lord_suggest_go_to_friendly_town:lord_suggest_go_to_friendly_town2|唔。您建议我们去哪个城镇或据点？
 dlga_lord_suggest_go_to_friendly_town2:lord_suggest_go_to_friendly_town3|{s1}
 dlga_lord_suggest_go_to_friendly_town2:lord_pretalk|没关系。
 dlga_lord_suggest_go_to_friendly_town3:lord_pretalk|很好，我们去{s1}。
@@ -2745,7 +2745,7 @@ dlga_lord_suggest_attack_enemy_party3:lord_pretalk|如你所愿，我们将攻�
 dlga_lord_suggest_attack_enemy_castle:lord_suggets_attack_enemy_castle2|嗯。你建议我们攻击哪一个？
 dlga_lord_suggets_attack_enemy_castle2:lord_suggets_attack_enemy_castle3|{s1}/{s2}
 dlga_lord_suggets_attack_enemy_castle2:lord_pretalk|别介意我的主人。
-dlga_lord_suggest_raid_village:lord_suggest_raid_village_2|唔。你建议我们攻击哪个村庄？
+dlga_lord_suggest_raid_village:lord_suggest_raid_village_2|唔。你建议我们攻击哪个街区？
 dlga_lord_suggest_raid_village_2:lord_suggest_raid_village_3|{s1}/{s2}
 dlga_lord_suggest_raid_village_2:lord_pretalk|没关系。
 dlga_lord_suggest_raid_village_3:lord_pretalk|那应该是可能的。很好，我们攻击{s1}。

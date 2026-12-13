@@ -65,7 +65,7 @@ str_battle_lost|你已经被屠杀了，伙计。
 str_attack_walls_success|经过这场血腥的战斗，你勇敢的士兵将能够向敌人索取刑事赔偿。
 str_attack_walls_failure|你的士兵在向敌人冲锋时一波一波地倒下，少数幸存的人很快就逃跑了，再也没有出现过。
 str_attack_walls_continue|一场血腥的战斗随之而来，双方都同样残酷。尽管你的部队做出了努力，这些街道仍然掌握在敌人手中。
-str_order_attack_success|你的男人们像战士诗人一样战斗……像苏格兰人……并赢得自由！
+str_order_attack_success|你的兄弟们像真正的浪速男儿一样死战到底……赢下了这一仗！
 str_order_attack_failure|你绝望地看着这场战斗，敌人砍倒了你的士兵，然后轻松地赶走了少数衣衫褴褛的幸存者。
 str_order_attack_continue|尽管发生了长时间的争吵，你的部队还是无法踢出他妈的声音。
 str_join_order_attack_success|你的士兵与你的盟友并肩作战，在敌人被打得稀巴烂时分享荣耀。
@@ -99,7 +99,7 @@ str_she|她
 str_s3s_s2|{s3}的{s2}
 str_s5_is_s51|{s5}是{s51}。
 str_s5_is_the_ruler_of_s51|{s5}是{s51}的统治者。
-str_s5_is_a_nobleman_of_s6|{s5}是{s6}的贵族。
+str_s5_is_a_nobleman_of_s6|{s5}是{s6}的高层。
 str_relation_mnus_100|复仇心强
 str_relation_mnus_90|复仇心强
 str_relation_mnus_80|复仇心强
@@ -325,14 +325,14 @@ str_quest_log_updated|任务日志已更新...
 str_banner_selection_text|您已被授予携带横幅的权利。您的旗帜将表明您的地位并为您带来荣誉。您想选择哪个横幅？
 str_retirement_text_1|当你意识到你的钱不会持久时，为时已晚。没过多久你就会花掉你费心积蓄的一点点钱，而且你在几次绝望的尝试中再次开始冒险时都表现不佳。你最终在{s9}成为乞丐，靠施舍和教会的施舍度日。
 str_retirement_text_2|当你意识到你的钱不会持久时，为时已晚。你很快就会花掉你费心积攒的一点钱。一旦你手里的日元都蒸发了，你就被迫在{s9}的后街开始犯罪生活，利用你的技能从妇女和贫穷的城镇居民那里抢劫铜币来维持生计。
-str_retirement_text_3|当你意识到你的钱不会持久时，为时已晚。没过多久，你就花掉了你费心攒下的一点钱，最终成为一个身无分文的流浪者，从一个小酒馆到另一个小酒馆，向纵容的顾客大肆喝酒，向他们讲述无人相信的战争故事。
-str_retirement_text_4|你存下的银子并不能维持多久，但你设法凑够了在{s7}村附近买了一些土地。在那里你成为一个自由的农民，你很快就开始吸引潜力{wives/husbands}。随着时间的推移，村民们会视你为当地的英雄。你总是在宴会上获得荣誉，你的功绩在酒吧和酒馆里被讲述和重述，以便孩子们永远记住你。
-str_retirement_text_5|省下来的银子用不了多久，但足够在{s9}买一个小酒馆了。尽管当地人一开始对你很警惕，但他们很快就接受了你。随着时间的推移，您不断壮大的小酒馆将成为受欢迎的宴会厅和聚会场所。由于您的名气和您讲述的冒险日子的史诗故事，人们不远万里来到这里吃饭或住宿。
+str_retirement_text_3|当你意识到你的钱不会持久时，为时已晚。没过多久，你就花掉了你费心攒下的一点钱，最终成为一个身无分文的流浪者，从一个居酒屋到另一个居酒屋，向纵容的顾客大肆喝酒，向他们讲述无人相信的战争故事。
+str_retirement_text_4|你存下的银子并不能维持多久，但你设法凑够了在{s7}村附近买了一些土地。在那里你成为一个自由的农民，你很快就开始吸引潜力{wives/husbands}。随着时间的推移，村民们会视你为当地的英雄。你总是在宴会上获得荣誉，你的功绩在酒吧和居酒屋里被讲述和重述，以便孩子们永远记住你。
+str_retirement_text_5|省下来的银子用不了多久，但足够在{s9}买一个居酒屋了。尽管当地人一开始对你很警惕，但他们很快就接受了你。随着时间的推移，您不断壮大的居酒屋将成为受欢迎的宴会厅和聚会场所。由于您的名气和您讲述的冒险日子的史诗故事，人们不远万里来到这里吃饭或住宿。
 str_retirement_text_6|在你的整个职业生涯中，你明智地储蓄了，现在你的银子和你的智慧让你能够做出一些出色的投资来巩固你的未来。在{s9}购买了几家商店和仓库后，你的精明使你成为镇上最杰出的商人之一，并且你很快就成为了一个富有的{man/woman}，因为你的贸易帝国和你在战斗中的功绩而闻名。
-str_retirement_text_7|作为一个拥有土地的贵族，无论多么渺小，你的未来都是有保障的。你在{s7}的据点定居，管理村庄和田野，裁决当地法庭并履行对领主的义务。有时，你的领主会要求你在他的战役中集结和指挥，但这些时间很短暂，你永远不会真正回到年轻时的冒险经历。你已经发财了。拥有自己的大厅和财产，您几乎不会希望您的个人财富和土地收入无法负担您的费用。
-str_retirement_text_8|毫无疑问，你为自己做得很好。你广泛的财产和冒险的财富足以保证你余生过上富裕而安逸的生活。退休到{s8}的贵族席位，你用冒险换取政治，很快你就在领主的王国中成为了一个相当强大的力量。有阴谋让你忙碌，你自己的森林可供狩猎，有一个大厅可供享用，还有一百个精彩的战争故事可供讲述，你可以毫不费力地充分利用接下来的几年。
-str_retirement_text_9|作为对你能干和忠诚服务的奖励，你的领主颁布法令，授予你一个世袭头衔，加入王国的主要贵族行列。很快你就完成了作为{s7}男爵的研究，并成为你的领主的亲密顾问和副官之一。你的名声为你赢得了很多微妙的影响力和公开的政治权力。现在，你每天都在玩权力的游戏，管理你伟大的封地，并讲述过去的冒险和荣耀时光。
-str_retirement_text_10|尽管你出身卑微，但你的领主对你十分尊敬，当他授予你世袭头衔{count/countess}或{s9}时，整个王国都震惊了。广阔的封地和财富现在由你来统治。你很快就成为你的君主最值得信赖的顾问，几乎与他平起平坐，并负责他的王国的大部分管理，并且你作为大阪最有权势的人物之一坐在自己华丽的宫殿中的王座上。
+str_retirement_text_7|作为一个拥有土地的高层，无论多么渺小，你的未来都是有保障的。你在{s7}的据点定居，管理街区和田野，裁决当地法庭并履行对干部的义务。有时，你的干部会要求你在他的战役中集结和指挥，但这些时间很短暂，你永远不会真正回到年轻时的冒险经历。你已经发财了。拥有自己的大厅和财产，您几乎不会希望您的个人财富和土地收入无法负担您的费用。
+str_retirement_text_8|毫无疑问，你为自己做得很好。你广泛的财产和冒险的财富足以保证你余生过上富裕而安逸的生活。退休到{s8}的高层席位，你用冒险换取政治，很快你就在干部的组织中成为了一个相当强大的力量。有阴谋让你忙碌，你自己的森林可供狩猎，有一个大厅可供享用，还有一百个精彩的战争故事可供讲述，你可以毫不费力地充分利用接下来的几年。
+str_retirement_text_9|作为对你能干和忠诚服务的奖励，你的干部颁布法令，授予你一个世袭头衔，加入组织的主要高层行列。很快你就完成了作为{s7}男爵的研究，并成为你的干部的亲密顾问和副官之一。你的名声为你赢得了很多微妙的影响力和公开的政治权力。现在，你每天都在玩权力的游戏，管理你伟大的地盘，并讲述过去的冒险和荣耀时光。
+str_retirement_text_10|尽管你出身卑微，但你的干部对你十分尊敬，当他授予你世袭头衔{count/countess}或{s9}时，整个组织都震惊了。广阔的地盘和财富现在由你来统治。你很快就成为你的总长最值得信赖的顾问，几乎与他平起平坐，并负责他的组织的大部分管理，并且你作为大阪最有权势的人物之一坐在自己华丽的宫殿中的王座上。
 str_loot_village|袭击无辜村民
 str_steal_from_villagers|偷窃贫困村民的东西
 str_rob_caravan|抢劫商队
@@ -346,7 +346,7 @@ str_pay_bandits|还清普通土匪
 str_fail_quest|未能完成我们以荣誉保证进行的任务
 str_squander_money|浪费信托给我们的钱
 str_murder_merchant|参与冷血谋杀
-str_round_up_serfs|代表某些贵族围捕农奴
+str_round_up_serfs|代表某些高层围捕农奴
 str_battle_fate_1|我们因我的逃跑而分开
 str_battle_fate_2|我在屠宰场受了伤，像个笨蛋一样一瘸一拐地走来走去
 str_battle_fate_3|我把我的屎踢得一干二净
@@ -979,7 +979,7 @@ str_npc14_turn_against|好 吧 ，{playername}。 我 们 以 敌 人 的 身 �
 str_npc15_turn_against|啊 … … 我 从 未 期 望 过 这 一 天 的 来 临 。 只 是 在 我 看 来 ， 如 果 你 能 一 直 信 任 我 的 话 ， 事 情 是 不 会 走 到 这 一 步 的 。 但 毫 无 疑 问 ， 你 并 不 这 样 看 。 
 str_npc16_turn_against|你 好 ， 队 长 ！ 那 么 ， 我 想 我 们 现 在 是 敌 人 了 ！ 一 个 小 小 的 警 告 ， 如 果 我 们 最 后 还 是 要 打 的 话 — — 当 我 处 于 战 斗 的 狂 怒 之 中 时 ， 我 没 办 法 完 全 管 住 自 己 。 只 要 记 住 不 管 我 干 了 什 么 ， 都 不 是 我 个 人 愿 意 的 。 也 许 如 果 我 们 都 能 从 这 里 离 开 的 话 ， 我 们 还 能 做 回 朋 友 ？ 
 str_comment_intro_liege_affiliated|有人告诉我，你已向一名觊觎者许诺，他对我对大阪王位的主张提出了异议。但我们仍然可以谈谈。
-str_comment_intro_famous_liege|你的名声就在你面前！也许你是时候寻找一位配得上你英勇的君主了。
+str_comment_intro_famous_liege|你的名声就在你面前！也许你是时候寻找一位配得上你英勇的总长了。
 str_comment_intro_famous_martial|你的名声就在你面前！也许我们应该在锦标赛或战场上考验彼此的勇气！
 str_comment_intro_famous_badtempered|我听说过你。好吧，我不是一个爱说话的人，所以如果你有什么话要说，就说吧。
 str_comment_intro_famous_pitiless|我知道你的名字。它使男人心中感到恐惧。那很好。也许我们应该找个时间一起谈谈。
@@ -987,14 +987,14 @@ str_comment_intro_famous_cunning|啊，是的。我们终于见面了。听起�
 str_comment_intro_famous_sadistic|我知道你的名字——据我所知，我保证许多悲伤的寡妇也知道你的名字。但这不关我的事。
 str_comment_intro_famous_goodnatured|我听说过你！终于认识你们了，真是太好了。
 str_comment_intro_famous_upstanding|我知道你的名字。他们说你是最勇敢的战士。我只能希望你的荣誉和仁慈能与你的勇气相匹配。
-str_comment_intro_noble_liege|我看到你举着贵族的旗帜，尽管我不认识这个装置。要知道，我一直在寻找好人为我而战，一旦他们证明自己值得我信任。
-str_comment_intro_noble_martial|我看到你举着贵族旗帜，但我不认识这个装置。也许有一天我们会在锦标赛或战场上考验彼此的勇气！
+str_comment_intro_noble_liege|我看到你举着高层的旗帜，尽管我不认识这个装置。要知道，我一直在寻找好人为我而战，一旦他们证明自己值得我信任。
+str_comment_intro_noble_martial|我看到你举着高层旗帜，但我不认识这个装置。也许有一天我们会在锦标赛或战场上考验彼此的勇气！
 str_comment_intro_noble_badtempered|我无法识别您横幅上的设备。毫无疑问，又一个外国人来到了我们的土地上，就好像我们这里还没有那么多外国人一样。
-str_comment_intro_noble_pitiless|我看到你举着贵族旗帜，但我不认识这个装置。毫无疑问，又一只秃鹰靠着战争的残余物来发胖！
-str_comment_intro_noble_cunning|我看到你举着贵族旗帜，但我不认识这个装置。尽管如此，结识{men/women}总是值得的，他们有一天可能会证明自己是伟大的战士。
-str_comment_intro_noble_sadistic|我看到你举着贵族旗帜，但我不认识这个装置。也许你就是那个狂妄自大的偷牛贼混蛋{son/daughter}？或者也许是你偷的？
-str_comment_intro_noble_goodnatured|我看到你举着贵族旗帜，但我不认识这个装置。原谅我的无知，{sir/madame}！很高兴认识你。
-str_comment_intro_noble_upstanding|我看到你举着贵族旗帜，但我不认识这个装置。毫无疑问，您来到大阪是为了寻找财富和荣耀。如果情况确实如此，那么我只请求您怜悯那些陷入战争道路上的可怜的灵魂。
+str_comment_intro_noble_pitiless|我看到你举着高层旗帜，但我不认识这个装置。毫无疑问，又一只秃鹰靠着战争的残余物来发胖！
+str_comment_intro_noble_cunning|我看到你举着高层旗帜，但我不认识这个装置。尽管如此，结识{men/women}总是值得的，他们有一天可能会证明自己是伟大的战士。
+str_comment_intro_noble_sadistic|我看到你举着高层旗帜，但我不认识这个装置。也许你就是那个狂妄自大的偷牛贼混蛋{son/daughter}？或者也许是你偷的？
+str_comment_intro_noble_goodnatured|我看到你举着高层旗帜，但我不认识这个装置。原谅我的无知，{sir/madame}！很高兴认识你。
+str_comment_intro_noble_upstanding|我看到你举着高层旗帜，但我不认识这个装置。毫无疑问，您来到大阪是为了寻找财富和荣耀。如果情况确实如此，那么我只请求您怜悯那些陷入战争道路上的可怜的灵魂。
 str_comment_intro_common_liege|你可能出身普通，但要知道，我一直在寻找好人为我而战，如果他们能证明自己值得我信任的话。
 str_comment_intro_common_martial|也许你出身并不高贵，但如果你证明自己有{man/woman}的勇气，那么我很乐意在锦标赛或战场上与你一较高下。
 str_comment_intro_common_badtempered|如果你有什么话要说，请快点说，因为我没有时间和普通的财富战士们喋喋不休。
@@ -1048,12 +1048,12 @@ str_rejoinder_intro_female_common_martial|我 可 以 找 到 比 这 些 狗 �
 str_rejoinder_intro_female_sadistic_admiring|你 可 以 向 一 副 马 具 倾 注 感 情 ， 就 别 再 打 别 的 主 意 了 。 
 str_rejoinder_intro_female_badtempered_admiring|如 果 你 因 为 看 到 我 而 心 神 不 宁 ， 我 很 乐 意 帮 你 弄 掉 你 的 眼 睛 。 
 str_comment_you_raided_my_village_enemy_benevolent|你们袭击了{s51}村受我保护的无辜农民。  我会惩罚你的恶行！
-str_comment_you_raided_my_village_enemy_spiteful|你袭击了我的{s51}村庄，毁坏了我的财产并杀害了佃户。我要用血来补偿！
-str_comment_you_raided_my_village_enemy_coldblooded|你袭击了我的{s51}村庄，毁坏了我的财产并杀害了佃户。在你再次像这样破坏我的收入之前，我会让你三思而后行。
-str_comment_you_raided_my_village_enemy|你们袭击了我的{s51}村庄，毁坏了我的财产并杀害了我保护下的佃户。你将为你的罪行付出代价！
-str_comment_you_raided_my_village_unfriendly_spiteful|你袭击了我的{s51}村庄。再做一次，我就会像鱼一样把你开膛破肚。
-str_comment_you_raided_my_village_friendly|你袭击了我的{s51}村庄。这将对我们的友谊造成严重压力。
-str_comment_you_raided_my_village_default|你袭击了我的{s51}村庄。如果你继续这样，我们很快就会打起来。
+str_comment_you_raided_my_village_enemy_spiteful|你袭击了我的{s51}街区，毁坏了我的财产并杀害了佃户。我要用血来补偿！
+str_comment_you_raided_my_village_enemy_coldblooded|你袭击了我的{s51}街区，毁坏了我的财产并杀害了佃户。在你再次像这样破坏我的收入之前，我会让你三思而后行。
+str_comment_you_raided_my_village_enemy|你们袭击了我的{s51}街区，毁坏了我的财产并杀害了我保护下的佃户。你将为你的罪行付出代价！
+str_comment_you_raided_my_village_unfriendly_spiteful|你袭击了我的{s51}街区。再做一次，我就会像鱼一样把你开膛破肚。
+str_comment_you_raided_my_village_friendly|你袭击了我的{s51}街区。这将对我们的友谊造成严重压力。
+str_comment_you_raided_my_village_default|你袭击了我的{s51}街区。如果你继续这样，我们很快就会打起来。
 str_comment_you_stole_cattles_from_my_village_enemy_benevolent|我 听 说 你 从 {s51}村 那 些 受 我 保 护 的 老 实 村 民 手 中 偷 走 了 不 少 牲 口 ， 现 在 是 你 为 你 的 罪 行 付 出 代 价 的 时 候 了 。 
 str_comment_you_stole_cattles_from_my_village_enemy_spiteful|我 听 说 你 从 属 于 我 的 {s51}村 的 村 民 们 手 中 偷 走 了 不 少 牲 口 ， 现 在 你 将 为 你 可 耻 的 行 为 付 出 代 价 ！ 
 str_comment_you_stole_cattles_from_my_village_enemy_coldblooded|我 听 说 你 从 属 于 我 的 {s51}村 的 村 民 们 手 中 偷 走 了 不 少 牲 口 ， 我 给 你 一 个 机 会 ， 让 你 弥 补 你 再 次 破 坏 我 的 收 入 的 愚 行 ！ 
@@ -1068,10 +1068,10 @@ str_comment_you_robbed_my_village_friendly|我听说你在{s51}向我的租户�
 str_comment_you_robbed_my_village_default|你抢劫了我在{s51}村的佃户。如果你继续这样，我们很快就会打起来。
 str_comment_you_accosted_my_caravan_enemy|你一直在与我保护下的商队搭话。但你的抢劫之路很快就会结束。
 str_comment_you_accosted_my_caravan_default|你一直在与我保护下的商队搭话。这种行为必须停止。
-str_comment_you_helped_villagers_benevolent|听说你给我{s51}村的佃户施舍了。我疏忽了作为领主和保护者的职责，我很感激你所做的一切。
+str_comment_you_helped_villagers_benevolent|听说你给我{s51}村的佃户施舍了。我疏忽了作为干部和保护者的职责，我很感激你所做的一切。
 str_comment_you_helped_villagers_friendly_cruel|听说你给我{s51}村的佃户施舍了。我很欣赏你的好意，但我不希望你这样削弱我的权威。
 str_comment_you_helped_villagers_friendly|听说你给我{s51}村的佃户施舍了。时势艰难，我知道你是好意，所以我不会反对你为他们提供帮助。
-str_comment_you_helped_villagers_unfriendly_spiteful|听说你给我{s51}村的佃户施舍了。虽然看到你在我的封臣中讨好很有趣，但我还是请你管好自己的事。
+str_comment_you_helped_villagers_unfriendly_spiteful|听说你给我{s51}村的佃户施舍了。虽然看到你在我的直参干部中讨好很有趣，但我还是请你管好自己的事。
 str_comment_you_helped_villagers_cruel|听说你给我{s51}村的佃户施舍了。作为农民的主和保护者，在他们有困难的时候帮助他们是理所当然的。你的本意或许是好的，但你的行为仍然削弱了我的权威。我会感谢你让他们一个人呆着。
 str_comment_you_helped_villagers_default|听说你给我{s51}村的佃户施舍了。时势艰难，我知道你的本意是好的，但尽量不要养成这种习惯。我是他们的主人和保护者，我不希望他们向陌生人寻求帮助。
 str_comment_you_give_castle_in_my_control|你 不 会 后 悔 决 定 把 {s51}封 给 我 。 我 会 替 你 保 护 它 。 
@@ -1081,7 +1081,7 @@ str_comment_you_captured_a_castle_allied_unfriendly_spiteful|听说你围攻并�
 str_comment_you_captured_a_castle_allied_unfriendly|听说你围攻并占领了{s51}。无论我们过去有什么分歧，我都必须向你表示祝贺。
 str_comment_you_captured_a_castle_allied|听说你围攻并占领了{s51}。我们让他们在逃！
 str_comment_you_captured_my_castle_enemy_spiteful|我听说你在{s51}闯入了我家。我希望你会喜欢这个地牢，因为在接下来的几年里你会在那里度过很多时间。
-str_comment_you_captured_my_castle_enemy_chivalrous|你拥有{s51}，我合法的封地。希望您能给我赢回来的机会！
+str_comment_you_captured_my_castle_enemy_chivalrous|你拥有{s51}，我合法的地盘。希望您能给我赢回来的机会！
 str_comment_you_captured_my_castle_enemy|你有属于我的东西——{s51}。我会让你放弃它。
 str_comment_we_defeated_a_lord_unfriendly_spiteful|我想你会想喝一杯来纪念我们战胜{s54}的胜利。好吧，省点你的酒吧——要洗掉你早年耻辱的污点还需要更多的努力。
 str_comment_we_defeated_a_lord_unfriendly|我不会忘记我们是如何一起对抗{s54}的，但我也不会忘记我们之间的其他事情。
@@ -1126,7 +1126,7 @@ str_comment_you_were_defeated_allied_unfriendly_upstanding|听说{s54}打败了�
 str_comment_you_were_defeated_allied_unfriendly|听说{s54}打败了你。听着，尽量不要让我们太多人被杀，好吗？
 str_comment_you_were_defeated_allied|听说{s54}打败了你。但请放心——形势很快就会扭转！
 str_comment_you_helped_my_ally_unfriendly_chivalrous|我听说你救了{s54}免于失败。不管我对你还有什么看法，我至少必须赞扬你。
-str_comment_you_helped_my_ally_liege|我听说你救了我的封臣{s54}免于失败。
+str_comment_you_helped_my_ally_liege|我听说你救了我的直参干部{s54}免于失败。
 str_comment_you_helped_my_ally_unfriendly_spiteful|我听说你骑马来拯救我们可怜的{s54}。你以为他是一个落难的少女吗？没关系——这是一个常见的错误。
 str_comment_you_helped_my_ally_spiteful|我听说你把{s54}从鞭打中救了出来。我认为你应该让他吸取教训。
 str_comment_you_helped_my_ally_chivalrous|我听说你摆脱了困境{s54}。这是一个高尚的行为。
@@ -1153,43 +1153,43 @@ str_comment_you_captured_a_lord_allied_friendly_spiteful|听说你俘获了{s54}
 str_comment_you_captured_a_lord_allied_unfriendly_spiteful|听说你俘获了{s54}。你的金库现在一定已经装满了赎金。可惜金钱无法让出身卑微的小杂种变成君子！
 str_comment_you_captured_a_lord_allied_chivalrous|听说你俘获了{s54}。干得好。当然，我认为他已经受到了应有的地位的荣誉。
 str_comment_you_captured_a_lord_allied|听说你俘获了{s54}。干得好。他的赎金一定很值钱。
-str_comment_you_let_go_a_lord_allied_chivalrous|听说你抓到了{s54}，但是又放了他。这种骑士精神为我们的事业增光添彩。
+str_comment_you_let_go_a_lord_allied_chivalrous|听说你抓到了{s54}，但是又放了他。这种精英打手精神为我们的事业增光添彩。
 str_comment_you_let_go_a_lord_allied_upstanding|听说你抓到了{s54}，但是又放了他。嗯，这是一个光荣的行动方针，但也可能是一个危险的行动方针。
 str_comment_you_let_go_a_lord_allied_coldblooded|听说你抓到了{s54}，但是又放了他。这是你最有侠义的表现，但侠义并不能赢得战争。
 str_comment_you_let_go_a_lord_allied_unfriendly_spiteful|听说你抓到了{s54}，但是又放了他。你真是侠义之举啊！毫无疑问，他身后留下的寡妇和孤儿会想亲自赞扬你。
 str_comment_you_let_go_a_lord_allied|听说你抓到了{s54}，但是又放了他。好吧，我不会告诉你如何处理你自己的囚犯。
 str_comment_you_let_me_go_spiteful|上次我们见面时，你任由我摆布，让我获得自由。我希望你喜欢玩弄我，就像猫捉老鼠一样，因为很快我就会让你听任我摆布，按照我的想法杀死或羞辱你。
-str_comment_you_let_me_go_enemy_chivalrous|上次我们见面时，你任由我摆布，让我获得自由。那是你最有侠义的一面，我不会忘记。但我也必须记住我对君主的誓言，而我们的王国仍然处于战争状态。
+str_comment_you_let_me_go_enemy_chivalrous|上次我们见面时，你任由我摆布，让我获得自由。那是你最有侠义的一面，我不会忘记。但我也必须记住我对总长的誓言，而我们的组织仍然处于战争状态。
 str_comment_you_let_me_go_enemy_coldblooded|上次我们见面时，你任由我摆布，让我获得自由。但我们仍然是敌人，我不能承诺以同样的方式报答你的仁慈。
 str_comment_you_let_me_go_enemy|上次我们见面时，你任由我摆布，让我获得自由。你真是太好了。但我们仍处于战争状态。
-str_comment_you_let_me_go_default|上次我们见面时，你任由我摆布，让我获得自由。你真是太好了，我很高兴我们的王国不再处于战争状态。
-str_comment_pledged_allegiance_allied_martial_unfriendly|听说你已经向我们的领主{s54}宣誓效忠了。祈祷不要表现得懦弱，让我们蒙羞。
-str_comment_pledged_allegiance_allied_martial|听说你已经向我们的领主{s54}宣誓效忠了。我期待着与你并肩作战，对抗我们的敌人。
-str_comment_pledged_allegiance_allied_quarrelsome_unfriendly|听说你已经向我们的领主{s54}宣誓效忠了。呸。帮自己一个忙，别挡我的路。
-str_comment_pledged_allegiance_allied_quarrelsome|听说你已经向我们的领主{s54}宣誓效忠了。与我们的敌人进行艰苦的斗争，尊重比你强的人，不要冒犯我，我们会相处得很好。
-str_comment_pledged_allegiance_allied_selfrighteous_unfriendly|听说你已经向我们的领主{s54}宣誓效忠了。如果我是他，我就不会相信你能打扫餐具。
-str_comment_pledged_allegiance_allied_selfrighteous|听说你已经向我们的领主{s54}宣誓效忠了。勇敢地战斗，你将会得到丰厚的回报。背叛我们，我们就会把你树立为不会很快被遗忘的榜样。
-str_comment_pledged_allegiance_allied_cunning_unfriendly|听说你已经向我们的领主{s54}宣誓效忠了。我并不假装对他的决定感到高兴，但也许让你在我们的帐篷里撒尿比相反更好。
-str_comment_pledged_allegiance_allied_cunning|听说你已经向我们的领主{s54}宣誓效忠了。那很好。在这个困难时期，我们身边的战士越多越好。我会关注你的进步。
-str_comment_pledged_allegiance_allied_debauched_unfriendly|听说你已经向我们的领主{s54}宣誓效忠了。毫无疑问，你很快就会背叛他，而我将很高兴看到你作为叛徒而死。
-str_comment_pledged_allegiance_allied_debauched|听说你已经向我们的领主{s54}宣誓效忠了。太棒了...我相信你和我会成为很好的朋友。但请记住——如果你背叛了我们，这将是你犯下的最大错误。
-str_comment_pledged_allegiance_allied_goodnatured_unfriendly|听说你已经向我们的领主{s54}宣誓效忠了。好吧，我不能说我会信任你，但也许你值得相信。
-str_comment_pledged_allegiance_allied_goodnatured|听说你已经向我们的领主{s54}宣誓效忠了。好{man/woman}！我们的主是一个高贵的灵魂，以仁慈和慷慨奖励忠诚和勇敢。
-str_comment_pledged_allegiance_allied_upstanding_unfriendly|听说你已经向我们的领主{s54}宣誓效忠了。唉，据我对你的了解，我担心你会让我们蒙羞，但如果你证明我错了，我会很高兴。
-str_comment_pledged_allegiance_allied_upstanding|听说你已经向我们的领主{s54}宣誓效忠了。勇敢地与我们的敌人作战，但也要带着荣誉和同情心。名声在战争中如同利剑、骏马一样宝贵。
-str_comment_our_king_granted_you_a_fief_allied_friendly_cruel|听说{s54}授予了你{s51}封地。别忘了——省去鞭子，宠坏农民！
-str_comment_our_king_granted_you_a_fief_allied_friendly_cynical|听说{s54}授予了你{s51}封地。我很高兴看到你繁荣昌盛——但要小心。男人是毒蛇，嫉妒并贪图邻居的财富。靠近我，我会看着你的背后。
-str_comment_our_king_granted_you_a_fief_allied_friendly|听说{s54}授予了你{s51}封地。愿你的新土地繁荣昌盛。
-str_comment_our_king_granted_you_a_fief_allied_unfriendly_upstanding|听说{s54}授予了你{s51}封地。但请记住，骄傲先于跌倒。
-str_comment_our_king_granted_you_a_fief_allied_unfriendly_spiteful|听说{s54}授予了你{s51}封地。然而，我怀疑，命运只会把你抬高，让你更加卑微，当它把你扔回你来的时候的粪土里时。
-str_comment_our_king_granted_you_a_fief_allied_spiteful|听说{s54}授予了你{s51}封地。希望你确实值得我们主的青睐。
-str_comment_our_king_granted_you_a_fief_allied|听说{s54}授予了你{s51}封地。看来你自己做得很好。
-str_comment_you_renounced_your_alliegance_enemy_friendly|听说你放弃了对我们领主{s54}的效忠。令我悲伤的是，我们现在必须在战场上相遇。
-str_comment_you_renounced_your_alliegance_friendly|听说你放弃了对我们领主{s54}的效忠。让我们祈祷不要发生冲突。
+str_comment_you_let_me_go_default|上次我们见面时，你任由我摆布，让我获得自由。你真是太好了，我很高兴我们的组织不再处于战争状态。
+str_comment_pledged_allegiance_allied_martial_unfriendly|听说你已经向我们的干部{s54}宣誓效忠了。祈祷不要表现得懦弱，让我们蒙羞。
+str_comment_pledged_allegiance_allied_martial|听说你已经向我们的干部{s54}宣誓效忠了。我期待着与你并肩作战，对抗我们的敌人。
+str_comment_pledged_allegiance_allied_quarrelsome_unfriendly|听说你已经向我们的干部{s54}宣誓效忠了。呸。帮自己一个忙，别挡我的路。
+str_comment_pledged_allegiance_allied_quarrelsome|听说你已经向我们的干部{s54}宣誓效忠了。与我们的敌人进行艰苦的斗争，尊重比你强的人，不要冒犯我，我们会相处得很好。
+str_comment_pledged_allegiance_allied_selfrighteous_unfriendly|听说你已经向我们的干部{s54}宣誓效忠了。如果我是他，我就不会相信你能打扫餐具。
+str_comment_pledged_allegiance_allied_selfrighteous|听说你已经向我们的干部{s54}宣誓效忠了。勇敢地战斗，你将会得到丰厚的回报。背叛我们，我们就会把你树立为不会很快被遗忘的榜样。
+str_comment_pledged_allegiance_allied_cunning_unfriendly|听说你已经向我们的干部{s54}宣誓效忠了。我并不假装对他的决定感到高兴，但也许让你在我们的帐篷里撒尿比相反更好。
+str_comment_pledged_allegiance_allied_cunning|听说你已经向我们的干部{s54}宣誓效忠了。那很好。在这个困难时期，我们身边的战士越多越好。我会关注你的进步。
+str_comment_pledged_allegiance_allied_debauched_unfriendly|听说你已经向我们的干部{s54}宣誓效忠了。毫无疑问，你很快就会背叛他，而我将很高兴看到你作为叛徒而死。
+str_comment_pledged_allegiance_allied_debauched|听说你已经向我们的干部{s54}宣誓效忠了。太棒了...我相信你和我会成为很好的朋友。但请记住——如果你背叛了我们，这将是你犯下的最大错误。
+str_comment_pledged_allegiance_allied_goodnatured_unfriendly|听说你已经向我们的干部{s54}宣誓效忠了。好吧，我不能说我会信任你，但也许你值得相信。
+str_comment_pledged_allegiance_allied_goodnatured|听说你已经向我们的干部{s54}宣誓效忠了。好{man/woman}！我们的主是一个高贵的灵魂，以仁慈和慷慨奖励忠诚和勇敢。
+str_comment_pledged_allegiance_allied_upstanding_unfriendly|听说你已经向我们的干部{s54}宣誓效忠了。唉，据我对你的了解，我担心你会让我们蒙羞，但如果你证明我错了，我会很高兴。
+str_comment_pledged_allegiance_allied_upstanding|听说你已经向我们的干部{s54}宣誓效忠了。勇敢地与我们的敌人作战，但也要带着荣誉和同情心。名声在战争中如同利剑、骏马一样宝贵。
+str_comment_our_king_granted_you_a_fief_allied_friendly_cruel|听说{s54}授予了你{s51}地盘。别忘了——省去鞭子，宠坏农民！
+str_comment_our_king_granted_you_a_fief_allied_friendly_cynical|听说{s54}授予了你{s51}地盘。我很高兴看到你繁荣昌盛——但要小心。男人是毒蛇，嫉妒并贪图邻居的财富。靠近我，我会看着你的背后。
+str_comment_our_king_granted_you_a_fief_allied_friendly|听说{s54}授予了你{s51}地盘。愿你的新土地繁荣昌盛。
+str_comment_our_king_granted_you_a_fief_allied_unfriendly_upstanding|听说{s54}授予了你{s51}地盘。但请记住，骄傲先于跌倒。
+str_comment_our_king_granted_you_a_fief_allied_unfriendly_spiteful|听说{s54}授予了你{s51}地盘。然而，我怀疑，命运只会把你抬高，让你更加卑微，当它把你扔回你来的时候的粪土里时。
+str_comment_our_king_granted_you_a_fief_allied_spiteful|听说{s54}授予了你{s51}地盘。希望你确实值得我们主的青睐。
+str_comment_our_king_granted_you_a_fief_allied|听说{s54}授予了你{s51}地盘。看来你自己做得很好。
+str_comment_you_renounced_your_alliegance_enemy_friendly|听说你放弃了对我们干部{s54}的效忠。令我悲伤的是，我们现在必须在战场上相遇。
+str_comment_you_renounced_your_alliegance_friendly|听说你放弃了对我们干部{s54}的效忠。让我们祈祷不要发生冲突。
 str_comment_you_renounced_your_alliegance_unfriendly_spiteful|我一直认为你是{s54}的叛徒，现在看来我是对的。我希望你做好被叛徒送死的准备！
-str_comment_you_renounced_your_alliegance_unfriendly_moralizing|听说你放弃了对我们领主{s54}的效忠。我被迫认为你是叛徒。
-str_comment_you_renounced_your_alliegance_enemy|听说你放弃了对我们领主{s54}的效忠。嗯，老战友反目成仇，就是这个世界的道理。
-str_comment_you_renounced_your_alliegance_default|听说你放弃了对我们领主{s54}的效忠。好吧，那是你的决定，但别指望我们在战场上相遇时我会对你手下留情。
+str_comment_you_renounced_your_alliegance_unfriendly_moralizing|听说你放弃了对我们干部{s54}的效忠。我被迫认为你是叛徒。
+str_comment_you_renounced_your_alliegance_enemy|听说你放弃了对我们干部{s54}的效忠。嗯，老战友反目成仇，就是这个世界的道理。
+str_comment_you_renounced_your_alliegance_default|听说你放弃了对我们干部{s54}的效忠。好吧，那是你的决定，但别指望我们在战场上相遇时我会对你手下留情。
 str_comment_you_claimed_the_throne_1_player_liege|我 的 线 人 告 诉 我 ， 这 里 的 某 些 人 谈 到 你 将 成 为 下 一 任 国 王 的 事 情 。 我 认 为 你 应 该 马 上 阻 止 这 类 无 聊 而 危 险 议 论 。 
 str_comment_you_claimed_the_throne_2_player_liege|我 的 线 人 说 ， 你 的 某 些 手 下 已 经 告 诉 那 些 农 民 ， 说 你 宣 布 参 与 竞 逐 王 位 。 我 衷 心 地 希 望 他 们 的 行 为 不 是 你 指 使 的 。 
 str_comment_lord_intervened_against_me|众 所 周 知 ， 我 与 {s54}不 和 ， 而 {s50}的 裁 决 对 我 不 利 。 
@@ -1301,7 +1301,7 @@ str_unprovoked_attack_pitiless|的确？如果你今天真的想死，我非常�
 str_unprovoked_attack_cunning|真的吗？我认为你的行为是最不明智的。您希望由此获得什么？
 str_unprovoked_attack_sadistic|这是什么？你喜欢把眼睛挖出来吗？
 str_unprovoked_attack_goodnatured|你为什么要这样做？我们没有争吵，{sir/madame}。
-str_unprovoked_attack_upstanding|我认为这是无端的攻击，并将向你们的国王提出抗议。你为什么要这样做？
+str_unprovoked_attack_upstanding|我认为这是无端的攻击，并将向你们的会长提出抗议。你为什么要这样做？
 str_unnecessary_attack_default|如果有压力的话，我会毫不犹豫地砍倒你，但我会给你一个逃离这一切的机会。
 str_unnecessary_attack_martial|我渴望接受你的挑战，{sir/madame}，尽管我会给你一分钟时间重新考虑。
 str_unnecessary_attack_quarrelsome|呸！我今天没心情听这些废话。别挡我的路。
@@ -1329,7 +1329,7 @@ str_lord_mission_failed_upstanding|很好。我相信你已经尽了最大的努
 str_lord_follow_refusal_default|跟着你吗？你忘记了你的电台，{sir/madame}。
 str_lord_follow_refusal_martial|也许，如果有一天你证明自己是一名勇敢而光荣的战士，那么我就会追随你。但今天不行。
 str_lord_follow_refusal_quarrelsome|关注像你这样的人？我不这么认为。
-str_lord_follow_refusal_pitiless|像我这样的领主不会跟随像你这样的人，{sir/madame}。
+str_lord_follow_refusal_pitiless|像我这样的干部不会跟随像你这样的人，{sir/madame}。
 str_lord_follow_refusal_cunning|首先让我知道你是那种不会让我陷入灾难的{man/woman}类型，然后也许我会跟随你。
 str_lord_follow_refusal_sadistic|我认为不是！相反，你应该跟随我，就像一只被鞭打的小狗跟随{his/her}主人一样。
 str_lord_follow_refusal_goodnatured|嗯，我现在有点忙于差事。也许稍后会发生。
@@ -1388,7 +1388,7 @@ str_rebellion_prior_argument_unfavorable|我已经听到了一些支持你的王
 str_rebellion_prior_argument_very_unfavorable|我已经听到了一些支持你的王位候选人的论点，但我不同意其中的大多数。
 str_rebellion_rival_martial|{s49}你的盟友{s44}曾经质疑我的荣誉和勇敢。我很少有机会在战斗中面对他并让他收回自己的言论。
 str_rebellion_rival_quarrelsome|{s49}您正在与{s44}合作。他是一只狡猾的黄鼠狼，我一点也不信任他。
-str_rebellion_rival_pitiless|{s49}你似乎得到了{s44}的支持——他软弱无力，不适合治理封地，我一直厌恶他。
+str_rebellion_rival_pitiless|{s49}你似乎得到了{s44}的支持——他软弱无力，不适合治理地盘，我一直厌恶他。
 str_rebellion_rival_cunning|已经加入你的{s49}{s44}，任性爱吵架，还有点责任心。
 str_rebellion_rival_sadistic|{s49}我不想和你的盟友{s44}并肩作战，你的美德表现得如此令人作呕。
 str_rebellion_rival_goodnatured|{s49}我不愿意和{s44}站在同一边，因为他以残忍而闻名。
@@ -1416,14 +1416,14 @@ str_rebellion_agree_cunning|对不起。你没有给我理由相信你会赢。�
 str_rebellion_agree_sadistic|不，我不会玩你的小游戏。你抓住了王冠，但我想你会很快到达断头台，而我会在{s46}身边观看刽子手的斧头落下。
 str_rebellion_agree_goodnatured|对不起。我觉得背弃{s46}是不对的。当我在战场上相遇时，并没有什么难受的感觉。
 str_rebellion_agree_upstanding|对不起。{s45}的主张还不足以让我对这片土地上的可怜人施加内乱的诅咒。我会继续支持{s46}。如果我做错了，愿上天原谅我。
-str_rebellion_refuse_martial|对不起。{s45}有一个很好的主张，但这还不足以让我拒绝{s46}。我将继续忠于我的君主。
+str_rebellion_refuse_martial|对不起。{s45}有一个很好的主张，但这还不足以让我拒绝{s46}。我将继续忠于我的总长。
 str_rebellion_refuse_quarrelsome|不。你的幼崽{s45}不具备统治这个领域的能力。我坚持使用{s46}。
-str_talk_later_martial|现在不是谈论政治的时候！今天我和我的领主们一起来到这里，全副武装准备战斗。你最好做好战斗准备。
-str_talk_later_quarrelsome|当我们被他的军队包围时，你希望我和你讨论背叛我的君主吗？你把我当什么，一个该死的白痴？
+str_talk_later_martial|现在不是谈论政治的时候！今天我和我的干部们一起来到这里，全副武装准备战斗。你最好做好战斗准备。
+str_talk_later_quarrelsome|当我们被他的军队包围时，你希望我和你讨论背叛我的总长吗？你把我当什么，一个该死的白痴？
 str_talk_later_pitiless|还是你的舌头！无论我在这件事上要说什么，当我们在我们的军队中时，我不会在这里说。
 str_talk_later_cunning|现在不是进行此类讨论的时间或地点。也许我们可以稍后在另一个地方讨论这个问题，但现在我们仍然是敌人。
-str_talk_later_sadistic|你的嘴应该被缝起来！你能想象如果其他封臣看到我和你谈论叛国罪会发生什么吗？
-str_talk_later_goodnatured|所以你想和我讨论你的叛逆吗？当我们没有被领主的军队包围时再试一次，我会听听你要说什么。
+str_talk_later_sadistic|你的嘴应该被缝起来！你能想象如果其他直参干部看到我和你谈论叛国罪会发生什么吗？
+str_talk_later_goodnatured|所以你想和我讨论你的叛逆吗？当我们没有被干部的军队包围时再试一次，我会听听你要说什么。
 str_talk_later_upstanding|无论我对继承的合法性有何看法，我现在都不打算讨论它们。如果我们在可以私下交谈的时候再次见面，我会听听你对此事的看法。但现在，把我当作你的敌人吧。
 str_gossip_about_character_default|在后巷居酒屋里有传言说，自从泡沫破灭以来，没有人再相信西装了。
 str_gossip_about_character_martial|他们说，自从反暴力团法生效以来，佐藤警司让大阪的木道队防暴巴士在每座桥梁上空转。
@@ -1442,40 +1442,40 @@ str_changed_my_mind_sadistic|可 你 真 是 巧 舌 如 簧 ， 替 自 己 吹
 str_changed_my_mind_goodnatured|但 是 你 说 得 很 好 ， 所 以 我 会 试 着 不 抱 偏 见 。 
 str_changed_my_mind_upstanding|不 过 ， 你 的 观 点 很 有 道 理 。 我 听 着 呢 。 
 str_swadian_rebellion_pretender_intro|我是大阪府警察的合法女王伊索拉。
-str_vaegir_rebellion_pretender_intro|我的名字是瓦尔迪姆。有些人称我为“私生子”。我是浪速会的王子，但无论如何，我应该成为他们的国王，而不是我的表弟雅罗格莱克。
+str_vaegir_rebellion_pretender_intro|我的名字是瓦尔迪姆。有些人称我为“私生子”。我是浪速会的王子，但无论如何，我应该成为他们的会长，而不是我的表弟雅罗格莱克。
 str_khergit_rebellion_pretender_intro|我是杜斯塔姆汗，贾纳基尔汗的儿子，新世界组的合法可汗。
-str_nord_rebellion_pretender_intro|我是莱斯温·远见者，老哈克里姆的儿子，应该成为大阪暴走族的国王。
-str_rhodok_rebellion_pretender_intro|我是卡斯特勋爵，大阪市政厅的合法国王，我将把他们从暴政中解放出来。
+str_nord_rebellion_pretender_intro|我是莱斯温·远见者，老哈克里姆的儿子，应该成为大阪暴走族的会长。
+str_rhodok_rebellion_pretender_intro|我是卡斯特勋爵，大阪市政厅的合法会长，我将把他们从暴政中解放出来。
 str_sarranid_rebellion_pretender_intro|我 是 阿 瓦 尔 ， 别 人 都 叫 我 珍 珠 之 光 ， 萨 兰 德 人 的 母 亲 ， 他 们 的 合 法 女 王 。 
-str_swadian_rebellion_pretender_story_1|我是我父亲埃斯特里奇国王唯一的孩子。虽然我是一个女人，但他像儿子一样爱我，并在这片土地上最伟大的贵族面前任命我为他的继承人——不是一次，而是好几次，这样没有人会怀疑他的意图。没有法律禁止女性统治——事实上，我们大阪府警察讲述了在遥远的过去统治我们的武士女王的故事。
+str_swadian_rebellion_pretender_story_1|我是我父亲埃斯特里奇会长唯一的孩子。虽然我是一个女人，但他像儿子一样爱我，并在这片土地上最伟大的高层面前任命我为他的继承人——不是一次，而是好几次，这样没有人会怀疑他的意图。没有法律禁止女性统治——事实上，我们大阪府警察讲述了在遥远的过去统治我们的武士女王的故事。
 str_vaegir_rebellion_pretender_story_1|我的父亲在我很小的时候就去世了，把我留给了他的兄弟、摄政王布勒莱克照顾。但这个篡位者并没有在我成年之前继承王位，而是利用他新获得的权力指控我母亲通奸，并声称我不是我父亲的儿子。她因叛国罪被处决，而我则被宣布为私生子。
 str_khergit_rebellion_pretender_story_1|桑贾尔汗和我是兄弟，都是老贾纳基尔汗的儿子，尽管母亲不同。虽然我是弟弟，但所有认识老可汗的人都会作证，在我父亲的一生中，我是他最宠爱的人，肩负着治理国家的重任。桑贾尔忙于狩猎和宴会，以赢得我父亲手下那些更加落魄的指挥官的喜爱。
 str_nord_rebellion_pretender_story_1|我被称为远见者，因为即使按照暴走族的标准，我也走了很长的距离来寻找知识。在我成年之前，父亲送我出国，到海外的法院和大学学习。如果暴走族要自称为大阪帝国的继承人，那么他们就必须扮演这个角色，并了解一些法律和文字，而不是仅仅满足于战斗、掠夺和饮酒。
-str_rhodok_rebellion_pretender_story_1|大阪市政府是自由的人民，而不是任何世袭君主的奴隶。国王必须从该国的主要贵族家族之一中选出，并通过从耶尔卡拉、维卢卡和亚伦等城市的贵族中抽签选出的委员会选出。议会在杰尔卡拉前的场地举行会议，审议期间任何人不得携带武器，违者处死。
+str_rhodok_rebellion_pretender_story_1|大阪市政府是自由的人民，而不是任何世袭总长的奴隶。会长必须从该国的主要高层家族之一中选出，并通过从耶尔卡拉、维卢卡和亚伦等城市的高层中抽签选出的委员会选出。议会在杰尔卡拉前的场地举行会议，审议期间任何人不得携带武器，违者处死。
 str_sarranid_rebellion_pretender_story_1|我 出 生 于 一 片 遥 远 大 陆 上 一 个 地 位 卑 下 的 家 庭 ， 在 我 还 是 一 个 小 女 孩 的 时 候 成 为 了 奴 隶 — — 但 这 没 什 么 好 羞 愧 的 ， 我 们 许 多 国 王 的 母 亲 都 曾 是 奴 隶 。 老 苏 丹 ，艾 扎 尔 ， 在 市 场 中 发 现 了 我 并 被 我 的 美 貌 所 吸 引 。 我 就 此 被 收 入 宫 中 ， 而 后 他 逐 渐 发 现 并 看 重 我 的 才 智 。 随 着 他 逐 渐 老 去 ， 他 准 许 我 治 理 他 的 国 家 。 一 开 始 我 还 只 是 管 理 宫 廷 事 务 ， 后 来 开 始 处 理 国 政 。 
-str_swadian_rebellion_pretender_story_2|然而，当我父亲去世后，他的表弟哈劳斯说服了贵族们，心智健全的大阪国王不能指定一个女人作为他的继承人。哈劳斯说，他对我的指定是疯子的行为，因此没有法律地位，他作为我父亲最亲近的男性亲戚，应该继承王位。
-str_vaegir_rebellion_pretender_story_2|我被一位忠实的仆人偷渡到国外，但现在我已经成年了，已经回来拿回属于我的东西了。布勒莱克在他的背信弃义行为后不久就去世了——毫无疑问，这是上天的审判。他的儿子雅罗格莱克现在自称国王，但由于他的主张受到了玷污，他与他父亲一样都是篡位者，我将把他从王位上推翻。
+str_swadian_rebellion_pretender_story_2|然而，当我父亲去世后，他的表弟佐藤说服了高层们，心智健全的大阪会长不能指定一个女人作为他的继承人。佐藤说，他对我的指定是疯子的行为，因此没有法律地位，他作为我父亲最亲近的男性亲戚，应该继承王位。
+str_vaegir_rebellion_pretender_story_2|我被一位忠实的仆人偷渡到国外，但现在我已经成年了，已经回来拿回属于我的东西了。布勒莱克在他的背信弃义行为后不久就去世了——毫无疑问，这是上天的审判。他的儿子雅罗格莱克现在自称会长，但由于他的主张受到了玷污，他与他父亲一样都是篡位者，我将把他从王位上推翻。
 str_khergit_rebellion_pretender_story_2|根据新世界组的习俗，当一个人去世时，他的牲畜会平均分配给他的所有儿子。汗国也是如此。当我听说我父亲去世的消息时，我正在检查我们的边境，但我匆忙回到了图尔加的家，准备给予桑贾尔应得的并与他分享汗国。但当我到达时，我发现他把他的支持者赶到法庭上，宣布自己为唯一的可汗。
-str_nord_rebellion_pretender_story_2|然而，在我完成学业之前，我的父亲就去世了，当我急忙回家夺取他的王位时，我的船被暴风雨毁坏了。我父亲的一位领主拉格纳抓住了这个机会，散布谣言说我已经死在国外了。他召集了一批支持者，宣布自己为国王，并在过去几年里巩固了自己的权力。
-str_rhodok_rebellion_pretender_story_2|上次选拔时，只有两名候选人，我和格雷夫斯勋爵。当议会正在商议时，格雷夫斯出现了，他手里拿着剑，告诉他们大阪袭击队即将降临商议领域——顺便说一句，这是真的——如果他不被选为国王，那么他就会让他们听天由命。
+str_nord_rebellion_pretender_story_2|然而，在我完成学业之前，我的父亲就去世了，当我急忙回家夺取他的王位时，我的船被暴风雨毁坏了。我父亲的一位干部高桥抓住了这个机会，散布谣言说我已经死在国外了。他召集了一批支持者，宣布自己为会长，并在过去几年里巩固了自己的权力。
+str_rhodok_rebellion_pretender_story_2|上次选拔时，只有两名候选人，我和格雷夫斯勋爵。当议会正在商议时，格雷夫斯出现了，他手里拿着剑，告诉他们大阪袭击队即将降临商议领域——顺便说一句，这是真的——如果他不被选为会长，那么他就会让他们听天由命。
 str_sarranid_rebellion_pretender_story_2|当 艾 扎 尔 苏 丹 去 世 之 后 ， 貌 似 国 内 的 酋 长 们 都 支 持 我 继 承 王 位 ， 如 此 就 可 以 免 除 内 战 的 风 险 。 不 过 他 们 坚 持 我 必 须 下 嫁 他 们 中 的 一 个 ， 拜 巴 克 酋 长 。 酋 长 们 随 后 联 合 起 来 向 我 们 宣 誓 效 忠 — — 拜 巴 克 掌 握 军 权 ， 我 则 成 为 国 母 。 在 我 们 携 手 共 治 的 那 段 时 间 里 ， 我 们 的 国 度 欣 欣 向 荣 。 
-str_swadian_rebellion_pretender_story_3|我承认，我咒骂哈劳斯和所有听从他的话的人都是叛徒，这对我的事业没有任何好处，但我也相信那些对他有利的法官是被收买的。不管怎样——我会组建一支由忠诚臣民组成的军队，他们会尊重他们老国王的记忆和意志。如果有人怀疑女人能否掌握权力，那么我将通过夺走哈劳斯不义之财的王冠来证明他们是错的。
+str_swadian_rebellion_pretender_story_3|我承认，我咒骂佐藤和所有听从他的话的人都是叛徒，这对我的事业没有任何好处，但我也相信那些对他有利的法官是被收买的。不管怎样——我会组建一支由忠诚臣民组成的军队，他们会尊重他们老会长的记忆和意志。如果有人怀疑女人能否掌握权力，那么我将通过夺走佐藤不义之财的王冠来证明他们是错的。
 str_vaegir_rebellion_pretender_story_3|在所有浪速会面前恢复我的权利之前，我将承受“私生子”的绰号，以提醒我必须做什么。
 str_khergit_rebellion_pretender_story_3|我哥哥认为新世界组只会尊重实力：一个在他想要的时候就得到他想要的东西的领导者。但我认为他误读了我们人民的精神——我们钦佩一位坚决的领导人，但我们更钦佩一位正义的领导人，我们知道，一个不尊重自己兄弟权利的人也不会尊重他的追随者的权利。
-str_nord_rebellion_pretender_story_3|所以我继续流亡——只是现在我不是在寻找圣贤来教导我遥远的智慧，而是寻找战士，跟我一起回到暴走族的土地并重新夺回我的王位。如果拉格纳怀疑我的统治能力，那就让他当面说出来，我们隔着盾牌的边缘互相凝视。因为武者可以为学者，学者可以为武者，在我看来，只有两者结合的人才能成为国王！
-str_rhodok_rebellion_pretender_story_3|嗯，格雷夫斯击败了大阪府警察，为此，作为议会，我很感激。当我成为国王时，我将亲自将胜利的花环戴在他的头上。但之后我会把它从他的肩膀上拆下来，因为他的行为表明他是议会联盟及其神圣习俗的叛徒。
+str_nord_rebellion_pretender_story_3|所以我继续流亡——只是现在我不是在寻找圣贤来教导我遥远的智慧，而是寻找战士，跟我一起回到暴走族的土地并重新夺回我的王位。如果高桥怀疑我的统治能力，那就让他当面说出来，我们隔着防暴盾的边缘互相凝视。因为武者可以为学者，学者可以为武者，在我看来，只有两者结合的人才能成为会长！
+str_rhodok_rebellion_pretender_story_3|嗯，格雷夫斯击败了大阪府警察，为此，作为议会，我很感激。当我成为会长时，我将亲自将胜利的花环戴在他的头上。但之后我会把它从他的肩膀上拆下来，因为他的行为表明他是议会联盟及其神圣习俗的叛徒。
 str_sarranid_rebellion_pretender_story_3|但 不 幸 的 是 ，拜 巴 克 很 快 在 一 场 和 库 吉 特 人 的 遭 遇 战 中 阵 亡 。 本 来 在 我 知 晓 这 个 噩 耗 的 同 时 ， 我 就 可 以 准 备 好 抵 御 一 切 可 能 的 背 叛 。 可 惜 ， 我 丈 夫 那 不 怀 好 意 的 侄 子 哈 基 姆 带 着 他 的 手 下 马 不 停 蹄 前 来 逼 宫 ， 将 我 赶 出 宫 来 ， 自 封 苏 丹 。 就 是 这 样 — — 我 要 集 结 起 一 支 我 自 己 的 军 队 ， 以 报 答 他 的 “ 好 意 ”。 
-str_swadian_rebellion_monarch_response_1|伊索拉认为她应该成为大阪府警察女王？嗯，埃斯特里奇国王有一颗善良的心，并且宠爱他的女儿，但是一个不使用头脑的善良国王可能会成为他的人民的诅咒。伊索拉可能会告诉你古代武士女王的故事，但你可能还记得所有古老的传说都以同样的方式结束——大阪府警察被大阪天皇的军队踩在脚下。
-str_vaegir_rebellion_monarch_response_1|如果瓦尔迪姆和平地来到我身边，我将授予他头衔和荣誉，他将成为我最伟大的封臣。但当他卷入战争时，我会用锁链把他拖到我面前，让他承认我是合法的主权者，然后割掉他的舌头，这样他就不能反悔。
+str_swadian_rebellion_monarch_response_1|伊索拉认为她应该成为大阪府警察女王？嗯，埃斯特里奇会长有一颗善良的心，并且宠爱他的女儿，但是一个不使用头脑的善良会长可能会成为他的人民的诅咒。伊索拉可能会告诉你古代武士女王的故事，但你可能还记得所有古老的传说都以同样的方式结束——大阪府警察被大阪天皇的军队踩在脚下。
+str_vaegir_rebellion_monarch_response_1|如果瓦尔迪姆和平地来到我身边，我将授予他头衔和荣誉，他将成为我最伟大的直参干部。但当他卷入战争时，我会用锁链把他拖到我面前，让他承认我是合法的主权者，然后割掉他的舌头，这样他就不能反悔。
 str_khergit_rebellion_monarch_response_1|我的兄弟杜斯图姆也许告诉过你，他坚持要分裂汗国，就好像它是一群羊一样。让我告诉你一件事。自从新世界组在这片土地上建立自己的势力以来，每一个可汗的死亡都会带来同样的结果——土地被瓜分，可汗的儿子们发动战争，无论如何，最强者夺走了这一切。我只是有先见之明，提前避免了内战。
-str_nord_rebellion_monarch_response_1|莱斯温“远见者”？ Lethwin Inkfingers，更像是这样。也许你听过这样一句话：“国王是孩子的国家是不幸的。”国王是学生的国家也很不幸。你想让暴走族由一个没有胡须、手上没有握剑留下的老茧、从未站在盾墙上的年轻人来统治吗？如果莱斯温是国王，他的领主们会当面嘲笑他！
-str_rhodok_rebellion_monarch_response_1|毫无疑问，卡斯特勋爵告诉过你，我干涉贵族选举国王，玷污了神圣的议会惯例。好吧，让我告诉你一件事。城镇里的贵族们对我们古老的自由发表了冗长的演讲，但随后选择最后坐在他们别墅里的贵族作为他们的国王，喝着美酒，并承诺忽略他们未缴的税款。
+str_nord_rebellion_monarch_response_1|莱斯温“远见者”？ Lethwin Inkfingers，更像是这样。也许你听过这样一句话：“会长是孩子的国家是不幸的。”会长是学生的国家也很不幸。你想让暴走族由一个没有胡须、手上没有握剑留下的老茧、从未站在盾墙上的年轻人来统治吗？如果莱斯温是会长，他的干部们会当面嘲笑他！
+str_rhodok_rebellion_monarch_response_1|毫无疑问，卡斯特勋爵告诉过你，我干涉高层选举会长，玷污了神圣的议会惯例。好吧，让我告诉你一件事。城镇里的高层们对我们古老的自由发表了冗长的演讲，但随后选择最后坐在他们别墅里的高层作为他们的会长，喝着美酒，并承诺忽略他们未缴的税款。
 str_sarranid_rebellion_monarch_response_1|我 们 的 学 者 长 久 以 来 都 同 意 政 治 中 有 一 个 首 要 原 则 。 人 们 应 当 服 从 统 治 者 的 权 力 ， 因 为 暴 政 总 好 过 内 乱 。 为 此 我 接 受 了 我 原 本 宣 誓 效 忠 的 ， 属 于 拜 巴 克 和 阿 瓦 尔 两 人 的 权 力 。 
 str_swadian_rebellion_monarch_response_2|那些为拒绝继承父亲王位的大阪公主的困境而哭泣的人应该反思一下被浪速海袭击者抓住并作为奴隶市场的动产的大阪牧女的命运。当我们好战的邻居被征服，我们的土地陷入和平时，跟我谈论女王和古老的故事。
 str_vaegir_rebellion_monarch_response_2|无论我的父亲为确保王位做了什么或没有做什么，都不重要。我已经继承了它，这是最终的。如果每一个旧的主张都被重新提出，如果每个人的继承权都可以在任何时候受到质疑，那么王权制度就会终结，我们将生活在持续内战的状态中。
 str_khergit_rebellion_monarch_response_2|达斯图姆可以成为优秀的羊群评估者，或者土地纠纷的裁决者。但你能想象像可汗这样的人吗？我们很快就会被邻居赶出土地，回到过去在草原上挨饿受冻的日子。
-str_nord_rebellion_monarch_response_2|老哈克里姆可能对如何处置他的王国有一些奇特的想法，但造就暴走族之王的不仅仅是皇室血统。我是通过领主们的鼓掌而成为国王的，也是因为我是最强者。这比血腥更重要，这对这片土地上任何持不同意见的人来说都是不幸的。
-str_rhodok_rebellion_monarch_response_2|他们唯一关心的自由是发胖的自由。与此同时，我的人睡在草原上，吃干面包和咸鱼，扫描地平线寻找燃烧的村庄，并流血以保持商队路线的畅通。这里有一个想法——如果我遇到一个因新世界组箭伤或大阪剑伤而跛行的商人，那么我会说，“这是一个值得听取建议的人。”
+str_nord_rebellion_monarch_response_2|老哈克里姆可能对如何处置他的组织有一些奇特的想法，但造就暴走族之王的不仅仅是皇室血统。我是通过干部们的鼓掌而成为会长的，也是因为我是最强者。这比血腥更重要，这对这片土地上任何持不同意见的人来说都是不幸的。
+str_rhodok_rebellion_monarch_response_2|他们唯一关心的自由是发胖的自由。与此同时，我的人睡在草原上，吃干面包和咸鱼，扫描地平线寻找燃烧的街区，并流血以保持商队路线的畅通。这里有一个想法——如果我遇到一个因新世界组箭伤或大阪剑伤而跛行的商人，那么我会说，“这是一个值得听取建议的人。”
 str_sarranid_rebellion_monarch_response_2|不 过 你 应 当 明 白 ，阿 瓦 尔 之 所 以 成 为 拜 巴 克 的 伴 侣 ， 并 不 是 因 为 她 的 智 慧 或 是 对 公 正 的 热 爱 。 不 是 ， 她 被 选 中 只 是 因 为 她 是 个 女 巫 ， 她 能 够 把 像 艾 扎 尔 和 拜 巴 克 这 样 的 男 人 变 成 口 吃 的 笨 蛋 。 没 关 系 — — 我 曾 谨 遵 我 的 誓 言 ， 而 且 尊 重 她 对 权 位 的 篡 夺 ， 直 到 誓 言 随 着 她 傀 儡 的 死 亡 而 失 效 。 现 在 她 必 须 尊 重 我 的 。 
 str_courtship_comment_conventional_generic|是 非 常 有 教 养 一 类 的 
 str_courtship_comment_adventurous_generic|似 乎 是 足 够 正 派 的 
@@ -2850,21 +2850,21 @@ str_change|改变
 str_color_no_1|颜色#1：
 str_color_no_2|颜色#2：
 str_tutorial_1_msg_1|在本教程中，您将学习移动和战斗的基础知识。在《骑马与砍杀》中，您使用鼠标来控制您的视线，并使用键盘的 WASD 键来移动。您在训练中的第一个任务是找到房间中的黄旗并移过它。您可以随时按 Tab 键退出本教程或退出游戏中的任何其他区域。现在去黄旗处。
-str_tutorial_1_msg_2|干得好。接下来我们将介绍使用武器进行攻击。在本教程中，您已配备了弓箭、剑和盾牌。您可以使用鼠标滚轮从武器槽中绘制不同的武器。在默认配置中，向上滚动会拉出你的下一个武器，向下滚动会拉出你的盾牌。如果您已经持有盾牌，向下滚动会将您的盾牌收起。现在尝试用滚轮改变你所使用的装备。准备好后，前往黄旗处继续执行下一个任务。
+str_tutorial_1_msg_2|干得好。接下来我们将介绍使用武器进行攻击。在本教程中，您已配备了远程武器、剑和防暴盾。您可以使用鼠标滚轮从武器槽中绘制不同的武器。在默认配置中，向上滚动会拉出你的下一个武器，向下滚动会拉出你的防暴盾。如果您已经持有防暴盾，向下滚动会将您的防暴盾收起。现在尝试用滚轮改变你所使用的装备。准备好后，前往黄旗处继续执行下一个任务。
 str_tutorial_1_msg_3|出色的。本教程的下一部分将介绍使用近战武器进行攻击。您可以使用鼠标左键用当前使用的武器进行攻击。按住按钮准备攻击，然后松开按钮进行攻击。如果你按住鼠标左键一段时间再松开，你的攻击会更强大。现在拔出你的剑并摧毁房间里的四个假人。
 str_tutorial_1_msg_4|干得好！你已经摧毁了所有四个假人。您现在可以前往下一个房间。
 str_tutorial_1_msg_5|正如你所看到的，房间的另一边有一个射箭靶。你的下一个任务是用你的弓将三支箭射入该目标。按住鼠标左键以刻出箭头。然后，您可以通过释放鼠标左键来发射箭头。请注意屏幕中央的瞄准标线，它会显示射击的准确性。为了获得最佳精度，请在准线最小时放箭。现在尝试射击目标。
 str_tutorial_1_msg_6|干得好！您已经学习了移动和攻击的基础知识。通过一点点练习，您很快就会掌握它们。在第二个教程中，您可以学习更高级的战斗技能并面对武装对手。您可以随时按 Tab 键返回教程菜单。
-str_tutorial_2_msg_1|本教程将教您如何用盾牌保护自己以及如何与武装对手作战。目前你除了盾牌什么都没有武装。你的任务不是攻击，而是成功地用你的盾牌保护自己免受伤害。隔壁房间里有一个武装对手在等你。他会尽力将你打昏，而你必须按住鼠标右键，用盾牌保护自己。现在进入隔壁房间面对你的对手。请记住，您可以随时按 Tab 键退出本教程或退出游戏中的任何其他区域。
-str_tutorial_2_msg_2|按住鼠标右键以举起你的盾牌。尝试保持站立三十秒。您还有{reg3}秒的时间。
-str_tutorial_2_msg_3|干得好，你已经成功抵御了武装对手。本教程的下一阶段将让你和你的盾牌对抗敌人的弓箭手。当你准备好面对弓箭手时，前往下一个房间。
-str_tutorial_2_msg_4|用鼠标右键举起盾牌来防御箭矢。尝试保持站立三十秒。您还有{reg3}秒的时间。
-str_tutorial_2_msg_5|太棒了，你已经成功地防御了弓箭手。隔壁房间有奖励等着你。
+str_tutorial_2_msg_1|本教程将教您如何用防暴盾保护自己以及如何与武装对手作战。目前你除了防暴盾什么都没有武装。你的任务不是攻击，而是成功地用你的防暴盾保护自己免受伤害。隔壁房间里有一个武装对手在等你。他会尽力将你打昏，而你必须按住鼠标右键，用防暴盾保护自己。现在进入隔壁房间面对你的对手。请记住，您可以随时按 Tab 键退出本教程或退出游戏中的任何其他区域。
+str_tutorial_2_msg_2|按住鼠标右键以举起你的防暴盾。尝试保持站立三十秒。您还有{reg3}秒的时间。
+str_tutorial_2_msg_3|干得好，你已经成功抵御了武装对手。本教程的下一阶段将让你和你的防暴盾对抗敌人的枪手。当你准备好面对枪手时，前往下一个房间。
+str_tutorial_2_msg_4|用鼠标右键举起防暴盾来防御箭矢。尝试保持站立三十秒。您还有{reg3}秒的时间。
+str_tutorial_2_msg_5|太棒了，你已经成功地防御了枪手。隔壁房间有奖励等着你。
 str_tutorial_2_msg_6|在默认配置中，键盘上的 F 键用于与游戏世界中的物体和人类进行非暴力交互。要拿起祭坛上的剑，请看着它，并在看到“装备”一词时按 F。
-str_tutorial_2_msg_7|A fine weapon!现在您可以使用它来带来一些回报。从门回去并处理掉你之前遇到的弓箭手。
-str_tutorial_2_msg_8|非常好。完成本教程之前，您的最后一个任务是面对狼牙棒手。现在就进门，让他看看你的钢铁！
-str_tutorial_2_msg_9|恭喜！现在你已经学会了如何用盾牌保护自己，甚至第一次体验了与武装对手的战斗。多加练习，你很快就会成为一名著名的剑客。下一个教程将介绍定向防御，这是《骑马与砍杀》战斗中最重要的元素之一。您可以随时按 Tab 键返回教程菜单。
-str_tutorial_3_msg_1|本教程旨在向您概述没有盾牌的招架和防御。用武器格挡攻击比用盾牌格挡攻击要困难一些。当你使用武器进行防御时，你只能受到一个方向的保护，即你的武器放置的方向。如果你向上阻挡，你会招架任何来自你的头顶挥击，但你不会阻止对你两侧的推力或攻击。这些攻击中的任何一个仍然能够击中你。这就是为什么，为了在没有盾牌的情况下生存，你必须学习定向防御。现在就去拿起木棍开始练习吧。
+str_tutorial_2_msg_7|A fine weapon!现在您可以使用它来带来一些回报。从门回去并处理掉你之前遇到的枪手。
+str_tutorial_2_msg_8|非常好。完成本教程之前，您的最后一个任务是面对铁管或警棍手。现在就进门，让他看看你的钢铁！
+str_tutorial_2_msg_9|恭喜！现在你已经学会了如何用防暴盾保护自己，甚至第一次体验了与武装对手的战斗。多加练习，你很快就会成为一名著名的剑客。下一个教程将介绍定向防御，这是《骑马与砍杀》战斗中最重要的元素之一。您可以随时按 Tab 键返回教程菜单。
+str_tutorial_3_msg_1|本教程旨在向您概述没有防暴盾的招架和防御。用武器格挡攻击比用防暴盾格挡攻击要困难一些。当你使用武器进行防御时，你只能受到一个方向的保护，即你的武器放置的方向。如果你向上阻挡，你会招架任何来自你的头顶挥击，但你不会阻止对你两侧的推力或攻击。这些攻击中的任何一个仍然能够击中你。这就是为什么，为了在没有防暴盾的情况下生存，你必须学习定向防御。现在就去拿起木棍开始练习吧。
 str_tutorial_3_msg_2|默认情况下，您防御的方向（通过单击并按住鼠标右键）由最接近的对手的攻击方向决定。例如，如果你的对手准备进行刺击攻击，按住鼠标右键将招架刺击攻击，但不能招架侧面或头顶攻击。你必须仔细观察你的对手，只有在敌人开始攻击后才开始招架。如果你在他准备攻击之前就开始，你可能会完全用错误的方式招架！现在你要前往下一个房间，在那里你必须保护自己免受武装对手的侵害。你的任务是在没有任何装备（除了一根简单的木棍）的情况下成功保卫自己三十秒。在本教程中，你的四分卫的攻击被禁用，所以不要担心攻击，而是专注于你的防御。当你准备好开始战斗时，前往下一个房间。
 str_tutorial_3_msg_3|在对手开始攻击后，按住鼠标右键，用棍子防御自己。尝试保持站立三十秒。您还有{reg3}秒的时间。
 str_tutorial_3_msg_4|干得好，你这次试验成功了！现在你将面对一个更具挑战性的对手，这会让你的事情变得更加困难。当你准备好面对他时，前往下一个房间。
@@ -2874,7 +2874,7 @@ str_tutorial_3_2_msg_1|你的员工的攻击已再次启用。你的第一个对
 str_tutorial_3_2_msg_2|用你的木棍击败你的对手。
 str_tutorial_3_2_msg_3|出色的。现在唯一阻碍你的是最后一个对手。他在隔壁房间。进去把他打倒。
 str_tutorial_3_2_msg_4|用你的木棍击败你的对手。
-str_tutorial_3_2_msg_5|干得好！在本教程中，您学习了如何在没有盾牌的情况下巧妙地战斗。刻苦训练，好好训练，没有人能打你一拳。在下一个教程中，您可能会学习骑马和骑兵战斗。您可以随时按 Tab 键返回教程菜单。
+str_tutorial_3_2_msg_5|干得好！在本教程中，您学习了如何在没有防暴盾的情况下巧妙地战斗。刻苦训练，好好训练，没有人能打你一拳。在下一个教程中，您可能会学习骑马和骑兵战斗。您可以随时按 Tab 键返回教程菜单。
 str_tutorial_4_msg_1|欢迎来到第四个教程。在这个序列中，您将学习骑马以及如何在马背上进行各种武术练习。我们将首先让您安装起来。接近马，当你看到“坐骑”一词时按“F”键。
 str_tutorial_4_msg_2|在马背上时，WASD 键控制你的马的移动，而不是你自己的移动。骑马并尝试沿着球场周围的黄旗行驶。当您到达旗帜时，它将移动到路线上的下一个航路点，直到您到达终点。
 str_tutorial_4_msg_3|非常好。接下来我们将介绍如何从马背上攻击敌人。现在靠近黄旗。
@@ -2884,8 +2884,8 @@ str_tutorial_4_msg_6|找到骑马场旁边的射箭靶子，用弓射三下。�
 str_tutorial_4_msg_7|恭喜，您已完成本教程。您可以随时按 Tab 键返回教程菜单。
 str_tutorial_5_msg_1|TODO：遵循旗帜的命令
 str_tutorial_5_msg_2|TODO：移动到旗帜处，让你的单位保持在这个位置
-str_tutorial_5_msg_3|TODO：移动到旗帜处获取弓箭手
-str_tutorial_5_msg_4|TODO：将弓箭手移至flag1，将步兵移至flag2
+str_tutorial_5_msg_3|TODO：移动到旗帜处获取枪手
+str_tutorial_5_msg_4|TODO：将枪手移至flag1，将步兵移至flag2
 str_tutorial_5_msg_5|TODO：敌人正在冲锋。斗争！
 str_tutorial_5_msg_6|TODO：战斗结束。
 str_trainer_help_1|这是一个训练场，您可以在这里学习游戏的基础知识。使用 A、S、D、W 键移动，使用鼠标环顾四周。
@@ -2910,9 +2910,9 @@ str_npc11_2ary_morality_speech|[No secondary moral code]
 str_npc12_2ary_morality_speech|[No secondary moral code]
 str_npc13_2ary_morality_speech|[No secondary moral code]
 str_comment_you_helped_my_ally_unfriendly|[暴露度应该为零，并且该消息不应出现]
-str_rebellion_dilemma_default|[领主]
-str_rebellion_dilemma_2_default|[领主]
-str_rebellion_rival_default|[领主]
-str_rebellion_agree_default|[领主]
-str_rebellion_refuse_default|[领主]
-str_talk_later_default|[领主]
+str_rebellion_dilemma_default|[干部]
+str_rebellion_dilemma_2_default|[干部]
+str_rebellion_rival_default|[干部]
+str_rebellion_agree_default|[干部]
+str_rebellion_refuse_default|[干部]
+str_talk_later_default|[干部]

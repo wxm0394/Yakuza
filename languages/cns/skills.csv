@@ -15,7 +15,7 @@ skl_reserved_4_desc|这是一个保留技能。
 skl_persuasion|说服
 skl_persuasion_desc|这项技能可以帮助您让其他人接受您的观点。 （个人能力）
 skl_engineer|工程师
-skl_engineer_desc|这项技能可以让你更有效地建造攻城装备和封地改进。 （队伍技能）
+skl_engineer_desc|这项技能可以让你更有效地建造攻城装备和地盘改进。 （队伍技能）
 skl_first_aid|急救
 skl_first_aid_desc|英雄在任务期间每损失一点技能等级，就能恢复 5%% 的生命值。 （队伍技能）
 skl_surgery|手术
@@ -50,7 +50,7 @@ skl_riding|骑马
 skl_riding_desc|使您能够骑马更高难度级别的马匹，并提高您的骑行速度和机动性。 （个人能力）
 skl_athletics|田径
 skl_athletics_desc|提高你的跑步速度。 （个人能力）
-skl_shield|盾牌
+skl_shield|防暴盾
 skl_shield_desc|减少对护盾的伤害（每升一级减少 8%）并提高护盾速度和覆盖范围。 （个人能力）
 skl_weapon_master|武器大师
 skl_weapon_master_desc|使学习武器熟练度变得更容易并提高熟练度限制。限制为：60、100、140、180、220、260、300、340、380、420。（个人技能）

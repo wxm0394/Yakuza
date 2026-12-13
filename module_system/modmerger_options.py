@@ -41,7 +41,8 @@ mods_active = [
 	"gog",
 	"hotd",
 	"gf",
-	"rvr"
+	"rvr",
+	"yakuza_text"
 ]
 
 

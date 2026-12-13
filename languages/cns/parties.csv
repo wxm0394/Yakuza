@@ -1,30 +1,30 @@
 p_zendar|赞达尔
 p_town_1|梅田
-p_town_2|蒂尔
-p_town_3|韦卢卡
-p_town_4|难波（道顿堀）
-p_town_5|杰尔卡拉
-p_town_6|大手前（府警本部）
-p_town_7|乌克斯哈尔
+p_town_2|神户·三宫
+p_town_3|吹田·千里
+p_town_4|难波·道顿堀
+p_town_5|芦屋·六麓庄
+p_town_6|大手前·府警本部
+p_town_7|本町·御堂筋
 p_town_8|西成
-p_town_9|库丹
-p_town_10|图尔加
-p_town_11|库罗
-p_town_12|韦尔切格
-p_town_13|里瓦切格
-p_town_14|哈尔玛
-p_town_15|亚伦
+p_town_9|堺市·堺东
+p_town_10|长居·住吉
+p_town_11|尼崎
+p_town_12|东大阪·布施
+p_town_13|京都·祇园
+p_town_14|和歌山·和歌浦
+p_town_15|横浜·关内
 p_town_16|迪里姆
 p_town_17|伊查穆尔
 p_town_18|纳尔拉
-p_town_19|天王寺（新世界）
+p_town_19|天王寺·新世界
 p_town_20|都 库 巴　
 p_town_21|阿 默 拉 德　
 p_town_22|巴 瑞 耶　
-p_castle_1|卡尔马城堡
-p_castle_2|马拉尤格城堡
-p_castle_3|西区警察店
-p_castle_4|拉多吉尔城堡
+p_castle_1|西宫据点
+p_castle_2|堺临海仓库
+p_castle_3|岸和田本家
+p_castle_4|淀川大桥
 p_castle_5|十三
 p_castle_6|阿爸
 p_castle_7|桑格奇城堡
@@ -38,9 +38,9 @@ p_castle_14|马拉斯城堡
 p_castle_15|埃尔盖隆城堡
 p_castle_16|阿尔梅拉城堡
 p_castle_17|迪斯塔城堡
-p_castle_18|大阪港（天保山）
+p_castle_18|大阪港·天保山
 p_castle_19|尤鲁马城堡
-p_castle_20|皇后街站
+p_castle_20|新大阪站
 p_castle_21|伊卜德勒城堡
 p_castle_22|乌努兹达克城堡
 p_castle_23|特瓦林城堡
@@ -73,11 +73,11 @@ p_village_1|法善寺横丁
 p_village_2|黑门市场
 p_village_3|美国村
 p_village_4|鹤桥
-p_village_5|库鲁姆
-p_village_6|埃米林
-p_village_7|阿米尔
-p_village_8|哈恩
-p_village_9|布夫兰
+p_village_5|九条商店街
+p_village_6|守口交流道
+p_village_7|天下茶屋
+p_village_8|大东团地
+p_village_9|八尾城郊
 p_village_10|梅钦
 p_village_11|杜斯图里尔
 p_village_12|埃默尔
@@ -179,7 +179,7 @@ p_village_107|乌 丽 亚　
 p_village_108|米 特 · 努 恩　
 p_village_109|提 里 姆 萨　
 p_village_110|鲁 什 戴 尔　
-p_salt_mine|舞洲废工厂
+p_salt_mine|舞洲废弃工厂
 p_four_ways_inn|四路旅馆
 p_test_scene|测试场景
 p_battlefields|战场

@@ -198,18 +198,18 @@ mno_castle_taken_claim_2|要 求 他 把 {s3}封 为 你 的 配 偶 。
 mno_castle_taken_no_claim|不求回报。
 menu_requested_castle_granted_to_player|您收到社会工作者{s3}发来的消息。^^{reg4?She:He}认定你是一个彻头彻尾的损失，浪费了大家的时间和精力，并且放开了你，让你自己去冒险。
 menu_requested_castle_granted_to_player_husband|你 从 你 的 国 王 {s3}那 里 得 到 通 知 。 ^^ {reg4?她 :他 }决 定 将 {s2}{reg3?和 附 近 的 {s4}村 :}封 给 你 的 丈 夫 ， {s7}。 
-menu_requested_castle_granted_to_another|你收到一条来自你的君主{s3}的消息。^^'我很高兴听到你为捕获{s2}所做的英勇努力。你的胜利让我们所有人都感到高兴。你还要求我给予你城堡的所有权，但我担心我不能给予你这个恩惠，因为你已经在我的王国中拥有重要的地产。相反，我已经寄给您{reg6}日元来支付您的竞选费用，但{s2}我给了{s5}。”
+menu_requested_castle_granted_to_another|你收到一条来自你的总长{s3}的消息。^^'我很高兴听到你为捕获{s2}所做的英勇努力。你的胜利让我们所有人都感到高兴。你还要求我给予你据点的所有权，但我担心我不能给予你这个恩惠，因为你已经在我的组织中拥有重要的地产。相反，我已经寄给您{reg6}日元来支付您的竞选费用，但{s2}我给了{s5}。”
 mno_accept_decision|接受这个决定。
-mno_leave_faction|你被冤枉了！放弃对君主的誓言！
+mno_leave_faction|你被冤枉了！放弃对总长的誓言！
 menu_requested_castle_granted_to_another_female|你 从 你 的 国 王 {s3}那 里 得 到 通 知 。 ^^ 我 听 说 你 很 英 勇 地 战 斗 并 把 {s2}给 攻 下 来 了 。 你 的 胜 利 极 大 的 鼓 舞 了 我 们 。 你 说 过 你 想 要 我 把 这 个 地 方 封 给 你 的 丈 夫 ， 但 恐 怕 我 并 不 能 同 意 你 的 要 求 ， 因 为 在 我 统 治 的 范 围 内 ， 他 已 经 有 了 封 地 。 所 以 我 送 你 {reg6}第 纳 尔 作 为 你 的 军 费 开 支 ， 而 {s2}， 我 把 它 封 给 {s5}了 。 
 menu_leave_faction|放弃誓言是一种严重的行为。你的主人可能会谴责你并没收你的土地和财产。然而，如果你自愿归还它们，他可能会不战而屈人之兵。
 mno_leave_faction_give_back|放弃你的誓言并放弃你的财产。
 mno_leave_faction_hold|放弃你的誓言并保留你的土地，包括{s2}。
 mno_leave_faction_cancel|保持忠诚并接受决定。
-menu_give_center_to_player|你的领主提议扩大你的封地！{s1}发送消息，表示他愿意授予{s2}作为对你忠诚服务的报酬，并将其添加到你的资产中。你的答案是什么？
+menu_give_center_to_player|你的干部提议扩大你的地盘！{s1}发送消息，表示他愿意授予{s2}作为对你忠诚服务的报酬，并将其添加到你的资产中。你的答案是什么？
 mno_give_center_to_player_accept|接受报价。
 mno_give_center_to_player_reject|拒绝。您没有兴趣持有{s2}。
-menu_give_center_to_player_2|经过一个简短的仪式，您被正式确认为{s2}{reg3? and its bound village {s4}:}的新领主。{reg3?They:It}将成为你领地的重要组成部分。现在，您可以从那里的个人庄园中索取租金和收入，从民众中征召士兵，并按照您认为合适的方式管理土地。然而，您还应该保护您的封地和人民免受伤害，并维护法治和秩序。
+menu_give_center_to_player_2|经过一个简短的仪式，您被正式确认为{s2}{reg3? and its bound village {s4}:}的新干部。{reg3?They:It}将成为你领地的重要组成部分。现在，您可以从那里的个人庄园中索取租金和收入，从民众中征召士兵，并按照您认为合适的方式管理土地。然而，您还应该保护您的地盘和人民免受伤害，并维护法治和秩序。
 menu_oath_fulfilled|你与{s1}签订了合同，在一定期限内为他服务。你的合同现在已经到期了。你会怎么做？
 mno_renew_oath|与{s1}续签一个月。
 mno_dont_renew_oath|摆脱束缚。
@@ -241,7 +241,7 @@ menu_village_hunt_down_fugitive_defeated|逃亡者的重击将你击倒在地，
 menu_village_infest_bandits_result|{s9}
 menu_village_infestation_removed|在一场值得歌颂的酒吧斗殴中，你和你的伙伴们将这些混蛋赶出了休息室，让老家伙们再次安全地玩多米诺骨牌。全球金融崩溃后，房东的财富所剩无几，但他为您提供了他能找到的一切。
 mno_village_bandits_defeated_accept|吃点牛排和威士忌。
-mno_village_bandits_defeated_cont|拒绝，说明你是白骑士类型的混蛋。
+mno_village_bandits_defeated_cont|拒绝，说明你是白精英打手类型的混蛋。
 menu_center_manage|{s19}^{reg6?^^You are currently building {s7}。该建筑将于{reg8}天{reg9?s:}后竣工.:}
 mno_center_build_manor|建造一座庄园。
 mno_center_build_fish_pond|建造一座磨坊。
@@ -363,7 +363,7 @@ menu_price_and_production|产量为：^{s1}^^价格因素为：^{s2}
 menu_town_trade|你走向市场。
 mno_assess_prices|评估当地价格。
 mno_trade_with_arms_merchant|与军火商人进行贸易。
-mno_trade_with_armor_merchant|与盔甲商人进行交易。
+mno_trade_with_armor_merchant|与防弹衣商人进行交易。
 mno_trade_with_horse_merchant|与马商进行贸易。
 mno_trade_with_goods_merchant|与货物商人进行贸易。
 mno_back_to_town_menu|回头吧。
@@ -409,7 +409,7 @@ mno_camp_train_ranged_details_6|60 yards.
 mno_camp_train_ranged_details_7|70 yards.
 menu_training_ground_description|{s0}
 menu_training_ground_training_result|{s7}{s2}
-menu_marshall_selection_candidate_ask|{s15}很快就会为{s23}选出新的元帅。一些领主建议你作为可能的候选人。
+menu_marshall_selection_candidate_ask|{s15}很快就会为{s23}选出新的元帅。一些干部建议你作为可能的候选人。
 mno_marshall_candidate_accept|让{s15}知道你愿意担任元帅。
 mno_marshall_candidate_reject|告诉大家这几天你太忙了。
 menu_captivity_avoid_wilderness|突然间，你周围的世界都变黑了。几个小时后，你恢复了意识，发现自己在跌倒的地方。你的敌人一定认为你已经死了，然后把你留在那里。然而，你的伤口似乎都没有致命，虽然你感觉很糟糕，但你发现还能走路。你站起来并尝试寻找队伍中的其他幸存者。
@@ -474,9 +474,9 @@ menu_notification_player_faction_deactive|你不再拥有任何土地。
 menu_notification_player_wedding_day|{s8}想 告 诉 你 ， 将 于 {s10}举 行 的 你 的 婚 礼 ， 已 经 准 备 就 绪 ， 期 待 你 尽 快 出 席 。 
 menu_notification_player_kingdom_holds_feast|{s11}
 menu_notification_center_under_siege|{s1}被{s3}的{s2}围攻！
-menu_notification_village_raided|敌人摧毁了封地^^{s1}已被{s2}或{s3}袭击！
-menu_notification_village_raid_started|你的村庄受到攻击！{s3}的^^{s2}正在浪费{s1}。
-menu_notification_one_faction_left|一派征服大阪^^{s1}击败了所有对手，成为唯一的王国。
+menu_notification_village_raided|敌人摧毁了地盘^^{s1}已被{s2}或{s3}袭击！
+menu_notification_village_raid_started|你的街区受到攻击！{s3}的^^{s2}正在浪费{s1}。
+menu_notification_one_faction_left|一派征服大阪^^{s1}击败了所有对手，成为唯一的组织。
 menu_notification_oath_renounced_faction_defeated|你的旧派系被击败了^^你赢得了对{s1}的战斗！这结束了你在放弃对他们的誓言后开始的斗争。
 menu_notification_center_lost|失去了遗产^^您失去了{s1}至{s2}。
 menu_notification_troop_left_players_faction|背叛！^^{s1}已离开{s2}并加入{s3}。
@@ -516,8 +516,8 @@ mno_cb_cycle_scene|改变战场 ({s4})
 mno_cb_start_battle|大阪风俗之战开始！
 mno_choose_scene|场景选择器
 mno_tutorial_1|教程#1：基本动作和武器选择。{s1}
-mno_tutorial_2|教程#2：用盾牌战斗。{s2}
-mno_tutorial_3|教程#3：没有盾牌的战斗。{s3}
+mno_tutorial_2|教程#2：用防暴盾战斗。{s2}
+mno_tutorial_3|教程#3：没有防暴盾的战斗。{s3}
 mno_tutorial_3b|教程 3b
 mno_tutorial_5|教程#5：指挥一队士兵。{s5}
 mno_cheat_faction_orders|作弊：派系命令。
@@ -551,7 +551,7 @@ mno_castle_cheat_town_walls|欺骗！城墙。
 mno_cheat_castle_lead_attack|作弊：即时构建设备。
 mno_village_reports|欺骗！显示报告。
 menu_center_tax|你的救济金到了，再加上一笔危机贷款，金额为{reg1}日元。
-mno_town_talk_tavernkeeper|与酒吧老板（酒馆老板）交谈。
+mno_town_talk_tavernkeeper|与酒吧老板（居酒屋老板）交谈。
 mno_town_yamikin|参观后巷暗金（高利贷者）。
 mno_town_alley|作弊：去小巷。
 mno_castle_cheat_town_exterior|欺骗！外部的。
@@ -566,136 +566,136 @@ mno_back|回去。
 mno_next|接下来...
 mno_choose_scene_0|营地场景：生成 自动入口点
 mno_choose_scene_1|营地场景赛马场：生成 自动入口点
-mno_choose_scene_2|城堡 10 外观：生成
-mno_choose_scene_3|城堡 10 内部： 室内
-mno_choose_scene_4|城堡 10 监狱：室内
-mno_choose_scene_5|城堡 11 外观：生成
-mno_choose_scene_6|城堡 11 内部：室内
-mno_choose_scene_7|城堡 11 监狱：室内
-mno_choose_scene_8|城堡 12 外观：生成
-mno_choose_scene_9|城堡 12 内部：室内
-mno_choose_scene_10|城堡 12 监狱：室内
-mno_choose_scene_11|城堡 13 外观：生成
-mno_choose_scene_12|城堡 13 内部：室内
+mno_choose_scene_2|据点 10 外观：生成
+mno_choose_scene_3|据点 10 内部： 室内
+mno_choose_scene_4|据点 10 监狱：室内
+mno_choose_scene_5|据点 11 外观：生成
+mno_choose_scene_6|据点 11 内部：室内
+mno_choose_scene_7|据点 11 监狱：室内
+mno_choose_scene_8|据点 12 外观：生成
+mno_choose_scene_9|据点 12 内部：室内
+mno_choose_scene_10|据点 12 监狱：室内
+mno_choose_scene_11|据点 13 外观：生成
+mno_choose_scene_12|据点 13 内部：室内
 menu_choose_scenes_13|选择场景：（第 2 页，共 33 页）
 mno_previous|上一页...
-mno_choose_scene_13|城堡 13 监狱：室内
-mno_choose_scene_14|城堡 14 外观：生成
-mno_choose_scene_15|城堡 14 内部： 室内
-mno_choose_scene_16|城堡 14 监狱：室内
-mno_choose_scene_17|城堡 15 外观：生成
-mno_choose_scene_18|城堡 15 内部： 室内
-mno_choose_scene_19|城堡 15 监狱：室内
-mno_choose_scene_20|城堡 16 外观：生成
-mno_choose_scene_21|城堡 16 内部： 室内
-mno_choose_scene_22|城堡 16 监狱：室内
-mno_choose_scene_23|城堡 17 外观：生成
-mno_choose_scene_24|城堡 17 内部：室内
-mno_choose_scene_25|城堡 17 监狱：室内
+mno_choose_scene_13|据点 13 监狱：室内
+mno_choose_scene_14|据点 14 外观：生成
+mno_choose_scene_15|据点 14 内部： 室内
+mno_choose_scene_16|据点 14 监狱：室内
+mno_choose_scene_17|据点 15 外观：生成
+mno_choose_scene_18|据点 15 内部： 室内
+mno_choose_scene_19|据点 15 监狱：室内
+mno_choose_scene_20|据点 16 外观：生成
+mno_choose_scene_21|据点 16 内部： 室内
+mno_choose_scene_22|据点 16 监狱：室内
+mno_choose_scene_23|据点 17 外观：生成
+mno_choose_scene_24|据点 17 内部：室内
+mno_choose_scene_25|据点 17 监狱：室内
 menu_choose_scenes_26|选择场景：（第 3 页，共 33 页）
-mno_choose_scene_26|城堡 18 外观：生成
-mno_choose_scene_27|城堡 18 内部： 室内
-mno_choose_scene_28|城堡 18 监狱：室内
-mno_choose_scene_29|城堡 19 外观：生成
-mno_choose_scene_30|城堡 19 内部： 室内
-mno_choose_scene_31|城堡 19 监狱：室内
-mno_choose_scene_32|城堡 1 外观：生成
-mno_choose_scene_33|城堡 1 内部：室内
-mno_choose_scene_34|城堡 1 监狱：室内
-mno_choose_scene_35|城堡 20 外观：生成
-mno_choose_scene_36|城堡 20 内部： 室内
-mno_choose_scene_37|城堡 20 监狱：室内
-mno_choose_scene_38|城堡 21 外观：生成
+mno_choose_scene_26|据点 18 外观：生成
+mno_choose_scene_27|据点 18 内部： 室内
+mno_choose_scene_28|据点 18 监狱：室内
+mno_choose_scene_29|据点 19 外观：生成
+mno_choose_scene_30|据点 19 内部： 室内
+mno_choose_scene_31|据点 19 监狱：室内
+mno_choose_scene_32|据点 1 外观：生成
+mno_choose_scene_33|据点 1 内部：室内
+mno_choose_scene_34|据点 1 监狱：室内
+mno_choose_scene_35|据点 20 外观：生成
+mno_choose_scene_36|据点 20 内部： 室内
+mno_choose_scene_37|据点 20 监狱：室内
+mno_choose_scene_38|据点 21 外观：生成
 menu_choose_scenes_39|选择场景：（第 4 页，共 33 页）
-mno_choose_scene_39|21 号城堡内部：室内
-mno_choose_scene_40|城堡 21 监狱：室内
-mno_choose_scene_41|城堡 22 外观：生成
-mno_choose_scene_42|城堡 22 内部： 室内
-mno_choose_scene_43|城堡 22 监狱：室内
-mno_choose_scene_44|城堡 23 外观：生成
-mno_choose_scene_45|城堡 23 内部： 室内
-mno_choose_scene_46|城堡 23 监狱：室内
-mno_choose_scene_47|城堡 24 外观：生成
-mno_choose_scene_48|城堡 24 内部： 室内
+mno_choose_scene_39|21 号据点内部：室内
+mno_choose_scene_40|据点 21 监狱：室内
+mno_choose_scene_41|据点 22 外观：生成
+mno_choose_scene_42|据点 22 内部： 室内
+mno_choose_scene_43|据点 22 监狱：室内
+mno_choose_scene_44|据点 23 外观：生成
+mno_choose_scene_45|据点 23 内部： 室内
+mno_choose_scene_46|据点 23 监狱：室内
+mno_choose_scene_47|据点 24 外观：生成
+mno_choose_scene_48|据点 24 内部： 室内
 mno_choose_scene_49|Castle 24 监狱：室内
-mno_choose_scene_50|城堡 25 外观：生成
-mno_choose_scene_51|城堡 25 内部： 室内
+mno_choose_scene_50|据点 25 外观：生成
+mno_choose_scene_51|据点 25 内部： 室内
 menu_choose_scenes_52|选择场景：（第 5 页，共 33 页）
-mno_choose_scene_52|城堡 25 监狱：室内
-mno_choose_scene_53|城堡 26 外观：生成
-mno_choose_scene_54|城堡 26 内部： 室内
-mno_choose_scene_55|城堡 26 监狱：室内
-mno_choose_scene_56|城堡 27 外观：生成
-mno_choose_scene_57|城堡 27 内部：室内
-mno_choose_scene_58|城堡 27 监狱：室内
-mno_choose_scene_59|城堡 28 外观：生成
-mno_choose_scene_60|城堡 28 内部：室内
+mno_choose_scene_52|据点 25 监狱：室内
+mno_choose_scene_53|据点 26 外观：生成
+mno_choose_scene_54|据点 26 内部： 室内
+mno_choose_scene_55|据点 26 监狱：室内
+mno_choose_scene_56|据点 27 外观：生成
+mno_choose_scene_57|据点 27 内部：室内
+mno_choose_scene_58|据点 27 监狱：室内
+mno_choose_scene_59|据点 28 外观：生成
+mno_choose_scene_60|据点 28 内部：室内
 mno_choose_scene_61|Castle 28 监狱：室内
-mno_choose_scene_62|城堡 29 外观：生成
-mno_choose_scene_63|城堡 29 内部：室内
-mno_choose_scene_64|城堡 29 监狱：室内
+mno_choose_scene_62|据点 29 外观：生成
+mno_choose_scene_63|据点 29 内部：室内
+mno_choose_scene_64|据点 29 监狱：室内
 menu_choose_scenes_65|选择场景：（第 6 页，共 33 页）
-mno_choose_scene_65|城堡 2 外观：生成
-mno_choose_scene_66|城堡 2 内部：室内
-mno_choose_scene_67|城堡 2 监狱：室内
-mno_choose_scene_68|城堡 30 外观：生成
-mno_choose_scene_69|城堡 30 内部： 室内
-mno_choose_scene_70|城堡 30 监狱：室内
-mno_choose_scene_71|城堡 31 外观：生成
-mno_choose_scene_72|城堡 31 内部：室内
-mno_choose_scene_73|城堡 31 监狱：室内
-mno_choose_scene_74|城堡 32 外观：生成
-mno_choose_scene_75|城堡 32 内部： 室内
-mno_choose_scene_76|城堡 32 监狱：室内
-mno_choose_scene_77|城堡 33 外观：生成
+mno_choose_scene_65|据点 2 外观：生成
+mno_choose_scene_66|据点 2 内部：室内
+mno_choose_scene_67|据点 2 监狱：室内
+mno_choose_scene_68|据点 30 外观：生成
+mno_choose_scene_69|据点 30 内部： 室内
+mno_choose_scene_70|据点 30 监狱：室内
+mno_choose_scene_71|据点 31 外观：生成
+mno_choose_scene_72|据点 31 内部：室内
+mno_choose_scene_73|据点 31 监狱：室内
+mno_choose_scene_74|据点 32 外观：生成
+mno_choose_scene_75|据点 32 内部： 室内
+mno_choose_scene_76|据点 32 监狱：室内
+mno_choose_scene_77|据点 33 外观：生成
 menu_choose_scenes_78|选择场景：（第 7 页，共 33 页）
-mno_choose_scene_78|城堡 33 内部：室内
-mno_choose_scene_79|城堡 33 监狱：室内
-mno_choose_scene_80|城堡 34 外观：生成
-mno_choose_scene_81|城堡 34 内部： 室内
-mno_choose_scene_82|城堡 34 监狱：室内
-mno_choose_scene_83|城堡 35 外观：生成
-mno_choose_scene_84|城堡 35 内部： 室内
-mno_choose_scene_85|城堡 35 监狱：室内
-mno_choose_scene_86|城堡 36 外观：生成
-mno_choose_scene_87|城堡 36 内部： 室内
-mno_choose_scene_88|城堡 36 监狱：室内
-mno_choose_scene_89|城堡 37 外观：生成
-mno_choose_scene_90|城堡 37 内部：室内
+mno_choose_scene_78|据点 33 内部：室内
+mno_choose_scene_79|据点 33 监狱：室内
+mno_choose_scene_80|据点 34 外观：生成
+mno_choose_scene_81|据点 34 内部： 室内
+mno_choose_scene_82|据点 34 监狱：室内
+mno_choose_scene_83|据点 35 外观：生成
+mno_choose_scene_84|据点 35 内部： 室内
+mno_choose_scene_85|据点 35 监狱：室内
+mno_choose_scene_86|据点 36 外观：生成
+mno_choose_scene_87|据点 36 内部： 室内
+mno_choose_scene_88|据点 36 监狱：室内
+mno_choose_scene_89|据点 37 外观：生成
+mno_choose_scene_90|据点 37 内部：室内
 menu_choose_scenes_91|选择场景：（第 8 页，共 33 页）
-mno_choose_scene_91|城堡 37 监狱：室内
-mno_choose_scene_92|城堡 38 外观：生成
-mno_choose_scene_93|城堡 38 内部：生成
-mno_choose_scene_94|城堡 38 监狱：室内
-mno_choose_scene_95|城堡 39 外观：生成
-mno_choose_scene_96|城堡 39 内部：室内
-mno_choose_scene_97|城堡 39 监狱：室内
-mno_choose_scene_98|城堡 3 外观：生成
-mno_choose_scene_99|城堡 3 内部：室内
-mno_choose_scene_100|城堡 3 监狱：室内
-mno_choose_scene_101|城堡 40 外观：生成
-mno_choose_scene_102|城堡 40 内部： 室内
+mno_choose_scene_91|据点 37 监狱：室内
+mno_choose_scene_92|据点 38 外观：生成
+mno_choose_scene_93|据点 38 内部：生成
+mno_choose_scene_94|据点 38 监狱：室内
+mno_choose_scene_95|据点 39 外观：生成
+mno_choose_scene_96|据点 39 内部：室内
+mno_choose_scene_97|据点 39 监狱：室内
+mno_choose_scene_98|据点 3 外观：生成
+mno_choose_scene_99|据点 3 内部：室内
+mno_choose_scene_100|据点 3 监狱：室内
+mno_choose_scene_101|据点 40 外观：生成
+mno_choose_scene_102|据点 40 内部： 室内
 mno_choose_scene_103|castle 40 监狱：室内
 menu_choose_scenes_104|选择场景：（第 9 页，共 33 页）
-mno_choose_scene_104|城堡 4 外观：生成
-mno_choose_scene_105|城堡 4 内部：室内
-mno_choose_scene_106|城堡 4 监狱：室内
-mno_choose_scene_107|城堡 5 外观：生成
-mno_choose_scene_108|城堡 5 内部：室内
-mno_choose_scene_109|城堡 5 监狱：室内
-mno_choose_scene_110|城堡 6 外观：生成
-mno_choose_scene_111|城堡 6 内部： 室内
-mno_choose_scene_112|城堡 6 监狱：室内
-mno_choose_scene_113|城堡 7 外观：生成
-mno_choose_scene_114|城堡 7 内部：室内
-mno_choose_scene_115|城堡 7 监狱：室内
-mno_choose_scene_116|城堡 8 外观：生成
+mno_choose_scene_104|据点 4 外观：生成
+mno_choose_scene_105|据点 4 内部：室内
+mno_choose_scene_106|据点 4 监狱：室内
+mno_choose_scene_107|据点 5 外观：生成
+mno_choose_scene_108|据点 5 内部：室内
+mno_choose_scene_109|据点 5 监狱：室内
+mno_choose_scene_110|据点 6 外观：生成
+mno_choose_scene_111|据点 6 内部： 室内
+mno_choose_scene_112|据点 6 监狱：室内
+mno_choose_scene_113|据点 7 外观：生成
+mno_choose_scene_114|据点 7 内部：室内
+mno_choose_scene_115|据点 7 监狱：室内
+mno_choose_scene_116|据点 8 外观：生成
 menu_choose_scenes_117|选择场景：（第 10 页，共 33 页）
-mno_choose_scene_117|城堡 8 内部：室内
-mno_choose_scene_118|城堡 8 监狱：室内
-mno_choose_scene_119|城堡 9 外观：生成
-mno_choose_scene_120|城堡 9 内部：室内
-mno_choose_scene_121|城堡 9 监狱：室内
+mno_choose_scene_117|据点 8 内部：室内
+mno_choose_scene_118|据点 8 监狱：室内
+mno_choose_scene_119|据点 9 外观：生成
+mno_choose_scene_120|据点 9 内部：室内
+mno_choose_scene_121|据点 9 监狱：室内
 mno_choose_scene_122|谈话场景
 mno_choose_scene_123|多拉克要塞：生成
 mno_choose_scene_124|字段 1：生成
@@ -738,163 +738,163 @@ mno_choose_scene_157|测试场景：生成
 mno_choose_scene_158|快乐的野猪：室内
 mno_choose_scene_159|镇10胡同：生成
 mno_choose_scene_160|城镇 10 竞技场：生成
-mno_choose_scene_161|城镇 10 城堡：生成
+mno_choose_scene_161|城镇 10 据点：生成
 mno_choose_scene_162|城镇 10 中心：生成
 mno_choose_scene_163|镇 10 监狱：室内
 mno_choose_scene_164|镇 10 商店：室内
-mno_choose_scene_165|镇 10 酒馆：室内
+mno_choose_scene_165|镇 10 居酒屋：室内
 mno_choose_scene_166|城镇 10 墙：生成
 mno_choose_scene_167|镇11胡同：生成
 mno_choose_scene_168|城镇 11 竞技场：生成
 menu_choose_scenes_169|选择场景：（第 14 页，共 33 页）
-mno_choose_scene_169|第11镇城堡：室内
+mno_choose_scene_169|第11镇据点：室内
 mno_choose_scene_170|镇11中心：生成
 mno_choose_scene_171|第11镇监狱：室内
 mno_choose_scene_172|镇 11 商店：室内
-mno_choose_scene_173|镇 11 酒馆：室内
+mno_choose_scene_173|镇 11 居酒屋：室内
 mno_choose_scene_174|城镇 11 墙：生成
 mno_choose_scene_175|镇12胡同：生成
 mno_choose_scene_176|城镇 12 竞技场：生成
-mno_choose_scene_177|镇12城堡：室内
+mno_choose_scene_177|镇12据点：室内
 mno_choose_scene_178|镇12中心：生成
 mno_choose_scene_179|镇12监狱：室内
 mno_choose_scene_180|镇12店：室内
-mno_choose_scene_181|镇12酒馆：室内
+mno_choose_scene_181|镇12居酒屋：室内
 menu_choose_scenes_182|选择场景：（第 15 页，共 33 页）
 mno_choose_scene_182|城镇12墙：生成
 mno_choose_scene_183|镇13胡同：生成
 mno_choose_scene_184|城镇 13 竞技场：生成
-mno_choose_scene_185|镇13城堡：室内
+mno_choose_scene_185|镇13据点：室内
 mno_choose_scene_186|镇13中心：生成
 mno_choose_scene_187|镇13监狱：室内
 mno_choose_scene_188|镇13店：室内
-mno_choose_scene_189|镇13酒馆：室内
+mno_choose_scene_189|镇13居酒屋：室内
 mno_choose_scene_190|城镇 13 堵墙：生成
 mno_choose_scene_191|镇14胡同：生成
 mno_choose_scene_192|城镇 14 竞技场：生成
-mno_choose_scene_193|镇 14 城堡：室内
+mno_choose_scene_193|镇 14 据点：室内
 mno_choose_scene_194|城镇 14 中心：生成
 menu_choose_scenes_195|选择场景：（第 16 页，共 33 页）
 mno_choose_scene_195|镇14监狱：室内
 mno_choose_scene_196|镇14店：室内
-mno_choose_scene_197|镇 14 酒馆：室内
+mno_choose_scene_197|镇 14 居酒屋：室内
 mno_choose_scene_198|城镇 14 墙：生成
 mno_choose_scene_199|镇15胡同：生成
 mno_choose_scene_200|城镇 15 竞技场：生成
-mno_choose_scene_201|镇 15 城堡：室内
+mno_choose_scene_201|镇 15 据点：室内
 mno_choose_scene_202|城镇 15 中心：生成
 mno_choose_scene_203|镇15监狱：室内
 mno_choose_scene_204|镇 15 商店：室内
-mno_choose_scene_205|镇 15 酒馆：室内
+mno_choose_scene_205|镇 15 居酒屋：室内
 mno_choose_scene_206|城镇 15 墙：生成
 mno_choose_scene_207|镇16胡同：生成
 menu_choose_scenes_208|选择场景：（第 17 页，共 33 页）
 mno_choose_scene_208|城镇 16 竞技场：生成
-mno_choose_scene_209|镇16城堡：室内
+mno_choose_scene_209|镇16据点：室内
 mno_choose_scene_210|城镇 16 中心：生成
 mno_choose_scene_211|镇16监狱：室内
 mno_choose_scene_212|镇16店：室内
-mno_choose_scene_213|镇16酒馆：室内
+mno_choose_scene_213|镇16居酒屋：室内
 mno_choose_scene_214|城镇 16 墙：生成
 mno_choose_scene_215|镇17胡同：生成
 mno_choose_scene_216|城镇 17 竞技场：生成
-mno_choose_scene_217|镇 17 城堡：室内
+mno_choose_scene_217|镇 17 据点：室内
 mno_choose_scene_218|城镇 17 中心：生成
 mno_choose_scene_219|第 17 镇监狱：室内
 mno_choose_scene_220|镇 17 商店：室内
 menu_choose_scenes_221|选择场景：（第 18 页，共 33 页）
-mno_choose_scene_221|镇 17 酒馆：室内
+mno_choose_scene_221|镇 17 居酒屋：室内
 mno_choose_scene_222|城镇 17 墙：生成
 mno_choose_scene_223|镇18胡同：生成
 mno_choose_scene_224|城镇 18 竞技场：生成
-mno_choose_scene_225|城镇 18 城堡：生成
+mno_choose_scene_225|城镇 18 据点：生成
 mno_choose_scene_226|城镇 18 中心：生成
 mno_choose_scene_227|镇18监狱：室内
 mno_choose_scene_228|镇 18 商店：室内
-mno_choose_scene_229|镇 18 酒馆：室内
+mno_choose_scene_229|镇 18 居酒屋：室内
 mno_choose_scene_230|城镇 18 墙：生成
 mno_choose_scene_231|镇19胡同：生成
 mno_choose_scene_232|城镇 19 中心：生成
 mno_choose_scene_233|镇 19 商店：室内
 menu_choose_scenes_234|选择场景：（第 19 页，共 33 页）
-mno_choose_scene_234|19号镇酒馆：室内
+mno_choose_scene_234|19号镇居酒屋：室内
 mno_choose_scene_235|城镇 19 墙：生成
 mno_choose_scene_236|城镇 1 巷子：生成
 mno_choose_scene_237|城镇 1 竞技场：生成
-mno_choose_scene_238|城镇 1 城堡：室内
+mno_choose_scene_238|城镇 1 据点：室内
 mno_choose_scene_239|城镇 1 中心：生成
 mno_choose_scene_240|镇 1 监狱：室内
 mno_choose_scene_241|镇 1 商店：室内
-mno_choose_scene_242|镇 1 酒馆：室内
+mno_choose_scene_242|镇 1 居酒屋：室内
 mno_choose_scene_243|城镇 1 城墙：生成
 mno_choose_scene_244|城镇 2 小巷：生成
 mno_choose_scene_245|城镇 2 竞技场：生成
-mno_choose_scene_246|城镇 2 城堡：室内
+mno_choose_scene_246|城镇 2 据点：室内
 menu_choose_scenes_247|选择场景：（第 20 页，共 33 页）
 mno_choose_scene_247|城镇2中心：生成
 mno_choose_scene_248|镇 2 监狱：室内
 mno_choose_scene_249|镇 2 商店：室内
-mno_choose_scene_250|镇 2 酒馆：室内
+mno_choose_scene_250|镇 2 居酒屋：室内
 mno_choose_scene_251|城镇 2 墙：生成
 mno_choose_scene_252|城镇 3 胡同：生成
 mno_choose_scene_253|城镇 3 竞技场：生成
-mno_choose_scene_254|城镇 3 城堡：室内
+mno_choose_scene_254|城镇 3 据点：室内
 mno_choose_scene_255|城镇 3 中心：生成
 mno_choose_scene_256|镇 3 监狱：室内
 mno_choose_scene_257|镇 3 商店：室内
-mno_choose_scene_258|镇 3 酒馆：室内
+mno_choose_scene_258|镇 3 居酒屋：室内
 mno_choose_scene_259|城镇 3 墙：生成
 menu_choose_scenes_260|选择场景：（第 21 页，共 33 页）
 mno_choose_scene_260|城镇4胡同：生成
 mno_choose_scene_261|城镇 4 竞技场：生成
-mno_choose_scene_262|镇 4 城堡：室内
+mno_choose_scene_262|镇 4 据点：室内
 mno_choose_scene_263|城镇4中心：生成
 mno_choose_scene_264|镇 4 监狱：室内
 mno_choose_scene_265|镇 4 商店：室内
-mno_choose_scene_266|镇 4 酒馆：室内
+mno_choose_scene_266|镇 4 居酒屋：室内
 mno_choose_scene_267|城镇 4 墙：生成
 mno_choose_scene_268|城镇 5 胡同：生成
 mno_choose_scene_269|城镇 5 竞技场：生成
-mno_choose_scene_270|镇 5 城堡：室内
+mno_choose_scene_270|镇 5 据点：室内
 mno_choose_scene_271|城镇 5 中心：生成
 mno_choose_scene_272|镇 5 监狱：室内
 menu_choose_scenes_273|选择场景：（第 22 页，共 33 页）
 mno_choose_scene_273|镇 5 商店：室内
-mno_choose_scene_274|镇 5 酒馆：室内
+mno_choose_scene_274|镇 5 居酒屋：室内
 mno_choose_scene_275|城镇 5 墙：生成
 mno_choose_scene_276|城镇 6 巷：生成
 mno_choose_scene_277|城镇 6 竞技场：生成
-mno_choose_scene_278|镇 6 城堡：室内
+mno_choose_scene_278|镇 6 据点：室内
 mno_choose_scene_279|镇6中心：生成
 mno_choose_scene_280|镇 6 监狱：室内
 mno_choose_scene_281|镇 6 商店：室内
-mno_choose_scene_282|镇 6 酒馆：室内
+mno_choose_scene_282|镇 6 居酒屋：室内
 mno_choose_scene_283|城镇 6 墙：生成
 mno_choose_scene_284|镇 7 胡同：生成
 mno_choose_scene_285|城镇 7 竞技场：生成
 menu_choose_scenes_286|选择场景：（第 23 页，共 33 页）
-mno_choose_scene_286|镇 7 城堡：室内
+mno_choose_scene_286|镇 7 据点：室内
 mno_choose_scene_287|镇7中心：生成
 mno_choose_scene_288|镇 7 监狱：室内
 mno_choose_scene_289|镇 7 商店：室内
-mno_choose_scene_290|镇 7 酒馆：室内
+mno_choose_scene_290|镇 7 居酒屋：室内
 mno_choose_scene_291|城镇 7 墙：生成
 mno_choose_scene_292|镇8胡同：生成
 mno_choose_scene_293|城镇 8 竞技场：生成
-mno_choose_scene_294|镇 8 城堡：室内
+mno_choose_scene_294|镇 8 据点：室内
 mno_choose_scene_295|镇8中心：生成
 mno_choose_scene_296|镇 8 监狱：室内
 mno_choose_scene_297|镇 8 商店：室内
-mno_choose_scene_298|镇 8 酒馆：室内
+mno_choose_scene_298|镇 8 居酒屋：室内
 menu_choose_scenes_299|选择场景：（第 24 页，共 33 页）
 mno_choose_scene_299|城镇 8 墙：生成
 mno_choose_scene_300|镇9胡同：生成
 mno_choose_scene_301|城镇 9 竞技场：生成
-mno_choose_scene_302|镇 9 城堡：室内
+mno_choose_scene_302|镇 9 据点：室内
 mno_choose_scene_303|镇9中心：生成
 mno_choose_scene_304|第 9 镇监狱：室内
 mno_choose_scene_305|镇 9 商店：室内
-mno_choose_scene_306|9号镇酒馆：室内
+mno_choose_scene_306|9号镇居酒屋：室内
 mno_choose_scene_307|城镇 9 墙：生成
 mno_choose_scene_308|训练场：生成
 mno_choose_scene_309|训练场马场1：生成
@@ -913,20 +913,20 @@ mno_choose_scene_320|教程2：室内
 mno_choose_scene_321|教程3：室内
 mno_choose_scene_322|教程4：生成
 mno_choose_scene_323|教程 5：生成
-mno_choose_scene_324|村庄1：生成
+mno_choose_scene_324|街区1：生成
 menu_choose_scenes_325|选择场景：（第 26 页，共 33 页）
-mno_choose_scene_325|村庄 10：生成
-mno_choose_scene_326|村庄 11：生成
-mno_choose_scene_327|村庄 12：生成
-mno_choose_scene_328|村庄 13：生成
-mno_choose_scene_329|村庄 14：生成
-mno_choose_scene_330|村庄 15：生成
-mno_choose_scene_331|村庄 16：生成
-mno_choose_scene_332|村庄 17: 生成
-mno_choose_scene_333|村庄 18：生成
-mno_choose_scene_334|村庄 19: 生成
-mno_choose_scene_335|村庄2：生成
-mno_choose_scene_336|村庄 20：生成
+mno_choose_scene_325|街区 10：生成
+mno_choose_scene_326|街区 11：生成
+mno_choose_scene_327|街区 12：生成
+mno_choose_scene_328|街区 13：生成
+mno_choose_scene_329|街区 14：生成
+mno_choose_scene_330|街区 15：生成
+mno_choose_scene_331|街区 16：生成
+mno_choose_scene_332|街区 17: 生成
+mno_choose_scene_333|街区 18：生成
+mno_choose_scene_334|街区 19: 生成
+mno_choose_scene_335|街区2：生成
+mno_choose_scene_336|街区 20：生成
 mno_choose_scene_337|21号村：生成
 menu_choose_scenes_338|选择场景：（第 27 页，共 33 页）
 mno_choose_scene_338|22号村：生成
@@ -936,21 +936,21 @@ mno_choose_scene_341|25号村：生成
 mno_choose_scene_342|26号村：生成
 mno_choose_scene_343|27号村：生成
 mno_choose_scene_344|28号村：生成
-mno_choose_scene_345|村庄 29: 生成
-mno_choose_scene_346|村庄 3：生成
-mno_choose_scene_347|村庄 30：生成
+mno_choose_scene_345|街区 29: 生成
+mno_choose_scene_346|街区 3：生成
+mno_choose_scene_347|街区 30：生成
 mno_choose_scene_348|31号村：生成
-mno_choose_scene_349|村庄 32：生成
-mno_choose_scene_350|村庄 33：生成
+mno_choose_scene_349|街区 32：生成
+mno_choose_scene_350|街区 33：生成
 menu_choose_scenes_351|选择场景：（第 28 页，共 33 页）
-mno_choose_scene_351|村庄 34：生成
-mno_choose_scene_352|村庄 35: 生成
-mno_choose_scene_353|村庄 36: 生成
+mno_choose_scene_351|街区 34：生成
+mno_choose_scene_352|街区 35: 生成
+mno_choose_scene_353|街区 36: 生成
 mno_choose_scene_354|37号村：生成
-mno_choose_scene_355|村庄 38：生成
-mno_choose_scene_356|村庄 39: 生成
-mno_choose_scene_357|村庄 4：生成
-mno_choose_scene_358|村庄 40: 生成
+mno_choose_scene_355|街区 38：生成
+mno_choose_scene_356|街区 39: 生成
+mno_choose_scene_357|街区 4：生成
+mno_choose_scene_358|街区 40: 生成
 mno_choose_scene_359|41号村：生成
 mno_choose_scene_360|42号村：生成
 mno_choose_scene_361|43号村：生成
@@ -961,8 +961,8 @@ mno_choose_scene_364|46号村：生成
 mno_choose_scene_365|47号村：生成
 mno_choose_scene_366|48号村：生成
 mno_choose_scene_367|49号村：生成
-mno_choose_scene_368|村庄 5：生成
-mno_choose_scene_369|村庄 50: 生成
+mno_choose_scene_368|街区 5：生成
+mno_choose_scene_369|街区 50: 生成
 mno_choose_scene_370|51号村：生成
 mno_choose_scene_371|52号村：生成
 mno_choose_scene_372|53号村：生成
@@ -973,8 +973,8 @@ mno_choose_scene_376|57号村：生成
 menu_choose_scenes_377|选择场景：（第 30 页，共 33 页）
 mno_choose_scene_377|58号村：生成
 mno_choose_scene_378|59号村：生成
-mno_choose_scene_379|村庄 6：生成
-mno_choose_scene_380|村庄 60: 生成
+mno_choose_scene_379|街区 6：生成
+mno_choose_scene_380|街区 60: 生成
 mno_choose_scene_381|61号村：生成
 mno_choose_scene_382|62号村：生成
 mno_choose_scene_383|63号村：生成
@@ -985,7 +985,7 @@ mno_choose_scene_387|67号村：生成
 mno_choose_scene_388|68号村：生成
 mno_choose_scene_389|69号村：生成
 menu_choose_scenes_390|选择场景：（第 31 页，共 33 页）
-mno_choose_scene_390|村庄 7：生成
+mno_choose_scene_390|街区 7：生成
 mno_choose_scene_391|70号村：生成
 mno_choose_scene_392|71号村：生成
 mno_choose_scene_393|72号村：生成
@@ -996,7 +996,7 @@ mno_choose_scene_397|76号村：生成
 mno_choose_scene_398|77号村：生成
 mno_choose_scene_399|78号村：生成
 mno_choose_scene_400|79号村：生成
-mno_choose_scene_401|村庄 8：生成
+mno_choose_scene_401|街区 8：生成
 mno_choose_scene_402|80号村：生成
 menu_choose_scenes_403|选择场景：（第 32 页，共 33 页）
 mno_choose_scene_403|81号村：生成
@@ -1008,7 +1008,7 @@ mno_choose_scene_408|86号村：生成
 mno_choose_scene_409|87号村：生成
 mno_choose_scene_410|88号村：生成
 mno_choose_scene_411|89号村：生成
-mno_choose_scene_412|村庄 9：生成
+mno_choose_scene_412|街区 9：生成
 mno_choose_scene_413|90号村：生成
 mno_choose_scene_414|zendar 竞技场：生成
 mno_choose_scene_415|zendar中心：生成

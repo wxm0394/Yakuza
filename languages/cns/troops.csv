@@ -12,8 +12,8 @@ trp_tournament_participants|比赛参加者
 trp_tournament_participants_pl|比赛参加者
 trp_tutorial_maceman|梅斯曼
 trp_tutorial_maceman_pl|梅斯曼
-trp_tutorial_archer|弓箭手
-trp_tutorial_archer_pl|弓箭手
+trp_tutorial_archer|枪手
+trp_tutorial_archer_pl|枪手
 trp_tutorial_swordsman|剑客
 trp_tutorial_swordsman_pl|剑客
 trp_novice_fighter|大杰西
@@ -240,8 +240,8 @@ trp_taiga_bandit|雪 原 强 盗　
 trp_taiga_bandit_pl|雪 原 强 盗　
 trp_desert_bandit|沙 漠 强 盗　
 trp_desert_bandit_pl|沙 漠 强 盗　
-trp_black_khergit_horseman|黑色库吉特骑士
-trp_black_khergit_horseman_pl|黑色库吉特骑兵
+trp_black_khergit_horseman|暴走族黑衣突击手
+trp_black_khergit_horseman_pl|暴走族黑衣突击队
 trp_manhunter|义务警员
 trp_manhunter_pl|义务警员
 trp_slave_driver|收债员
@@ -670,8 +670,8 @@ trp_kingdom_4_pretender|山下龙二
 trp_kingdom_4_pretender_pl|山下龙二
 trp_kingdom_5_pretender|总审计师小林
 trp_kingdom_5_pretender_pl|总审计师小林
-trp_kingdom_6_pretender|珍 珠 之 光 阿 尔 瓦　
-trp_kingdom_6_pretender_pl|阿 尔 瓦　
+trp_kingdom_6_pretender|神崎丽子
+trp_kingdom_6_pretender_pl|神崎丽子
 trp_knight_1_1_wife|爱子
 trp_knight_1_1_wife_pl|knight 1 1 wife
 trp_kingdom_1_lady_1|安 娜 女 士　
@@ -980,25 +980,25 @@ trp_town_19_weaponsmith|武器匠
 trp_town_20_weaponsmith|武 器 商 人　
 trp_town_21_weaponsmith|武 器 商 人　
 trp_town_22_weaponsmith|武 器 商 人　
-trp_town_1_tavernkeeper|酒馆老板
+trp_town_1_tavernkeeper|居酒屋老板
 trp_town_2_tavernkeeper|酒吧老板
-trp_town_3_tavernkeeper|酒馆老板
+trp_town_3_tavernkeeper|居酒屋老板
 trp_town_4_tavernkeeper|酒吧老板
-trp_town_5_tavernkeeper|酒馆老板
+trp_town_5_tavernkeeper|居酒屋老板
 trp_town_6_tavernkeeper|酒吧老板
-trp_town_7_tavernkeeper|酒馆老板
+trp_town_7_tavernkeeper|居酒屋老板
 trp_town_8_tavernkeeper|酒吧老板
-trp_town_9_tavernkeeper|酒馆老板
-trp_town_10_tavernkeeper|酒馆老板
-trp_town_11_tavernkeeper|酒馆老板
-trp_town_12_tavernkeeper|酒馆老板
-trp_town_13_tavernkeeper|酒馆老板
-trp_town_14_tavernkeeper|酒馆老板
-trp_town_15_tavernkeeper|酒馆老板
-trp_town_16_tavernkeeper|酒馆老板
-trp_town_17_tavernkeeper|酒馆老板
-trp_town_18_tavernkeeper|酒馆老板
-trp_town_19_tavernkeeper|酒馆老板
+trp_town_9_tavernkeeper|居酒屋老板
+trp_town_10_tavernkeeper|居酒屋老板
+trp_town_11_tavernkeeper|居酒屋老板
+trp_town_12_tavernkeeper|居酒屋老板
+trp_town_13_tavernkeeper|居酒屋老板
+trp_town_14_tavernkeeper|居酒屋老板
+trp_town_15_tavernkeeper|居酒屋老板
+trp_town_16_tavernkeeper|居酒屋老板
+trp_town_17_tavernkeeper|居酒屋老板
+trp_town_18_tavernkeeper|居酒屋老板
+trp_town_19_tavernkeeper|居酒屋老板
 trp_town_20_tavernkeeper|酒 馆 老 板　
 trp_town_21_tavernkeeper|酒 馆 老 板　
 trp_town_22_tavernkeeper|酒 馆 老 板　
@@ -1413,86 +1413,86 @@ trp_town_17_seneschal|镇 17 总管
 trp_town_17_seneschal_pl|14 镇总管
 trp_town_18_seneschal|镇 18 总管
 trp_town_18_seneschal_pl|14 镇总管
-trp_castle_1_seneschal|城堡 1 总管
-trp_castle_1_seneschal_pl|城堡 1 总管
-trp_castle_2_seneschal|城堡 2 总管
-trp_castle_2_seneschal_pl|城堡 2 总管
-trp_castle_3_seneschal|城堡 3 总管
-trp_castle_3_seneschal_pl|城堡 3 总管
-trp_castle_4_seneschal|城堡 4 总管
-trp_castle_4_seneschal_pl|城堡 4 总管
-trp_castle_5_seneschal|城堡 5 总管
-trp_castle_5_seneschal_pl|城堡 5 总管
-trp_castle_6_seneschal|城堡 6 总管
-trp_castle_6_seneschal_pl|城堡 6 总管
-trp_castle_7_seneschal|城堡 7 总管
-trp_castle_7_seneschal_pl|城堡 7 总管
-trp_castle_8_seneschal|城堡 8 总管
-trp_castle_8_seneschal_pl|城堡 8 总管
-trp_castle_9_seneschal|城堡 9 总管
-trp_castle_9_seneschal_pl|城堡 9 总管
-trp_castle_10_seneschal|城堡 10 总管
-trp_castle_10_seneschal_pl|城堡 10 总管
-trp_castle_11_seneschal|城堡 11 总管
-trp_castle_11_seneschal_pl|城堡 11 总管
-trp_castle_12_seneschal|城堡 2 总管
-trp_castle_12_seneschal_pl|城堡 2 总管
-trp_castle_13_seneschal|城堡 3 总管
-trp_castle_13_seneschal_pl|城堡 3 总管
-trp_castle_14_seneschal|城堡 4 总管
-trp_castle_14_seneschal_pl|城堡 4 总管
-trp_castle_15_seneschal|城堡 5 总管
-trp_castle_15_seneschal_pl|城堡 5 总管
-trp_castle_16_seneschal|城堡 6 总管
-trp_castle_16_seneschal_pl|城堡 6 总管
-trp_castle_17_seneschal|城堡 7 总管
-trp_castle_17_seneschal_pl|城堡 7 总管
-trp_castle_18_seneschal|城堡 8 总管
-trp_castle_18_seneschal_pl|城堡 8 总管
-trp_castle_19_seneschal|城堡 9 总管
-trp_castle_19_seneschal_pl|城堡 9 总管
-trp_castle_20_seneschal|城堡 20 总管
-trp_castle_20_seneschal_pl|城堡 20 总管
-trp_castle_21_seneschal|城堡 11 总管
-trp_castle_21_seneschal_pl|城堡 11 总管
-trp_castle_22_seneschal|城堡 2 总管
-trp_castle_22_seneschal_pl|城堡 2 总管
-trp_castle_23_seneschal|城堡 3 总管
-trp_castle_23_seneschal_pl|城堡 3 总管
-trp_castle_24_seneschal|城堡 4 总管
-trp_castle_24_seneschal_pl|城堡 4 总管
-trp_castle_25_seneschal|城堡 5 总管
-trp_castle_25_seneschal_pl|城堡 5 总管
-trp_castle_26_seneschal|城堡 6 总管
-trp_castle_26_seneschal_pl|城堡 6 总管
-trp_castle_27_seneschal|城堡 7 总管
-trp_castle_27_seneschal_pl|城堡 7 总管
-trp_castle_28_seneschal|城堡 8 总管
-trp_castle_28_seneschal_pl|城堡 8 总管
-trp_castle_29_seneschal|城堡 9 总管
-trp_castle_29_seneschal_pl|城堡 9 总管
-trp_castle_30_seneschal|城堡 20 总管
-trp_castle_30_seneschal_pl|城堡 20 总管
-trp_castle_31_seneschal|城堡 11 总管
-trp_castle_31_seneschal_pl|城堡 11 总管
-trp_castle_32_seneschal|城堡 2 总管
-trp_castle_32_seneschal_pl|城堡 2 总管
-trp_castle_33_seneschal|城堡 3 总管
-trp_castle_33_seneschal_pl|城堡 3 总管
-trp_castle_34_seneschal|城堡 4 总管
-trp_castle_34_seneschal_pl|城堡 4 总管
-trp_castle_35_seneschal|城堡 5 总管
-trp_castle_35_seneschal_pl|城堡 5 总管
-trp_castle_36_seneschal|城堡 6 总管
-trp_castle_36_seneschal_pl|城堡 6 总管
-trp_castle_37_seneschal|城堡 7 总管
-trp_castle_37_seneschal_pl|城堡 7 总管
-trp_castle_38_seneschal|城堡 8 总管
-trp_castle_38_seneschal_pl|城堡 8 总管
-trp_castle_39_seneschal|城堡 9 总管
-trp_castle_39_seneschal_pl|城堡 9 总管
-trp_castle_40_seneschal|城堡 20 总管
-trp_castle_40_seneschal_pl|城堡 20 总管
+trp_castle_1_seneschal|据点 1 总管
+trp_castle_1_seneschal_pl|据点 1 总管
+trp_castle_2_seneschal|据点 2 总管
+trp_castle_2_seneschal_pl|据点 2 总管
+trp_castle_3_seneschal|据点 3 总管
+trp_castle_3_seneschal_pl|据点 3 总管
+trp_castle_4_seneschal|据点 4 总管
+trp_castle_4_seneschal_pl|据点 4 总管
+trp_castle_5_seneschal|据点 5 总管
+trp_castle_5_seneschal_pl|据点 5 总管
+trp_castle_6_seneschal|据点 6 总管
+trp_castle_6_seneschal_pl|据点 6 总管
+trp_castle_7_seneschal|据点 7 总管
+trp_castle_7_seneschal_pl|据点 7 总管
+trp_castle_8_seneschal|据点 8 总管
+trp_castle_8_seneschal_pl|据点 8 总管
+trp_castle_9_seneschal|据点 9 总管
+trp_castle_9_seneschal_pl|据点 9 总管
+trp_castle_10_seneschal|据点 10 总管
+trp_castle_10_seneschal_pl|据点 10 总管
+trp_castle_11_seneschal|据点 11 总管
+trp_castle_11_seneschal_pl|据点 11 总管
+trp_castle_12_seneschal|据点 2 总管
+trp_castle_12_seneschal_pl|据点 2 总管
+trp_castle_13_seneschal|据点 3 总管
+trp_castle_13_seneschal_pl|据点 3 总管
+trp_castle_14_seneschal|据点 4 总管
+trp_castle_14_seneschal_pl|据点 4 总管
+trp_castle_15_seneschal|据点 5 总管
+trp_castle_15_seneschal_pl|据点 5 总管
+trp_castle_16_seneschal|据点 6 总管
+trp_castle_16_seneschal_pl|据点 6 总管
+trp_castle_17_seneschal|据点 7 总管
+trp_castle_17_seneschal_pl|据点 7 总管
+trp_castle_18_seneschal|据点 8 总管
+trp_castle_18_seneschal_pl|据点 8 总管
+trp_castle_19_seneschal|据点 9 总管
+trp_castle_19_seneschal_pl|据点 9 总管
+trp_castle_20_seneschal|据点 20 总管
+trp_castle_20_seneschal_pl|据点 20 总管
+trp_castle_21_seneschal|据点 11 总管
+trp_castle_21_seneschal_pl|据点 11 总管
+trp_castle_22_seneschal|据点 2 总管
+trp_castle_22_seneschal_pl|据点 2 总管
+trp_castle_23_seneschal|据点 3 总管
+trp_castle_23_seneschal_pl|据点 3 总管
+trp_castle_24_seneschal|据点 4 总管
+trp_castle_24_seneschal_pl|据点 4 总管
+trp_castle_25_seneschal|据点 5 总管
+trp_castle_25_seneschal_pl|据点 5 总管
+trp_castle_26_seneschal|据点 6 总管
+trp_castle_26_seneschal_pl|据点 6 总管
+trp_castle_27_seneschal|据点 7 总管
+trp_castle_27_seneschal_pl|据点 7 总管
+trp_castle_28_seneschal|据点 8 总管
+trp_castle_28_seneschal_pl|据点 8 总管
+trp_castle_29_seneschal|据点 9 总管
+trp_castle_29_seneschal_pl|据点 9 总管
+trp_castle_30_seneschal|据点 20 总管
+trp_castle_30_seneschal_pl|据点 20 总管
+trp_castle_31_seneschal|据点 11 总管
+trp_castle_31_seneschal_pl|据点 11 总管
+trp_castle_32_seneschal|据点 2 总管
+trp_castle_32_seneschal_pl|据点 2 总管
+trp_castle_33_seneschal|据点 3 总管
+trp_castle_33_seneschal_pl|据点 3 总管
+trp_castle_34_seneschal|据点 4 总管
+trp_castle_34_seneschal_pl|据点 4 总管
+trp_castle_35_seneschal|据点 5 总管
+trp_castle_35_seneschal_pl|据点 5 总管
+trp_castle_36_seneschal|据点 6 总管
+trp_castle_36_seneschal_pl|据点 6 总管
+trp_castle_37_seneschal|据点 7 总管
+trp_castle_37_seneschal_pl|据点 7 总管
+trp_castle_38_seneschal|据点 8 总管
+trp_castle_38_seneschal_pl|据点 8 总管
+trp_castle_39_seneschal|据点 9 总管
+trp_castle_39_seneschal_pl|据点 9 总管
+trp_castle_40_seneschal|据点 20 总管
+trp_castle_40_seneschal_pl|据点 20 总管
 trp_town_1_arena_master_pl|锦标赛大师
 trp_town_2_arena_master_pl|锦标赛大师
 trp_town_3_arena_master_pl|锦标赛大师
@@ -1547,24 +1547,24 @@ trp_town_15_weaponsmith_pl|武器匠
 trp_town_16_weaponsmith_pl|武器匠
 trp_town_17_weaponsmith_pl|武器匠
 trp_town_18_weaponsmith_pl|武器匠
-trp_town_1_tavernkeeper_pl|酒馆老板
+trp_town_1_tavernkeeper_pl|居酒屋老板
 trp_town_2_tavernkeeper_pl|酒吧老板
-trp_town_3_tavernkeeper_pl|酒馆老板
+trp_town_3_tavernkeeper_pl|居酒屋老板
 trp_town_4_tavernkeeper_pl|酒吧老板
-trp_town_5_tavernkeeper_pl|酒馆老板
+trp_town_5_tavernkeeper_pl|居酒屋老板
 trp_town_6_tavernkeeper_pl|酒吧老板
-trp_town_7_tavernkeeper_pl|酒馆老板
+trp_town_7_tavernkeeper_pl|居酒屋老板
 trp_town_8_tavernkeeper_pl|酒吧老板
-trp_town_9_tavernkeeper_pl|酒馆老板
-trp_town_10_tavernkeeper_pl|酒馆老板
-trp_town_11_tavernkeeper_pl|酒馆老板
-trp_town_12_tavernkeeper_pl|酒馆老板
-trp_town_13_tavernkeeper_pl|酒馆老板
-trp_town_14_tavernkeeper_pl|酒馆老板
-trp_town_15_tavernkeeper_pl|酒馆老板
-trp_town_16_tavernkeeper_pl|酒馆老板
-trp_town_17_tavernkeeper_pl|酒馆老板
-trp_town_18_tavernkeeper_pl|酒馆老板
+trp_town_9_tavernkeeper_pl|居酒屋老板
+trp_town_10_tavernkeeper_pl|居酒屋老板
+trp_town_11_tavernkeeper_pl|居酒屋老板
+trp_town_12_tavernkeeper_pl|居酒屋老板
+trp_town_13_tavernkeeper_pl|居酒屋老板
+trp_town_14_tavernkeeper_pl|居酒屋老板
+trp_town_15_tavernkeeper_pl|居酒屋老板
+trp_town_16_tavernkeeper_pl|居酒屋老板
+trp_town_17_tavernkeeper_pl|居酒屋老板
+trp_town_18_tavernkeeper_pl|居酒屋老板
 trp_town_1_merchant_pl|商人
 trp_town_2_merchant_pl|商人
 trp_town_3_merchant_pl|商人
@@ -1761,7 +1761,7 @@ trp_log_array_faction_object|本地商户
 trp_log_array_faction_object_pl|本地商户
 trp_town_19_armorer_pl|军械师
 trp_town_19_weaponsmith_pl|武器匠
-trp_town_19_tavernkeeper_pl|酒馆老板
+trp_town_19_tavernkeeper_pl|居酒屋老板
 trp_town_19_merchant_pl|商人
 trp_town_19_horse_merchant_pl|1镇马商
 trp_town_19_mayor_pl|爱管闲事的混蛋
