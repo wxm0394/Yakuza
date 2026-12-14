@@ -13235,7 +13235,7 @@ TOTAL:  {reg5}"),
       [
         (party_slot_ge, "$current_town", slot_town_port, "p_port_1"),
       ],
-      "Visit the Shipyard.",
+      "Visit the Underground Garage (Expressway Vehicles).",
       [
         (jump_to_menu, "mnu_buy_ship"),
       ]),
@@ -22917,13 +22917,13 @@ goods, and books will never be sold. ^^You can change some settings here freely.
     [  # I'd like to make this a full scene, or at least a dialogue with more to it than a simple menu.
 	(try_begin), # For now I settle with not breaking the disguise feature.
 		(gt, "$sneaked_into_town", disguise_none),
-		(str_store_string, s22, "@After further consideration, a large purchace such as commisioning an entire ship will certianly attract too much attention..."),
+		(str_store_string, s22, "@Buying a gang vehicle while disguised in enemy turf will certainly attract too much attention..."),
 	(else_try),
-		(str_store_string, s22, "@Which ship do you want to buy?"),
+		(str_store_string, s22, "@Which expressway vehicle do you want to buy for your crew?"),
 	(try_end),
 	],
     [
-      ("ship_a",[(le, "$sneaked_into_town", disguise_none),],"Longship (5000 denars)",[
+      ("ship_a",[(le, "$sneaked_into_town", disguise_none),],"Black Sedan (5,000 yen)",[
         (try_begin),
           (store_troop_gold, ":gold", "trp_player"),
           (ge, ":gold", 5000),
@@ -22944,7 +22944,7 @@ goods, and books will never be sold. ^^You can change some settings here freely.
           (display_message, "@Not enough money to buy that."),
         (try_end),
       ]),
-      ("ship_b",[(le, "$sneaked_into_town", disguise_none),],"Galley (7,000 denars)",[
+      ("ship_b",[(le, "$sneaked_into_town", disguise_none),],"Tuned Street Coupe (7,000 yen)",[
         (try_begin),
           (store_troop_gold, ":gold", "trp_player"),
           (ge, ":gold", 7000),
@@ -22965,7 +22965,7 @@ goods, and books will never be sold. ^^You can change some settings here freely.
           (display_message, "@Not enough money to buy that."),
         (try_end),
       ]),
-      ("ship_c",[(le, "$sneaked_into_town", disguise_none),],"Cog (10,000 denars)",[
+      ("ship_c",[(le, "$sneaked_into_town", disguise_none),],"Armored Heavy Truck (10,000 yen)",[
         (try_begin),
           (store_troop_gold, ":gold", "trp_player"),
           (ge, ":gold", 10000),
@@ -22986,7 +22986,7 @@ goods, and books will never be sold. ^^You can change some settings here freely.
           (display_message, "@Not enough money to buy that."),
         (try_end),
       ]),
-      ("ship_d",[(le, "$sneaked_into_town", disguise_none),],"Dhow (8,000 denars)",[
+      ("ship_d",[(le, "$sneaked_into_town", disguise_none),],"Gang HiAce Van (8,000 yen)",[
         (try_begin),
           (store_troop_gold, ":gold", "trp_player"),
           (ge, ":gold", 8000),
@@ -23007,7 +23007,7 @@ goods, and books will never be sold. ^^You can change some settings here freely.
           (display_message, "@Not enough money to buy that."),
         (try_end),
       ]),
-      ("leave",[],"Leave the shipyard.",[(jump_to_menu, "mnu_town")]),
+      ("leave",[],"Leave the garage.",[(jump_to_menu, "mnu_town")]),
     ]
   ),
 

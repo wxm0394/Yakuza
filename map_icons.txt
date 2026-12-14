@@ -84,10 +84,10 @@ village_snow_deserted_a 1 map_village_snow_deserted_a 0.450000 0 0.000000 0.0000
 camp 1 camp_tent 0.130000 0 0.000000 0.000000 0.000000 0
 
 
-ship 1 boat_sail_on 0.230000 0 0.000000 0.050000 0.000000 0
+ship 1 prop_car_map_icon 0.280000 0 0.000000 0.050000 0.000000 0
 
 
-ship_on_land 1 boat_sail_off 0.230000 0 0.000000 0.000000 0.000000 0
+ship_on_land 1 prop_car_map_icon 0.280000 0 0.000000 0.000000 0.000000 0
 
 
 castle_a 1 map_castle_a 0.350000 0 0.000000 0.000000 0.000000 0
@@ -661,28 +661,28 @@ white_flag 0 custom_map_banner_02 0.300000 0 0.000000 0.000000 0.000000 1
 -70.000000  2 500 3 3 85 4294967295 1983 2 46 3 
 
 
-longboat 1 boat_a_sail_on 0.230000 0 0.000000 0.050000 0.000000 0
+longboat 1 prop_car_map_icon 0.280000 0 0.000000 0.050000 0.000000 0
 
 
-longboat_on_land 1 boat_a_sail_off 0.230000 0 0.000000 0.000000 0.000000 0
+longboat_on_land 1 prop_car_map_icon 0.280000 0 0.000000 0.000000 0.000000 0
 
 
-galley 1 boat_b_sail_on 0.230000 0 0.000000 0.050000 0.000000 0
+galley 1 rvr_world_amb_car_01 2.500000 0 0.000000 0.050000 0.000000 0
 
 
-galley_on_land 1 boat_b_sail_off 0.230000 0 0.000000 0.000000 0.000000 0
+galley_on_land 1 rvr_world_amb_car_01 2.500000 0 0.000000 0.000000 0.000000 0
 
 
-carrack 1 boat_c_sail_on 0.230000 0 0.000000 0.050000 0.000000 0
+carrack 1 rvr_world_amb_truck_01 2.100000 0 0.000000 0.050000 0.000000 0
 
 
-carrack_on_land 1 boat_c_sail_off 0.230000 0 0.000000 0.000000 0.000000 0
+carrack_on_land 1 rvr_world_amb_truck_01 2.100000 0 0.000000 0.000000 0.000000 0
 
 
-dhow 1 boat_d_sail_on 0.230000 0 0.000000 0.050000 0.000000 0
+dhow 1 mapvan 0.280000 0 0.000000 0.050000 0.000000 0
 
 
-dhow_on_land 1 boat_d_sail_off 0.230000 0 0.000000 0.000000 0.000000 0
+dhow_on_land 1 mapvan 0.280000 0 0.000000 0.000000 0.000000 0
 
 
 thugicon 0 thugsmapicon 0.150000 0 0.150000 0.173000 0.000000 0

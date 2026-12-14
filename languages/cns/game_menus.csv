@@ -1041,3 +1041,9 @@ mno_nightlife_demand_mikajime|强行立规矩收保护费（みかじめ料：�
 mno_nightlife_invest_club|斥资 2,000 日元入股夜总会当幕后老板（1,100 日元/周合法分红，城镇关系 +3，声望 +5）。
 mno_nightlife_goto_yamikin|上楼结清闇金十日一割债务。
 mno_nightlife_leave|走出包厢，回到霓虹街头。
+mno_town_shipyard|前往地下车行（购置高速车队）
+mno_ship_a|黑头轿车（5,000 日元）
+mno_ship_b|改装快车（7,000 日元）
+mno_ship_c|装甲重卡（10,000 日元）
+mno_ship_d|帮派面包车（8,000 日元）
+mno_buy_ship_leave|离开车行

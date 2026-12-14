@@ -1,4 +1,4 @@
-4675
+4677
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4674,3 +4674,5 @@ qstr_MIKAJIME_RYO:_You_le MIKAJIME-RYO:_You_leaned_on_the_district_clubs._Collec
 qstr_MIKAJIME_RYO:_As_bos MIKAJIME-RYO:_As_boss_of_this_turf,_you_secured_500_yen_upfront_and_800_yen/week_in_protection_fees.
 qstr_CABARET_STAKE:_You_b CABARET_STAKE:_You_became_silent_partner_of_this_district's_premier_club!_+1,100_yen/week_clean_income,_+5_Renown.
 qstr_WEEKLY_MIKAJIME_RYO_ WEEKLY_MIKAJIME-RYO_&_CABARET_INCOME:_+{reg1}_yen_collected_from_{reg2}_Osaka_districts!
+qstr_Buying_a_gang_vehicl Buying_a_gang_vehicle_while_disguised_in_enemy_turf_will_certainly_attract_too_much_attention...
+qstr_Which_expressway_veh Which_expressway_vehicle_do_you_want_to_buy_for_your_crew?

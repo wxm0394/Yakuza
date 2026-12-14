@@ -14,13 +14,13 @@ p_town_12|东大阪·布施
 p_town_13|京都·祇园
 p_town_14|和歌山·和歌浦
 p_town_15|横浜·关内
-p_town_16|迪里姆
-p_town_17|伊查穆尔
-p_town_18|纳尔拉
+p_town_16|心斋桥
+p_town_17|岸和田
+p_town_18|泉佐野
 p_town_19|天王寺·新世界
-p_town_20|都 库 巴　
-p_town_21|阿 默 拉 德　
-p_town_22|巴 瑞 耶　
+p_town_20|八尾
+p_town_21|松原
+p_town_22|富田林
 p_castle_1|西宫据点
 p_castle_2|堺临海仓库
 p_castle_3|岸和田本家
@@ -232,3 +232,10 @@ p_bridge_14|14
 p_bridge_15|15
 p_looter_spawn_point|掠夺者SP
 p_spawn_points_end|最后生成点
+p_port_1|梅田IC（高速入口）
+p_port_2|神户IC（湾岸入口）
+p_port_6|大手前IC（环状入口）
+p_port_12|东大阪IC（13号入口）
+p_port_13|京都IC（名神入口）
+p_port_15|横浜IC（湾岸入口）
+p_port_19|天王寺IC（14号入口）
