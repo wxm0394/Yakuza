@@ -1,4 +1,4 @@
-4677
+4683
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4676,3 +4676,9 @@ qstr_CABARET_STAKE:_You_b CABARET_STAKE:_You_became_silent_partner_of_this_distr
 qstr_WEEKLY_MIKAJIME_RYO_ WEEKLY_MIKAJIME-RYO_&_CABARET_INCOME:_+{reg1}_yen_collected_from_{reg2}_Osaka_districts!
 qstr_Buying_a_gang_vehicl Buying_a_gang_vehicle_while_disguised_in_enemy_turf_will_certainly_attract_too_much_attention...
 qstr_Which_expressway_veh Which_expressway_vehicle_do_you_want_to_buy_for_your_crew?
+qstr_{s1}_s_Vehicle {s1}'s_Vehicle
+qstr_{s1}_s_Black_Sedan {s1}'s_Black_Sedan
+qstr_{s1}_s_Tuned_Coupe {s1}'s_Tuned_Coupe
+qstr_{s1}_s_Armored_Truck {s1}'s_Armored_Truck
+qstr_{s1}_s_Gang_Van {s1}'s_Gang_Van
+qstr_Our_convoy:_{reg0}_ Our_convoy:_{reg0},_enemy_convoy:_{reg1}

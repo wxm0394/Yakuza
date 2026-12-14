@@ -11,7 +11,7 @@ pt_taiga_bandits|雪 原 强 盗
 pt_desert_bandits|沙 漠 强 盗 
 pt_forest_bandits|钦皮拉
 pt_mountain_bandits|汉古雷
-pt_sea_raiders|港口走私者
+pt_sea_raiders|湾岸暴走族
 pt_deserters|逃兵
 pt_merchant_caravan|庆卡车车队
 pt_troublesome_bandits|麻烦的钦比拉
@@ -38,7 +38,7 @@ pt_taiga_bandit_lair|雪 原 强 盗 老 巢
 pt_desert_bandit_lair|沙 漠 强 盗 老 巢 
 pt_forest_bandit_lair|绿 林 强 盗 营 地 
 pt_mountain_bandit_lair|山 贼 藏 身 处 
-pt_sea_raider_lair|海 寇 码 头 
+pt_sea_raider_lair|湾岸暴走族据点
 pt_looter_lair|绑 匪 藏 身 处 
 pt_leaded_looters|盗 贼 团 
 pt_kingdom_hero_party|辛迪加船员
@@ -59,3 +59,7 @@ pt_kingdom_5_reinforcements_b|kingdom 5 reinforcements b
 pt_kingdom_5_reinforcements_c|kingdom 5 reinforcements c
 pt_yamikin_collectors|暗金讨债团
 pt_kurogane_hit_squad|黑金金融追杀组
+pt_sea_raiders_ship|高速暴走族车队
+pt_corsair_ship|阪神飙车党
+pt_merchant_ship|高速货运车队
+pt_pirate_ship|高速劫车帮

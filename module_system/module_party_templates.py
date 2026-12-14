@@ -53,7 +53,7 @@ party_templates = [
   ("desert_bandits","Desert Bandits",icon_khergit|carries_goods(2),0,fac_outlaws,bandit_personality,[(trp_desert_bandit,4,58)]),
   ("forest_bandits","Forest Bandits",icon_forest_bandit|carries_goods(2),0,fac_forest_bandits,bandit_personality,[(trp_forest_bandit,4,52)]),
   ("mountain_bandits","Mountain Bandits",icon_mountain_bandit|carries_goods(2),0,fac_mountain_bandits,bandit_personality,[(trp_mountain_bandit,4,60)]),
-  ("sea_raiders","Sea Raiders",icon_sea_raider|carries_goods(2),0,fac_outlaws,bandit_personality,[(trp_sea_raider,5,50)]),
+  ("sea_raiders","Wangan Bikers",icon_sea_raider|carries_goods(2),0,fac_outlaws,bandit_personality,[(trp_sea_raider,5,50)]),
 
   ("deserters","Deserters",icon_vaegir_knight|carries_goods(3),0,fac_deserters,bandit_personality,[]),
     
@@ -153,7 +153,7 @@ party_templates = [
   ("desert_bandit_lair" ,"Desert Bandit Lair",icon_bandit_lair|carries_goods(2)|pf_is_static|pf_hide_defenders,0,fac_neutral,bandit_personality,[(trp_desert_bandit,15,58)]),
   ("forest_bandit_lair" ,"Forest Bandit Camp",icon_bandit_lair|carries_goods(2)|pf_is_static|pf_hide_defenders,0,fac_neutral,bandit_personality,[(trp_forest_bandit,15,58)]),
   ("mountain_bandit_lair" ,"Mountain Bandit Hideout",icon_bandit_lair|carries_goods(2)|pf_is_static|pf_hide_defenders,0,fac_neutral,bandit_personality,[(trp_mountain_bandit,15,58)]),
-  ("sea_raider_lair","Sea Raider Landing",icon_bandit_lair|carries_goods(2)|pf_is_static|pf_hide_defenders,0,fac_neutral,bandit_personality,[(trp_sea_raider,15,50)]),
+  ("sea_raider_lair","Wangan Biker Hideout",icon_bandit_lair|carries_goods(2)|pf_is_static|pf_hide_defenders,0,fac_neutral,bandit_personality,[(trp_sea_raider,15,50)]),
   ("looter_lair","Kidnappers' Hideout",icon_bandit_lair|carries_goods(2)|pf_is_static|pf_hide_defenders,0,fac_neutral,bandit_personality,[(trp_looter,15,25)]),
   
   ("bandit_lair_templates_end","{!}bandit_lair_templates_end",icon_axeman|carries_goods(2)|pf_is_static,0,fac_outlaws,bandit_personality,[(trp_sea_raider,15,50)]),
@@ -179,10 +179,10 @@ party_templates = [
  # ("khergit_farmers","Village Farmers",icon_peasant,0,fac_innocents,merchant_personality,[(trp_khergit_farmer,5,10)]),
  # ("sarranid_farmers","Village Farmers",icon_peasant,0,fac_innocents,merchant_personality,[(trp_sarranid_farmer,5,10)]),
  
- ("sea_raiders_ship","Sea Raiders",icon_longboat|carries_goods(2)|pf_is_ship,0,fac_outlaws,bandit_personality,[(trp_sea_raider,40,45)]),
- ("corsair_ship","Corsairs",icon_galley|carries_goods(2)|pf_is_ship,0,fac_outlaws,bandit_personality,[(trp_sea_raider,40,45)]),
- ("merchant_ship","Merchant Vessel",icon_carrack|carries_goods(50)|pf_is_ship|pf_show_faction,0,fac_commoners,merchant_personality,[(trp_caravan_master,1,1),(trp_mercenary_swordsman,5,10),(trp_mercenary_crossbowman,10,25)]),
- ("pirate_ship","Pirates",icon_dhow|carries_goods(2)|pf_is_ship,0,fac_outlaws,bandit_personality,[(trp_sea_raider,40,45)]),
+ ("sea_raiders_ship","Expressway Bosozoku",icon_longboat|carries_goods(2)|pf_is_ship,0,fac_outlaws,bandit_personality,[(trp_sea_raider,40,45)]),
+ ("corsair_ship","Hanshin Street Racers",icon_galley|carries_goods(2)|pf_is_ship,0,fac_outlaws,bandit_personality,[(trp_sea_raider,40,45)]),
+ ("merchant_ship","Expressway Freight Convoy",icon_carrack|carries_goods(50)|pf_is_ship|pf_show_faction,0,fac_commoners,merchant_personality,[(trp_caravan_master,1,1),(trp_mercenary_swordsman,5,10),(trp_mercenary_crossbowman,10,25)]),
+ ("pirate_ship","Highway Hijackers",icon_dhow|carries_goods(2)|pf_is_ship,0,fac_outlaws,bandit_personality,[(trp_sea_raider,40,45)]),
  ("reinforcements","Reinforcements",icon_axeman|pf_show_faction,0,fac_commoners,soldier_personality,[]),
   
 ]

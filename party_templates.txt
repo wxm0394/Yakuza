@@ -13,7 +13,7 @@ pt_taiga_bandits Tundra_Bandits 562949953421528 0 2 312 181 4 58 0 -1 -1 -1 -1 -
 pt_desert_bandits Desert_Bandits 562949953421319 0 2 312 182 4 58 0 -1 -1 -1 -1 -1 
 pt_forest_bandits Forest_Bandits 562949953421526 0 28 312 178 4 52 0 -1 -1 -1 -1 -1 
 pt_mountain_bandits Mountain_Bandits 562949953421525 0 27 312 177 4 60 0 -1 -1 -1 -1 -1 
-pt_sea_raiders Sea_Raiders 562949953421527 0 2 312 179 5 50 0 -1 -1 -1 -1 -1 
+pt_sea_raiders Wangan_Bikers 562949953421527 0 2 312 179 5 50 0 -1 -1 -1 -1 -1 
 pt_deserters Deserters 844424930131971 0 26 312 -1 -1 -1 -1 -1 -1 
 pt_merchant_caravan Merchant_Caravan 5629499534606373 0 1 11 195 1 1 0 28 5 25 0 -1 -1 -1 -1 
 pt_troublesome_bandits Troublesome_Bandits 2533274790658057 0 2 312 175 14 55 0 -1 -1 -1 -1 -1 
@@ -59,7 +59,7 @@ pt_taiga_bandit_lair Tundra_Bandit_Lair 562949955519676 0 3 312 181 15 58 0 -1 -
 pt_desert_bandit_lair Desert_Bandit_Lair 562949955519676 0 3 312 182 15 58 0 -1 -1 -1 -1 -1 
 pt_forest_bandit_lair Forest_Bandit_Camp 562949955519676 0 3 312 178 15 58 0 -1 -1 -1 -1 -1 
 pt_mountain_bandit_lair Mountain_Bandit_Hideout 562949955519676 0 3 312 177 15 58 0 -1 -1 -1 -1 -1 
-pt_sea_raider_lair Sea_Raider_Landing 562949955519676 0 3 312 179 15 50 0 -1 -1 -1 -1 -1 
+pt_sea_raider_lair Wangan_Biker_Hideout 562949955519676 0 3 312 179 15 50 0 -1 -1 -1 -1 -1 
 pt_looter_lair Kidnappers'_Hideout 562949955519676 0 3 312 174 15 25 0 -1 -1 -1 -1 -1 
 pt_bandit_lair_templates_end {!}bandit_lair_templates_end 562949953422345 0 2 312 179 15 50 0 -1 -1 -1 -1 -1 
 pt_leaded_looters Band_of_robbers 2251799813947401 0 3 312 1027 1 1 0 174 3 3 0 -1 -1 -1 -1 
@@ -70,10 +70,10 @@ pt_black_khergit_raiders Black_Khergit_Raiders 562949953421515 0 24 312 1079 3 3
 pt_dark_hunters Dark_Hunters 844424930132185 0 6 137 1080 4 42 0 1081 13 25 0 -1 -1 -1 -1 
 pt_refugees Refugees 10 0 4 7 193 19 48 0 -1 -1 -1 -1 -1 
 pt_women Peasant_Women 10 0 4 7 194 3 8 0 -1 -1 -1 -1 -1 
-pt_sea_raiders_ship Sea_Raiders 562949953422043 0 2 312 179 40 45 0 -1 -1 -1 -1 -1 
-pt_corsair_ship Corsairs 562949953422045 0 2 312 179 40 45 0 -1 -1 -1 -1 -1 
-pt_merchant_ship Merchant_Vessel 14073748839727839 0 1 7 195 1 1 0 29 5 10 0 31 10 25 0 -1 -1 -1 
-pt_pirate_ship Pirates 562949953422049 0 2 312 179 40 45 0 -1 -1 -1 -1 -1 
+pt_sea_raiders_ship Expressway_Bosozoku 562949953422043 0 2 312 179 40 45 0 -1 -1 -1 -1 -1 
+pt_corsair_ship Hanshin_Street_Racers 562949953422045 0 2 312 179 40 45 0 -1 -1 -1 -1 -1 
+pt_merchant_ship Expressway_Freight_Convoy 14073748839727839 0 1 7 195 1 1 0 29 5 10 0 31 10 25 0 -1 -1 -1 
+pt_pirate_ship Highway_Hijackers 562949953422049 0 2 312 179 40 45 0 -1 -1 -1 -1 -1 
 pt_reinforcements Reinforcements 4194313 0 1 137 -1 -1 -1 -1 -1 -1 
 pt_cstm_kingdom_player_1_tier_0_reinforcements_a {!}cstm_kingdom_player_1_tier_0_reinforcements_a 0 0 1 0 113 5 10 0 114 2 4 0 -1 -1 -1 -1 
 pt_cstm_kingdom_player_1_tier_0_reinforcements_b {!}cstm_kingdom_player_1_tier_0_reinforcements_b 0 0 1 0 115 5 10 0 -1 -1 -1 -1 -1 

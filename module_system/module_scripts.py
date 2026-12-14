@@ -30668,7 +30668,7 @@ scripts = [
 
         (assign, reg0, ":ship_type"),
         (assign, reg1, ":enemy_ship_type"),
-        (display_message, "@our ship: {reg0}, enemy ship: {reg1}"),
+        (display_message, "@Our convoy: {reg0}, enemy convoy: {reg1}"),
 
         (try_begin),
           (eq, ":ship_type", 1),

@@ -766,3 +766,9 @@ qstr_Page_{reg1}|第 {reg1} 页
 qstr_Re-sort|重新排序
 qstr_Buying_a_gang_vehicl|在敌对地盘伪装潜入时购买帮派车辆，肯定会引起过多注意……
 qstr_Which_expressway_veh|你想为组员购置哪款阪神高速用车？
+qstr_{s1}_s_Vehicle|{s1}的座驾
+qstr_{s1}_s_Black_Sedan|{s1}的黑头轿车
+qstr_{s1}_s_Tuned_Coupe|{s1}的改装快车
+qstr_{s1}_s_Armored_Truck|{s1}的装甲重卡
+qstr_{s1}_s_Gang_Van|{s1}的帮派面包车
+qstr_Our_convoy:_{reg0}_|我方车队类型：{reg0}，敌方车队类型：{reg1}

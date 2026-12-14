@@ -353,8 +353,8 @@ menu_train_peasants_against_bandits_attack|当你准备殴打另一个可怜的�
 mno_peasants_against_bandits_attack_resist|准备战斗吧！
 menu_train_peasants_against_bandits_attack_result|{s9}
 menu_train_peasants_against_bandits_success|钦比拉人惊慌失措，四散奔向小巷，因为他们害怕居酒屋的新冠军。业主已经没什么可提供的了，但邻居不会忘记你所做的一切。新发现的冠军。地主在经历了磨难之后，财富已所剩无几，但他却为你提供了所有的吃的喝的，以表达他的感激之情。
-menu_disembark|您想下船吗？
-menu_ship_reembark|你想登船吗？
+menu_disembark|要将车辆停在匝道并下车步行吗？
+menu_ship_reembark|要上车重新驶入高速公路吗？
 mno_reembark_yes|是的。
 mno_reembark_no|不。
 menu_center_reports|城镇名称：{s1}^租金收入：{reg1}日元^关税收入：{reg2}日元^粮食库存：{reg3}天
@@ -558,7 +558,7 @@ mno_castle_cheat_town_exterior|欺骗！外部的。
 mno_castle_cheat_dungeon|欺骗！监狱。
 mno_cheat_town_start_siege|作弊：围攻{reg6?town:castle}...
 mno_center_reports|欺骗！显示报告。
-mno_sail_from_port|从港口起航。
+mno_sail_from_port|前往地下车行（购置高速车队）
 mno_go_to_track|作弊：去跟踪。
 mno_go_to_range|作弊：进入范围。
 menu_choose_scenes_0|选择场景：（第 1 页，共 33 页）
@@ -1047,3 +1047,4 @@ mno_ship_b|改装快车（7,000 日元）
 mno_ship_c|装甲重卡（10,000 日元）
 mno_ship_d|帮派面包车（8,000 日元）
 mno_buy_ship_leave|离开车行
+mno_camp_disembark|停车下高速（转为步行）
