@@ -5,7 +5,7 @@ Clamps/remaps all troop face_code_1 and face_code_2 skin bits (bits 12..17 of
 Block 0 = bits 204..209 of the 256-bit face code) into the valid East Asian
 skin texture ranges defined in yakuza_faces_skins.py:
   - Male skins (tf_male / man_nude / undead): 0..13 (14 faces)
-  - Female skins (tf_female / woman_nude / calfwoman): 0..4 (5 faces)
+  - Female skins (tf_female / woman_nude / calfwoman): 0..8 (9 faces: face_01..09)
 Also ensures skin1 <= skin2 when both face codes are non-zero so Warband's
 random face range sampler never receives an inverted or out-of-range interval.
 """
@@ -14,7 +14,7 @@ SKIN_BIT_SHIFT = 192 + 12  # Block 0 bits 12..17
 SKIN_BIT_MASK = 0x3F << SKIN_BIT_SHIFT
 
 MALE_SKIN_COUNT = 14    # 0..13
-FEMALE_SKIN_COUNT = 5   # 0..4
+FEMALE_SKIN_COUNT = 9   # 0..8 (face_01..face_09)
 
 
 def _get_skin_idx(fc):
