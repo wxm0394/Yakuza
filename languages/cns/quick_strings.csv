@@ -740,3 +740,27 @@ qstr_MIKAJIME_RYO:_You_le|【みかじめ料】你向本街区夜店立下规矩
 qstr_MIKAJIME_RYO:_As_bos|【みかじめ料】作为本地话事人，你稳妥收下 500 日元首期保护费，此后每周入账 800 日元。
 qstr_CABARET_STAKE:_You_b|【夜总会入股】你已成为本区头牌俱乐部的幕后股东！每周稳定分红 1,100 日元，声望 +5。
 qstr_WEEKLY_MIKAJIME_RYO_|【每周夜场结算】本周从大阪 {reg2} 个街区共收齐保护费与夜总会分红 +{reg1} 日元！
+qstr_Added_{reg0}x_{s1}_t|已将 {reg0} 件 {s1} 添加至物品栏
+qstr_Page_{reg0}_/_{reg1}|第 {reg0} / {reg1} 页
+qstr_Preview:_|预览：
+qstr_Plain|普通
+qstr_Quantity:|数量：
+qstr_Get|获取
+qstr_Horses|载具 / 坐骑
+qstr_One_Handed_Weapons|单手武器
+qstr_Two_Handed_Weapons|双手武器
+qstr_Polearms|长杆武器
+qstr_Arrows|箭矢
+qstr_Bolts|弩矢
+qstr_Shields|防暴盾 / 盾牌
+qstr_Bows|弓类
+qstr_Crossbows|步枪 / 霰弹枪 / 弩
+qstr_Throwing_Weapons|投掷物
+qstr_Caps_and_Helmets|头盔 / 帽饰
+qstr_Body_Armour|服装 / 防弹衣
+qstr_Boots_and_Greaves|鞋靴
+qstr_Gloves_and_Gauntlets|手套
+qstr_Pistols|手枪 / 枪械
+qstr_Bullets|弹药
+qstr_Page_{reg1}|第 {reg1} 页
+qstr_Re-sort|重新排序
