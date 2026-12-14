@@ -2916,3 +2916,177 @@ str_rebellion_rival_default|[干部]
 str_rebellion_agree_default|[干部]
 str_rebellion_refuse_default|[干部]
 str_talk_later_default|[干部]
+str_dplmc_none|无
+str_dplmc_item_pool_no_items|当前战利品库中没有物品。
+str_dplmc_item_pool_one_item|战利品库中还剩 1 件物品。
+str_dplmc_item_pool_many_items|战利品库中还剩 {reg20} 件物品。
+str_dplmc_item_pool_abandon|将物品留在战利品库中并继续。
+str_dplmc_item_pool_leave|完成。
+str_dplmc_hero_not_upgrading_armor|不自动更换防具与服装
+str_dplmc_hero_upgrading_armor|自动更换更好的防具与服装
+str_dplmc_hero_not_upgrading_horse|不自动更换载具
+str_dplmc_hero_upgrading_horse|自动更换载具
+str_dplmc_hero_wpn_slot_none|保持当前装备（{s10}）
+str_dplmc_hero_wpn_slot_horse|载具 / 坐骑
+str_dplmc_hero_wpn_slot_one_handed|单手武器
+str_dplmc_hero_wpn_slot_two_handed|双手武器
+str_dplmc_hero_wpn_slot_polearm_all|长柄器械 / 钢管
+str_dplmc_hero_wpn_slot_arrows|投掷物 / 箭矢
+str_dplmc_hero_wpn_slot_bolts|重型弹药
+str_dplmc_hero_wpn_slot_shield|防暴盾牌
+str_dplmc_hero_wpn_slot_bow|轻型远程
+str_dplmc_hero_wpn_slot_crossbow|卡宾枪 / 霰弹枪
+str_dplmc_hero_wpn_slot_throwing|投掷武器
+str_dplmc_hero_wpn_slot_goods|货物
+str_dplmc_hero_wpn_slot_head_armor|头部防具 / 帽饰
+str_dplmc_hero_wpn_slot_body_armor|躯干防具 / 服装
+str_dplmc_hero_wpn_slot_foot_armor|鞋靴 / 裤装
+str_dplmc_hero_wpn_slot_hand_armor|手套 / 指虎
+str_dplmc_hero_wpn_slot_pistol|手枪
+str_dplmc_hero_wpn_slot_musket|步枪 / 冲锋枪
+str_dplmc_hero_wpn_slot_bullets|弹药盒
+str_dplmc_hero_wpn_slot_animal|牲畜
+str_dplmc_hero_wpn_slot_book|书籍
+str_dplmc_hero_wpn_slot_two_handed_one_handed|手半武器（单/双手）
+str_dplmc_gather_information|搜集地下情报
+str_dplmc_conclude_non_agression|缔结「手打」互不侵犯协定
+str_dplmc_nearly_no|几乎没有
+str_dplmc_less_than_one_hundred|不足一百名
+str_dplmc_more_than_one_hundred|超过一百名
+str_dplmc_more_than_two_hundred|超过两百名
+str_dplmc_more_than_five_hundred|超过五百名
+str_dplmc_bring_gift|送去打点厚礼
+str_dplmc_exchange_prisoner|用 {s10} 交换 {s11}
+str_dplmc_has_been_set_free|{s7} 已被释放。
+str_dplmc_tax_very_low|极低
+str_dplmc_tax_low|偏低
+str_dplmc_tax_normal|正常
+str_dplmc_tax_high|偏高
+str_dplmc_tax_very_high|极高
+str_dplmc_place_is_occupied_by_insurgents|该街区目前正被暴动分子占据。
+str_dplmc_relation_mnus_100_ns|{reg4?她:他}对 {s59} 恨之入骨，势不两立。
+str_dplmc_relation_mnus_90_ns|{reg4?她:他}对 {s59} 怀有不共戴天之仇。
+str_dplmc_relation_mnus_80_ns|{reg4?她:他}对 {s59} 满怀复仇之心。
+str_dplmc_relation_mnus_70_ns|{reg4?她:他}对 {s59} 极其痛恨。
+str_dplmc_relation_mnus_60_ns|{reg4?她:他}对 {s59} 充满憎恶。
+str_dplmc_relation_mnus_50_ns|{reg4?她:他}对 {s59} 敌意十足。
+str_dplmc_relation_mnus_40_ns|{reg4?她:他}对 {s59} 怒火中烧。
+str_dplmc_relation_mnus_30_ns|{reg4?她:他}对 {s59} 心怀怨恨。
+str_dplmc_relation_mnus_20_ns|{reg4?她:他}对 {s59} 颇有微词。
+str_dplmc_relation_mnus_10_ns|{reg4?她:他}对 {s59} 心存戒备。
+str_dplmc_relation_plus_0_ns|{reg4?她:他}对 {s59} 态度冷淡。
+str_dplmc_relation_plus_10_ns|{reg4?她:他}愿意与 {s59} 合作。
+str_dplmc_relation_plus_20_ns|{reg4?她:他}对 {s59} 颇为欢迎。
+str_dplmc_relation_plus_30_ns|{reg4?她:他}对 {s59} 心怀好感。
+str_dplmc_relation_plus_40_ns|{reg4?她:他}坚定支持 {s59}。
+str_dplmc_relation_plus_50_ns|{reg4?她:他}与 {s59} 交情深厚。
+str_dplmc_relation_plus_60_ns|{reg4?她:他}对 {s59} 礼遇有加。
+str_dplmc_relation_plus_70_ns|{reg4?她:他}十分赏识 {s59}。
+str_dplmc_relation_plus_80_ns|{reg4?她:他}对 {s59} 忠心耿耿。
+str_dplmc_relation_plus_90_ns|{reg4?她:他}对 {s59} 死心塌地。
+str_dplmc_s39_rival| {reg4?她:他}将 {s39} 视为眼中钉
+str_dplmc_s41_s39_rival|{s41}、{s39}
+str_dplmc_s40_love_interest_s39|{s40}。此外，{reg4?她:他}倾心于 {s39}。
+str_dplmc_s40_betrothed_s39|{s40}。此外，{reg4?她:他}已与 {s39} 订婚。
+str_dplmc_reputation_martial|江湖传闻 {s46} 是个崇尚武斗的狠角色。
+str_dplmc_reputation_debauched|江湖传闻 {s46} 是个声色犬马、放荡不羁之徒。
+str_dplmc_reputation_pitiless|江湖传闻 {s46} 心狠手辣，毫无怜悯。
+str_dplmc_reputation_calculating|江湖传闻 {s46} 精于算计，城府极深。
+str_dplmc_reputation_quarrelsome|江湖传闻 {s46} 性格暴躁，动辄掀桌火拼。
+str_dplmc_reputation_goodnatured|江湖传闻 {s46} 为人厚道，讲义气。
+str_dplmc_reputation_upstanding|江湖传闻 {s46} 严守任侠道义，为人正直。
+str_dplmc_reputation_conventional|江湖传闻 {s46} 循规蹈矩，看重老派规矩。
+str_dplmc_reputation_adventurous|江湖传闻 {s46} 胆大包天，敢闯敢拼。
+str_dplmc_reputation_romantic|江湖传闻 {s46} 重情重义，颇有浪漫情怀。
+str_dplmc_reputation_moralist|江湖传闻 {s46} 极其看重道义与原则。
+str_dplmc_reputation_ambitious|江湖传闻 {s46} 野心勃勃，志在称霸关西。
+str_dplmc_reputation_unknown|{s46} 的真实动机外人根本摸不透。
+str_dplmc_s21__the_s5_is_bound_by_alliance_not_to_attack_the_s14s18_it_will_expire_in_reg1_days|{s21}^* {s5} 已与 {s14} 喝下「兄弟杯」结成军事同盟。{s18} 该同盟将在 {reg1} 天后降级为互助联防协定。
+str_dplmc_s21__the_s5_is_bound_by_defensive_not_to_attack_the_s14s18_it_will_expire_in_reg1_days|{s21}^* {s5} 已与 {s14} 签下互助联防协定。{s18} 该协定将在 {reg1} 天后降级为地盘通商协定。
+str_dplmc_s21__the_s5_is_bound_by_trade_not_to_attack_the_s14s18_it_will_expire_in_reg1_days|{s21}^* {s5} 已与 {s14} 签下地盘通商协定。{s18} 该协定将在 {reg1} 天后降级为「手打」互不侵犯协定。
+str_dplmc_small|小型
+str_dplmc_medium|中型
+str_dplmc_big|大型
+str_dplmc_elite|精锐
+str_dplmc_very_decentralized|高度分家自治
+str_dplmc_quite_decentralized|偏向分家自治
+str_dplmc_little_decentralized|略偏分家自治
+str_dplmc_neither_centralize_nor_decentralized|本家与分家权力均衡
+str_dplmc_little_centralized|略偏本家集权
+str_dplmc_quite_centralized|高度本家集权
+str_dplmc_very_centralized|绝对直参本家集权
+str_dplmc_very_plutocratic|彻底的泡沫金钱至上
+str_dplmc_quite_plutocratic|高度偏向资本财阀路线
+str_dplmc_little_plutocratic|略偏商业财阀路线
+str_dplmc_neither_aristocratic_nor_plutocratic|老派极道与泡沫资本并重
+str_dplmc_little_aristocratic|略偏老派任侠血统
+str_dplmc_quite_aristocratic|坚定奉行老派极道规矩
+str_dplmc_very_aristocratic|绝对的老派极道门阀
+str_dplmc_all_free|几乎全是自由街坊市民
+str_dplmc_mostly_free|大多数是自由街坊市民
+str_dplmc_usually_free|偏向笼络街坊市民
+str_dplmc_mixture_serfs|负债苦力与自由市民并存
+str_dplmc_usually_serfs|偏向压榨负债劳工
+str_dplmc_mostly_serfs|重度压榨上纳与劳工
+str_dplmc_all_serfs|几乎全是被高利贷绑死的苦力
+str_dplmc_very_quantity|铺天盖地的街头人海
+str_dplmc_great_quantity|规模庞大的街头人手
+str_dplmc_good_quantity|充沛的街头人手
+str_dplmc_mediocre_quality|普通街头水准
+str_dplmc_good_quality|训练有素的实战水准
+str_dplmc_great_quality|老练杀手水准
+str_dplmc_very_quality|顶级铁炮玉精锐纪律
+str_dplmc_s21_the_s8_declared_war_to_fulfil_pact|{s21}。{s8} 为履行同盟义理而正式宣战
+str_dplmc_very_laissez_faire|彻底放开的地下黑市
+str_dplmc_quite_laissez_faire|高度自由的街面商贸
+str_dplmc_little_laissez_faire|宽松监管的街面商贸
+str_dplmc_neither_mercantilist_nor_laissez_faire|帮派垄断与自由商贸均衡
+str_dplmc_little_mercantilist|略偏帮派渠道管制
+str_dplmc_quite_mercantilist|高度帮派垄断经营
+str_dplmc_very_mercantilist|绝对的帮派地盘经济垄断
+str_dplmc_how_will_your_male_vassals_be_known|你希望麾下的男性干事 / 分家头目如何称呼？
+str_dplmc_how_will_your_female_vassals_be_known|你希望麾下的女性干事 / 分家头目如何称呼？
+str_dplmc_s40_married_s39|{s40}。此外，{reg4?她:他}已与 {s39} 结为连理。
+str_dplmc_fief_exchange_ask_interest|你有没有兴趣和我互换地盘？
+str_dplmc_fief_exchange_not_interested|不，我对此没兴趣。
+str_dplmc_fief_exchange_listen|这提议倒挺少见，但也不是没有先例。我听着呢——你看上了我哪块地盘？
+str_dplmc_fief_exchange_listen_player_approval|这提议虽少见，但既然你是{会长/女会长}，自然没人敢反对。你看上了我哪块地盘？
+str_dplmc_fief_exchange_listen_s10_approval|这事虽然少见，但只要 {s10} 不反对，我们没理由不能谈。你看上了我哪块地盘？
+str_dplmc_fief_exchange_listen_2|那你打算拿哪块地盘来换？
+str_dplmc_fief_exchange_refuse_home|我绝不打算交出 {s14}。
+str_dplmc_fief_exchange_refuse_town|我可不想拿一座大城区去换一处据点或小街区。
+str_dplmc_fief_exchange_refuse_castle|我可不想拿一座要塞据点去换一条小街区。
+str_dplmc_fief_exchange_refuse_rich|我不想拿一块油水丰厚的地盘去换一块穷得多的地盘。
+str_dplmc_fief_exchange_refuse_s14_attack|等 {s14} 不再遭到袭击时再跟我谈这事吧。
+str_dplmc_fief_exchange_accept|这笔地盘交换我可以接受。
+str_dplmc_fief_exchange_accept_reg3_denars|这笔交换我可以接受，但你得额外支付 {reg3} 日元作为我转移事务所的搬迁费。
+str_dplmc_fief_exchange_confirm|那就这么说定了。
+str_dplmc_fief_exchange_confirm_reg3_denars|那就这么说定了，这是给你的 {reg3} 日元。
+str_dplmc_your_s11_s10|你的{s11}，{s10}
+str_dplmc_reg6my_reg7spouse|我的{reg7?挚爱:{丈夫/妻子}}
+str_dplmc_refuse_support_s43_named_s4|支持像 {s4} 这样的{s43}？想都别想。
+str_dplmc_comment_you_enfiefed_a_commoner_supportive|我听说你把 {s51} 交给了 {s54} 打理。别人或许会非议，但我相信 {s54} 是个干练的话事人，{reg4?她:他}不会让你失望的。
+str_dplmc_sirmadame|{先生/女士}
+str_dplmc_sirmadam|{先生/女士}
+str_dplmc_my_lordlady|我的{老大/大姐头}
+str_dplmc_your_highness|亲分（老大）
+str_dplmc_grandfather|祖父
+str_dplmc_grandmother|祖母
+str_dplmc_grandson|孙子
+str_dplmc_granddaughter|孙女
+str_dplmc_half_brother|同父异母/同母异父兄弟
+str_dplmc_half_sister|同父异母/同母异父姐妹
+str_dplmc_sister_wife|姐妹妻
+str_dplmc_co_husband|共夫
+str_dplmc_co_spouse|共偶
+str_dplmc_friend|挚友
+str_dplmc_ally|盟友
+str_dplmc_political_explanation_original_lord|在这种情况下，这块据点理应归还原先的话事人。
+str_dplmc_s0_comma_s1|{!}{s0}、{s1}
+str_dplmc_s0_and_s1|{s0} 与 {s1}
+str_dplmc_s0_newline_s1|{!}{s0}^{s1}
+str_dplmc_hero_wpn_slot_morningstar|手半重击武器
+str_dplmc_hero_wpn_slot_lance|长铁管
+str_dplmc_hero_wpn_slot_pikes|重型长棍
+str_dplmc_hero_wpn_slot_halberd|重型砍刀
+str_dplmc_hero_wpn_slot_no_metatype|无偏好

@@ -46,6 +46,7 @@ mods_active = [
 	"yakuza_story",
 	"yakuza_nightlife",
 	"yakuza_balance",
+	"yakuza_diplomacy",
 	"yakuza_text"
 ]
 

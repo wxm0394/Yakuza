@@ -1,0 +1,65 @@
+# -*- coding: utf-8 -*-
+"""1993 Osaka Diplomacy ModMerger: Japanize English str_dplmc_* treaties, domestic policies, and syndicate terminology."""
+
+DPLMC_STRINGS_EN = {
+    "dplmc_hero_wpn_slot_horse": "Vehicle / Mount",
+    "dplmc_hero_wpn_slot_polearm_all": "Long Blunt / Pipe",
+    "dplmc_hero_wpn_slot_arrows": "Thrown / Arrows",
+    "dplmc_hero_wpn_slot_bolts": "Heavy Ammo",
+    "dplmc_hero_wpn_slot_shield": "Riot Shield",
+    "dplmc_hero_wpn_slot_bow": "Light Ranged",
+    "dplmc_hero_wpn_slot_crossbow": "Carbine / Shotgun",
+    "dplmc_hero_wpn_slot_musket": "Rifle / SMG",
+    "dplmc_hero_wpn_slot_bullets": "Ammo Box",
+    "dplmc_conclude_non_agression": "conclude a Teuchi (non-aggression) pact",
+    "dplmc_s21__the_s5_is_bound_by_alliance_not_to_attack_the_s14s18_it_will_expire_in_reg1_days": "{s21}^* The {s5} has sworn a Kyodai-sakazuki alliance with the {s14}.{s18} It will degrade into a mutual defense pact in {reg1} days.",
+    "dplmc_s21__the_s5_is_bound_by_defensive_not_to_attack_the_s14s18_it_will_expire_in_reg1_days": "{s21}^* The {s5} has signed a mutual defense pact with the {s14}.{s18} It will degrade into a turf trade pact in {reg1} days.",
+    "dplmc_s21__the_s5_is_bound_by_trade_not_to_attack_the_s14s18_it_will_expire_in_reg1_days": "{s21}^* The {s5} has signed a turf trade pact with the {s14}.{s18} It will degrade into a Teuchi non-aggression pact in {reg1} days.",
+    "dplmc_very_decentralized": "heavily autonomous branch families",
+    "dplmc_quite_decentralized": "mostly autonomous branch families",
+    "dplmc_little_decentralized": "slightly autonomous branch families",
+    "dplmc_neither_centralize_nor_decentralized": "balanced between HQ and branch families",
+    "dplmc_little_centralized": "slightly HQ-centralized",
+    "dplmc_quite_centralized": "strongly HQ-centralized",
+    "dplmc_very_centralized": "strictly direct-run HQ (Jikisan)",
+    "dplmc_very_plutocratic": "pure bubble-money corporate",
+    "dplmc_quite_plutocratic": "heavily bubble-money oriented",
+    "dplmc_little_plutocratic": "moderately business-oriented",
+    "dplmc_neither_aristocratic_nor_plutocratic": "balanced between old-school gokudo and bubble money",
+    "dplmc_little_aristocratic": "slightly old-school gokudo",
+    "dplmc_quite_aristocratic": "firmly old-school gokudo",
+    "dplmc_very_aristocratic": "strictly old-school gokudo bloodline",
+    "dplmc_all_free": "almost all free citizens",
+    "dplmc_mostly_free": "mostly free citizens",
+    "dplmc_usually_free": "generally free citizens",
+    "dplmc_mixture_serfs": "a mix of indebted laborers and free citizens",
+    "dplmc_usually_serfs": "mostly indebted laborers",
+    "dplmc_mostly_serfs": "heavily exploited laborers",
+    "dplmc_all_serfs": "almost all debt-bound laborers",
+    "dplmc_very_quantity": "a massive street-gang mob",
+    "dplmc_great_quantity": "a large wave of street hands",
+    "dplmc_good_quantity": "plenty of street hands",
+    "dplmc_mediocre_quality": "average street training",
+    "dplmc_good_quality": "solid combat training",
+    "dplmc_great_quality": "veteran hitman training",
+    "dplmc_very_quality": "elite teppodama (hit-squad) discipline",
+    "dplmc_very_laissez_faire": "wide-open black market",
+    "dplmc_quite_laissez_faire": "mostly open street commerce",
+    "dplmc_little_laissez_faire": "loosely regulated commerce",
+    "dplmc_neither_mercantilist_nor_laissez_faire": "balanced between syndicate monopoly and open trade",
+    "dplmc_little_mercantilist": "slightly syndicate-controlled",
+    "dplmc_quite_mercantilist": "heavily syndicate-monopolized",
+    "dplmc_very_mercantilist": "strictly monopolized turf economy",
+    "dplmc_your_highness": "Oyabun",
+    "dplmc_political_explanation_original_lord": "In this case, the stronghold should return to its original boss.",
+    "dplmc_hero_wpn_slot_lance": "Long Iron Pipes",
+    "dplmc_hero_wpn_slot_pikes": "Heavy Poles",
+    "dplmc_hero_wpn_slot_halberd": "Heavy Cleavers",
+}
+
+
+def modmerge(var_set):
+    strings = var_set["strings"]
+    for idx, st in enumerate(strings):
+        if st[0] in DPLMC_STRINGS_EN:
+            strings[idx] = (st[0], DPLMC_STRINGS_EN[st[0]])
