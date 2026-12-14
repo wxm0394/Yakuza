@@ -1,12 +1,14 @@
 # -*- coding: utf-8 -*-
 """
 yakuza_faces_skins.py - ModMerger hook on module_skins.py
-Replaces all 6 skins (man, woman, man_nude, woman_nude, undead, calfwoman):
-- Male skins (man, man_nude, undead): 14 East Asian / Japanese face materials
-  from Resource/H.O.T.D.Faces_New.brf + Native manface_asian1..3.
+Replaces all 6 skins (man, woman, man_nude, woman_nude, undead, calfwoman)
+with 100% East Asian / Japanese head meshes, face textures, and black hair:
+- Male skins (man, man_nude, undead): East Asian head mesh `east_head`
+  (with 28 morph frames + lod1..lod3 in Resource/yakuza_heads.brf) + 14 East
+  Asian male face materials (H.O.T.D.Faces_New.brf + Native manface_asian1..3).
 - Female skins (woman, woman_nude, calfwoman): Meio1493 high-detail East Asian
   head mesh `female_head_diaochan` + calibrated 28 face morph keys + 9 East
-  Asian female face materials `face_01..face_09` from Resource/yakuza_female_head.brf.
+  Asian female face materials `face_01..face_09` (Resource/yakuza_heads.brf).
 - Locks all hair color palettes to East Asian black / dark brown (Meio1493 S4 policy).
 """
 
@@ -64,7 +66,7 @@ DIAOCHAN_WOMAN_FACE_KEYS = [
     (280, 0, -1.0,  1.0, "Post-Edit"),
 ]
 
-# 9 East Asian / Japanese female faces (indices 0..8) from Resource/yakuza_female_head.brf
+# 9 East Asian / Japanese female faces (indices 0..8) from Resource/yakuza_heads.brf
 EAST_ASIAN_FEMALE_FACES = [
     ("face_01", 0xffe3e8ef, ["hair_blonde"], EAST_ASIAN_FEMALE_HAIR),
     ("face_02", 0xffe3e8ef, ["hair_blonde"], EAST_ASIAN_FEMALE_HAIR),
@@ -91,6 +93,7 @@ def modmerge(var_set):
         skin_name = skin[0]
         if skin_name in MALE_SKIN_NAMES:
             new_skin = list(skin)
+            new_skin[5] = "east_head"
             new_skin[11] = list(EAST_ASIAN_MALE_FACES)
             skins[idx] = tuple(new_skin)
         elif skin_name in FEMALE_SKIN_NAMES:
