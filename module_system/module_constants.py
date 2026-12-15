@@ -2718,3 +2718,12 @@ try:
 except:
     raise
 # modmerger_end
+
+# 1993 Osaka Expressway IC Ramp & Viking-style AI Highway Routing Slots
+slot_center_osaka_region    = 510  # 1..6 topological urban block separated by expressways
+slot_party_is_ic_ramp       = 511  # 1 for 32 IC ramp villages & 7 highway ports
+slot_party_hw_state         = 512  # 0=land, 1=to_origin_ramp, 2=on_expressway_to_dest_ramp
+slot_party_hw_final_dest    = 513  # saved final target center
+slot_party_hw_dest_ramp     = 514  # target IC ramp in destination region
+slot_party_hw_orig_icon     = 515  # saved land icon type (1=caravan, 2=lord)
+slot_party_hw_timer         = 516  # safety timeout counter (hours)

@@ -776,3 +776,6 @@ qstr_Mercenaries_&_Patrol|雇佣兵与中立巡逻队
 qstr_Manhunters_&_Vigilan|治安自警队 / 猎奴线
 qstr_Female_Troops|女兵线
 qstr_Outlaws_&_Street_Gan|陆地野怪与地下帮派
+qstr_Entered_Hanshin_Expr|已通过高速 IC 匝道驶入阪神高速！
+qstr_Exited_Hanshin_Expre|已从高速 IC 匝道驶离高速，车辆已停靠在匝道旁。
+qstr_Expressway_guardrail|【高速护栏管制】此处无下道匝道！请沿高速行驶至 32 个高速 IC 匝道村庄或 7 大高速港口下道。

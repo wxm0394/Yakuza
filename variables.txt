@@ -1913,3 +1913,4 @@ g_osaka_story_stage
 g_osaka_hit_squad_party
 g_player_renown
 g_osaka_diplomacy_init
+g_osaka_ic_ramps_initialized

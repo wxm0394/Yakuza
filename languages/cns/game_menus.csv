@@ -1048,3 +1048,5 @@ mno_ship_c|装甲重卡（10,000 日元）
 mno_ship_d|帮派面包车（8,000 日元）
 mno_buy_ship_leave|离开车行
 mno_camp_disembark|停车下高速（转为步行）
+mno_village_ic_enter_expressway|经由本 IC 匝道驶入阪神高速（驾驶车辆）。
+mno_village_ic_exit_expressway|从本 IC 匝道驶离阪神高速并停靠车辆。

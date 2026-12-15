@@ -14963,7 +14963,14 @@ scripts = [
   # INPUT: pos0 = disembark position
   # OUTPUT: none
   ("game_on_disembark",
-   [(jump_to_menu, "mnu_disembark"),
+   [
+     (call_script, "script_osaka_check_near_ic_ramp", "p_main_party", 12),
+     (try_begin),
+       (gt, reg0, 0),
+       (jump_to_menu, "mnu_disembark"),
+     (else_try),
+       (display_message, "@Expressway guardrail! You can only exit at one of the 32 IC ramp villages or 7 highway ports.", 0xFFFF6644),
+     (try_end),
   ]),
 
 

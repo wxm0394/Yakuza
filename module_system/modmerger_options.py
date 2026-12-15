@@ -44,6 +44,7 @@ mods_active = [
 	"rvr",
 	"yakuza_troops",
 	"yakuza_story",
+	"yakuza_ic_ramps",
 	"yakuza_nightlife",
 	"yakuza_balance",
 	"yakuza_diplomacy",
