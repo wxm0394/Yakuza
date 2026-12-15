@@ -51,9 +51,14 @@ yakuza_story_menus = [
         "osaka_1993_finale", 0,
         "NISHINARI BACK-ALLEY IZAKAYA -- LATE NIGHT^^Steam rises from a pot of oden as Aniki Kenji flips through the bloodstained Kurogane Finance Toichi ledger you seized from the hit squad. He tears out your family's promissory note and drops it into an ashtray, lighting it with a Zippo.^^'Clean work, {playername}. With Kurogane's ledger in our hands, your Yami-kin debt is wiped clean, and I liquidated their cash stash -- 5,000 yen is yours to start your own crew. Word is already spreading across Osaka. Before you walk out that door, tell me whose banner you want to build ties with first, and take one piece from my private locker.'",
         "none",
-        [],
         [
-            ("osaka_finale_yakuza", [], "Old-School Gokudo Path: Take a Yakuza Katana & build ties with Naniwa-kai (+10 relation).", [
+            (try_begin),
+                (neq, "$g_osaka_story_stage", 3),
+                (change_screen_return),
+            (try_end),
+        ],
+        [
+            ("osaka_finale_yakuza", [(eq, "$g_osaka_story_stage", 3)], "Old-School Gokudo Path: Take a Yakuza Katana & build ties with Naniwa-kai (+10 relation).", [
                 (assign, "$g_osaka_story_stage", 4),
                 (assign, "$g_yamikin_debt", 0),
                 (assign, "$g_yamikin_days_elapsed", 0),
@@ -68,7 +73,7 @@ yakuza_story_menus = [
                 (display_message, "@STORYLINE COMPLETE: Yami-kin debt cleared! +5,000 yen, +15 Renown, Yakuza Katana, Bubble Double-Breasted Suit, +10 Naniwa-kai relation.", 0xFF66FF66),
                 (change_screen_return),
             ]),
-            ("osaka_finale_syndicate", [], "Port Smuggler Path: Take a Glock 22 & build ties with Kobe Port Syndicate (+10 relation).", [
+            ("osaka_finale_syndicate", [(eq, "$g_osaka_story_stage", 3)], "Port Smuggler Path: Take a Glock 22 & build ties with Kobe Port Syndicate (+10 relation).", [
                 (assign, "$g_osaka_story_stage", 4),
                 (assign, "$g_yamikin_debt", 0),
                 (assign, "$g_yamikin_days_elapsed", 0),
@@ -84,7 +89,7 @@ yakuza_story_menus = [
                 (display_message, "@STORYLINE COMPLETE: Yami-kin debt cleared! +5,000 yen, +15 Renown, Glock 22 + ammo, Gangster Coat, +10 Kobe Port Syndicate relation.", 0xFF66FF66),
                 (change_screen_return),
             ]),
-            ("osaka_finale_police", [], "Marubo Informant Path: Take a SIG P229 & build ties with Osaka Prefectural Police (+10 relation).", [
+            ("osaka_finale_police", [(eq, "$g_osaka_story_stage", 3)], "Marubo Informant Path: Take a SIG P229 & build ties with Osaka Prefectural Police (+10 relation).", [
                 (assign, "$g_osaka_story_stage", 4),
                 (assign, "$g_yamikin_debt", 0),
                 (assign, "$g_yamikin_days_elapsed", 0),
@@ -100,7 +105,7 @@ yakuza_story_menus = [
                 (display_message, "@STORYLINE COMPLETE: Yami-kin debt cleared! +5,000 yen, +15 Renown, SIG P229 + ammo, Marubo Trenchcoat, +10 Osaka Police relation.", 0xFF66FF66),
                 (change_screen_return),
             ]),
-            ("osaka_finale_nishinari", [], "Kamagasaki Street Path: Take a Mossberg 930 & build ties with Nishinari Union (+10 relation).", [
+            ("osaka_finale_nishinari", [(eq, "$g_osaka_story_stage", 3)], "Kamagasaki Street Path: Take a Mossberg 930 & build ties with Nishinari Union (+10 relation).", [
                 (assign, "$g_osaka_story_stage", 4),
                 (assign, "$g_yamikin_debt", 0),
                 (assign, "$g_yamikin_days_elapsed", 0),
@@ -132,6 +137,12 @@ def modmerge(var_set):
         if m[0] == "town":
             opts = list(m[5])
             if not any(o[0] == "town_osaka_report_aniki" for o in opts):
-                opts.insert(0, town_osaka_report_option)
+                # CRITICAL: Never insert before index 9 (0..8 are hardcoded scene passage door targets!)
+                ins_pos = len(opts)
+                for oi, o in enumerate(opts):
+                    if o[0] == "castle_inspect":
+                        ins_pos = oi + 1
+                        break
+                opts.insert(ins_pos, town_osaka_report_option)
                 game_menus[idx] = (m[0], m[1], m[2], m[3], m[4], opts)
             break

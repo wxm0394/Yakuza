@@ -111,8 +111,9 @@ def modmerge(var_set):
             opts = list(ml[5])
             if not any(o[0] == "town_yamikin" for o in opts):
                 insert_pos = len(opts)
+                # CRITICAL: Insert after castle_inspect (index 8) to preserve scene passage indices 0..8
                 for oi, o in enumerate(opts):
-                    if o[0] == "town_tavern":
+                    if o[0] == "castle_inspect":
                         insert_pos = oi + 1
                         break
                 opts.insert(insert_pos, town_yamikin_option)

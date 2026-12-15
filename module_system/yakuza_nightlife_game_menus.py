@@ -191,12 +191,17 @@ def modmerge(var_set):
                 else:
                     new_opts.append(o)
             if not any(o[0] == "town_osaka_nightlife" for o in new_opts):
-                # Insert right after town_yamikin if present, else near top
-                ins_pos = 1
+                # CRITICAL: Insert after town_yamikin or castle_inspect (preserve scene passage indices 0..8)
+                ins_pos = len(new_opts)
                 for j, o in enumerate(new_opts):
                     if o[0] == "town_yamikin":
                         ins_pos = j + 1
                         break
+                if ins_pos == len(new_opts):
+                    for j, o in enumerate(new_opts):
+                        if o[0] == "castle_inspect":
+                            ins_pos = j + 1
+                            break
                 new_opts.insert(ins_pos, town_osaka_nightlife_option)
             game_menus[idx] = (m[0], m[1], m[2], m[3], m[4], new_opts)
             break
