@@ -124,4 +124,4 @@ pt_cstm_kingdom_player_8_1_reinforcements_a {!}cstm_kingdom_player_8_1_reinforce
 pt_cstm_kingdom_player_8_1_reinforcements_b {!}cstm_kingdom_player_8_1_reinforcements_b 0 0 1 0 1294 3 5 0 1295 3 5 0 -1 -1 -1 -1 
 pt_cstm_kingdom_player_8_1_reinforcements_c {!}cstm_kingdom_player_8_1_reinforcements_c 0 0 1 0 1296 2 3 0 1297 2 3 0 -1 -1 -1 -1 
 pt_yamikin_collectors Yami-kin_Debt_Collectors 562949953421321 0 2 312 88 4 8 0 54 3 6 0 92 2 4 0 -1 -1 -1 
-pt_kurogane_hit_squad Kurogane_Finance_Hit_Squad 844424930131977 0 2 312 50 4 6 0 54 3 4 0 88 3 4 0 53 2 3 0 -1 -1 
+pt_kurogane_hit_squad Kurogane_Finance_Hit_Squad 844424930131977 0 2 312 86 3 4 0 51 2 3 0 50 1 2 0 87 1 1 0 -1 -1 

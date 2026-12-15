@@ -6,10 +6,10 @@ from ID_map_icons import *
 
 yakuza_story_party_templates = [
     ("kurogane_hit_squad", "Kurogane Finance Hit Squad", icon_axeman|carries_goods(3), 0, "fac_outlaws", bandit_personality, [
-        ("trp_vaegir_footman", 4, 6),
-        ("trp_vaegir_veteran", 3, 4),
-        ("trp_rhodok_trained_spearman", 3, 4),
-        ("trp_vaegir_marksman", 2, 3),
+        ("trp_rhodok_tribesman", 3, 4),   # 银行催收员 (T1)
+        ("trp_vaegir_skirmisher", 2, 3),  # 暗巷混混 (T2)
+        ("trp_vaegir_footman", 1, 2),     # 浪速会若众 (T2)
+        ("trp_rhodok_spearman", 1, 1),    # 抵押物扣押保安 (T2)
     ]),
 ]
 

@@ -3,6 +3,7 @@
 from header_common import *
 from header_operations import *
 from header_parties import *
+from header_terrain_types import *
 from module_constants import *
 
 yakuza_story_simple_triggers = [
@@ -16,17 +17,22 @@ yakuza_story_simple_triggers = [
     (1.0, [
         (try_begin),
             # Stage 1: Recruit at least 8 street hands (total companions/soldiers in party >= 8)
+            # Only spawn land hit squad when player is NOT driving on the expressway (rt_water)
             (eq, "$g_osaka_story_stage", 1),
             (party_get_num_companions, ":num_men", "p_main_party"),
             (ge, ":num_men", 8),
+            (party_get_current_terrain, ":cur_terrain", "p_main_party"),
+            (neq, ":cur_terrain", rt_water),
+            (set_spawn_radius, 8),
+            (spawn_around_party, "p_main_party", "pt_kurogane_hit_squad"),
+            (assign, ":hit_squad", reg0),
+            (gt, ":hit_squad", 0),
+            (party_is_active, ":hit_squad"),
             (assign, "$g_osaka_story_stage", 2),
+            (assign, "$g_osaka_hit_squad_party", ":hit_squad"),
             (complete_quest, "qst_osaka_recruit_crew"),
             (add_xp_to_troop, 800, "trp_player"),
             (troop_add_gold, "trp_player", 1000),
-            # Spawn Kurogane Finance Hit Squad around player
-            (set_spawn_radius, 3),
-            (spawn_around_party, "p_main_party", "pt_kurogane_hit_squad"),
-            (assign, "$g_osaka_hit_squad_party", reg0),
             (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
             (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
             (setup_quest_text, "qst_osaka_hit_squad"),
