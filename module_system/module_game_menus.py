@@ -23137,11 +23137,41 @@ goods, and books will never be sold. ^^You can change some settings here freely.
   #Autotrade end  
 
  ]
+import re as _sv_re
 import header_scenes
 from template_tools import *
 from module_scenes import scenes
 
-sorted_scenes = sorted(scenes)
+# Exclude all scenes currently used in-game (active centers, battles, tutorials, etc.)
+# so Scene Viewer only lists unenabled/unused slots and any newly imported scenes.
+_SV_IN_USE_EXACT = set([
+  "conversation_scene", "dungeon", "tavern", "wedding", "water",
+  "multiplayer_maps_end", "quick_battle_maps_end", "sea_boarding_end",
+  "sea_1", "sea_2", "sea_3", "sea_4",
+])
+_SV_IN_USE_PREFIXES = (
+  "camp_scene", "enterprise_", "lair_", "meeting_scene_", "random_scene",
+  "sea_boarding_", "training_ground", "tutorial_", "quick_battle_scene_",
+)
+def _sv_is_in_use(scn_id):
+  if scn_id in _SV_IN_USE_EXACT:
+    return True
+  for pfx in _SV_IN_USE_PREFIXES:
+    if scn_id.startswith(pfx):
+      return True
+  m = _sv_re.match(r'^town_(\d+)_', scn_id)
+  if m and 1 <= int(m.group(1)) <= 23:
+    return True
+  m = _sv_re.match(r'^castle_(\d+)_', scn_id)
+  if m and 1 <= int(m.group(1)) <= 70:
+    return True
+  m = _sv_re.match(r'^village_(\d+)$', scn_id)
+  if m and 1 <= int(m.group(1)) <= 112:
+    return True
+  return False
+
+_unused_scenes = [s for s in scenes if not _sv_is_in_use(s[0])]
+sorted_scenes = sorted(_unused_scenes)
 for i in xrange(len(sorted_scenes)):
   current_scene = list(sorted_scenes[i])
   current_scene[1] = get_flags_from_bitmap(header_scenes, "sf_", current_scene[1])
