@@ -1,5 +1,5 @@
 map_icons_file version 1
-257
+261
 player 0 player 0.150000 17 0.150000 0.173000 0.000000 0
 
 
@@ -743,6 +743,18 @@ car_map_icon 0 prop_car_map_icon 0.150000 0 0.150000 0.173000 0.000000 0
 
 
 high_school_map_icon 1 high_school_map_icon 0.350000 0 0.000000 0.000000 0.000000 0
+
+
+osaka_hwy_lanes 1 osaka_hwy_lanes 1.000000 0 0.000000 0.000000 0.000000 0
+
+
+osaka_hwy_jcts 1 osaka_hwy_jcts 1.000000 0 0.000000 0.000000 0.000000 0
+
+
+osaka_bridge_ew 1 osaka_bridge_ew 1.000000 0 0.000000 0.000000 0.000000 0
+
+
+osaka_bridge_ns 1 osaka_bridge_ns 1.000000 0 0.000000 0.000000 0.000000 0
 
 
 three_zombies 0 three_zombies 0.150000 0 0.150000 0.173000 0.000000 0

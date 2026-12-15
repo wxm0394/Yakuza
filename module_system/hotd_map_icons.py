@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HOTD ModMerger: all original map icons."""
+"""HOTD ModMerger: all original modern city, vehicle & police map icons."""
 from header_map_icons import *
 
 new_map_icons = [
@@ -23,6 +23,10 @@ new_map_icons = [
     ('bus_map_icon', 1, 'prop_bus_map_icon', 0.35, 0, 0, 0, 0),
     ('car_map_icon', 0, 'prop_car_map_icon', 0.15, 0, 0.15, 0.173, 0),
     ('high_school_map_icon', 1, 'high_school_map_icon', 0.35, 0, 0, 0, 0),
+    ('osaka_hwy_lanes', 1, 'osaka_hwy_lanes', 1.0, 0, 0, 0, 0),
+    ('osaka_hwy_jcts', 1, 'osaka_hwy_jcts', 1.0, 0, 0, 0, 0),
+    ('osaka_bridge_ew', 1, 'osaka_bridge_ew', 1.0, 0, 0, 0, 0),
+    ('osaka_bridge_ns', 1, 'osaka_bridge_ns', 1.0, 0, 0, 0, 0),
     ('three_zombies', 0, 'three_zombies', 0.15, 0, 0.15, 0.173, 0),
     ('protesters', 0, 'protesters', 0.15, 0, 0.15, 0.173, 0),
     ('survivalists', 0, 'survivalists', 0.15, 0, 0.15, 0.173, 0),
@@ -40,4 +44,5 @@ def modmerge(var_set):
     existing = set(ic[0] for ic in icons)
     for ni in new_map_icons:
         if ni[0] not in existing:
-            icons.append(ni); existing.add(ni[0])
+            icons.append(ni)
+            existing.add(ni[0])
