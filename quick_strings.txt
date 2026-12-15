@@ -1,4 +1,4 @@
-4683
+4687
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4682,3 +4682,7 @@ qstr_{s1}_s_Tuned_Coupe {s1}'s_Tuned_Coupe
 qstr_{s1}_s_Armored_Truck {s1}'s_Armored_Truck
 qstr_{s1}_s_Gang_Van {s1}'s_Gang_Van
 qstr_Our_convoy:_{reg0}_ Our_convoy:_{reg0},_enemy_convoy:_{reg1}
+qstr_Mercenaries_&_Patrol Mercenaries_&_Patrols
+qstr_Manhunters_&_Vigilan Manhunters_&_Vigilantes
+qstr_Female_Troops Female_Troops
+qstr_Outlaws_&_Street_Gan Outlaws_&_Street_Gangs

@@ -157,16 +157,19 @@ scripts = [
   
 ("prsnt_culture_troop_tree",
  [(store_script_param_1, ":culture"),
-  (store_sub, ":num", ":culture", fac_culture_1), (val_mod, ":num", 6),
-  (store_add, ":slot",  ":num","mesh_pic_arms_swadian"),
-  (create_mesh_overlay, reg0, ":slot"),
-  (store_add, ":slot", ":num", "mesh_pic_swad"),
-  (create_mesh_overlay, reg1, ":slot"),
-  (position_set_x, pos1, 180),(position_set_y, pos1, 560),
-  (position_set_x, pos2, 500),(position_set_y, pos2, 25),      
-  (position_set_x, pos3, 500),(position_set_y, pos3, 500),
-  (overlay_set_position, reg0, pos1), (overlay_set_size, reg0, pos3),      
-  (overlay_set_position, reg1, pos2), (overlay_set_size, reg1, pos3),       
+  (try_begin),
+     (ge, ":culture", 0),
+     (store_sub, ":num", ":culture", fac_culture_1), (val_mod, ":num", 6),
+     (store_add, ":slot",  ":num","mesh_pic_arms_swadian"),
+     (create_mesh_overlay, reg0, ":slot"),
+     (store_add, ":slot", ":num", "mesh_pic_swad"),
+     (create_mesh_overlay, reg1, ":slot"),
+     (position_set_x, pos1, 180),(position_set_y, pos1, 560),
+     (position_set_x, pos2, 500),(position_set_y, pos2, 25),
+     (position_set_x, pos3, 500),(position_set_y, pos3, 500),
+     (overlay_set_position, reg0, pos1), (overlay_set_size, reg0, pos3),
+     (overlay_set_position, reg1, pos2), (overlay_set_size, reg1, pos3),
+  (try_end),
   (try_for_range, ":slot", 0, 100),
      (troop_set_slot, "trp_temp_array_a", ":slot", 0),
      (troop_set_slot, "trp_temp_array_b", ":slot", 0),
@@ -179,12 +182,40 @@ scripts = [
      (store_add, ":num3", ":slot", 300),
      (troop_set_slot, "trp_temp_array_c", ":num3", 0),
   (try_end),
-  #try-else block here to get 'troop-no' (or above) for non-kingdom trees
-  (faction_get_slot, ":troop_no", ":culture", slot_faction_tier_1_troop),
-  # lowest troop tiers initialization BEGIN 
-  (troop_set_slot, "trp_temp_array_a", 0, 1),           # Number of Lowest Tier Troop
-  (troop_set_slot, "trp_temp_array_a", 1, 1),           # 1 for 1st troop
-  (troop_set_slot, "trp_temp_array_b", 1, ":troop_no"), # 1st troop id
+  # lowest troop tiers initialization BEGIN (supports kingdom + neutral/manhunter/female/outlaw trees)
+  (try_begin),
+     (ge, ":culture", 0),
+     (faction_get_slot, ":troop_no", ":culture", slot_faction_tier_1_troop),
+     (troop_set_slot, "trp_temp_array_a", 0, 1),
+     (troop_set_slot, "trp_temp_array_a", 1, 1),
+     (troop_set_slot, "trp_temp_array_b", 1, ":troop_no"),
+  (else_try),
+     (eq, ":culture", -1), # Mercenaries & Neutral Patrols
+     (troop_set_slot, "trp_temp_array_a", 0, 4),
+     (troop_set_slot, "trp_temp_array_a", 1, 1), (troop_set_slot, "trp_temp_array_b", 1, "trp_watchman"),
+     (troop_set_slot, "trp_temp_array_a", 2, 1), (troop_set_slot, "trp_temp_array_b", 2, "trp_farmer"),
+     (troop_set_slot, "trp_temp_array_a", 3, 1), (troop_set_slot, "trp_temp_array_b", 3, "trp_townsman"),
+     (troop_set_slot, "trp_temp_array_a", 4, 1), (troop_set_slot, "trp_temp_array_b", 4, "trp_caravan_guard"),
+  (else_try),
+     (eq, ":culture", -2), # Manhunters / Vigilante Patrols
+     (troop_set_slot, "trp_temp_array_a", 0, 1),
+     (troop_set_slot, "trp_temp_array_a", 1, 1), (troop_set_slot, "trp_temp_array_b", 1, "trp_manhunter"),
+  (else_try),
+     (eq, ":culture", -3), # Female Troops
+     (troop_set_slot, "trp_temp_array_a", 0, 1),
+     (troop_set_slot, "trp_temp_array_a", 1, 1), (troop_set_slot, "trp_temp_array_b", 1, "trp_peasant_woman"),
+  (else_try),
+     (eq, ":culture", -4), # Outlaws & Land Street Gangs
+     (troop_set_slot, "trp_temp_array_a", 0, 8),
+     (troop_set_slot, "trp_temp_array_a", 1, 1), (troop_set_slot, "trp_temp_array_b", 1, "trp_looter"),
+     (troop_set_slot, "trp_temp_array_a", 2, 1), (troop_set_slot, "trp_temp_array_b", 2, "trp_bandit"),
+     (troop_set_slot, "trp_temp_array_a", 3, 1), (troop_set_slot, "trp_temp_array_b", 3, "trp_forest_bandit"),
+     (troop_set_slot, "trp_temp_array_a", 4, 1), (troop_set_slot, "trp_temp_array_b", 4, "trp_mountain_bandit"),
+     (troop_set_slot, "trp_temp_array_a", 5, 1), (troop_set_slot, "trp_temp_array_b", 5, "trp_steppe_bandit"),
+     (troop_set_slot, "trp_temp_array_a", 6, 1), (troop_set_slot, "trp_temp_array_b", 6, "trp_taiga_bandit"),
+     (troop_set_slot, "trp_temp_array_a", 7, 1), (troop_set_slot, "trp_temp_array_b", 7, "trp_desert_bandit"),
+     (troop_set_slot, "trp_temp_array_a", 8, 1), (troop_set_slot, "trp_temp_array_b", 8, "trp_sea_raider"),
+  (try_end),
   # lowest troop tiers initialization END 
   (assign, ":max_tier", 0), (assign, ":no_tier", 0),
   ## Calculates number of tiers--":max_tiers" and number of branches (more or less)
