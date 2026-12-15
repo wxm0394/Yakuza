@@ -779,3 +779,4 @@ qstr_Outlaws_&_Street_Gan|陆地野怪与地下帮派
 qstr_Entered_Hanshin_Expr|已通过高速 IC 匝道驶入阪神高速！
 qstr_Exited_Hanshin_Expre|已从高速 IC 匝道驶离高速，车辆已停靠在匝道旁。
 qstr_Expressway_guardrail|【高速护栏管制】此处无下道匝道！请沿高速行驶至 32 个高速 IC 匝道村庄或 7 大高速港口下道。
+qstr_Scene_Viewer:_Press_|场景查看器：按 Tab 键返回场景列表（开启编辑模式后可按 Ctrl+E 编辑场景）

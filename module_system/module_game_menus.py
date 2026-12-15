@@ -629,8 +629,9 @@ game_menus = [
         (jump_to_scene,"scn_tutorial_training_ground"),
         (change_screen_mission),
         ]),
-      ("choose_scene",[],"Scene Chooser",
-   [(jump_to_menu, "mnu_choose_scenes_0"),]
+      ("choose_scene",[],"Scene Viewer",
+   [(assign, "$g_scene_viewer_in_game", 0),
+    (jump_to_menu, "mnu_choose_scenes_0"),]
 ),
 
       ("go_back_dot",
@@ -23152,8 +23153,17 @@ choose_scene_template = Game_Menu_Template(
   optn_id="choose_scene_",
   optn_text="{list_item[0]}{list_item[1]}",
   optn_consq = [
+    (set_jump_mission, "mt_scene_viewer"),
     (jump_to_scene, "scn_{list_item[0]}"),
     (change_screen_mission)
+  ],
+  back_consq = [
+    (try_begin),
+      (eq, "$g_scene_viewer_in_game", 1),
+      (jump_to_menu, "mnu_reports"),
+    (else_try),
+      (change_screen_quit),
+    (try_end),
   ]
 )
 

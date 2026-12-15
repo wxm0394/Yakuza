@@ -2431,4 +2431,7 @@ def modmerge(var_set):
     for d in delete_menu_ids:
         if d in menus_dict:
             del menus_dict[d]
-    var_set["game_menus"][:] = [menus_dict[name] for name in target_menus_order if name in menus_dict]
+    ordered = [menus_dict[name] for name in target_menus_order if name in menus_dict]
+    seen = set(target_menus_order)
+    extra = [menus_dict[m[0]] for m in menus if m[0] not in seen and m[0] in menus_dict]
+    var_set["game_menus"][:] = ordered + extra

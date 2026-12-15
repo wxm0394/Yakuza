@@ -1,4 +1,4 @@
-4690
+4691
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4689,3 +4689,4 @@ qstr_Outlaws_&_Street_Gan Outlaws_&_Street_Gangs
 qstr_Entered_Hanshin_Expr Entered_Hanshin_Expressway_via_IC_Ramp!
 qstr_Exited_Hanshin_Expre Exited_Hanshin_Expressway_at_IC_Ramp._Vehicle_parked_at_ramp_shoulder.
 qstr_Expressway_guardrail Expressway_guardrail!_You_can_only_exit_at_one_of_the_32_IC_ramp_villages_or_7_highway_ports.
+qstr_Scene_Viewer:_Press_ Scene_Viewer:_Press_Tab_to_return_to_the_scene_list_(Ctrl+E_for_Edit_Mode).

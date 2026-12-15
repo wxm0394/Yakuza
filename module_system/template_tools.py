@@ -18,7 +18,8 @@ class Game_Menu_Template(object):
   """
   
   def __init__(self, id="", flags=0, text="", mesh="none",opers=[],
-               optn_id="", optn_cond=[], optn_text="", optn_consq=[]):
+               optn_id="", optn_cond=[], optn_text="", optn_consq=[],
+               back_consq=None):
     """See the documentation of module_game_menus"""
     self.id = id
     self.flags = flags
@@ -29,6 +30,7 @@ class Game_Menu_Template(object):
     self.optn_cond = optn_cond
     self.optn_text = optn_text
     self.optn_consq = optn_consq
+    self.back_consq = back_consq
   
   def generate_menus(self, input_list, pagelen=13):
     """
@@ -81,7 +83,7 @@ class Game_Menu_Template(object):
       
       optns.append(
         ("back",[],"Go back.",
-          [(change_screen_quit)]
+          self.back_consq if self.back_consq is not None else [(change_screen_quit)]
         )
       )  
       if next_page < len(input_list):
