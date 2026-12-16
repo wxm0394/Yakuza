@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
-"""1993 Osaka Items ModMerger: delist medieval/black-powder gear from Osaka shops & Japanize remaining trade goods."""
+"""1993 Osaka Items ModMerger: delist medieval/black-powder gear, Japanize trade goods, and add storyline quest items."""
 from header_items import *
+from header_item_modifiers import *
 import hotd_items, gf_items, rvr_items
 
 # 1. Remaining medieval trade goods -> 1993 post-bubble Japanese commodities
@@ -33,6 +34,12 @@ GOG_KEEP_MERCH = set([
     "knife", "butchering_knife", "cleaver", "hammer", "brick", "plank",
     "iron_staff", "madhat", "bigsawblade",
 ])
+
+# 4. Storyline quest items (non-merchandise, unique)
+YAKUZA_QUEST_ITEMS = [
+    ["kurogane_ledger", "Kurogane Finance Toichi Ledger", [("book_b", 0)],
+     itp_type_goods|itp_unique, 0, 1, weight(1)|abundance(0), 0],
+]
 
 
 def _collect_pack_ids():
@@ -73,3 +80,14 @@ def modmerge(var_set):
 
         if changed:
             items[idx] = tuple(it_list) if isinstance(it, tuple) else it_list
+
+    # Append storyline quest items right before items_end
+    existing_ids = set(it[0] for it in items)
+    insert_idx = len(items)
+    for idx, it in enumerate(items):
+        if it[0] == "items_end":
+            insert_idx = idx
+            break
+    to_add = [it for it in YAKUZA_QUEST_ITEMS if it[0] not in existing_ids]
+    if to_add:
+        items[insert_idx:insert_idx] = to_add

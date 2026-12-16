@@ -1,5 +1,5 @@
 itemsfile version 3
-1664
+1665
  itm_no_item INVALID_ITEM INVALID_ITEM 1  invalid_item 0  12582914 9223388529554358287 3 0 1.500000 100 0 0 0 0 0 103 0 90 0 522 528
  0
 0
@@ -7037,6 +7037,10 @@ itemsfile version 3
 0
 
  itm_world_figure World_Figure World_Figure 1  rvr_world_piece_police_01 0  65537 0 400 110595670016 0.000000 70 0 6 0 0 80 41 41 10 0 17 0
+ 0
+0
+
+ itm_kurogane_ledger Kurogane_Finance_Toichi_Ledger Kurogane_Finance_Toichi_Ledger 1  book_b 0  4107 0 1 0 1.000000 100 0 0 0 0 0 0 0 0 0 0 0
  0
 0
 

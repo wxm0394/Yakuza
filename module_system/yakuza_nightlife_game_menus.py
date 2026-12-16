@@ -4,6 +4,7 @@ from header_common import *
 from header_game_menus import *
 from header_operations import *
 from module_constants import *
+from yakuza_menu_util import inject_town_menu_option
 
 # Party slots 465 & 466 (free slots above 460..464)
 # slot_town_mikajime_status:
@@ -373,30 +374,10 @@ def modmerge(var_set):
         if m[0] not in existing:
             game_menus.append(m)
 
-    # Inject town_osaka_nightlife and modernize town_brothel label in mnu_town
-    for idx, m in enumerate(game_menus):
-        if m[0] == "town":
-            opts = list(m[5])
-            new_opts = []
-            for o in opts:
-                if o[0] == "town_brothel":
-                    o_list = list(o)
-                    o_list[2] = "Enter your Private Cabaret & Tobita Ryotei Room."
-                    new_opts.append(tuple(o_list))
-                else:
-                    new_opts.append(o)
-            if not any(o[0] == "town_osaka_nightlife" for o in new_opts):
-                # CRITICAL: Insert after town_yamikin or castle_inspect (preserve scene passage indices 0..8)
-                ins_pos = len(new_opts)
-                for j, o in enumerate(new_opts):
-                    if o[0] == "town_yamikin":
-                        ins_pos = j + 1
-                        break
-                if ins_pos == len(new_opts):
-                    for j, o in enumerate(new_opts):
-                        if o[0] == "castle_inspect":
-                            ins_pos = j + 1
-                            break
-                new_opts.insert(ins_pos, town_osaka_nightlife_option)
-            game_menus[idx] = (m[0], m[1], m[2], m[3], m[4], new_opts)
-            break
+    # Inject town_osaka_nightlife and modernize town_brothel label using shared passage-safe helper
+    inject_town_menu_option(
+        game_menus,
+        town_osaka_nightlife_option,
+        after_ids=("town_yamikin", "castle_inspect"),
+        rename_options={"town_brothel": "Enter your Private Cabaret & Tobita Ryotei Room."},
+    )

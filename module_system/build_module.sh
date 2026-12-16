@@ -1,35 +1,30 @@
-set -e
-python process_init.py
-python process_global_variables.py
-python process_strings.py
-python process_skills.py
-python process_music.py
-python process_animations.py
-python process_meshes.py
-python process_sounds.py
-python process_skins.py
-python process_map_icons.py
-python process_factions.py
-python process_items.py
-python process_scenes.py
-python process_troops.py
-python process_particle_sys.py
-python process_scene_props.py
-python process_tableau_materials.py
-python process_presentations.py
-python process_party_tmps.py
-python process_parties.py
-python process_quests.py
-python process_info_pages.py
-python process_scripts.py
-python process_mission_tmps.py
-python process_game_menus.py
-python process_simple_triggers.py
-python process_dialogs.py
-python process_global_variables_unused.py
-python process_postfx.py
-rm *.pyc
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Warband Module System / W.R.E.C.K. requires Python 2.7 (PyPy2 or CPython 2.7).
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+cd "$SCRIPT_DIR"
+
+PY2_BIN=""
+for cand in "${PY2:-}" /tmp/pypy2/bin/pypy pypy pypy2 python2 python2.7 python; do
+    [ -z "$cand" ] && continue
+    if command -v "$cand" >/dev/null 2>&1; then
+        if "$cand" -c 'import sys; sys.exit(0 if sys.version_info[0] == 2 else 1)' 2>/dev/null; then
+            PY2_BIN="$cand"
+            break
+        fi
+    fi
+done
+
+if [ -z "$PY2_BIN" ]; then
+    echo "ERROR: Python 2.7 (pypy2 or python2) is required to compile Warband module_system." >&2
+    echo "Hint: install pypy2.7 or python2, or pass PY2=/path/to/pypy ./build_module.sh" >&2
+    exit 1
+fi
+
+echo "Using Python 2 interpreter: $PY2_BIN ($("$PY2_BIN" --version 2>&1 | head -n 1))"
+"$PY2_BIN" compile.py
+rm -f *.pyc
 echo
-echo ______________________________
-echo
-echo Script processing has ended.
+echo "______________________________"
+echo "Module compilation finished."

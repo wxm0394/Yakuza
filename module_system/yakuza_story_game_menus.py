@@ -1,14 +1,16 @@
 # -*- coding: utf-8 -*-
-"""1993 Post-Bubble Osaka Opening Storyline: opening & finale game menus."""
+"""1993 Post-Bubble Osaka Opening Storyline: opening, battle settlement hooks, and finale game menus."""
 from header_common import *
 from header_game_menus import *
 from header_operations import *
 from module_constants import *
+from yakuza_menu_util import inject_town_menu_option
 
 town_osaka_report_option = (
     "town_osaka_report_aniki",
     [
         (eq, "$g_osaka_story_stage", 3),
+        (player_has_item, "itm_kurogane_ledger"),
         (party_slot_eq, "$current_town", slot_party_type, spt_town),
     ],
     "Meet Aniki Kenji at the back-alley izakaya (Deliver the Kurogane Ledger).",
@@ -16,6 +18,30 @@ town_osaka_report_option = (
         (jump_to_menu, "mnu_osaka_1993_finale"),
     ],
 )
+
+STORY_VICTORY_HOOK = [
+    (try_begin),
+        (eq, "$g_osaka_hit_squad_engaged", 1),
+        (assign, "$g_osaka_hit_squad_engaged", 0),
+        (eq, "$g_osaka_story_stage", 2),
+        (assign, "$g_osaka_story_stage", 3),
+        (assign, "$g_osaka_hit_squad_party", 0),
+        (troop_add_item, "trp_player", "itm_kurogane_ledger", 0),
+        (complete_quest, "qst_osaka_hit_squad"),
+        (add_xp_to_troop, 2000, "trp_player"),
+        (setup_quest_text, "qst_osaka_report_aniki"),
+        (start_quest, "qst_osaka_report_aniki"),
+        (display_message, "@OSAKA 1993: Kurogane Hit Squad eliminated! (+2,000 XP). You seized the Kurogane Toichi Ledger -- enter any town to meet Aniki Kenji!", 0xFF66FF66),
+    (try_end),
+]
+
+STORY_DEFEAT_HOOK = [
+    (try_begin),
+        (eq, "$g_osaka_hit_squad_engaged", 1),
+        (assign, "$g_osaka_hit_squad_engaged", 0),
+        (display_message, "@OSAKA 1993: Kurogane's Hit Squad beat you back. Regroup and finish them to seize the Toichi Ledger!", 0xFFFF6666),
+    (try_end),
+]
 
 yakuza_story_menus = [
     (
@@ -53,72 +79,30 @@ yakuza_story_menus = [
         "none",
         [
             (try_begin),
-                (neq, "$g_osaka_story_stage", 3),
+                (this_or_next|neq, "$g_osaka_story_stage", 3),
+                (neg|player_has_item, "itm_kurogane_ledger"),
                 (change_screen_return),
             (try_end),
+            (str_store_faction_name, s11, "fac_kingdom_2"),
+            (str_store_faction_name, s12, "fac_kingdom_6"),
+            (str_store_faction_name, s13, "fac_kingdom_1"),
+            (str_store_faction_name, s14, "fac_kingdom_3"),
         ],
         [
-            ("osaka_finale_yakuza", [(eq, "$g_osaka_story_stage", 3)], "Old-School Gokudo Path: Take a Yakuza Katana & build ties with Naniwa-kai (+10 relation).", [
-                (assign, "$g_osaka_story_stage", 4),
-                (assign, "$g_yamikin_debt", 0),
-                (assign, "$g_yamikin_days_elapsed", 0),
-                (assign, "$g_yamikin_overdue", 0),
-                (troop_add_gold, "trp_player", 5000),
-                (troop_add_item, "trp_player", "itm_yakuzakatana", 0),
-                (troop_add_item, "trp_player", "itm_bubble_double_suit", 0),
-                (call_script, "script_change_player_relation_with_faction", "fac_kingdom_2", 10),
-                (call_script, "script_change_troop_renown", "trp_player", 15),
-                (complete_quest, "qst_osaka_report_aniki"),
-                (complete_quest, "qst_osaka_bubble_trouble"),
-                (display_message, "@STORYLINE COMPLETE: Yami-kin debt cleared! +5,000 yen, +15 Renown, Yakuza Katana, Bubble Double-Breasted Suit, +10 Naniwa-kai relation.", 0xFF66FF66),
+            ("osaka_finale_yakuza", [(eq, "$g_osaka_story_stage", 3), (player_has_item, "itm_kurogane_ledger")], "Old-School Gokudo Path: Take a Yakuza Katana & build ties with {s11} (+10 relation).", [
+                (call_script, "script_osaka_finish_story", "fac_kingdom_2", "itm_yakuzakatana", 0, "itm_bubble_double_suit"),
                 (change_screen_return),
             ]),
-            ("osaka_finale_syndicate", [(eq, "$g_osaka_story_stage", 3)], "Port Smuggler Path: Take a Glock 22 & build ties with Kobe Port Syndicate (+10 relation).", [
-                (assign, "$g_osaka_story_stage", 4),
-                (assign, "$g_yamikin_debt", 0),
-                (assign, "$g_yamikin_days_elapsed", 0),
-                (assign, "$g_yamikin_overdue", 0),
-                (troop_add_gold, "trp_player", 5000),
-                (troop_add_item, "trp_player", "itm_glock", 0),
-                (troop_add_item, "trp_player", "itm_cartridges_10", 0),
-                (troop_add_item, "trp_player", "itm_coat_gangster", 0),
-                (call_script, "script_change_player_relation_with_faction", "fac_kingdom_6", 10),
-                (call_script, "script_change_troop_renown", "trp_player", 15),
-                (complete_quest, "qst_osaka_report_aniki"),
-                (complete_quest, "qst_osaka_bubble_trouble"),
-                (display_message, "@STORYLINE COMPLETE: Yami-kin debt cleared! +5,000 yen, +15 Renown, Glock 22 + ammo, Gangster Coat, +10 Kobe Port Syndicate relation.", 0xFF66FF66),
+            ("osaka_finale_syndicate", [(eq, "$g_osaka_story_stage", 3), (player_has_item, "itm_kurogane_ledger")], "Port Smuggler Path: Take a Glock 22 & build ties with {s12} (+10 relation).", [
+                (call_script, "script_osaka_finish_story", "fac_kingdom_6", "itm_glock", "itm_cartridges_10", "itm_coat_gangster"),
                 (change_screen_return),
             ]),
-            ("osaka_finale_police", [(eq, "$g_osaka_story_stage", 3)], "Marubo Informant Path: Take a SIG P229 & build ties with Osaka Prefectural Police (+10 relation).", [
-                (assign, "$g_osaka_story_stage", 4),
-                (assign, "$g_yamikin_debt", 0),
-                (assign, "$g_yamikin_days_elapsed", 0),
-                (assign, "$g_yamikin_overdue", 0),
-                (troop_add_gold, "trp_player", 5000),
-                (troop_add_item, "trp_player", "itm_sigsauer", 0),
-                (troop_add_item, "trp_player", "itm_cartridges_10", 0),
-                (troop_add_item, "trp_player", "itm_marubo_trench", 0),
-                (call_script, "script_change_player_relation_with_faction", "fac_kingdom_1", 10),
-                (call_script, "script_change_troop_renown", "trp_player", 15),
-                (complete_quest, "qst_osaka_report_aniki"),
-                (complete_quest, "qst_osaka_bubble_trouble"),
-                (display_message, "@STORYLINE COMPLETE: Yami-kin debt cleared! +5,000 yen, +15 Renown, SIG P229 + ammo, Marubo Trenchcoat, +10 Osaka Police relation.", 0xFF66FF66),
+            ("osaka_finale_police", [(eq, "$g_osaka_story_stage", 3), (player_has_item, "itm_kurogane_ledger")], "Marubo Informant Path: Take a SIG P229 & build ties with {s13} (+10 relation).", [
+                (call_script, "script_osaka_finish_story", "fac_kingdom_1", "itm_sigsauer", "itm_cartridges_10", "itm_marubo_trench"),
                 (change_screen_return),
             ]),
-            ("osaka_finale_nishinari", [(eq, "$g_osaka_story_stage", 3)], "Kamagasaki Street Path: Take a Mossberg 930 & build ties with Nishinari Union (+10 relation).", [
-                (assign, "$g_osaka_story_stage", 4),
-                (assign, "$g_yamikin_debt", 0),
-                (assign, "$g_yamikin_days_elapsed", 0),
-                (assign, "$g_yamikin_overdue", 0),
-                (troop_add_gold, "trp_player", 5000),
-                (troop_add_item, "trp_player", "itm_mossberg930", 0),
-                (troop_add_item, "trp_player", "itm_cartridges_10", 0),
-                (troop_add_item, "trp_player", "itm_dokajan_jacket", 0),
-                (call_script, "script_change_player_relation_with_faction", "fac_kingdom_3", 10),
-                (call_script, "script_change_troop_renown", "trp_player", 15),
-                (complete_quest, "qst_osaka_report_aniki"),
-                (complete_quest, "qst_osaka_bubble_trouble"),
-                (display_message, "@STORYLINE COMPLETE: Yami-kin debt cleared! +5,000 yen, +15 Renown, Mossberg 930 + ammo, Dokajan Jacket, +10 Nishinari Union relation.", 0xFF66FF66),
+            ("osaka_finale_nishinari", [(eq, "$g_osaka_story_stage", 3), (player_has_item, "itm_kurogane_ledger")], "Kamagasaki Street Path: Take a Mossberg 930 & build ties with {s14} (+10 relation).", [
+                (call_script, "script_osaka_finish_story", "fac_kingdom_3", "itm_mossberg930", "itm_cartridges_10", "itm_dokajan_jacket"),
                 (change_screen_return),
             ]),
         ]
@@ -132,17 +116,15 @@ def modmerge(var_set):
     for m in yakuza_story_menus:
         if m[0] not in existing_menus:
             game_menus.append(m)
-    # Inject report-back option into the main town menu
+
+    # Inject report-back option into mnu_town using shared passage-safe helper
+    inject_town_menu_option(game_menus, town_osaka_report_option, after_ids=("castle_inspect",))
+
+    # Hook total_victory / total_defeat so ledger is only awarded on player victory over hit squad
     for idx, m in enumerate(game_menus):
-        if m[0] == "town":
-            opts = list(m[5])
-            if not any(o[0] == "town_osaka_report_aniki" for o in opts):
-                # CRITICAL: Never insert before index 9 (0..8 are hardcoded scene passage door targets!)
-                ins_pos = len(opts)
-                for oi, o in enumerate(opts):
-                    if o[0] == "castle_inspect":
-                        ins_pos = oi + 1
-                        break
-                opts.insert(ins_pos, town_osaka_report_option)
-                game_menus[idx] = (m[0], m[1], m[2], m[3], m[4], opts)
-            break
+        if m[0] == "total_victory":
+            ops = list(m[4]) + STORY_VICTORY_HOOK
+            game_menus[idx] = (m[0], m[1], m[2], m[3], ops, m[5])
+        elif m[0] == "total_defeat":
+            ops = list(m[4]) + STORY_DEFEAT_HOOK
+            game_menus[idx] = (m[0], m[1], m[2], m[3], ops, m[5])

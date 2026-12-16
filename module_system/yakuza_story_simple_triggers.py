@@ -13,14 +13,14 @@ yakuza_story_simple_triggers = [
         (jump_to_menu, "mnu_osaka_1993_opening"),
     ]),
 
-    # Step 1 -> Step 2 -> Step 3 progression check every 1 hour
+    # Step 1 -> Step 2 progression & Stage 2 hit squad persistence every 1 hour
     (1.0, [
         (try_begin),
-            # Stage 1: Recruit at least 8 street hands (total companions/soldiers in party >= 8)
+            # Stage 1: Recruit at least 8 street hands (party_get_num_companions includes player, so >= 9)
             # Only spawn land hit squad when player is NOT driving on the expressway (rt_water)
             (eq, "$g_osaka_story_stage", 1),
             (party_get_num_companions, ":num_men", "p_main_party"),
-            (ge, ":num_men", 8),
+            (ge, ":num_men", 9),
             (party_get_current_terrain, ":cur_terrain", "p_main_party"),
             (neq, ":cur_terrain", rt_water),
             (set_spawn_radius, 8),
@@ -30,6 +30,7 @@ yakuza_story_simple_triggers = [
             (party_is_active, ":hit_squad"),
             (assign, "$g_osaka_story_stage", 2),
             (assign, "$g_osaka_hit_squad_party", ":hit_squad"),
+            (assign, "$g_osaka_hit_squad_engaged", 0),
             (complete_quest, "qst_osaka_recruit_crew"),
             (add_xp_to_troop, 800, "trp_player"),
             (troop_add_gold, "trp_player", 1000),
@@ -39,7 +40,9 @@ yakuza_story_simple_triggers = [
             (start_quest, "qst_osaka_hit_squad"),
             (display_message, "@OSAKA 1993: Crew assembled! (+800 XP, +1,000 yen). ALERT: Kurogane Finance Hit Squad has spotted you on the road!", 0xFFFF5555),
         (else_try),
-            # Stage 2: Keep hit squad hunting player; once wiped out, advance to Stage 3 (Report to Aniki Kenji)
+            # Stage 2: Keep hit squad hunting player.
+            # Victory & ledger drop are handled strictly in total_victory (yakuza_story_game_menus.py).
+            # If the hit squad disappears via a third party (lords/bandits/cleanup), respawn a replacement on land so the quest never stalls or auto-completes.
             (eq, "$g_osaka_story_stage", 2),
             (try_begin),
                 (gt, "$g_osaka_hit_squad_party", 0),
@@ -47,13 +50,18 @@ yakuza_story_simple_triggers = [
                 (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
                 (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
             (else_try),
-                (assign, "$g_osaka_story_stage", 3),
-                (assign, "$g_osaka_hit_squad_party", 0),
-                (complete_quest, "qst_osaka_hit_squad"),
-                (add_xp_to_troop, 2000, "trp_player"),
-                (setup_quest_text, "qst_osaka_report_aniki"),
-                (start_quest, "qst_osaka_report_aniki"),
-                (display_message, "@OSAKA 1993: Kurogane Hit Squad eliminated! (+2,000 XP). You seized the Toichi Debt Ledger -- enter any town to meet Aniki Kenji!", 0xFF66FF66),
+                (party_get_current_terrain, ":cur_terrain", "p_main_party"),
+                (neq, ":cur_terrain", rt_water),
+                (set_spawn_radius, 10),
+                (spawn_around_party, "p_main_party", "pt_kurogane_hit_squad"),
+                (assign, ":hit_squad", reg0),
+                (gt, ":hit_squad", 0),
+                (party_is_active, ":hit_squad"),
+                (assign, "$g_osaka_hit_squad_party", ":hit_squad"),
+                (assign, "$g_osaka_hit_squad_engaged", 0),
+                (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
+                (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
+                (display_message, "@OSAKA 1993: Kurogane Finance dispatched a replacement Hit Squad carrying the Toichi Ledger!", 0xFFFF6666),
             (try_end),
         (try_end),
     ]),

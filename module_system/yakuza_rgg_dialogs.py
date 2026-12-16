@@ -8,6 +8,8 @@ from module_constants import *
 yakuza_rgg_dialogs = [
     # --- Mr. Shakedown ---
     [anyone, "start", [
+        (eq, "$g_talk_troop_faction", "fac_outlaws"),
+        (gt, "$g_encountered_party", 0),
         (eq, "$g_encountered_party_template", "pt_mr_shakedown"),
         (try_begin),
             (le, "$g_shakedown_bank", 0),
@@ -45,6 +47,8 @@ yakuza_rgg_dialogs = [
 
     # --- Amon Clan ---
     [anyone, "start", [
+        (eq, "$g_talk_troop_faction", "fac_outlaws"),
+        (gt, "$g_encountered_party", 0),
         (eq, "$g_encountered_party_template", "pt_amon_clan"),
     ], "I am Jo Amon of the Amon Clan. Word across Osaka says you're the strongest fighter on the streets. Survive our ambush and 50,000 yen plus the Amon trophy is yours.", "rgg_amon_meet", []],
 
@@ -64,9 +68,11 @@ yakuza_rgg_dialogs = [
 
 def modmerge(var_set):
     dialogs = var_set["dialogs"]
-    insert_idx = 0
+    insert_idx = None
     for idx, d in enumerate(dialogs):
         if len(d) >= 5 and d[1] == "start" and d[4] == "bandit_meet":
             insert_idx = idx
             break
+    if insert_idx is None:
+        raise RuntimeError("yakuza_rgg_dialogs: anchor dialog 'start' -> 'bandit_meet' not found!")
     dialogs[insert_idx:insert_idx] = yakuza_rgg_dialogs

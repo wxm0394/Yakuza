@@ -4,6 +4,7 @@ from header_common import *
 from header_game_menus import *
 from header_operations import *
 from module_constants import *
+from yakuza_menu_util import inject_town_menu_option
 
 town_yamikin_option = (
     "town_yamikin",
@@ -101,24 +102,11 @@ yamikin_office_menu = (
     ],
 )
 
+
 def modmerge(var_set):
     menus = var_set["game_menus"]
     existing = set(m[0] for m in menus)
-    # Inject town_yamikin into mnu_town right after town_tavern
-    for idx, m in enumerate(menus):
-        if m[0] == "town":
-            ml = list(m)
-            opts = list(ml[5])
-            if not any(o[0] == "town_yamikin" for o in opts):
-                insert_pos = len(opts)
-                # CRITICAL: Insert after castle_inspect (index 8) to preserve scene passage indices 0..8
-                for oi, o in enumerate(opts):
-                    if o[0] == "castle_inspect":
-                        insert_pos = oi + 1
-                        break
-                opts.insert(insert_pos, town_yamikin_option)
-                ml[5] = opts
-                menus[idx] = tuple(ml)
-            break
+    # Inject town_yamikin into mnu_town strictly after castle_inspect (index 8)
+    inject_town_menu_option(menus, town_yamikin_option, after_ids=("castle_inspect",))
     if "yamikin_office" not in existing:
         menus.append(yamikin_office_menu)

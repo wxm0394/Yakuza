@@ -1661,4 +1661,5 @@ itm_knuckles = 1659
 itm_knuckles_italy = 1660
 itm_gloves_handcuffs = 1661
 itm_world_figure = 1662
-itm_items_end = 1663
+itm_kurogane_ledger = 1663
+itm_items_end = 1664
