@@ -5,12 +5,34 @@ from header_troops import *
 # 1. Strategic balance tweaks:
 #    - Raise kingdom_3 (Nishinari Kamagasaki Union) troop levels to compensate for removing medieval steppe horses in Autocalc.
 #    - Raise kingdom_4 (Osaka Bay Bosozoku) mid-tier firearm ratio (44% -> 67%) for live manual gunfight parity.
+#    - Restore Athletics (3-5) on dismounted ex-cavalry lines (K1/K2/K3/K6) so foot combat mobility is parity-balanced.
 BALANCE_ATTRIBS = {
     "khergit_skirmisher":           str_10|agi_10|int_6|cha_6|level(12),
     "khergit_horseman":             str_12|agi_12|int_6|cha_6|level(18),
     "khergit_horse_archer":         str_14|agi_14|int_8|cha_6|level(21),
     "khergit_lancer":               str_16|agi_15|int_8|cha_8|level(25),
     "khergit_veteran_horse_archer": str_17|agi_16|int_8|cha_8|level(27),
+}
+
+# skl_athletics = 25 -> 4-bit nibble at bit shift 100 in troop skills bitmask
+_ATHLETICS_SHIFT = 25 * 4
+BALANCE_ATHLETICS = {
+    # K1 Osaka Police (ex-Swadian cavalry line)
+    "swadian_man_at_arms":          3,
+    "swadian_knight":               5,
+    # K2 Naniwa-kai (ex-Vaegir cavalry line)
+    "vaegir_horseman":              4,
+    "vaegir_knight":                5,
+    # K3 Nishinari Kamagasaki Union (ex-Khergit line)
+    "khergit_tribesman":            2,
+    "khergit_skirmisher":           3,
+    "khergit_horseman":             4,
+    "khergit_horse_archer":         4,
+    "khergit_lancer":               5,
+    "khergit_veteran_horse_archer": 5,
+    # K6 Kobe Port Syndicate (ex-Sarranid cavalry line)
+    "sarranid_horseman":            4,
+    "sarranid_mamluke":             5,
 }
 
 BALANCE_GEAR = {
@@ -101,6 +123,12 @@ def modmerge(var_set):
 
         if tid in BALANCE_ATTRIBS:
             tr_list[8] = BALANCE_ATTRIBS[tid]
+            changed = True
+
+        if tid in BALANCE_ATHLETICS:
+            ath_lvl = BALANCE_ATHLETICS[tid]
+            skl_cur = tr_list[10] & ~(0xF << _ATHLETICS_SHIFT)
+            tr_list[10] = skl_cur | (ath_lvl << _ATHLETICS_SHIFT)
             changed = True
 
         if tid in BALANCE_GEAR:
