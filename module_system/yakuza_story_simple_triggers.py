@@ -47,6 +47,8 @@ yakuza_story_simple_triggers = [
             (try_begin),
                 (gt, "$g_osaka_hit_squad_party", 0),
                 (party_is_active, "$g_osaka_hit_squad_party"),
+                (party_get_template_id, ":hit_tpl", "$g_osaka_hit_squad_party"),
+                (eq, ":hit_tpl", "pt_kurogane_hit_squad"),
                 (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
                 (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
             (else_try),
