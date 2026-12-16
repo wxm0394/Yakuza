@@ -1922,3 +1922,4 @@ g_amon_cooldown_hours
 g_arena_champion_unlocked
 g_arena_match_tier
 g_osaka_hit_squad_engaged
+g_osaka_hit_squad_respawns

@@ -13,7 +13,7 @@ yakuza_story_simple_triggers = [
         (jump_to_menu, "mnu_osaka_1993_opening"),
     ]),
 
-    # Step 1 -> Step 2 progression & Stage 2 hit squad persistence every 1 hour
+    # Step 1 -> Step 2 progression & Stage 2 hit squad persistence (capped at 3 respawns) every 1 hour
     (1.0, [
         (try_begin),
             # Stage 1: Recruit at least 8 street hands (party_get_num_companions includes player, so >= 9)
@@ -30,7 +30,7 @@ yakuza_story_simple_triggers = [
             (party_is_active, ":hit_squad"),
             (assign, "$g_osaka_story_stage", 2),
             (assign, "$g_osaka_hit_squad_party", ":hit_squad"),
-            (assign, "$g_osaka_hit_squad_engaged", 0),
+            (assign, "$g_osaka_hit_squad_respawns", 0),
             (complete_quest, "qst_osaka_recruit_crew"),
             (add_xp_to_troop, 800, "trp_player"),
             (troop_add_gold, "trp_player", 1000),
@@ -42,7 +42,7 @@ yakuza_story_simple_triggers = [
         (else_try),
             # Stage 2: Keep hit squad hunting player.
             # Victory & ledger drop are handled strictly in total_victory (yakuza_story_game_menus.py).
-            # If the hit squad disappears via a third party (lords/bandits/cleanup), respawn a replacement on land so the quest never stalls or auto-completes.
+            # If the hit squad disappears via a third party, respawn up to 3 times on land; after 3 respawns, advance with ledger so it never loops infinitely.
             (eq, "$g_osaka_story_stage", 2),
             (try_begin),
                 (gt, "$g_osaka_hit_squad_party", 0),
@@ -50,6 +50,7 @@ yakuza_story_simple_triggers = [
                 (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
                 (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
             (else_try),
+                (lt, "$g_osaka_hit_squad_respawns", 3),
                 (party_get_current_terrain, ":cur_terrain", "p_main_party"),
                 (neq, ":cur_terrain", rt_water),
                 (set_spawn_radius, 10),
@@ -58,10 +59,23 @@ yakuza_story_simple_triggers = [
                 (gt, ":hit_squad", 0),
                 (party_is_active, ":hit_squad"),
                 (assign, "$g_osaka_hit_squad_party", ":hit_squad"),
-                (assign, "$g_osaka_hit_squad_engaged", 0),
+                (val_add, "$g_osaka_hit_squad_respawns", 1),
+                (assign, reg1, "$g_osaka_hit_squad_respawns"),
                 (party_set_ai_behavior, "$g_osaka_hit_squad_party", ai_bhvr_attack_party),
                 (party_set_ai_object, "$g_osaka_hit_squad_party", "p_main_party"),
-                (display_message, "@OSAKA 1993: Kurogane Finance dispatched a replacement Hit Squad carrying the Toichi Ledger!", 0xFFFF6666),
+                (display_message, "@OSAKA 1993: Kurogane Finance dispatched replacement Hit Squad #{reg1}/3 carrying the Toichi Ledger!", 0xFFFF6666),
+            (else_try),
+                (ge, "$g_osaka_hit_squad_respawns", 3),
+                (assign, "$g_osaka_story_stage", 3),
+                (assign, "$g_osaka_hit_squad_party", 0),
+                (try_begin),
+                    (neg|player_has_item, "itm_kurogane_ledger"),
+                    (troop_add_item, "trp_player", "itm_kurogane_ledger", 0),
+                (try_end),
+                (complete_quest, "qst_osaka_hit_squad"),
+                (setup_quest_text, "qst_osaka_report_aniki"),
+                (start_quest, "qst_osaka_report_aniki"),
+                (display_message, "@OSAKA 1993: Kurogane's hit squads were repeatedly wiped out on the streets -- Aniki Kenji's informant slipped you the Toichi Ledger! Enter any town to meet him.", 0xFF66FF66),
             (try_end),
         (try_end),
     ]),

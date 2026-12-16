@@ -1,4 +1,4 @@
-4728
+4731
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4724,6 +4724,9 @@ qstr_WARNING:_{reg3}_of_y WARNING:_{reg3}_of_your_districts_are_under_rival_raid
 qstr_TURF_ALERT:_Rival_th TURF_ALERT:_Rival_thugs_are_trashing_your_club_in_{s1}!_Visit_its_Neon_District_to_drive_them_out!
 qstr_OSAKA_1993:_Kurogane_ OSAKA_1993:_Kurogane_Hit_Squad_eliminated!_(+2,000_XP)._You_seized_the_Kurogane_Toichi_Ledger_--_enter_any_town_to_meet_Aniki_Kenji!
 qstr_OSAKA_1993:_Kurogane_s OSAKA_1993:_Kurogane's_Hit_Squad_beat_you_back._Regroup_and_finish_them_to_seize_the_Toichi_Ledger!
-qstr_ 
 qstr_STORYLINE_COMPLETE:_Yami STORYLINE_COMPLETE:_Yami-kin_debt_cleared!_+5,000_yen,_+15_Renown,_{s2},_{s3},_+10_{s1}_relation.
 qstr_OSAKA_1993:_Kurogane_F OSAKA_1993:_Kurogane_Finance_dispatched_a_replacement_Hit_Squad_carrying_the_Toichi_Ledger!
+qstr_ANIKI_KENJI:_No_swea ANIKI_KENJI:_No_sweat_--_my_guy_at_the_pawnshop_pulled_a_backup_copy_of_the_Kurogane_Toichi_Ledger.
+qstr_ 
+qstr_OSAKA_1993:_Kurogane_Fi OSAKA_1993:_Kurogane_Finance_dispatched_replacement_Hit_Squad_#{reg1}/3_carrying_the_Toichi_Ledger!
+qstr_OSAKA_1993:_Kurogane_s_ OSAKA_1993:_Kurogane's_hit_squads_were_repeatedly_wiped_out_on_the_streets_--_Aniki_Kenji's_informant_slipped_you_the_Toichi_Ledger!_Enter_any_town_to_meet_him.

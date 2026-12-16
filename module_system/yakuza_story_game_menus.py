@@ -10,7 +10,6 @@ town_osaka_report_option = (
     "town_osaka_report_aniki",
     [
         (eq, "$g_osaka_story_stage", 3),
-        (player_has_item, "itm_kurogane_ledger"),
         (party_slot_eq, "$current_town", slot_party_type, spt_town),
     ],
     "Meet Aniki Kenji at the back-alley izakaya (Deliver the Kurogane Ledger).",
@@ -19,14 +18,21 @@ town_osaka_report_option = (
     ],
 )
 
+# Prepended to total_victory before script_clear_party_group runs.
+# Matches $g_enemy_party / $g_encountered_party directly against $g_osaka_hit_squad_party
+# (works even if player bypassed dialog via encounter_attack, and stays idempotent on re-entry via stage == 2).
 STORY_VICTORY_HOOK = [
     (try_begin),
-        (eq, "$g_osaka_hit_squad_engaged", 1),
-        (assign, "$g_osaka_hit_squad_engaged", 0),
         (eq, "$g_osaka_story_stage", 2),
+        (gt, "$g_osaka_hit_squad_party", 0),
+        (this_or_next|eq, "$g_enemy_party", "$g_osaka_hit_squad_party"),
+        (eq, "$g_encountered_party", "$g_osaka_hit_squad_party"),
         (assign, "$g_osaka_story_stage", 3),
         (assign, "$g_osaka_hit_squad_party", 0),
-        (troop_add_item, "trp_player", "itm_kurogane_ledger", 0),
+        (try_begin),
+            (neg|player_has_item, "itm_kurogane_ledger"),
+            (troop_add_item, "trp_player", "itm_kurogane_ledger", 0),
+        (try_end),
         (complete_quest, "qst_osaka_hit_squad"),
         (add_xp_to_troop, 2000, "trp_player"),
         (setup_quest_text, "qst_osaka_report_aniki"),
@@ -37,8 +43,10 @@ STORY_VICTORY_HOOK = [
 
 STORY_DEFEAT_HOOK = [
     (try_begin),
-        (eq, "$g_osaka_hit_squad_engaged", 1),
-        (assign, "$g_osaka_hit_squad_engaged", 0),
+        (eq, "$g_osaka_story_stage", 2),
+        (gt, "$g_osaka_hit_squad_party", 0),
+        (this_or_next|eq, "$g_enemy_party", "$g_osaka_hit_squad_party"),
+        (eq, "$g_encountered_party", "$g_osaka_hit_squad_party"),
         (display_message, "@OSAKA 1993: Kurogane's Hit Squad beat you back. Regroup and finish them to seize the Toichi Ledger!", 0xFFFF6666),
     (try_end),
 ]
@@ -79,8 +87,7 @@ yakuza_story_menus = [
         "none",
         [
             (try_begin),
-                (this_or_next|neq, "$g_osaka_story_stage", 3),
-                (neg|player_has_item, "itm_kurogane_ledger"),
+                (neq, "$g_osaka_story_stage", 3),
                 (change_screen_return),
             (try_end),
             (str_store_faction_name, s11, "fac_kingdom_2"),
@@ -105,6 +112,15 @@ yakuza_story_menus = [
                 (call_script, "script_osaka_finish_story", "fac_kingdom_3", "itm_mossberg930", "itm_cartridges_10", "itm_dokajan_jacket"),
                 (change_screen_return),
             ]),
+            # Recovery fallback if player lost/sold/dropped the ledger in Stage 3
+            ("osaka_finale_recover_ledger", [(eq, "$g_osaka_story_stage", 3), (neg|player_has_item, "itm_kurogane_ledger")], "Tell Aniki Kenji the ledger went missing -- have his informant pull a duplicate copy.", [
+                (troop_add_item, "trp_player", "itm_kurogane_ledger", 0),
+                (display_message, "@ANIKI KENJI: No sweat -- my guy at the pawnshop pulled a backup copy of the Kurogane Toichi Ledger.", 0xFF88DDFF),
+                (jump_to_menu, "mnu_osaka_1993_finale"),
+            ]),
+            ("osaka_finale_leave", [(eq, "$g_osaka_story_stage", 3), (neg|player_has_item, "itm_kurogane_ledger")], "Step back out onto the street.", [
+                (jump_to_menu, "mnu_town"),
+            ]),
         ]
     ),
 ]
@@ -120,11 +136,11 @@ def modmerge(var_set):
     # Inject report-back option into mnu_town using shared passage-safe helper
     inject_town_menu_option(game_menus, town_osaka_report_option, after_ids=("castle_inspect",))
 
-    # Hook total_victory / total_defeat so ledger is only awarded on player victory over hit squad
+    # Prepend victory/defeat hooks before native party cleanup
     for idx, m in enumerate(game_menus):
         if m[0] == "total_victory":
-            ops = list(m[4]) + STORY_VICTORY_HOOK
+            ops = STORY_VICTORY_HOOK + list(m[4])
             game_menus[idx] = (m[0], m[1], m[2], m[3], ops, m[5])
         elif m[0] == "total_defeat":
-            ops = list(m[4]) + STORY_DEFEAT_HOOK
+            ops = STORY_DEFEAT_HOOK + list(m[4])
             game_menus[idx] = (m[0], m[1], m[2], m[3], ops, m[5])
