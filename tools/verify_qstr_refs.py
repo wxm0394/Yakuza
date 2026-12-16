@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Verify quick_strings.txt index integrity, resolved text consistency, and CNS localization coverage.
+"""Verify quick_strings.txt index integrity, resolved-text consistency, and CNS coverage.
 
 Usage:
-  python3 tools/verify_qstr_refs.py                 # Validate current workspace compiled *.txt
-  python3 tools/verify_qstr_refs.py --snapshot out.json
-  python3 tools/verify_qstr_refs.py --compare out.json
+  python3 tools/verify_qstr_refs.py                          # Validate bounds + regression checklist
+  python3 tools/verify_qstr_refs.py --snapshot before.json   # Snapshot current resolved texts
+  python3 tools/verify_qstr_refs.py --compare before.json    # Report all resolved-text drifts (no PASS on drift)
+  python3 tools/verify_qstr_refs.py --compare before.json --strict  # Exit non-zero on any drift (CI/regression gate)
 """
 import argparse
 import json
@@ -32,10 +33,11 @@ BYTECODE_FILES = [
     "triggers.txt",
 ]
 
-# Critical runtime prompts that must resolve cleanly in bytecode and have CNS translations
-CRITICAL_CHECKLIST_REFS = {
+# Known regression checklist (targeted sanity check for key Osaka 1993 features, NOT a general swap detector).
+# Use --snapshot / --compare [--strict] for general resolved-text drift detection across all references.
+REGRESSION_CHECKLIST_REFS = {
     "mission_templates.txt": [
-        # 1. Underground Arena (opening, forfeit, victory, defeat)
+        # 1. Underground Arena (opening, forfeit, victory tiers, defeat)
         "qstr_UNDERGROUND_ARENA:_N",
         "qstr_UNDERGROUND_ARENA:_Y",
         "qstr_ARENA_VICTORY__Light",
@@ -128,6 +130,8 @@ def main():
     parser.add_argument("--repo", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     parser.add_argument("--snapshot", help="Write resolved reference snapshot to JSON file")
     parser.add_argument("--compare", help="Compare current resolved texts against a prior JSON snapshot")
+    parser.add_argument("--strict", action="store_true", help="Exit non-zero if --compare detects any resolved-text drift")
+    parser.add_argument("--max-diff-lines", type=int, default=50, help="Max drift positions to print per file (0 = unlimited)")
     args = parser.parse_args()
 
     qstrs = load_quick_strings(args.repo)
@@ -142,12 +146,12 @@ def main():
     total_refs = sum(len(v) for v in per_file.values())
     print(f"[verify_qstr_refs] quick_strings={len(qstrs)}, scanned_refs={total_refs}, out_of_bounds={len(oob)}")
 
-    # Verify critical checklist prompts exist in expected compiled files and CNS CSV
-    for fn, expected_keys in CRITICAL_CHECKLIST_REFS.items():
+    # Targeted regression checklist
+    for fn, expected_keys in REGRESSION_CHECKLIST_REFS.items():
         found_keys = set(r["key"] for r in per_file.get(fn, []))
         for ek in expected_keys:
             if ek not in found_keys:
-                errors.append(f"MISSING expected qstr ref {ek} in {fn}")
+                errors.append(f"MISSING regression qstr ref {ek} in {fn}")
             if ek != "qstr_" and ek not in cns:
                 errors.append(f"MISSING CNS translation for {ek} in languages/cns/quick_strings.csv")
 
@@ -157,21 +161,33 @@ def main():
             json.dump(snap, f, ensure_ascii=False, indent=2)
         print(f"[verify_qstr_refs] Wrote snapshot to {args.snapshot}")
 
+    total_drift_positions = 0
+    drifted_files = 0
     if args.compare:
         with open(args.compare, "r", encoding="utf-8") as f:
             old_snap = json.load(f)
-        drifts = 0
         for fn in sorted(set(old_snap.keys()) | set(per_file.keys())):
             old_texts = old_snap.get(fn, [])
             new_texts = [r["text"] for r in per_file.get(fn, [])]
-            if old_texts != new_texts:
-                drifts += 1
-                print(f"[DIFF] {fn}: old_count={len(old_texts)}, new_count={len(new_texts)}")
-                for i, (a, b) in enumerate(zip(old_texts, new_texts)):
-                    if a != b:
-                        print(f"  pos {i}: OLD={a[:70]!r}  NEW={b[:70]!r}")
-                        break
-        if drifts == 0:
+            if old_texts == new_texts:
+                continue
+            drifted_files += 1
+            max_len = max(len(old_texts), len(new_texts))
+            diffs = []
+            for i in range(max_len):
+                a = old_texts[i] if i < len(old_texts) else "<MISSING>"
+                b = new_texts[i] if i < len(new_texts) else "<MISSING>"
+                if a != b:
+                    diffs.append((i, a, b))
+            total_drift_positions += len(diffs)
+            print(f"[DIFF] {fn}: {len(diffs)} drift(s) (old_count={len(old_texts)}, new_count={len(new_texts)})")
+            limit = len(diffs) if args.max_diff_lines <= 0 else min(len(diffs), args.max_diff_lines)
+            for pos, a, b in diffs[:limit]:
+                print(f"  pos {pos}: OLD={a[:70]!r}  NEW={b[:70]!r}")
+            if len(diffs) > limit:
+                print(f"  ... ({len(diffs) - limit} more drift(s) in {fn})")
+
+        if total_drift_positions == 0:
             print("[verify_qstr_refs] Snapshot comparison: 0 resolved-text drifts.")
 
     if errors:
@@ -180,7 +196,19 @@ def main():
             print("  -", e)
         sys.exit(1)
 
-    print("[PASS] All quick_strings references, critical prompts, and CNS entries verified.")
+    if total_drift_positions > 0:
+        if args.strict:
+            print(
+                f"\n[FAIL] --strict mode: {total_drift_positions} resolved-text drift(s) across {drifted_files} file(s)."
+            )
+            sys.exit(1)
+        print(
+            f"\n[DRIFT] {total_drift_positions} resolved-text drift(s) across {drifted_files} file(s) "
+            f"(review changes above; re-run with --strict to fail on drift)."
+        )
+        return
+
+    print("[PASS] All quick_strings bounds, regression checklist, CNS entries, and snapshot checks clean.")
 
 
 if __name__ == "__main__":

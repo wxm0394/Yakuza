@@ -22,12 +22,34 @@ if [ -z "$PY2_BIN" ]; then
     exit 1
 fi
 
+SNAP_FILE=""
+cleanup() {
+    [ -n "$SNAP_FILE" ] && rm -f "$SNAP_FILE"
+}
+trap cleanup EXIT
+
+# Snapshot pre-build quick_strings resolved texts so post-build can report all text drifts
+if command -v python3 >/dev/null 2>&1 && [ -f "../tools/verify_qstr_refs.py" ] && [ -f "../quick_strings.txt" ]; then
+    SNAP_FILE="$(mktemp /tmp/yakuza_qstr_snap.XXXXXX.json)"
+    python3 ../tools/verify_qstr_refs.py --snapshot "$SNAP_FILE" >/dev/null || SNAP_FILE=""
+fi
+
 echo "Using Python 2 interpreter: $PY2_BIN ($("$PY2_BIN" --version 2>&1 | head -n 1))"
 "$PY2_BIN" compile.py
 rm -f *.pyc
+
 if command -v python3 >/dev/null 2>&1 && [ -f "../tools/verify_qstr_refs.py" ]; then
-    python3 ../tools/verify_qstr_refs.py
+    if [ -n "$SNAP_FILE" ] && [ -f "$SNAP_FILE" ]; then
+        if [ "${STRICT_QSTR:-0}" = "1" ]; then
+            python3 ../tools/verify_qstr_refs.py --compare "$SNAP_FILE" --strict
+        else
+            python3 ../tools/verify_qstr_refs.py --compare "$SNAP_FILE"
+        fi
+    else
+        python3 ../tools/verify_qstr_refs.py
+    fi
 fi
+
 echo
 echo "______________________________"
 echo "Module compilation finished."
