@@ -25,6 +25,9 @@ fi
 echo "Using Python 2 interpreter: $PY2_BIN ($("$PY2_BIN" --version 2>&1 | head -n 1))"
 "$PY2_BIN" compile.py
 rm -f *.pyc
+if command -v python3 >/dev/null 2>&1 && [ -f "../tools/verify_qstr_refs.py" ]; then
+    python3 ../tools/verify_qstr_refs.py
+fi
 echo
 echo "______________________________"
 echo "Module compilation finished."
