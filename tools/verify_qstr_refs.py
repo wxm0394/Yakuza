@@ -3,12 +3,13 @@
 """Verify quick_strings.txt index integrity, resolved-text consistency, and CNS coverage.
 
 Usage:
-  python3 tools/verify_qstr_refs.py                          # Validate bounds + regression checklist
-  python3 tools/verify_qstr_refs.py --snapshot before.json   # Snapshot current resolved texts
-  python3 tools/verify_qstr_refs.py --compare before.json    # Report all resolved-text drifts (no PASS on drift)
-  python3 tools/verify_qstr_refs.py --compare before.json --strict  # Exit non-zero on any drift (CI/regression gate)
+  python3 tools/verify_qstr_refs.py                                  # Validate bounds + regression checklist
+  python3 tools/verify_qstr_refs.py --snapshot before.json           # Snapshot current resolved texts only (exit 0)
+  python3 tools/verify_qstr_refs.py --compare before.json            # SequenceMatcher diff report (no PASS on drift)
+  python3 tools/verify_qstr_refs.py --compare before.json --strict   # Exit non-zero on any drift (CI/regression gate)
 """
 import argparse
+import difflib
 import json
 import os
 import re
@@ -119,25 +120,59 @@ def extract_refs(repo_dir, qstrs):
                 idx = val & VALUE_MASK
                 if idx < 0 or idx >= n_qstr:
                     oob.append((fn, idx))
+                    refs.append({"idx": idx, "key": f"<OOB #{idx}>", "text": f"<OOB #{idx}>"})
                 else:
                     refs.append({"idx": idx, "key": qstrs[idx][0], "text": qstrs[idx][1]})
         per_file[fn] = refs
     return per_file, oob
 
 
+def diff_text_sequences(old_texts, new_texts):
+    """Align two resolved-text sequences via SequenceMatcher to avoid cascading index shifts."""
+    sm = difflib.SequenceMatcher(None, old_texts, new_texts, autojunk=False)
+    changes = []
+    for tag, i1, i2, j1, j2 in sm.get_opcodes():
+        if tag == "equal":
+            continue
+        if tag == "replace":
+            # Pair up replacements 1:1, emit leftover as delete/insert
+            common = min(i2 - i1, j2 - j1)
+            for k in range(common):
+                changes.append(("REPLACE", i1 + k, j1 + k, old_texts[i1 + k], new_texts[j1 + k]))
+            for k in range(common, i2 - i1):
+                changes.append(("DELETE", i1 + k, j1 + common, old_texts[i1 + k], None))
+            for k in range(common, j2 - j1):
+                changes.append(("INSERT", i1 + common, j1 + k, None, new_texts[j1 + k]))
+        elif tag == "delete":
+            for i in range(i1, i2):
+                changes.append(("DELETE", i, j1, old_texts[i], None))
+        elif tag == "insert":
+            for j in range(j1, j2):
+                changes.append(("INSERT", i1, j, None, new_texts[j]))
+    return changes
+
+
 def main():
     parser = argparse.ArgumentParser(description="Verify quick_strings.txt references across compiled *.txt files.")
     parser.add_argument("--repo", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-    parser.add_argument("--snapshot", help="Write resolved reference snapshot to JSON file")
+    parser.add_argument("--snapshot", help="Write resolved reference snapshot to JSON file (standalone mode skips checklist)")
     parser.add_argument("--compare", help="Compare current resolved texts against a prior JSON snapshot")
     parser.add_argument("--strict", action="store_true", help="Exit non-zero if --compare detects any resolved-text drift")
-    parser.add_argument("--max-diff-lines", type=int, default=50, help="Max drift positions to print per file (0 = unlimited)")
+    parser.add_argument("--max-diff-lines", type=int, default=50, help="Max change items to print per file (0 = unlimited)")
     args = parser.parse_args()
 
     qstrs = load_quick_strings(args.repo)
-    cns = load_cns_qstrs(args.repo)
     per_file, oob = extract_refs(args.repo, qstrs)
 
+    # Pure snapshot mode: write JSON unconditionally (even if pre-build artifacts are broken) and exit 0
+    if args.snapshot and not args.compare:
+        snap = {fn: [r["text"] for r in refs] for fn, refs in per_file.items()}
+        with open(args.snapshot, "w", encoding="utf-8") as f:
+            json.dump(snap, f, ensure_ascii=False, indent=2)
+        print(f"[verify_qstr_refs] Wrote snapshot ({sum(len(v) for v in snap.values())} refs) to {args.snapshot}")
+        return
+
+    cns = load_cns_qstrs(args.repo)
     errors = []
     if oob:
         for fn, idx in oob:
@@ -161,7 +196,7 @@ def main():
             json.dump(snap, f, ensure_ascii=False, indent=2)
         print(f"[verify_qstr_refs] Wrote snapshot to {args.snapshot}")
 
-    total_drift_positions = 0
+    total_changes = 0
     drifted_files = 0
     if args.compare:
         with open(args.compare, "r", encoding="utf-8") as f:
@@ -172,22 +207,21 @@ def main():
             if old_texts == new_texts:
                 continue
             drifted_files += 1
-            max_len = max(len(old_texts), len(new_texts))
-            diffs = []
-            for i in range(max_len):
-                a = old_texts[i] if i < len(old_texts) else "<MISSING>"
-                b = new_texts[i] if i < len(new_texts) else "<MISSING>"
-                if a != b:
-                    diffs.append((i, a, b))
-            total_drift_positions += len(diffs)
-            print(f"[DIFF] {fn}: {len(diffs)} drift(s) (old_count={len(old_texts)}, new_count={len(new_texts)})")
-            limit = len(diffs) if args.max_diff_lines <= 0 else min(len(diffs), args.max_diff_lines)
-            for pos, a, b in diffs[:limit]:
-                print(f"  pos {pos}: OLD={a[:70]!r}  NEW={b[:70]!r}")
-            if len(diffs) > limit:
-                print(f"  ... ({len(diffs) - limit} more drift(s) in {fn})")
+            changes = diff_text_sequences(old_texts, new_texts)
+            total_changes += len(changes)
+            print(f"[DIFF] {fn}: {len(changes)} change(s) (old_count={len(old_texts)}, new_count={len(new_texts)})")
+            limit = len(changes) if args.max_diff_lines <= 0 else min(len(changes), args.max_diff_lines)
+            for kind, oi, ni, a, b in changes[:limit]:
+                if kind == "REPLACE":
+                    print(f"  REPLACE old#{oi}->new#{ni}: OLD={a[:65]!r}  NEW={b[:65]!r}")
+                elif kind == "DELETE":
+                    print(f"  DELETE  old#{oi}: {a[:80]!r}")
+                elif kind == "INSERT":
+                    print(f"  INSERT  new#{ni}: {b[:80]!r}")
+            if len(changes) > limit:
+                print(f"  ... ({len(changes) - limit} more change(s) in {fn})")
 
-        if total_drift_positions == 0:
+        if total_changes == 0:
             print("[verify_qstr_refs] Snapshot comparison: 0 resolved-text drifts.")
 
     if errors:
@@ -196,19 +230,22 @@ def main():
             print("  -", e)
         sys.exit(1)
 
-    if total_drift_positions > 0:
+    if total_changes > 0:
         if args.strict:
             print(
-                f"\n[FAIL] --strict mode: {total_drift_positions} resolved-text drift(s) across {drifted_files} file(s)."
+                f"\n[FAIL] --strict mode: {total_changes} resolved-text change(s) across {drifted_files} file(s)."
             )
             sys.exit(1)
         print(
-            f"\n[DRIFT] {total_drift_positions} resolved-text drift(s) across {drifted_files} file(s) "
+            f"\n[DRIFT] {total_changes} resolved-text change(s) across {drifted_files} file(s) "
             f"(review changes above; re-run with --strict to fail on drift)."
         )
         return
 
-    print("[PASS] All quick_strings bounds, regression checklist, CNS entries, and snapshot checks clean.")
+    if args.compare:
+        print("[PASS] All quick_strings bounds, regression checklist, CNS entries, and snapshot comparison clean.")
+    else:
+        print("[PASS] All quick_strings bounds, regression checklist, and CNS entries clean.")
 
 
 if __name__ == "__main__":
