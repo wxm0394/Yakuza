@@ -1915,3 +1915,7 @@ g_player_renown
 g_osaka_diplomacy_init
 g_osaka_ic_ramps_initialized
 g_scene_viewer_in_game
+g_shakedown_bank
+g_rgg_active_boss_type
+g_shakedown_stolen_from_player
+g_amon_cooldown_hours

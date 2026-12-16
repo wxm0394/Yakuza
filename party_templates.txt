@@ -1,5 +1,5 @@
 partytemplatesfile version 1
-125
+127
 pt_none none 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_rescued_prisoners Rescued_Prisoners 2 0 1 7 -1 -1 -1 -1 -1 -1 
 pt_enemy Enemy 2 0 29 7 -1 -1 -1 -1 -1 -1 
@@ -125,3 +125,5 @@ pt_cstm_kingdom_player_8_1_reinforcements_b {!}cstm_kingdom_player_8_1_reinforce
 pt_cstm_kingdom_player_8_1_reinforcements_c {!}cstm_kingdom_player_8_1_reinforcements_c 0 0 1 0 1296 2 3 0 1297 2 3 0 -1 -1 -1 -1 
 pt_yamikin_collectors Yami-kin_Debt_Collectors 562949953421321 0 2 312 88 4 8 0 54 3 6 0 92 2 4 0 -1 -1 -1 
 pt_kurogane_hit_squad Kurogane_Finance_Hit_Squad 844424930131977 0 2 312 86 3 4 0 51 2 3 0 50 1 2 0 87 1 1 0 -1 -1 
+pt_mr_shakedown Mr._Shakedown 1407374883553289 0 2 312 1712 1 1 0 1713 1 2 0 -1 -1 -1 -1 
+pt_amon_clan Amon_Clan 2251799813685257 0 2 312 1714 1 1 0 1715 5 7 0 -1 -1 -1 -1 

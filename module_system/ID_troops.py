@@ -1710,3 +1710,7 @@ trp_kct_template_slot_12_node_18 = 1708
 trp_kct_template_slot_12_node_19 = 1709
 trp_kct_template_slot_12_node_20 = 1710
 trp_kct_template_slot_12_node_21 = 1711
+trp_mr_shakedown = 1712
+trp_shakedown_enforcer = 1713
+trp_amon_jo = 1714
+trp_amon_assassin = 1715

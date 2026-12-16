@@ -1,4 +1,4 @@
-4691
+4698
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4690,3 +4690,10 @@ qstr_Entered_Hanshin_Expr Entered_Hanshin_Expressway_via_IC_Ramp!
 qstr_Exited_Hanshin_Expre Exited_Hanshin_Expressway_at_IC_Ramp._Vehicle_parked_at_ramp_shoulder.
 qstr_Expressway_guardrail Expressway_guardrail!_You_can_only_exit_at_one_of_the_32_IC_ramp_villages_or_7_highway_ports.
 qstr_Scene_Viewer:_Press_ Scene_Viewer:_Press_Tab_to_return_to_the_scene_list_(Ctrl+E_for_Edit_Mode).
+qstr_MR._SHAKEDOWN:_You_p MR._SHAKEDOWN:_You_paid_{reg1}_yen_to_walk_away._He_now_carries_{reg2}_yen_--_beat_him_later_to_win_back_1.5x!
+qstr_AMON_CLAN:_Jo_Amon_s AMON_CLAN:_Jo_Amon_scoffs_and_vanishes_into_the_alley._Come_back_when_you're_ready.
+qstr_MR._SHAKEDOWN_DEFEAT MR._SHAKEDOWN_DEFEATED!_You_seized_{reg1}_yen_in_cash,_+20_Renown,_+1,500_XP!
+qstr_AMON_CLAN_DEFEATED!_ AMON_CLAN_DEFEATED!_You_claimed_50,000_yen,_+50_Renown,_+5,000_XP,_and_Jo_Amon's_Shades_&_Katana!
+qstr_MR._SHAKEDOWN_ROBBED MR._SHAKEDOWN_ROBBED_YOU!_Lost_{reg1}_yen_(40_percent)._He_now_carries_{reg2}_yen_--_defeat_him_later_for_1.5x_payback!
+qstr_AMON_CLAN:_Jo_Amon_w AMON_CLAN:_Jo_Amon_walks_away_untouched._Train_harder_before_facing_the_Amon_Clan_again.
+qstr_AMON_CLAN_CHALLENGE: AMON_CLAN_CHALLENGE:_Jo_Amon_and_his_assassins_have_been_sighted_near_{s1},_looking_for_you!

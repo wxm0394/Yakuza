@@ -2783,3 +2783,9 @@ dlga_yamikin_collector_meet:bandit_attack|你们这些放高利贷的狗，自�
 dlga_start:osaka_hit_squad_meet|总算逮到你了，{playername}！黑金金融向你问好。你老爹的铁工厂倒闭了，今天就在大阪拿你的命抵债吧！
 dlga_osaka_hit_squad_meet:bandit_attack|让黑金那帮吸血鬼自己吞下十日一割账本吧——今天老子要从你们尸体上把账本拿走！
 dlga_osaka_hit_squad_meet:bandit_attack.1|今天谁死还不一定——兄弟们，抄家伙！
+dlga_start:rgg_shakedown_meet|喂，小子，给我站住！我现在身上揣着 {reg1} 日元现金。乖乖交出你身上 40% 的现金（{reg2} 日元）滚蛋——或者跟我打一场，赢了把老子口袋里的钱全拿走！
+dlga_rgg_shakedown_meet:bandit_attack|正合我意！把你口袋里的现金全留下来吧！
+dlga_rgg_shakedown_meet:close_window|行，拿走这 40%（{reg2} 日元），滚吧。
+dlga_start:rgg_amon_meet|吾乃亚门一族——亚门丈。听说你在大阪街头闯出了不小的名号。若能在我们的刀锋与枪火下活下来，50,000 日元与亚门的战利品便归你所有。
+dlga_rgg_amon_meet:bandit_attack|求之不得！我接受亚门一族的挑战，亮家伙吧！
+dlga_rgg_amon_meet:close_window|今天没空，改日再分高下。

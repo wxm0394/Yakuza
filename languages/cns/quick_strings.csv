@@ -780,3 +780,10 @@ qstr_Entered_Hanshin_Expr|已通过高速 IC 匝道驶入阪神高速！
 qstr_Exited_Hanshin_Expre|已从高速 IC 匝道驶离高速，车辆已停靠在匝道旁。
 qstr_Expressway_guardrail|【高速护栏管制】此处无下道匝道！请沿高速行驶至 32 个高速 IC 匝道村庄或 7 大高速港口下道。
 qstr_Scene_Viewer:_Press_|场景查看器：按 Tab 键返回场景列表（开启编辑模式后可按 Ctrl+E 编辑场景）
+qstr_MR._SHAKEDOWN:_You_p|【勒索哥】你交出了 {reg1} 日元破财消灾。他现在身上揣着 {reg2} 日元——变强后再找他可 1.5 倍讨回！
+qstr_AMON_CLAN:_Jo_Amon_s|【亚门一族】亚门丈冷笑一声隐入暗巷：等你做好准备再来找我们。
+qstr_MR._SHAKEDOWN_DEFEAT|【击败勒索哥！】你一口气夺走了 {reg1} 日元现金！声望 +20，经验 +1,500！
+qstr_AMON_CLAN_DEFEATED!_|【击败亚门一族！】你赢得了 50,000 日元巨款、声望 +50、经验 +5,000，并缴获亚门丈的墨镜与极道打刀！
+qstr_MR._SHAKEDOWN_ROBBED|【被勒索哥打劫！】你损失了 {reg1} 日元（40% 现金）。他现在随身带着 {reg2} 日元——变强后找他 1.5 倍连本带利讨回！
+qstr_AMON_CLAN:_Jo_Amon_w|【亚门一族】亚门丈毫发无伤地离去：回去再练练，有资格了再来挑战我们。
+qstr_AMON_CLAN_CHALLENGE:|【亚门一族现身！】亚门丈与亚门刺客团已在 {s1} 附近现身，正在满城寻找你的下落！

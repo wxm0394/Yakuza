@@ -1788,6 +1788,9 @@ yamikin_collector_meet
 yamikin_collector_paid
 yamikin_collector_stall
 bandit_attack
+osaka_hit_squad_meet
+rgg_shakedown_meet
+rgg_amon_meet
 bandit_meet
 disbanded_troop_ask
 disbanded_troop_join
