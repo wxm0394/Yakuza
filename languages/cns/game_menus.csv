@@ -582,12 +582,12 @@ mno_osaka_finale_syndicate|港区走私之路：领取格洛克 22 手枪与黑�
 mno_osaka_finale_police|丸暴线人之路：领取西格绍尔 P229 与丸暴风衣，结交大阪府警（关系 +10）。
 mno_osaka_finale_nishinari|釜崎街头之路：领取莫斯伯格 930 霰弹枪与工装棉服，结交西成自警团（关系 +10）。
 mno_town_brothel|进入你的私密夜总会 / 飞田新地料亭包厢。
-mno_town_osaka_nightlife|前往北新地夜总会 / 飞田新地街区（买情报 & 收保护费）。
-menu_osaka_nightlife_hub|1993 大阪夜场——{s1} 霓虹欢场^^粉红霓虹倒映在湿漉漉的柏油路面上，丝绒帷幕后的高级包厢飘出泡沫时代的爵士乐。红木吧台后，俱乐部妈妈桑一边倒着三得利威士忌，一边与丸暴刑警、银行行员和各路极道若头交换风声。^^{s1} 街区控制状态：{s2}^全大阪每周夜场保护费与分红总计：{reg1} 日元/周^当前闇金十日一割欠款：{reg2} 日元
+mno_town_osaka_nightlife|前往北新地夜总会、地产产业与地下斗技场。
+menu_osaka_nightlife_hub|1993 大阪夜生活与地产帝国 —— {s1} 霓虹街区^^粉红霓虹倒映在潮湿的柏油路面上，天鹅绒包厢里飘出泡沫时代的爵士乐。柜台后的妈妈桑掌管着本街区的地产经营、地下情报网，以及通往地下斗技场的秘密电梯。^^本街区产业 ({s1})：{s2}{s3}^大阪产业每周总净收益：{reg1} 日元/周^当前暗金十日一割债务：{reg2} 日元
 mno_nightlife_buy_intel|向妈妈桑花 300 日元买地下情报（追踪追杀组与敌对干事动向）。
 mno_nightlife_bottle_service|请兄弟们在 VIP 包厢开三得利威士忌（400 日元：全队士气 +15，主角回满血）。
 mno_nightlife_demand_mikajime|强行立规矩收保护费（みかじめ料：立得 500 日元，此后 800 日元/周；非己方城会招惹府警）。
-mno_nightlife_invest_club|斥资 2,000 日元入股夜总会当幕后老板（1,100 日元/周合法分红，城镇关系 +3，声望 +5）。
+mno_nightlife_invest_club|收购 Lv.1 居酒屋与夜店干股（花费 2,000 日元 -> +1,100 日元/周，街区关系 +3）。
 mno_nightlife_goto_yamikin|上楼结清闇金十日一割债务。
 mno_nightlife_leave|走出包厢，回到霓虹街头。
 mno_town_shipyard|前往地下车行（购置高速车队）
@@ -663,3 +663,14 @@ mno_choose_scene_53|the_happy_boar (室内)
 mno_choose_scene_54|zendar_arena (室外)
 mno_choose_scene_55|zendar_center (室外)
 mno_choose_scene_56|zendar_merchant (室内)
+mno_nightlife_defend_club|【紧急防卫】敌对黑帮正在砸你的场子！立刻去后巷火并清场（+1,500 日元并恢复周收益）。
+mno_nightlife_goto_arena|乘秘密电梯前往地下斗技场（纯冷兵器肉搏赛·严禁枪械）。
+mno_nightlife_upgrade_pachinko|升级为 Lv.2 泡沫时代柏青哥店（花费 5,000 日元 -> +2,200 日元/周，街区关系 +3，声望 +8）。
+mno_nightlife_upgrade_cabaret|升级为 Lv.3 苍天堀级豪华公关俱乐部（花费 12,000 日元 -> +4,200 日元/周，街区关系 +5，声望 +15）。
+mno_nightlife_upgrade_tower|并购 Lv.4 霓虹商业大厦（花费 25,000 日元 -> +7,500 日元/周，街区关系 +8，声望 +25）。
+menu_osaka_underground_arena|1993 大阪地下斗技场 —— {s1} 铁笼擂台^^霓虹街区地底深处，挥金如土的地下赌客围满了铁丝网擂台。这里的铁律只有一条：严禁任何枪械火器，只准凭冷兵器与血性分胜负！^^斗技场头衔：{s2}
+mno_arena_bout_tier1|参加【轻量级街头斗殴赛】（报名费 500 日元 -> 奖金 2,500 日元，声望 +8；对阵 3 名街斗拳手）。
+mno_arena_bout_tier2|参加【极道冷兵器死斗赛】（报名费 1,500 日元 -> 奖金 7,500 日元，声望 +18；对阵 4 名冷兵刃武斗家）。
+mno_arena_bout_tier3|挑战【地下斗技场冠军赛·猛虎鬼岛】（报名费 3,000 日元 -> 奖金 18,000 日元，声望 +35，解锁冠军保镖招募）。
+mno_arena_hire_bodyguard|招募【地下斗技场冠军保镖】（3,000 日元，Lv32 精锐保镖加入你的小队）。
+mno_arena_back_nightlife|乘秘密电梯返回地面霓虹街区。

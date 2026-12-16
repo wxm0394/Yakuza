@@ -1919,3 +1919,5 @@ g_shakedown_bank
 g_rgg_active_boss_type
 g_shakedown_stolen_from_player
 g_amon_cooldown_hours
+g_arena_champion_unlocked
+g_arena_match_tier

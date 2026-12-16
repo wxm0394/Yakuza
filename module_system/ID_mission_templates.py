@@ -55,3 +55,5 @@ mt_ship_battle_reversed = 53
 mt_tpe_tournament_standard = 54
 mt_tpe_tournament_native_gear = 55
 mt_scene_viewer = 56
+mt_osaka_underground_arena = 57
+mt_osaka_club_defense = 58

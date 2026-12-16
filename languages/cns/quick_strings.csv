@@ -787,3 +787,28 @@ qstr_AMON_CLAN_DEFEATED!_|【击败亚门一族！】你赢得了 50,000 日元�
 qstr_MR._SHAKEDOWN_ROBBED|【被勒索哥打劫！】你损失了 {reg1} 日元（40% 现金）。他现在随身带着 {reg2} 日元——变强后找他 1.5 倍连本带利讨回！
 qstr_AMON_CLAN:_Jo_Amon_w|【亚门一族】亚门丈毫发无伤地离去：回去再练练，有资格了再来挑战我们。
 qstr_AMON_CLAN_CHALLENGE:|【亚门一族现身！】亚门丈与亚门刺客团已在 {s1} 附近现身，正在满城寻找你的下落！
+qstr_Lv.4_Neon_Commercial|Lv.4 霓虹商业大厦（7,500 日元/周）
+qstr_Lv.3_Grand_Cabaret_C|Lv.3 豪华公关俱乐部（4,200 日元/周）
+qstr_Lv.2_Bubble_Pachinko|Lv.2 泡沫柏青哥店（2,200 日元/周）
+qstr_Lv.1_Izakaya_&_Club_|Lv.1 居酒屋与夜店干股（1,100 日元/周）
+qstr__[UNDER_RIVAL_RAID__| 【正遭敌帮砸场——收益已冻结！】
+qstr_REAL_ESTATE_LV.1:_Ac|【地产 Lv.1】已收购居酒屋与夜店干股！每周合法净收益 +1,100 日元，声望 +5。
+qstr_REAL_ESTATE_LV.2:_Op|【地产 Lv.2】泡沫时代柏青哥店开张！每周收益提升至 +2,200 日元，声望 +8。
+qstr_REAL_ESTATE_LV.3:_Gr|【地产 Lv.3】豪华公关俱乐部盛大开业！每周收益提升至 +4,200 日元，声望 +15。
+qstr_REAL_ESTATE_LV.4:_Yo|【地产 Lv.4】你已买下整栋霓虹商业大厦！每周收益飙升至 +7,500 日元，声望 +25！
+qstr_Pit_Champion__Pit_Ch|地下斗技场冠军（已解锁冠军保镖招募！）
+qstr_Challenger__Defeat_K|挑战者（在冠军赛击败“斗技场猛虎·鬼岛”即可解锁冠军保镖招募）
+qstr_UNDERGROUND_ARENA:_A|【地下斗技场】一名地下斗技场冠军保镖（Lv32）已加入你的小队！
+qstr_UNDERGROUND_ARENA:_N|【地下斗技场】铁律：严禁枪械！用冷兵器放倒所有对手（按 Tab 可认输离场）。
+qstr_UNDERGROUND_ARENA:_Y|【地下斗技场】你主动弃权退出了比赛。
+qstr_ARENA_VICTORY__Light|【斗技场胜利·轻量级】赢得奖金 2,500 日元，声望 +8，经验 +600！
+qstr_ARENA_VICTORY__Yakuz|【斗技场胜利·极道死斗】赢得奖金 7,500 日元，声望 +18，经验 +1,500！
+qstr_ARENA_CHAMPION!_You_|【斗技场制霸！】你击败了斗技场猛虎·鬼岛！赢得 18,000 日元、声望 +35、经验 +3,000，并解锁冠军保镖招募！
+qstr_ARENA_DEFEAT:_You_we|【斗技场落败】你在铁笼中被击倒了，包扎好伤口后再来挑战吧。
+qstr_TURF_DEFENSE:_Rival_|【地盘防卫】敌对帮派打手正在砸你的场子！把他们全部清出后巷以恢复产业收益！
+qstr_TURF_DEFENSE:_You_ba|【地盘防卫】你撤出了后巷——敌对打手依然盘踞在你的场子里。
+qstr_TURF_SECURED!_Rival_|【地盘夺回！】已将砸场子的敌帮打手全部赶跑！产业周收益恢复正常，获赔 1,500 日元，声望 +10，经验 +800！
+qstr_TURF_DEFENSE_FAILED:|【地盘防卫失败】你在后巷混战中落败，重整人马后再来夺回场子！
+qstr_WEEKLY_OSAKA_EMPIRE_|【大阪产业帝国周结算】共从 {reg2} 个正常营业的街区入账 +{reg1} 日元！
+qstr_WARNING:_{reg3}_of_y|【产业警报】你有 {reg3} 个街区的场子正遭敌帮砸场——请尽快前往清场以恢复每周分红！
+qstr_TURF_ALERT:_Rival_th|【紧急传呼】敌对帮派打手正在 {s1} 砸你的夜店！请速前往该街区霓虹夜生活菜单带队清场！

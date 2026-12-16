@@ -1714,3 +1714,7 @@ trp_mr_shakedown = 1712
 trp_shakedown_enforcer = 1713
 trp_amon_jo = 1714
 trp_amon_assassin = 1715
+trp_arena_brawler = 1716
+trp_arena_enforcer = 1717
+trp_arena_champion = 1718
+trp_arena_bodyguard = 1719

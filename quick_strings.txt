@@ -1,4 +1,4 @@
-4698
+4724
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4697,3 +4697,29 @@ qstr_AMON_CLAN_DEFEATED!_ AMON_CLAN_DEFEATED!_You_claimed_50,000_yen,_+50_Renown
 qstr_MR._SHAKEDOWN_ROBBED MR._SHAKEDOWN_ROBBED_YOU!_Lost_{reg1}_yen_(40_percent)._He_now_carries_{reg2}_yen_--_defeat_him_later_for_1.5x_payback!
 qstr_AMON_CLAN:_Jo_Amon_w AMON_CLAN:_Jo_Amon_walks_away_untouched._Train_harder_before_facing_the_Amon_Clan_again.
 qstr_AMON_CLAN_CHALLENGE: AMON_CLAN_CHALLENGE:_Jo_Amon_and_his_assassins_have_been_sighted_near_{s1},_looking_for_you!
+qstr_Lv.4_Neon_Commercial Lv.4_Neon_Commercial_Tower_(7,500_yen/week)
+qstr_Lv.3_Grand_Cabaret_C Lv.3_Grand_Cabaret_Club_(4,200_yen/week)
+qstr_Lv.2_Bubble_Pachinko Lv.2_Bubble_Pachinko_Parlor_(2,200_yen/week)
+qstr_Lv.1_Izakaya_&_Club_ Lv.1_Izakaya_&_Club_Stake_(1,100_yen/week)
+qstr__[UNDER_RIVAL_RAID__ _[UNDER_RIVAL_RAID_-_INCOME_FROZEN!]
+qstr_ 
+qstr_REAL_ESTATE_LV.1:_Ac REAL_ESTATE_LV.1:_Acquired_Izakaya_&_Club_Stake!_+1,100_yen/week_clean_income,_+5_Renown.
+qstr_REAL_ESTATE_LV.2:_Op REAL_ESTATE_LV.2:_Opened_a_Bubble_Pachinko_Parlor!_+2,200_yen/week_income,_+8_Renown.
+qstr_REAL_ESTATE_LV.3:_Gr REAL_ESTATE_LV.3:_Grand_Cabaret_Club_opened!_+4,200_yen/week_income,_+15_Renown.
+qstr_REAL_ESTATE_LV.4:_Yo REAL_ESTATE_LV.4:_You_now_own_the_district's_Neon_Commercial_Tower!_+7,500_yen/week_income,_+25_Renown!
+qstr_Pit_Champion__Pit_Ch Pit_Champion_(Pit_Champion_Bodyguard_recruitment_unlocked!)
+qstr_Challenger__Defeat_K Challenger_(Defeat_Kijima_the_Pit_Tiger_in_Championship_Bout_to_unlock_Bodyguards)
+qstr_UNDERGROUND_ARENA:_A UNDERGROUND_ARENA:_A_Pit_Champion_Bodyguard_(Lv32)_has_joined_your_crew!
+qstr_UNDERGROUND_ARENA:_N UNDERGROUND_ARENA:_No_firearms_allowed!_Defeat_all_opponents_with_cold_steel_(Tab_to_forfeit).
+qstr_UNDERGROUND_ARENA:_Y UNDERGROUND_ARENA:_You_forfeited_the_bout.
+qstr_ARENA_VICTORY__Light ARENA_VICTORY_(Lightweight)!_Won_2,500_yen,_+8_Renown,_+600_XP!
+qstr_ARENA_VICTORY__Yakuz ARENA_VICTORY_(Yakuza_Deathmatch)!_Won_7,500_yen,_+18_Renown,_+1,500_XP!
+qstr_ARENA_CHAMPION!_You_ ARENA_CHAMPION!_You_defeated_Kijima_the_Pit_Tiger!_Won_18,000_yen,_+35_Renown,_+3,000_XP,_and_unlocked_Pit_Champion_Bodyguard_recruitment!
+qstr_ARENA_DEFEAT:_You_we ARENA_DEFEAT:_You_were_knocked_out_in_the_pit._Patch_up_and_try_again.
+qstr_TURF_DEFENSE:_Rival_ TURF_DEFENSE:_Rival_thugs_are_trashing_your_club!_Clear_them_all_out_to_restore_district_income!
+qstr_TURF_DEFENSE:_You_ba TURF_DEFENSE:_You_backed_off_--_rival_thugs_still_control_the_block.
+qstr_TURF_SECURED!_Rival_ TURF_SECURED!_Rival_raiders_driven_out!_Weekly_income_restored_+_1,500_yen_compensation,_+10_Renown,_+800_XP!
+qstr_TURF_DEFENSE_FAILED: TURF_DEFENSE_FAILED:_You_were_forced_out_of_the_alley._Regroup_and_reclaim_your_club!
+qstr_WEEKLY_OSAKA_EMPIRE_ WEEKLY_OSAKA_EMPIRE_INCOME:_+{reg1}_yen_collected_from_{reg2}_active_districts!
+qstr_WARNING:_{reg3}_of_y WARNING:_{reg3}_of_your_districts_are_under_rival_raid_--_clear_them_out_to_resume_weekly_payouts!
+qstr_TURF_ALERT:_Rival_th TURF_ALERT:_Rival_thugs_are_trashing_your_club_in_{s1}!_Visit_its_Neon_District_to_drive_them_out!

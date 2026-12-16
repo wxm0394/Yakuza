@@ -314,3 +314,4 @@ mnu_yamikin_office = 312
 mnu_osaka_1993_opening = 313
 mnu_osaka_1993_finale = 314
 mnu_osaka_nightlife_hub = 315
+mnu_osaka_underground_arena = 316
