@@ -84,7 +84,7 @@ OVERHAUL_TROOPS = {
         "has_gun": True, "firearm_wp": 125, "strip_horse": True,
     },
     "vaegir_guard": {
-        "items": ["itm_coat_black", "itm_xifu1", "itm_heixue", "itm_gloves_black", "itm_yakuzakatana", "itm_saekos_sword", "itm_shikomizue"],
+        "items": ["itm_coat_black", "itm_xifu1", "itm_pants_black", "itm_gloves_black", "itm_yakuzakatana", "itm_saekos_sword", "itm_shikomizue"],
         "has_gun": False, "firearm_wp": 90, "strip_horse": True,
     },
     "vaegir_horseman": {
@@ -92,7 +92,7 @@ OVERHAUL_TROOPS = {
         "has_gun": True, "firearm_wp": 165, "strip_horse": True,
     },
     "vaegir_knight": {
-        "items": ["itm_bubble_double_suit", "itm_coat_gangster", "itm_mojing1", "itm_business_shoes", "itm_gloves_black", "itm_yakuzakatana", "itm_smithandwessonm500", "itm_tompson1928", "itm_cartridges_10", "itm_cartridges_10"],
+        "items": ["itm_bubble_double_suit", "itm_coat_gangster", "itm_mojing1", "itm_pants_black", "itm_gloves_black", "itm_yakuzakatana", "itm_smithandwessonm500", "itm_tompson1928", "itm_cartridges_10", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 185, "strip_horse": True,
     },
 
@@ -104,11 +104,11 @@ OVERHAUL_TROOPS = {
         "has_gun": False, "firearm_wp": 45, "strip_horse": True,
     },
     "khergit_skirmisher": {
-        "items": ["itm_worker_jacket", "itm_woolyhat1", "itm_workboots", "itm_fingerlesswoolygloves", "itm_monkeywrench", "itm_nail_gun", "itm_cartridges_10"],
+        "items": ["itm_worker_jacket", "itm_woolyhat1", "itm_jeans_03", "itm_fingerlesswoolygloves", "itm_monkeywrench", "itm_nail_gun", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 95, "strip_horse": True,
     },
     "khergit_horseman": {
-        "items": ["itm_blue_jacket", "itm_blackthugcap", "itm_jeans_01", "itm_workboots", "itm_gloves_hobo", "itm_ironpipe", "itm_nail_gun_with_wooden_stock", "itm_cartridges_10"],
+        "items": ["itm_blue_jacket", "itm_blackthugcap", "itm_jeans_01", "itm_gloves_hobo", "itm_ironpipe", "itm_nail_gun_with_wooden_stock", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 115, "strip_horse": True,
     },
     "khergit_horse_archer": {
@@ -116,7 +116,7 @@ OVERHAUL_TROOPS = {
         "has_gun": True, "firearm_wp": 130, "strip_horse": True,
     },
     "khergit_veteran_horse_archer": {
-        "items": ["itm_dokajan_jacket", "itm_jacket_gray", "itm_bkheadband", "itm_workboots", "itm_gloves_hobo", "itm_modern_hand_axe", "itm_mossberg930", "itm_browningcynergy", "itm_cartridges_10", "itm_cartridges_10"],
+        "items": ["itm_dokajan_jacket", "itm_jacket_gray", "itm_bkheadband", "itm_jeans_04", "itm_gloves_hobo", "itm_modern_hand_axe", "itm_mossberg930", "itm_browningcynergy", "itm_cartridges_10", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 155, "strip_horse": True,
     },
     "khergit_lancer": {
@@ -184,7 +184,7 @@ OVERHAUL_TROOPS = {
         "has_gun": True, "firearm_wp": 120, "strip_horse": True,
     },
     "rhodok_sergeant": {
-        "items": ["itm_armani_fixer_suit", "itm_coat_gray", "itm_mojing3", "itm_business_shoes", "itm_white_takagi_gloves", "itm_switchblade", "itm_usp", "itm_mp5", "itm_cartridges_10"],
+        "items": ["itm_armani_fixer_suit", "itm_coat_gray", "itm_mojing3", "itm_pants_black", "itm_white_takagi_gloves", "itm_switchblade", "itm_usp", "itm_mp5", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 155, "strip_horse": True,
     },
     "rhodok_crossbowman": {
@@ -200,7 +200,7 @@ OVERHAUL_TROOPS = {
         "has_gun": True, "firearm_wp": 160, "strip_horse": True,
     },
     "rhodok_sharpshooter": {
-        "items": ["itm_armani_fixer_suit", "itm_coat_black", "itm_mojing1", "itm_business_shoes", "itm_gloves_black", "itm_usp", "itm_ar10_rifle_sniper_scope", "itm_mk12spr", "itm_cartridges_10", "itm_cartridges_10"],
+        "items": ["itm_armani_fixer_suit", "itm_coat_black", "itm_mojing1", "itm_pants_black", "itm_gloves_black", "itm_usp", "itm_ar10_rifle_sniper_scope", "itm_mk12spr", "itm_cartridges_10", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 185, "strip_horse": True,
     },
 
@@ -208,7 +208,7 @@ OVERHAUL_TROOPS = {
     # KINGDOM 6: Kobe Port Syndicate (神户港走私集团)
     # =========================================================================
     "sarranid_recruit": {
-        "items": ["itm_shirt_dirty_01", "itm_workboots", "itm_2x4", "itm_pipe"],
+        "items": ["itm_shirt_dirty_01", "itm_jeans_01", "itm_2x4", "itm_pipe"],
         "has_gun": False, "firearm_wp": 45, "strip_horse": True,
     },
     "sarranid_footman": {
@@ -220,7 +220,7 @@ OVERHAUL_TROOPS = {
         "has_gun": False, "firearm_wp": 85, "strip_horse": True,
     },
     "sarranid_infantry": {
-        "items": ["itm_coat_gangster", "itm_hat_40s_cool", "itm_heixue", "itm_gloves_black", "itm_shikomizue", "itm_m1911a1", "itm_cartridges_10"],
+        "items": ["itm_coat_gangster", "itm_hat_40s_cool", "itm_pants_black", "itm_gloves_black", "itm_shikomizue", "itm_m1911a1", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 125, "strip_horse": True,
     },
     "sarranid_guard": {
@@ -232,7 +232,7 @@ OVERHAUL_TROOPS = {
         "has_gun": True, "firearm_wp": 115, "strip_horse": True,
     },
     "sarranid_archer": {
-        "items": ["itm_coat_black", "itm_mojing2", "itm_heixue", "itm_gloves_black", "itm_beretta", "itm_tompson1928s", "itm_cartridges_10", "itm_cartridges_10"],
+        "items": ["itm_coat_black", "itm_mojing2", "itm_pants_black", "itm_gloves_black", "itm_beretta", "itm_tompson1928s", "itm_cartridges_10", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 140, "strip_horse": True,
     },
     "sarranid_master_archer": {
@@ -244,7 +244,7 @@ OVERHAUL_TROOPS = {
         "has_gun": True, "firearm_wp": 145, "strip_horse": True,
     },
     "sarranid_mamluke": {
-        "items": ["itm_armani_fixer_suit", "itm_coat_gangster", "itm_hat_40s_cool", "itm_heixue2", "itm_gloves_black", "itm_yakuzakatana", "itm_m16_rifle", "itm_smithandwessonm500", "itm_cartridges_10", "itm_cartridges_10"],
+        "items": ["itm_armani_fixer_suit", "itm_coat_gangster", "itm_hat_40s_cool", "itm_pants_black", "itm_gloves_black", "itm_yakuzakatana", "itm_m16_rifle", "itm_smithandwessonm500", "itm_cartridges_10", "itm_cartridges_10"],
         "has_gun": True, "firearm_wp": 180, "strip_horse": True,
     },
 }

@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 1830
+ 2249
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -5592,5 +5592,1262 @@ spr_uni_coca_loca_fresh 33554432 32 rvr_bottle_cocaloca_01_dropped bo_rvr_bottle
 
 
 spr_scene_props_end 0 0 0 0 0
+
+
+spr_prop_new_money_batch_clean 0 0 money_batch_clean bo_money_batch_clean 0
+
+
+spr_prop_new_money_batch_used 0 0 money_batch_used bo_money_batch_used 0
+
+
+spr_prop_new_money_box 0 0 money_box bo_money_box 0
+
+
+spr_prop_new_money_pack 0 0 money_pack bo_money_pack 0
+
+
+spr_prop_new_barrel_shiny_blue 0 0 new_barrel_shiny_blue bo_new_barrel 0
+
+
+spr_prop_new_barrel_old_blue 0 0 new_barrel_old_blue bo_new_barrel 0
+
+
+spr_prop_new_barrel_shiny_red 0 0 new_barrel_shiny_red bo_new_barrel 0
+
+
+spr_prop_new_barrel_old_red 0 0 new_barrel_old_red bo_new_barrel 0
+
+
+spr_prop_new_barrel_shiny_yellow 0 0 new_barrel_shiny_yellow bo_new_barrel 0
+
+
+spr_prop_new_barrel_old_yellow 0 0 new_barrel_old_yellow bo_new_barrel 0
+
+
+spr_prop_new_barrel_shiny_steel 0 0 new_barrel_shiny_steel bo_new_barrel 0
+
+
+spr_prop_new_barre_old_rust 0 0 new_barrel_old_rust bo_new_barrel 0
+
+
+spr_prop_new_barrel_plastic 0 0 barrel_plastic bo_barrel_plastic 0
+
+
+spr_prop_new_ammo_box 0 0 ammo_box bo_ammo_box 0
+
+
+spr_prop_new_ammo_box_b 0 0 ammon_box_b bo_ammon_box_b 0
+
+
+spr_prop_new_ammo_box_c 0 0 ammon_box_c bo_ammon_box_c 0
+
+
+spr_prop_new_concrete_barrier_short 0 0 concrete_barrier_short bo_concrete_barrier_short 0
+
+
+spr_prop_new_concrete_barrier_tall 0 0 concrete_barrier_tall bo_concrete_barrier_tall 0
+
+
+spr_prop_new_pallet 0 0 new_pallet bo_new_pallet 0
+
+
+spr_prop_new_cardboard_box_a 0 0 cardboard_box_a bo_cardboard_box_a 0
+
+
+spr_prop_new_cardboard_box_b 0 0 cardboard_box_b bo_cardboard_box_b 0
+
+
+spr_prop_new_cardboard_box_c 0 0 cardboard_box_c bo_cardboard_box_c 0
+
+
+spr_prop_barrier_a 0 0 barrier_a bo_barrier_b 0
+
+
+spr_prop_barrier_b 0 0 barrier_b bo_barrier_b 0
+
+
+spr_prop_barrier_c 0 0 barrier_c bo_barrier_c 0
+
+
+spr_prop_barrier_d 0 0 barrier_d bo_barrier_d 0
+
+
+spr_prop_barrier_e 0 0 barrier_e bo_barrier_e 0
+
+
+spr_prop_concrete_tube_0 0 0 concrete_tube_0 bo_concrete_tube_0 0
+
+
+spr_prop_concrete_ruin_1 0 0 concrete_ruin_a bo_concrete_ruin_a 0
+
+
+spr_prop_concrete_ruin_1b 0 0 concrete_ruin_2a bo_concrete_ruin_2a 0
+
+
+spr_prop_concrete_ruin_2 0 0 concrete_ruin_b bo_concrete_ruin_b 0
+
+
+spr_prop_concrete_ruin_2b 0 0 concrete_ruin_2b bo_concrete_ruin_2b 0
+
+
+spr_prop_concrete_ruin_3 0 0 concrete_ruin_c bo_concrete_ruin_c 0
+
+
+spr_prop_concrete_ruin_4 0 0 concrete_ruin_d bo_concrete_ruin_d 0
+
+
+spr_prop_concrete_ruin_4b 0 0 concrete_ruin_2d bo_concrete_ruin_2d 0
+
+
+spr_prop_concrete_ruin_5 0 0 concrete_ruin_e bo_concrete_ruin_e 0
+
+
+spr_prop_concrete_ruin_5b 0 0 concrete_ruin_2e bo_concrete_ruin_2e 0
+
+
+spr_prop_concrete_tube_1 0 0 concrete_tube_1 bo_concrete_tube_1 0
+
+
+spr_prop_concrete_tube_2 0 0 concrete_tube_2 bo_concrete_tube_2 0
+
+
+spr_prop_concrete_tube_3 0 0 concrete_tube_3 bo_concrete_tube_3 0
+
+
+spr_prop_concrete_tube_4 0 0 concrete_tube_4 bo_concrete_tube_4 0
+
+
+spr_prop_concrete_tube_11 0 0 concrete_tube_11 bo_concrete_tube_11 0
+
+
+spr_prop_concrete_tube_5 0 0 concrete_tube_5 bo_concrete_tube_5 0
+
+
+spr_prop_concrete_tube_6 0 0 concrete_tube_6 bo_concrete_tube_6 0
+
+
+spr_prop_concrete_tube_7 0 0 concrete_tube_7 bo_concrete_tube_7 0
+
+
+spr_prop_concrete_tube_8 0 0 concrete_tube_8 bo_concrete_tube_8 0
+
+
+spr_prop_concrete_tube_9 0 0 concrete_tube_9 bo_concrete_tube_9 0
+
+
+spr_prop_concrete_tube_10 0 0 concrete_tube_10 bo_concrete_tube_10 0
+
+
+spr_prop_barrier_f 0 0 barrier_f bo_barrier_f 0
+
+
+spr_prop_barrier_f_base 0 0 barrier_f_base bo_barrier_f_base 0
+
+
+spr_prop_barrier_f_baseb 0 0 barrier_f_baseb bo_barrier_f_baseb 0
+
+
+spr_prop_barrier_g 0 0 barrier_g bo_barrier_g 0
+
+
+spr_prop_barrier_h 0 0 barrier_h bo_barrier_h 0
+
+
+spr_prop_barrier_i 0 0 barrier_i bo_barrier_i 0
+
+
+spr_prop_barrier_j 0 0 barrier_j bo_barrier_j 0
+
+
+spr_prop_barrier_k 0 0 barrier_k bo_barrier_k 0
+
+
+spr_prop_body_bag_1a 0 0 body_bag_1a bo_body_bag_1a 0
+
+
+spr_prop_body_bag_1b 0 0 body_bag_1b bo_body_bag_1a 0
+
+
+spr_prop_body_bag_1c 0 0 body_bag_1c bo_body_bag_1a 0
+
+
+spr_prop_body_bag_1d 0 0 body_bag_1d bo_body_bag_1a 0
+
+
+spr_prop_body_bag_1e 0 0 body_bag_1e bo_body_bag_1a 0
+
+
+spr_prop_body_bag_2a 0 0 body_bag_2a bo_body_bag_1a 0
+
+
+spr_prop_body_bag_2b 0 0 body_bag_2b bo_body_bag_1a 0
+
+
+spr_prop_body_bag_2c 0 0 body_bag_2c bo_body_bag_1a 0
+
+
+spr_prop_body_bag_2d 0 0 body_bag_2d bo_body_bag_1a 0
+
+
+spr_prop_body_bag_3a 0 0 body_bag_3a bo_body_bag_1a 0
+
+
+spr_prop_body_bag_3b 0 0 body_bag_3b bo_body_bag_1a 0
+
+
+spr_prop_body_bag_3c 0 0 body_bag_3c bo_body_bag_1a 0
+
+
+spr_prop_body_bag_3d 0 0 body_bag_3d bo_body_bag_1a 0
+
+
+spr_prop_litter_bottles1 0 0 litter_bottles1 0 0
+
+
+spr_prop_litter_bottles2 0 0 litter_bottles2 0 0
+
+
+spr_prop_litter_box1 0 0 litter_box1 0 0
+
+
+spr_prop_litter_box2 0 0 litter_box2 0 0
+
+
+spr_prop_litter_can1 0 0 litter_can1 0 0
+
+
+spr_prop_litter_can2 0 0 litter_can2 0 0
+
+
+spr_prop_litter_can3 0 0 litter_can3 0 0
+
+
+spr_prop_litter_can4 0 0 litter_can4 0 0
+
+
+spr_prop_litter_paper1 0 0 litter_paper1 0 0
+
+
+spr_prop_litter_paper2 0 0 litter_paper2 0 0
+
+
+spr_prop_litter_paper3 0 0 litter_paper3 0 0
+
+
+spr_prop_litter_paper4 0 0 litter_paper4 0 0
+
+
+spr_pr1_castle_wall_1 0 0 pr_castle_wall_1 bo_pr_castle_wall_1 0
+
+
+spr_pr1_castle_wall_2 0 0 pr_castle_wall_2 bo_pr_castle_wall_1 0
+
+
+spr_pr1_castle_wall_3 0 0 pr_castle_wall_3 bo_pr_castle_wall_1 0
+
+
+spr_pr1_metal_1 0 0 pr_metal_1 bo_pr_metal_1 0
+
+
+spr_pr1_metal_2 0 0 pr_metal_2 bo_pr_metal_1 0
+
+
+spr_pr1_metal_3 0 0 pr_metal_3 bo_pr_metal_1 0
+
+
+spr_pr1_walkway 0 0 pr_walkway bo_pr_walkway 0
+
+
+spr_ext_pr_wire_fence 0 0 pr_wire_fence 0 0
+
+
+spr_pr1_walkway_2 0 0 pr_walkway_2 bo_pr_walkway 0
+
+
+spr_pr1_walkway_3 0 0 pr_walkway_3 bo_pr_walkway 0
+
+
+spr_pr1_castle_wall_1_girder 0 0 girder bo_girder 0
+
+
+spr_prop_barrel 0 0 prop_barrel bo_prop_barrel 0
+
+
+spr_prop_barrel_b 0 0 prop_barrel_b bo_prop_barrel 0
+
+
+spr_prop_barrel_b2 0 0 prop_barrel_b2 bo_prop_barrel 0
+
+
+spr_prop_barrel_c 0 0 prop_barrel_c bo_prop_barrel 0
+
+
+spr_prop_barrel_d 0 0 prop_barrel_d bo_prop_barrel 0
+
+
+spr_prop_cover 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_dancing_woman 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sitting_woman_on_stool 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sitting_man_on_stool 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sitting_man_drinking 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sitting_man_drinking_at_bar 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_kissing_man 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_kissing_woman 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_child_playing 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_man_guitar 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_man_pressups 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sitting_woman_on_floor 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sitting_man_on_floor 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sleeping_woman 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_sleeping_man 16384 0 prop_cover 0 0
+
+
+spr_prop_npc_hanging 16384 0 prop_cover 0 0
+
+
+spr_prop_sound_waves 16384 0 prop_cover 0 0
+
+
+spr_prop_sound_river 16384 0 prop_cover 0 0
+
+
+spr_prop_sound_fire 16384 0 prop_cover 0 0
+
+
+spr_prop_sound_creak 16384 0 prop_cover 0 0
+
+
+spr_light_fog_black0 16384 0 prop_cover 0 0
+
+
+spr_light_fog_black1 16384 0 prop_cover 0 0
+
+
+spr_light_fog_black2 16384 0 prop_cover 0 0
+
+
+spr_light_fog_black3 16384 0 prop_cover 0 0
+
+
+spr_light_fog_black4 16384 0 prop_cover 0 0
+
+
+spr_light_fog_black5 16384 0 prop_cover 0 0
+
+
+spr_light_fog_end 16384 0 prop_cover 0 0
+
+
+spr_prop_cover_enemy 16384 0 prop_cover_enemy 0 0
+
+
+spr_prop_concrete_wall 0 0 prop_concrete_wall bo_prop_concrete_wall 0
+
+
+spr_prop_fence_1 0 0 prop_fence_1 bo_prop_fence_1 0
+
+
+spr_prop_fence_2 0 0 prop_fence_2 bo_prop_fence_1 0
+
+
+spr_prop_hedge 0 0 prop_hedge bo_prop_hedge 0
+
+
+spr_prop_litter1 0 0 prop_litter1 bo_prop_litter1 0
+
+
+spr_prop_litter2 0 0 prop_litter2 bo_prop_litter2 0
+
+
+spr_prop_mailbox 0 0 prop_mailbox bo_prop_mailbox 0
+
+
+spr_prop_pallete 0 0 prop_pallete bo_prop_pallete 0
+
+
+spr_prop_pavement_1 0 0 prop_pavement_1 bo_prop_pavement_1 0
+
+
+spr_prop_pavement_2 0 0 prop_pavement_2 bo_prop_pavement_1 0
+
+
+spr_prop_pavement_3 0 0 prop_pavement_3 bo_prop_pavement_1 0
+
+
+spr_prop_pavement_4 0 0 prop_pavement_4 bo_prop_pavement_1 0
+
+
+spr_prop_road_1 0 0 prop_road_1 bo_prop_road_1 0
+
+
+spr_prop_road_2 0 0 prop_road_2 bo_prop_road_1 0
+
+
+spr_prop_road_3 0 0 prop_road_3 bo_prop_road_3 0
+
+
+spr_prop_road_3_dual 0 0 prop_road_3B bo_prop_road_3B 0
+
+
+spr_prop_road_3_dual_long 0 0 prop_road_3B_long bo_prop_road_3B_long 0
+
+
+spr_prop_road_3_long 0 0 prop_road_3_long bo_prop_road_3_long 0
+
+
+spr_prop_road_4 0 0 prop_road_4 0 0
+
+
+spr_prop_road_4_dual_long 0 0 prop_road_4B_long 0 0
+
+
+spr_prop_road_4_long 0 0 prop_road_4_long 0 0
+
+
+spr_prop_road_barriers_1a 0 0 prop_road_barriers_1a bo_prop_road_barriers_1a 0
+
+
+spr_prop_road_barriers_1b 0 0 prop_road_barriers_1b bo_prop_road_barriers_1b 0
+
+
+spr_prop_road_barriers_2a 0 0 prop_road_barriers_2a bo_prop_road_barriers_2a 0
+
+
+spr_prop_road_barriers_2b 0 0 prop_road_barriers_2b bo_prop_road_barriers_2b 0
+
+
+spr_prop_roadblock_a 0 0 prop_roadblock_a bo_prop_roadblock_a 0
+
+
+spr_prop_roadblock_b 0 0 prop_roadblock_b bo_prop_roadblock_b 0
+
+
+spr_prop_traffic_light1 0 0 prop_traffic_light1 bo_prop_traffic_light1 0
+
+
+spr_prop_traffic_light2 0 0 prop_traffic_light2 bo_prop_traffic_light2 0
+
+
+spr_prop_prop_wall_a 0 0 prop_wall_a bo_prop_wall_a 0
+
+
+spr_prop_prop_wall_b 0 0 prop_wall_b bo_prop_wall_a 0
+
+
+spr_prop_prop_wall_c 0 0 prop_wall_c bo_prop_wall_a 0
+
+
+spr_prop_prop_wall_d 0 0 prop_wall_d bo_prop_wall_a 0
+
+
+spr_prop_wire_fence 0 0 prop_wire_fence bo_prop_wire_fence 0
+
+
+spr_ext_prop_wire_fenceB 0 0 prop_wire_fenceB 0 0
+
+
+spr_prop_wire_fence_b 0 0 prop_wire_fence_b bo_prop_wire_fence 0
+
+
+spr_prop_wire_fence_c 0 0 prop_wire_fence_c bo_prop_wire_fence 0
+
+
+spr_prop_shop_awning1 0 0 shop_awning_1 bo_shop_awning_1 0
+
+
+spr_prop_shop_awning2 0 0 shop_awning_2 bo_shop_awning_1 0
+
+
+spr_prop_shop_awning3 0 0 shop_awning_3 bo_shop_awning_1 0
+
+
+spr_prop_shop_awning4 0 0 shop_awning_4 bo_shop_awning_1 0
+
+
+spr_prop_shop_awning5 0 0 shop_awning_5 bo_shop_awning_1 0
+
+
+spr_prop_shop_awning6 0 0 shop_awning_6 bo_shop_awning_1 0
+
+
+spr_prop_shop_front1 0 0 shop_front1 bo_shop_front1 0
+
+
+spr_prop_shop_front2 0 0 shop_front2 bo_shop_front1 0
+
+
+spr_prop_shop_front3 0 0 shop_front3 bo_shop_front1 0
+
+
+spr_prop_shop_front4 0 0 shop_front4 bo_shop_front1 0
+
+
+spr_prop_shop_front5 0 0 shop_front5 bo_shop_front1 0
+
+
+spr_prop_shop_front6 0 0 shop_front6 bo_shop_front1 0
+
+
+spr_prop_shop_front7 0 0 shop_front7 bo_shop_front1 0
+
+
+spr_prop_signage_1 0 0 signage_1 0 0
+
+
+spr_ext_ray_tracere 0 0 ray_tracere 0 0
+
+
+spr_prop_ray_missile 0 0 ray_missile 0 0
+
+
+spr_prop_ray_tracer 0 0 ray_tracer 0 0
+
+
+spr_prop_ray_cam 0 0 ray_cam 0 0
+
+
+spr_prop_ray_fire 0 0 ray_fire 0 0
+
+
+spr_prop_signage_2 0 0 signage_2 0 0
+
+
+spr_prop_signage_3 0 0 signage_3 0 0
+
+
+spr_prop_signage_4 0 0 signage_4 0 0
+
+
+spr_prop_signage_5 0 0 signage_5 0 0
+
+
+spr_prop_signage_6 0 0 signage_6 0 0
+
+
+spr_prop_signage_7 0 0 signage_7 0 0
+
+
+spr_prop_signage_8 0 0 signage_8 0 0
+
+
+spr_prop_trash_bag1 0 0 trash_bag1 bo_trash_bag1 0
+
+
+spr_prop_trash_bag2 0 0 trash_bag2 bo_trash_bag1 0
+
+
+spr_prop_trash_bag3 0 0 trash_bag3 bo_trash_bag1 0
+
+
+spr_prop_trash_can1 0 0 trash_can1 bo_trash_can1 0
+
+
+spr_prop_trash_can2 0 0 trash_can2 bo_trash_can1 0
+
+
+spr_prop_trash_can3 0 0 trash_can3 0 0
+
+
+spr_prop_window_1 0 0 window_1 bo_window_1 0
+
+
+spr_prop_window_2 0 0 window_2 bo_window_1 0
+
+
+spr_prop_window_3 0 0 window_3 bo_window_1 0
+
+
+spr_prop_window_4 0 0 window_4 bo_window_1 0
+
+
+spr_prop_window_5 0 0 window_5 bo_window_1 0
+
+
+spr_prop_window_6 0 0 window_6 bo_window_1 0
+
+
+spr_prop_building_distance_a 0 0 building_distance_a bo_building_distance_a 0
+
+
+spr_prop_barn 0 0 barn bo_barn 0
+
+
+spr_ext_barn_begin 0 0 barn_begin 0 0
+
+
+spr_prop_building_distance_b 0 0 building_distance_b bo_building_distance_a 0
+
+
+spr_prop_building_distance_c 0 0 building_distance_c bo_building_distance_a 0
+
+
+spr_prop_building_distance_d 0 0 building_distance_d bo_building_distance_a 0
+
+
+spr_prop_building_distance_e 0 0 building_distance_e bo_building_distance_a 0
+
+
+spr_prop_building_distance_f 0 0 building_distance_f bo_building_distance_a 0
+
+
+spr_prop_building_distance_g 0 0 building_distance_g bo_building_distance_a 0
+
+
+spr_prop_building_distance_h 0 0 building_distance_h bo_building_distance_a 0
+
+
+spr_prop_building_flats_a 0 0 building_flats_a bo_building_flats_a 0
+
+
+spr_prop_building_flats_a2 0 0 building_flats_a2 bo_building_flats_a2 0
+
+
+spr_prop_building_flats_b 0 0 building_flats_b bo_building_flats_b 0
+
+
+spr_prop_building_flats_b2 0 0 building_flats_b2 bo_building_flats_b2 0
+
+
+spr_prop_building_industrial_a 0 0 building_industrial_a 0 0
+
+
+spr_prop_building_industrial_b 0 0 building_industrial_b 0 0
+
+
+spr_prop_building_long_a 0 0 building_long_a bo_building_distance_a 0
+
+
+spr_prop_building_long_b 0 0 building_long_b bo_building_distance_a 0
+
+
+spr_prop_building_long_c 0 0 building_long_c bo_building_distance_a 0
+
+
+spr_prop_building_lower_1 0 0 building_lower_1 bo_building_lower_1 0
+
+
+spr_prop_building_lower_2 0 0 building_lower_2 bo_building_lower_2 0
+
+
+spr_prop_building_lower_3 0 0 building_lower_3 bo_building_lower_3 0
+
+
+spr_prop_building_lower_4 0 0 building_lower_4 bo_building_lower_4 0
+
+
+spr_prop_building_lower_4b 0 0 building_lower_4b bo_building_lower_4b 0
+
+
+spr_prop_building_lower_5 0 0 building_lower_5 bo_building_lower_5 0
+
+
+spr_prop_building_scaffold 0 0 building_scaffold bo_building_distance_a 0
+
+
+spr_prop_building_upper_1 0 0 building_upper_1 bo_building_upper_1 0
+
+
+spr_prop_building_upper_1b 0 0 building_upper_1b bo_building_upper_1b 0
+
+
+spr_prop_building_upper_2 0 0 building_upper_2 bo_building_upper_1 0
+
+
+spr_prop_building_upper_2b 0 0 building_upper_2b bo_building_upper_1b 0
+
+
+spr_prop_building_upper_3 0 0 building_upper_3 bo_building_upper_3 0
+
+
+spr_prop_building_upper_4 0 0 building_upper_4 bo_building_upper_4 0
+
+
+spr_prop_building_upper_5 0 0 building_upper_5 bo_building_upper_5 0
+
+
+spr_prop_house_tall_1 0 0 house_tall_1 bo_house_tall 0
+
+
+spr_prop_house_tall_2 0 0 house_tall_2 bo_house_tall 0
+
+
+spr_prop_house_tall_3 0 0 house_tall_3 bo_house_tall 0
+
+
+spr_prop_house_tall_4 0 0 house_tall_4 bo_house_tall 0
+
+
+spr_prop_house_tall_5 0 0 house_tall_5 bo_house_tall 0
+
+
+spr_prop_house_tall_6 0 0 house_tall_6 bo_house_tall 0
+
+
+spr_ext_huis_2 0 0 huis_2 0 0
+
+
+spr_ext_huis_3 0 0 huis_3 0 0
+
+
+spr_prop_house_medium_a 0 0 prop_house_medium_a bo_prop_house_medium_a 0
+
+
+spr_prop_house_medium_b 0 0 prop_house_medium_b bo_prop_house_medium_b 0
+
+
+spr_prop_house_medium_c 0 0 prop_house_medium_c bo_prop_house_medium_b 0
+
+
+spr_prop_house_shop_a 0 0 prop_house_shop_a bo_prop_house_shop 0
+
+
+spr_prop_house_shop_b 0 0 prop_house_shop_b bo_prop_house_shop 0
+
+
+spr_prop_house_shop_c 0 0 prop_house_shop_c bo_prop_house_shop 0
+
+
+spr_prop_house_small_1a 0 0 prop_house_small_1a bo_prop_house_small_1a 0
+
+
+spr_prop_house_small_1b 0 0 prop_house_small_1b bo_prop_house_small_1c 0
+
+
+spr_prop_house_small_1c 0 0 prop_house_small_1c bo_prop_house_small_1c 0
+
+
+spr_prop_jaako_a_skyscraper 0 0 b_leveque bo_b_leveque 0
+
+
+spr_prop_jaako_bar_shelf 0 0 m_f_bar_shelf bo_m_f_bar_shelf 0
+
+
+spr_prop_jaako_bar_bench 0 0 m_f_bench_b bo_m_f_bench_b 0
+
+
+spr_prop_jaako_bar_stool 0 0 m_f_chair_a bo_m_f_chair_a 0
+
+
+spr_prop_npc_tavern_bar_stool 0 0 m_f_chair_a bo_m_f_chair_a 0
+
+
+spr_prop_jaako_bar_counter 0 0 m_f_counter_a bo_m_f_counter_a 0
+
+
+spr_prop_jaako_bar_table 0 0 m_f_table bo_m_f_table 0
+
+
+spr_prop_jaako_ext_fence 0 0 m_fence bo_m_fence 0
+
+
+spr_prop_jaako_ext_fence_stop 0 0 m_fence_stop bo_m_fence_stop 0
+
+
+spr_prop_jaako_ext_fireladder_a 0 0 m_fireladder_a bo_m_fireladder_a 0
+
+
+spr_prop_jaako_ext_fireladder_b 0 0 m_fireladder_b bo_m_fireladder_b 0
+
+
+spr_prop_jaako_ext_fireladder_c 0 0 m_fireladder_c bo_m_fireladder_c 0
+
+
+spr_prop_jaako_house_a 0 0 m_house01 bo_m_house01 0
+
+
+spr_prop_jaako_house_b 0 0 m_house01_b bo_m_house01 0
+
+
+spr_prop_jaako_house_c 0 0 m_house02 bo_m_house02 0
+
+
+spr_prop_jaako_house_e 0 0 m_house04 bo_m_house04 0
+
+
+spr_prop_jaako_house_f 0 0 m_house05 bo_m_house05 0
+
+
+spr_prop_jaako_house_g 0 0 m_house06 bo_m_house06 0
+
+
+spr_prop_jaako_house_g_doorway 0 0 m_house06_door bo_m_house06_door 0
+
+
+spr_prop_jaako_house_h 0 0 m_house07 bo_m_house07 0
+
+
+spr_prop_jaako_house_i 0 0 m_house08 bo_m_house08 0
+
+
+spr_ext_m_house09_block 0 0 m_house09_block bo_m_house09_block 0
+
+
+spr_prop_jaako_house_j 0 0 m_house09 bo_m_house09 0
+
+
+spr_m_house_bar_a 0 0 m_house_bar_a bo_m_house_bar_a 0
+
+
+spr_prop_jaako_house_k 0 0 m_house_bar_a bo_m_house_bar_a 0
+
+
+spr_prop_jaako_a_hospital 0 0 m_postitalo bo_m_postitalo 0
+
+
+spr_prop_jaako_ext_water_silo 0 0 m_props_water_silo bo_m_props_water_silo 0
+
+
+spr_prop_jaako_road 0 0 m_road_a bo_m_road_a 0
+
+
+spr_prop_jaako_road_sidewalk 0 0 m_road_side_a bo_m_road_side_a 0
+
+
+spr_prop_jaako_road_sidewalkb 0 0 m_road_side_turn_a bo_m_road_side_turn_a 0
+
+
+spr_prop_jaako_road_sidewalkc 0 0 m_road_side_turn_b bo_m_road_side_turn_b 0
+
+
+spr_prop_jaako_road_corner 0 0 m_road_turn bo_m_road_turn 0
+
+
+spr_prop_tavern_openbook01 0 0 openbook01 0 0
+
+
+spr_prop_resource_boxes_empty 0 0 resource_boxes_empty bo_resource_boxes 0
+
+
+spr_prop_resource_boxes 100352 0 resource_boxes bo_resource_boxes 0
+
+
+spr_prop_tavern_cart01 0 0 cart01 bo_cart01 0
+
+
+spr_prop_tavern_cup01 0 0 cup01 0 0
+
+
+spr_prop_tavern_radio 0 0 radio bo_radio 0
+
+
+spr_prop_tavern_pool_table 0 0 pool_table bo_pool_table 0
+
+
+spr_prop_tavern_sign_6 0 0 tavern_sign_6 bo_tavern_sign_6 0
+
+
+spr_prop_tavern_sign_B6 0 0 tavern_sign_B6 bo_tavern_sign_6 0
+
+
+spr_prop_tavern_sign_5 0 0 tavern_sign_5 bo_tavern_sign_5 0
+
+
+spr_prop_tavern_sign_B5 0 0 tavern_sign_B5 bo_tavern_sign_5 0
+
+
+spr_prop_tavern_sign_4 0 0 tavern_sign_4 bo_tavern_sign_4 0
+
+
+spr_prop_tavern_sign_B4 0 0 tavern_sign_B4 bo_tavern_sign_4 0
+
+
+spr_prop_tavern_sign_3 0 0 tavern_sign_3 bo_tavern_sign_3 0
+
+
+spr_prop_tavern_sign_B3 0 0 tavern_sign_B3 bo_tavern_sign_3 0
+
+
+spr_prop_tavern_sign_2 0 0 tavern_sign_2 bo_tavern_sign_2 0
+
+
+spr_prop_tavern_sign_B2 0 0 tavern_sign_B2 bo_tavern_sign_2 0
+
+
+spr_prop_tavern_sign_1 0 0 tavern_sign_1 bo_tavern_sign_1 0
+
+
+spr_prop_tavern_sign_B1 0 0 tavern_sign_B1 bo_tavern_sign_1 0
+
+
+spr_prop_tavern_chair01 0 0 chair01 bo_chair01 0
+
+
+spr_prop_npc_tavern_chair01 0 0 chair01 bo_chair01 0
+
+
+spr_prop_tavern_crateopen01 0 0 crateopen01 bo_crateopen01 0
+
+
+spr_prop_tavern_roundtable01 0 0 roundtable01 bo_roundtable01 0
+
+
+spr_prop_tavern_barrel01 0 0 barrel01 bo_barrel01 0
+
+
+spr_prop_tavern_crate01 0 0 crate01 bo_crate01 0
+
+
+spr_prop_tavern_crate02 0 0 crate02 bo_crate02 0
+
+
+spr_prop_tavern_stool01 0 0 stool01 bo_stool01 0
+
+
+spr_prop_npc_tavern_stool01 0 0 stool01 bo_stool01 0
+
+
+spr_prop_tavern_winebottle01 0 0 winebottle01 0 0
+
+
+spr_prop_tavern_winebottle02 0 0 winebottle02 0 0
+
+
+spr_prop_tavern_winebottle04 0 0 winebottle04 0 0
+
+
+spr_prop_tavern_winebottle05 0 0 winebottle05 0 0
+
+
+spr_prop_hospital_corridor 0 0 hospital_corridor bo_dungeon_corridor_a 0
+
+
+spr_prop_hospital_plaza 0 0 hospital_plaza bo_dungeon_torture_room_a 0
+
+
+spr_prop_hospital_trolley 0 0 hospital_trolley bo_hospital_trolley 0
+
+
+spr_prop_hospital_trolleyb 0 0 hospital_trolleyb bo_hospital_trolley 0
+
+
+spr_prop_hospital_bed_1 0 0 hospital_bed_1 bo_hospital_bed_1 0
+
+
+spr_prop_hospital_bed_2 0 0 hospital_bed_2 bo_hospital_bed_1 0
+
+
+spr_prop_hospital_bed_3 0 0 hospital_bed_3 bo_hospital_bed_3 0
+
+
+spr_prop_hospital_bed_3b 0 0 hospital_bed_3b bo_hospital_bed_3 0
+
+
+spr_prop_hospital_bed_4 0 0 hospital_bed_4 bo_hospital_bed_3 0
+
+
+spr_prop_hospital_bed_4b 0 0 hospital_bed_4b bo_hospital_bed_3 0
+
+
+spr_prop_hospital_bed_matress 0 0 hospital_bed_matress bo_hospital_bed_matress 0
+
+
+spr_prop_hospital_bed_matressb 0 0 hospital_bed_matressb bo_hospital_bed_matress 0
+
+
+spr_prop_hospital_bedside_cabinet 0 0 hospital_bed_cabinet bo_hospital_bed_cabinet 0
+
+
+spr_prop_hospital_bedside_cabinetb 0 0 hospital_bed_cabinetb bo_hospital_bed_cabinet 0
+
+
+spr_prop_hospital_bedside_cabinetc 0 0 hospital_bed_cabinetc bo_hospital_bed_cabinet 0
+
+
+spr_prop_hospital_bedside_table 0 0 hospital_bed_table bo_hospital_bed_table 0
+
+
+spr_prop_hospital_bedside_tableb 0 0 hospital_bed_tableb bo_hospital_bed_table 0
+
+
+spr_prop_hospital_bedside_tablec 0 0 hospital_bed_tablec bo_hospital_bed_table 0
+
+
+spr_prop_hospital_heart_monitor 0 0 hospital_heart_mon bo_hospital_heart_mon 0
+
+
+spr_prop_hospital_heart_monitorb 0 0 hospital_heart_monb bo_hospital_heart_mon 0
+
+
+spr_prop_hospital_oxy_bottle 0 0 hospital_oxy_bottle bo_hospital_oxy_bottle 0
+
+
+spr_prop_hospital_oxy_carrier 0 0 hospital_oxy_carrier bo_hospital_oxy_carrier 0
+
+
+spr_prop_hospital_screen 0 0 hospital_screen bo_hospital_screen 0
+
+
+spr_prop_hospital_screenb 0 0 hospital_screenb bo_hospital_screen 0
+
+
+spr_prop_hospital_stand 0 0 hospital_stand bo_hospital_stand 0
+
+
+spr_prop_hospital_handgel 0 0 hospital_handgel bo_hospital_handgel 0
+
+
+spr_prop_hospital_handgelb 0 0 hospital_handgelb bo_hospital_handgel 0
+
+
+spr_prop_hospital_sign_ICU 0 0 hospital_sign_1 0 0
+
+
+spr_prop_hospital_sign_AE 0 0 hospital_sign_2 0 0
+
+
+spr_prop_hospital_sign_XRAY 0 0 hospital_sign_3 0 0
+
+
+spr_prop_hospital_sign_OUT 0 0 hospital_sign_4 0 0
+
+
+spr_prop_hospital_sign_WARD1 0 0 hospital_sign_5 0 0
+
+
+spr_prop_hospital_sign_WARD2 0 0 hospital_sign_6 0 0
+
+
+spr_prop_hospital_xray 0 0 hospital_xray bo_hospital_xray 0
+
+
+spr_prop_hospital_zimmer 0 0 hospital_zimmer bo_hospital_zimmer 0
+
+
+spr_vehicles_paddle_steamer 0 0 paddle_steamer bo_paddle_steamer 0
+
+
+spr_ext_copy_cargo_ship_1 0 0 copy_cargo_ship_1 0 0
+
+
+spr_vehicle_cargo_ship 0 0 cargo_ship_1 bo_cargo_ship_1 0
+
+
+spr_vehicle_liner_ship 0 0 liner 0 0
+
+
+spr_ext_map_boat_3 0 0 map_boat_3 0 0
+
+
+spr_ext_map_boat_3_mid_ocean_2 0 0 map_boat_3_mid_ocean_2 0 0
+
+
+spr_ext_map_boat_3_bastion 0 0 map_boat_3_bastion 0 0
+
+
+spr_ext_map_boat_panamax 0 0 map_boat_panamax 0 0
+
+
+spr_ext_map_boat_exposed_cliff 0 0 map_boat_exposed_cliff 0 0
+
+
+spr_ext_map_boat_2 0 0 map_boat_2 0 0
+
+
+spr_ext_map_boat_2_south_beach 0 0 map_boat_2_south_beach 0 0
+
+
+spr_ext_map_boat_2_beach_crusie 0 0 map_boat_2_beach_crusie 0 0
+
+
+spr_ext_map_boat_2_daisy_may 0 0 map_boat_2_daisy_may 0 0
+
+
+spr_ext_map_boat_4 0 0 map_boat_4 0 0
+
+
+spr_ext_map_boat_4_mid_ocean 0 0 map_boat_4_mid_ocean 0 0
+
+
+spr_ext_map_boat_4_obrien 0 0 map_boat_4_obrien 0 0
+
+
+spr_ext_map_boat_1 0 0 map_boat_1 0 0
+
+
+spr_ext_map_boat_1_far_rocks 0 0 map_boat_1_far_rocks 0 0
+
+
+spr_ext_map_boat_1_grounded_cargo 0 0 map_boat_1_grounded_cargo 0 0
+
+
+spr_ext_map_boat_1_long_beach 0 0 map_boat_1_long_beach 0 0
+
+
+spr_vehicle_tugboat_ship 0 0 tug_boat 0 0
+
+
+spr_ext_osgiliath_ruins_seven 0 0 osgiliath_ruins_seven bo_osgiliath_ruins_seven 0
+
+
+spr_ruins_arches 0 0 ruins_arches bo_ruins_arches 0
+
+
+spr_ruins_arches2 0 0 ruins_arches2 bo_ruins_arches 0
+
+
+spr_ruins_arches_a 0 0 ruins_arches_a bo_ruins_arches_a 0
+
+
+spr_ruins_arches_b 0 0 ruins_arches_b bo_ruins_arches_a 0
+
+
+spr_ruins_arches_c 0 0 ruins_arches_c bo_ruins_arches_a 0
+
+
+spr_ruins_bricks 0 0 ruins_bricks bo_ruins_bricks 0
+
+
+spr_ruins_bricks2 0 0 ruins_bricks2 bo_ruins_bricks 0
+
+
+spr_ruins_bridge_a 0 0 ruins_bridge_a bo_ruins_bridge_a 0
+
+
+spr_ruins_bridge_a2 0 0 ruins_bridge_a2 bo_ruins_bridge_a 0
+
+
+spr_ruins_bridge_a3 0 0 ruins_bridge_a3 bo_ruins_bridge_a 0
+
+
+spr_ruins_bridge_b 0 0 ruins_bridge_b bo_ruins_bridge_b 0
+
+
+spr_ruins_bridge_b2 0 0 ruins_bridge_b2 bo_ruins_bridge_b 0
+
+
+spr_ruins_bridge_bwood 0 0 ruins_bridge_bwood bo_ruins_bridge_bwood 0
+
+
+spr_ruins_church_a 0 0 ruins_church_a bo_ruins_church_a 0
+
+
+spr_ruins_doorway 0 0 ruins_doorway bo_ruins_doorway 0
+
+
+spr_ruins_doorway_b 0 0 ruins_doorway_b bo_ruins_doorway 0
+
+
+spr_ruins_house_a 0 0 ruins_house_a bo_ruins_house_a 0
+
+
+spr_ruins_house_b 0 0 ruins_house_b bo_ruins_house_b 0
+
+
+spr_ext_ruins_house_a 0 0 ruins_house_c bo_ruins_house_c 0
+
+
+spr_ruins_house_concrete_a 0 0 ruins_house_concrete_a bo_ruins_house_a 0
+
+
+spr_ruins_house_concrete_b 0 0 ruins_house_concrete_b bo_ruins_house_b 0
+
+
+spr_ext_ruins_house_concrete_a 0 0 ruins_house_concrete_c bo_ruins_house_c 0
+
+
+spr_ruins_pillar_1a 0 0 ruins_pillar_1a bo_ruins_pillar_1a 0
+
+
+spr_ruins_pillar_1b 0 0 ruins_pillar_1b bo_ruins_pillar_1a 0
+
+
+spr_ruins_pillar_2a 0 0 ruins_pillar_2a bo_ruins_pillar_2a 0
+
+
+spr_ruins_pillar_2b 0 0 ruins_pillar_2b bo_ruins_pillar_2a 0
+
+
+spr_ruins_rubble_1a 0 0 ruins_rubble_1a bo_ruins_rubble_1a 0
+
+
+spr_ruins_rubble_1b 0 0 ruins_rubble_1b bo_ruins_rubble_1a 0
+
+
+spr_ruins_rubble_1c 0 0 ruins_rubble_1c bo_ruins_rubble_1a 0
+
+
+spr_ruins_set_a 0 0 ruins_set_a bo_ruins_set_a 0
+
+
+spr_ruins_set_b 0 0 ruins_set_b bo_ruins_set_a 0
+
+
+spr_ruins_set_c 0 0 ruins_set_c bo_ruins_set_a 0
+
+
+spr_ruins_wall_a 0 0 ruins_wall_a bo_ruins_wall_a 0
+
+
+spr_ruins_wall_b 0 0 ruins_wall_b bo_ruins_wall_a 0
+
+
+spr_ruins_wall_c 0 0 ruins_wall_c bo_ruins_wall_a 0
+
+
+spr_prop_city_asphalt_big 0 0 city_asphalt_big bo_city_asphalt_big 0
+
+
+spr_prop_new_policebarrierclean 0 0 new_policebarrierclean bo_new_policebarrier 0
+
+
+spr_prop_tel_pole 0 0 tel_pole bo_tel_pole 0
+
+
+spr_prop_tel_pole2 0 0 tel_pole2 bo_tel_pole 0
+
+
+spr_prop_hangar 0 0 hangar bo_hangar 0
+
+
+spr_prop_hangar_small 0 0 hangar_small bo_hangar_small 0
+
+
+spr_prop_shop 0 0 shop_2 bo_shop_2 0
+
+
+spr_prop_shop_2 0 0 shop_2 bo_shop_2 0
+
+
+spr_ext_shop_2_combined 0 0 shop_2_combined 0 0
+
+
+spr_zombie_car_2 0 0 scn_prop_car_2 bo_scn_prop_car_2 0
+
+
+spr_zombie_car_3 0 0 scn_prop_car_3 bo_scn_prop_car_3 0
+
+
+spr_zombie_house 0 0 scn_prop_zombie_house bo_scn_prop_zombie_house 0
+
+
+spr_zombie_house_2 0 0 scn_prop_zombie_house_2 bo_scn_prop_zombie_house_2 0
 
 

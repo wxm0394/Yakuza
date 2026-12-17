@@ -1,1 +1,5 @@
 tools/
+.mcp-trash/
+*.bak*
+_backup_pre_modern/
+archives/

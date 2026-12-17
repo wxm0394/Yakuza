@@ -17,7 +17,7 @@ yakuza_rgg_troops = [
   # Mr. Shakedown (街头勒索哥 / カツアゲ君): pure melee tank powerhouse
   ["mr_shakedown", "Mr. Shakedown", "Mr. Shakedowns",
    tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_gloves, 0, 0, fac_outlaws,
-   [itm_coat_gangster, itm_bubble_double_suit, itm_mojing1, itm_business_shoes, itm_gloves_knuckles, itm_ironpipe, itm_yakuzakatana],
+   [itm_coat_gangster, itm_bubble_double_suit, itm_mojing1, itm_pants_black, itm_gloves_knuckles, itm_ironpipe, itm_yakuzakatana],
    str_24|agi_16|int_8|cha_10|level(32),
    wp_one_handed(240)|wp_two_handed(240)|wp_polearm(200)|wp_firearm(80),
    knows_ironflesh_8|knows_power_strike_8|knows_athletics_6|knows_shield_4,
@@ -34,7 +34,7 @@ yakuza_rgg_troops = [
   # Jo Amon (亚门丈) & Amon Clan Assassins (亚门一族): endgame superboss squad
   ["amon_jo", "Jo Amon", "Jo Amon",
    tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_gloves|tf_guarantee_ranged, 0, 0, fac_outlaws,
-   [itm_coat_black, itm_armani_fixer_suit, itm_mojing3, itm_heixue2, itm_gloves_black, itm_yakuzakatana, itm_smithandwessonm500, itm_tompson1928, itm_cartridges_10, itm_cartridges_10],
+   [itm_coat_black, itm_armani_fixer_suit, itm_mojing3, itm_pants_black, itm_gloves_black, itm_yakuzakatana, itm_smithandwessonm500, itm_tompson1928, itm_cartridges_10, itm_cartridges_10],
    str_28|agi_24|int_14|cha_12|level(42),
    wp_one_handed(280)|wp_two_handed(280)|wp_firearm(240),
    knows_ironflesh_9|knows_power_strike_9|knows_athletics_7|knows_shield_6,
@@ -42,7 +42,7 @@ yakuza_rgg_troops = [
 
   ["amon_assassin", "Amon Clan Assassin", "Amon Clan Assassins",
    tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_gloves|tf_guarantee_ranged, 0, 0, fac_outlaws,
-   [itm_armani_fixer_suit, itm_coat_black, itm_mojing2, itm_heixue, itm_gloves_black, itm_shikomizue, itm_mp5, itm_usp, itm_cartridges_10, itm_cartridges_10],
+   [itm_armani_fixer_suit, itm_coat_black, itm_mojing2, itm_pants_black, itm_gloves_black, itm_shikomizue, itm_mp5, itm_usp, itm_cartridges_10, itm_cartridges_10],
    str_20|agi_20|int_10|cha_8|level(34),
    wp_one_handed(220)|wp_two_handed(220)|wp_firearm(210),
    knows_ironflesh_6|knows_power_strike_6|knows_athletics_6|knows_shield_4,
@@ -75,7 +75,7 @@ yakuza_rgg_troops = [
 
   ["arena_bodyguard", "Pit Champion Bodyguard", "Pit Champion Bodyguards",
    tf_guarantee_boots|tf_guarantee_armor|tf_guarantee_gloves|tf_guarantee_ranged, 0, 0, fac_commoners,
-   [itm_armani_fixer_suit, itm_coat_black, itm_mojing2, itm_business_shoes, itm_gloves_knuckles, itm_yakuzakatana, itm_shikomizue, itm_usp, itm_cartridges_10],
+   [itm_armani_fixer_suit, itm_coat_black, itm_mojing2, itm_pants_black, itm_gloves_knuckles, itm_yakuzakatana, itm_shikomizue, itm_usp, itm_cartridges_10],
    str_22|agi_18|int_10|cha_8|level(32),
    wp_one_handed(230)|wp_two_handed(230)|wp_firearm(170),
    knows_ironflesh_7|knows_power_strike_7|knows_athletics_6|knows_shield_4,
