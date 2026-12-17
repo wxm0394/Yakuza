@@ -2726,4 +2726,7 @@ slot_party_hw_state         = 512  # 0=land, 1=to_origin_ramp, 2=on_expressway_t
 slot_party_hw_final_dest    = 513  # saved final target center
 slot_party_hw_dest_ramp     = 514  # target IC ramp in destination region
 slot_party_hw_orig_icon     = 515  # saved land icon type (1=caravan, 2=lord)
-slot_party_hw_timer         = 516  # safety timeout counter (hours)
+slot_party_hw_timer         = 516  # safety timeout counter (0.25h ticks)
+slot_party_hw_orig_ramp     = 517  # saved origin IC ramp village (prevents AI hijack in State 1)
+slot_party_hw_exit_x        = 518  # locked expressway water exit X (*100)
+slot_party_hw_exit_y        = 519  # locked expressway water exit Y (*100)
