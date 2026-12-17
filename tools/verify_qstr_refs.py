@@ -61,8 +61,7 @@ REGRESSION_CHECKLIST_REFS = {
         "qstr_OSAKA_1993:_Kurogane_s_",
     ],
     "menus.txt": [
-        # Nightlife empty suffix + Aniki ledger recovery
-        "qstr_",
+        # Aniki ledger recovery
         "qstr_ANIKI_KENJI:_No_swea",
     ],
 }
@@ -178,8 +177,17 @@ def main():
         for fn, idx in oob:
             errors.append(f"OUT-OF-BOUNDS qstr #{idx} in {fn} (max={len(qstrs)-1})")
 
+    empty_entries = [(i, k) for i, (k, t) in enumerate(qstrs) if not t.strip()]
+    for idx, key in empty_entries:
+        errors.append(
+            f"EMPTY quick_string #{idx} ({key!r}) in quick_strings.txt — Warband fscanf('%s %s') crashes with Unexpected EOF; use (str_clear, sN) instead of '@'"
+        )
+
     total_refs = sum(len(v) for v in per_file.values())
-    print(f"[verify_qstr_refs] quick_strings={len(qstrs)}, scanned_refs={total_refs}, out_of_bounds={len(oob)}")
+    print(
+        f"[verify_qstr_refs] quick_strings={len(qstrs)}, scanned_refs={total_refs}, "
+        f"out_of_bounds={len(oob)}, empty_entries={len(empty_entries)}"
+    )
 
     # Targeted regression checklist
     for fn, expected_keys in REGRESSION_CHECKLIST_REFS.items():
@@ -187,7 +195,7 @@ def main():
         for ek in expected_keys:
             if ek not in found_keys:
                 errors.append(f"MISSING regression qstr ref {ek} in {fn}")
-            if ek != "qstr_" and ek not in cns:
+            if ek not in cns:
                 errors.append(f"MISSING CNS translation for {ek} in languages/cns/quick_strings.csv")
 
     if args.snapshot:

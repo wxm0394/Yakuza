@@ -61,7 +61,7 @@ osaka_nightlife_menus = [
                 (party_slot_eq, "$current_town", slot_town_club_trouble, 1),
                 (str_store_string, s3, "@ [UNDER RIVAL RAID - INCOME FROZEN!]"),
             (else_try),
-                (str_store_string, s3, "@"),
+                (str_clear, s3),
             (try_end),
             # Compute total active weekly income across all towns
             (assign, ":total_wk", 0),
