@@ -1,5 +1,5 @@
-scn_random_scene = 0
 scn_none = 0
+scn_random_scene = 0
 scn_conversation_scene = 1
 scn_water = 2
 scn_random_scene_steppe = 3
