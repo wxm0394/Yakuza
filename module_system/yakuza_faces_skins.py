@@ -93,18 +93,22 @@ def modmerge(var_set):
         skin_name = skin[0]
         if skin_name in MALE_SKIN_NAMES:
             new_skin = list(skin)
-            new_skin[2] = "yakuza_native_man_body"
-            new_skin[3] = "yakuza_native_man_calf_l"
-            new_skin[4] = "yakuza_native_m_handL"
+            # Keep Dickplomacy nude body mesh (malebody/malefoot_l/m_handL) for man_nude bed scenes
+            if skin_name != "man_nude":
+                new_skin[2] = "yakuza_native_man_body"
+                new_skin[3] = "yakuza_native_man_calf_l"
+                new_skin[4] = "yakuza_native_m_handL"
             new_skin[5] = "east_head"
             new_skin[11] = list(EAST_ASIAN_MALE_FACES)
             new_skin[14] = 0.96
             skins[idx] = tuple(new_skin)
         elif skin_name in FEMALE_SKIN_NAMES:
             new_skin = list(skin)
-            new_skin[2] = "yakuza_native_woman_body"
-            new_skin[3] = "yakuza_native_woman_calf_l"
-            new_skin[4] = "yakuza_native_f_handL"
+            # Keep Dickplomacy nude body mesh (femalebody/femalefoot_l/f_handL) for woman_nude bed scenes
+            if skin_name != "woman_nude":
+                new_skin[2] = "yakuza_native_woman_body"
+                new_skin[3] = "yakuza_native_woman_calf_l"
+                new_skin[4] = "yakuza_native_f_handL"
             new_skin[5] = "female_head_diaochan"
             new_skin[6] = list(DIAOCHAN_WOMAN_FACE_KEYS)
             new_skin[11] = list(EAST_ASIAN_FEMALE_FACES)

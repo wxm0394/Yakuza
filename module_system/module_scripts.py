@@ -62753,7 +62753,7 @@ scripts = [
 	(store_script_param_1, ":troop_1"),
 	(store_script_param_2, ":troop_2"),
     (ge, ":troop_1", 0),
-    (ge, ":troop_1", 0),
+    (ge, ":troop_2", 0),
     (troop_get_type, ":is_female_1", ":troop_1"),
     (troop_get_type, ":is_female_2", ":troop_2"),
 	(val_mod, ":is_female_1", 2), # Makes even number skins "0" odd number "1" - tf_female is eqal to 1
@@ -78141,9 +78141,17 @@ Born at {s43}^Contact in {s44} of the {s45}.^\
  # (call_script, "script_roll_for_charisma", Difficulty_Modifier, Target_Troop, Propositioning_Troop),
  # Outputs none
  ("roll_for_charisma", [
-  (store_trigger_param_1, ":difmod"),
-  (store_trigger_param_2, ":target"), # Should default to 0, which is the player troop
-  (store_trigger_param_3, ":roller"),
+  (store_script_param_1, ":difmod"),
+  (store_script_param_2, ":target"), # Should default to 0, which is the player troop
+  (store_script_param, ":roller", 3),
+  (try_begin),
+    (lt, ":roller", 0),
+    (assign, ":roller", "trp_player"),
+  (try_end),
+  (try_begin),
+    (lt, ":target", 0),
+    (assign, ":target", "trp_player"),
+  (try_end),
 
   (assign, ":end", 0),
 
