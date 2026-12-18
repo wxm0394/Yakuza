@@ -6849,19 +6849,53 @@ spr_zombie_house 0 0 scn_prop_zombie_house bo_scn_prop_zombie_house 0
 
 
 spr_zombie_house_2 0 0 scn_prop_zombie_house_2 bo_scn_prop_zombie_house_2 0
+
+
 spr_ykz_mk_wallscroll_1 0 0 mk_arena_wallscroll_1 0 0
+
+
 spr_ykz_mk_shrine 0 0 mk_arena_shrine bo_mk_arena_shrine 0
+
+
 spr_ykz_mk_taiko_drum 0 0 mk_arena_taikodrum bo_mk_arena_taikodrum 0
+
+
 spr_ykz_mk_cochin 0 0 mk_arena_chochin 0 0
+
+
 spr_ykz_mk_writingdesk 0 0 mk_arena_writingdesk bo_mk_arena_writingdesk 0
+
+
 spr_ykz_mk_cabinets 0 0 mk_arena_backroomcabinets bo_mk_arena_backroomcabinets 0
+
+
 spr_ykz_gekokujo_interior_dojo.6 0 0 gekokujo_interior_dojo.6 0 0
+
+
 spr_ykz_shogun_chess_table 0 0 chess_table bo_chess_table 0
+
+
 spr_ykz_jcastl_ins7 0 0 jcastl_ins7.1 0 0
+
+
 spr_ykz_jcastl_ins9 0 0 jcastl_ins9 bo_jcastl_ins9 0
+
+
 spr_ykz_shogun_lamp1 0 0 shogun_lamp1 bo_shogun_lamp1 0
+
+
 spr_ykz_j_antiq1 0 0 j_antiq1 bo_j_antiq1 0
+
+
 spr_ykz_j_antiq2 0 0 j_antiq2 bo_j_antiq2 0
+
+
 spr_ykz_j_cityfonar1 0 0 j_cityfonar1 0 0
+
+
 spr_ykz_j_cityfonar2 0 0 j_cityfonar2 0 0
+
+
 spr_ykz_buddha 0 0 buddha bo_buddha 0
+
+

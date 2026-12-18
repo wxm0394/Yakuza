@@ -52,6 +52,7 @@ mods_active = [
 	"yakuza_faces",
 	"yakuza_text",
 	"yakuza_ext",
+	"yakuza_gear",
     "yakuza_scene_viewer",
 	"yakuza_rgg"
 ]

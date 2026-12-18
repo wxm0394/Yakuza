@@ -571,7 +571,7 @@ items = [
   ['dokajan_jacket', 'Nishinari Dokajan (Work Jacket)', [('tunic_fur', 0)], 553713677, 0, 260, weight(4.5)|abundance(100)|body_armor(24)|leg_armor(8), 123731968],
   ['tokko_fuku', 'Heisei Tokko-fuku (Bosozoku Coat)', [('armor_nomad_b', 0)], 553713677, 0, 520, weight(3.5)|abundance(85)|body_armor(28)|leg_armor(10), 123731968],
   ['armani_fixer_suit', 'Armani Liquidator Suit', [('nomad_vest_a', 0)], 553713677, 0, 960, weight(4.5)|abundance(75)|body_armor(38)|leg_armor(12), 123731968],
-  ['marubo_trench', 'Marubo Detective Trenchcoat', [('nobleman_outf', 0)], 553713677, 0, 640, weight(5.0)|abundance(85)|body_armor(32)|leg_armor(12), 123731968],
+  ['marubo_trench', 'Marubo Detective Trenchcoat', [('rvr_body_coat_yellow_01', 0)], 553713677, 0, 640, weight(5.0)|abundance(85)|body_armor(32)|leg_armor(12), 123731968],
 ]
 
 def modmerge(var_set):
