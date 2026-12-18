@@ -423,3 +423,127 @@ def modmerge(var_set):
             wp_cur = wp_cur & ~((0x3FF) << firearm_bits)
             tr_list[9] = wp_cur | wp_firearm(fwp)
         troops[idx] = tr_list
+    modernize_calradia_npcs(troops)
+
+# ==============================================================================
+# Phase 3 Rollout: De-medievalize Calradia NPCs, Civilians, Ladies, Companions & Rival Lords
+# ==============================================================================
+import re as _re
+
+def modernize_calradia_npcs(troops):
+    male_civ_pool = [
+        "itm_ykz_suit_jacket_new", "itm_ykz_suit_jacket1", "itm_ykz_suit_waistcoat1",
+        "itm_ykz_suit_waistcoat2", "itm_ykz_jacket_open_1a", "itm_ykz_jacket_open_3a",
+        "itm_ykz_formal", "itm_ykz_sugu_kimo_white", "itm_ykz_sugu_kimo_blue",
+        "itm_ykz_felt_hat", "itm_ykz_baseball_cap_b", "itm_business_shoes", "itm_ykz_suguroku_geta",
+    ]
+    female_civ_pool = [
+        "itm_ykz_jap_sity_lady_dress_ruby", "itm_ykz_gekokujo_kimono_3_1",
+        "itm_ykz_gekokujo_kimono_3_2", "itm_ykz_gekokujo_hakama_1_miko",
+        "itm_ykz_suguroku_geta1", "itm_business_shoes",
+    ]
+    lady_sets = [
+        ["itm_ykz_jap_sity_lady_dress_ruby", "itm_ykz_suguroku_geta1"],
+        ["itm_ykz_gekokujo_kimono_3_1", "itm_ykz_suguroku_geta"],
+        ["itm_ykz_gekokujo_kimono_3_2", "itm_business_shoes"],
+    ]
+    shop_trad_sets = [
+        ["itm_ykz_sugu_kimo_white", "itm_ykz_villager_headwrap2", "itm_ykz_suguroku_geta"],
+        ["itm_ykz_sugu_kimo_blue", "itm_ykz_villager_headwrap3", "itm_ykz_suguroku_geta"],
+        ["itm_ykz_sugu_kimo_red", "itm_ykz_suit_waistcoat2", "itm_ykz_suguroku_geta1"],
+    ]
+    shop_mod_sets = [
+        ["itm_ykz_suit_waistcoat1", "itm_business_shoes"],
+        ["itm_ykz_suit_jacket1", "itm_ykz_felt_hat", "itm_business_shoes"],
+        ["itm_ykz_jacket_open_1a", "itm_business_shoes"],
+        ["itm_ykz_suit_jacket_new", "itm_business_shoes"],
+        ["itm_ykz_formal", "itm_business_shoes"],
+    ]
+    comp_male_sets = [
+        ["itm_ykz_formal", "itm_ykz_aviator", "itm_business_shoes", "itm_gloves_black", "itm_ykz_new_katana_1", "itm_ykz_pistol_desert_eagle", "itm_cartridges_10"],
+        ["itm_ykz_jacket_open_3a", "itm_ykz_baseball_cap_b", "itm_ykz_biker_boots", "itm_gloves_black", "itm_ykz_gekokujo_tanto_4", "itm_ykz_smg_uzi", "itm_cartridges_10"],
+        ["itm_ykz_kevlar_vest_1a", "itm_ykz_aviator", "itm_ykz_biker_boots", "itm_gloves_black", "itm_ykz_shotgun_maesen_spas12", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_suit_jacket_new", "itm_ykz_felt_hat", "itm_business_shoes", "itm_gloves_black", "itm_ykz_pistol_walther_ppk_sil", "itm_ykz_new_wakizashi_1", "itm_cartridges_10"],
+        ["itm_ykz_jacket_open_3b", "itm_ykz_biker_boots", "itm_gloves_black", "itm_ykz_smg_mp5a3", "itm_ykz_gekokujo_tanto_4", "itm_cartridges_10"],
+        ["itm_ykz_suit_waistcoat1", "itm_business_shoes", "itm_ykz_pistol_snubnosed_revolver", "itm_ykz_new_katana_2", "itm_cartridges_10"],
+    ]
+    comp_female_sets = [
+        ["itm_ykz_jacket_open_3a", "itm_business_shoes", "itm_gloves_black", "itm_ykz_pistol_walther_ppk_sil", "itm_ykz_gekokujo_tanto_4", "itm_cartridges_10"],
+        ["itm_ykz_gekokujo_kimono_3_1", "itm_ykz_suguroku_geta1", "itm_ykz_new_katana_2", "itm_ykz_pistol_snubnosed_revolver", "itm_cartridges_10"],
+        ["itm_ykz_jap_sity_lady_dress_ruby", "itm_business_shoes", "itm_ykz_pistol_walther_ppk_sil", "itm_ykz_new_wakizashi_1", "itm_cartridges_10"],
+    ]
+    k2_lord_sets = [
+        ["itm_ykz_daimyo_hakama_new", "itm_ykz_suguroku_geta", "itm_gloves_black", "itm_ykz_new_katana_1", "itm_ykz_pistol_desert_eagle", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_formal", "itm_ykz_aviator", "itm_business_shoes", "itm_gloves_black", "itm_ykz_new_katana_2", "itm_ykz_smg_hk_mp5k", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_daimyo_hakama_mori", "itm_ykz_suguroku_geta", "itm_ykz_new_katana_1", "itm_ykz_pistol_desert_eagle", "itm_cartridges_10"],
+        ["itm_ykz_suit_jacket_new", "itm_business_shoes", "itm_gloves_black", "itm_ykz_daimyo_hakama_oto", "itm_ykz_new_katana_2", "itm_ykz_smg_hk_mp5k", "itm_cartridges_10"],
+        ["itm_ykz_daimyo_hakama_hojo", "itm_ykz_suguroku_geta", "itm_ykz_new_katana_1", "itm_ykz_pistol_snubnosed_revolver", "itm_cartridges_10"],
+    ]
+    k34_lord_sets = [
+        ["itm_ykz_jacket_open_3a", "itm_ykz_biker_boots", "itm_ykz_aviator", "itm_gloves_black", "itm_ykz_double_barrel_shotgun_short", "itm_ykz_new_wakizashi_1", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_kevlar_vest_1a", "itm_ykz_biker_boots", "itm_ykz_baseball_cap_b", "itm_gloves_black", "itm_ykz_smg_tec9", "itm_ykz_gekokujo_tanto_4", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_jacket_open_3b", "itm_ykz_biker_boots", "itm_ykz_aviator", "itm_gloves_black", "itm_ykz_smg_uzi", "itm_ykz_new_wakizashi_1", "itm_cartridges_10", "itm_cartridges_10"],
+    ]
+    k56_lord_sets = [
+        ["itm_ykz_gekokujo_haori_1", "itm_ykz_suguroku_geta", "itm_ykz_new_katana_1", "itm_ykz_pistol_walther_ppk_sil", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_formal", "itm_ykz_felt_hat", "itm_business_shoes", "itm_gloves_black", "itm_ykz_smg_mp5a3", "itm_ykz_gekokujo_tanto_4", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_gekokujo_haori_2", "itm_ykz_suguroku_geta", "itm_ykz_new_katana_2", "itm_ykz_shotgun_maesen_spas12", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_suit_waistcoat1", "itm_ykz_bowler1", "itm_business_shoes", "itm_gloves_black", "itm_ykz__ARMAS_SMG_MP5SD2", "itm_cartridges_10", "itm_cartridges_10"],
+        ["itm_ykz_gekokujo_haori_3", "itm_ykz_suguroku_geta", "itm_ykz_new_katana_1", "itm_ykz_pistol_desert_eagle", "itm_cartridges_10"],
+        ["itm_ykz_gekokujo_haori_4", "itm_ykz_suguroku_geta", "itm_ykz_new_katana_2", "itm_ykz_smg_mp5a3", "itm_cartridges_10"],
+    ]
+
+    for idx, tr in enumerate(troops):
+        tid = tr[0]
+        if tid in OVERHAUL_TROOPS:
+            continue
+        flags = tr[3]
+        is_female = bool(flags & tf_female)
+        new_items = None
+        strip_horse = False
+        give_gun = False
+        fwp = 0
+
+        if tid in ("town_walker_1", "village_walker_1", "spy_walker_1", "farmer"):
+            new_items = list(male_civ_pool)
+        elif tid in ("town_walker_2", "village_walker_2", "spy_walker_2"):
+            new_items = list(female_civ_pool)
+        elif ("_lady_" in tid or tid.endswith("_wife") or "_bride" in tid):
+            new_items = list(lady_sets[idx % len(lady_sets)])
+        elif _re.match(r"^npc\d+$", tid):
+            if is_female:
+                new_items = list(comp_female_sets[idx % len(comp_female_sets)])
+            else:
+                new_items = list(comp_male_sets[idx % len(comp_male_sets)])
+            strip_horse = True
+            give_gun = True
+            fwp = 160
+        elif _re.match(r"^(?:kingdom_[2-6]_lord|knight_[2-6]_\d+|kingdom_\d+_pretender)$", tid):
+            if tid.startswith(("kingdom_2", "knight_2")):
+                new_items = list(k2_lord_sets[idx % len(k2_lord_sets)])
+            elif tid.startswith(("kingdom_3", "knight_3", "kingdom_4", "knight_4")):
+                new_items = list(k34_lord_sets[idx % len(k34_lord_sets)])
+            else:
+                new_items = list(k56_lord_sets[idx % len(k56_lord_sets)])
+            strip_horse = True
+            give_gun = True
+            fwp = 190
+        elif any(k in tid for k in ("tavernkeeper", "village_elder", "horse_merchant")):
+            new_items = list(shop_trad_sets[idx % len(shop_trad_sets)])
+        elif any(k in tid for k in ("merchant", "mayor", "ransom_broker", "arena_master", "weaponsmith", "armorer", "seneschal", "chancellor", "constable", "chamberlain", "minister")):
+            new_items = list(shop_mod_sets[idx % len(shop_mod_sets)])
+
+        if new_items is not None:
+            tr_list = list(tr)
+            tr_list[7] = new_items
+            if strip_horse:
+                flags = flags & ~(tf_mounted | tf_guarantee_horse)
+            if give_gun:
+                flags = flags | tf_guarantee_ranged
+            tr_list[3] = flags
+            if fwp > 0:
+                wp_cur = tr_list[9]
+                wp_cur = wp_cur & ~((0x3FF) << firearm_bits)
+                tr_list[9] = wp_cur | wp_firearm(fwp)
+            troops[idx] = tr_list
+
