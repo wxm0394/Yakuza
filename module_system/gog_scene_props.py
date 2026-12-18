@@ -62,7 +62,7 @@ scene_props = [
       (ti_on_init_scene_prop, [
           (store_trigger_param_1, ':var_0'),
           (prop_instance_get_position, 2, ':var_0'),
-          (position_move_x, 2, -12000),
+          (position_move_x, 2, -8000),
           (prop_instance_animate_to_position, ':var_0', 2, 1000),
         ]),
     ]),
@@ -75,11 +75,11 @@ scene_props = [
           (prop_instance_animate_to_position, ':var_0', 2, 700),
         ]),
     ]),
-  ('apptrain', 65536, 'apptrain', 'bo_apptrain', [
+  ('apptrain', 65536, 'apptrain', '0', [
       (ti_on_init_scene_prop, [
           (store_trigger_param_1, ':var_0'),
           (prop_instance_get_position, 2, ':var_0'),
-          (position_move_x, 2, -28000),
+          (position_move_x, 2, -9000),
           (prop_instance_animate_to_position, ':var_0', 2, 1000),
         ]),
     ]),
