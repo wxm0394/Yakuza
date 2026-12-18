@@ -13,6 +13,17 @@ scene_viewer_report_option = (
     ]
 )
 
+camp_horse_track_option = (
+    "choose_scene_camp_horse_track",
+    [],
+    "camp_scene_horse_track (Modern Urban)",
+    [
+        (set_jump_mission, "mt_scene_viewer"),
+        (jump_to_scene, "scn_camp_scene_horse_track"),
+        (change_screen_mission),
+    ]
+)
+
 def modmerge(var_set):
     try:
         var_name_1 = "game_menus"
@@ -24,14 +35,16 @@ def modmerge(var_set):
     for idx, menu in enumerate(orig_game_menus):
         if menu[0] == "reports":
             opts = list(menu[5])
-            if any(o[0] == "scene_viewer" for o in opts):
-                break
-            insert_pos = 1
-            for j, o in enumerate(opts):
-                if o[0] == "troop_tree_viewer":
-                    insert_pos = j + 1
-                    break
-            opts.insert(insert_pos, scene_viewer_report_option)
-            new_menu = (menu[0], menu[1], menu[2], menu[3], menu[4], opts)
-            orig_game_menus[idx] = new_menu
-            break
+            if not any(o[0] == "scene_viewer" for o in opts):
+                insert_pos = 1
+                for j, o in enumerate(opts):
+                    if o[0] == "troop_tree_viewer":
+                        insert_pos = j + 1
+                        break
+                opts.insert(insert_pos, scene_viewer_report_option)
+                orig_game_menus[idx] = (menu[0], menu[1], menu[2], menu[3], menu[4], opts)
+        elif menu[0] == "choose_scenes_0":
+            opts = list(menu[5])
+            if not any(o[0] == "choose_scene_camp_horse_track" for o in opts):
+                opts.append(camp_horse_track_option)
+                orig_game_menus[idx] = (menu[0], menu[1], menu[2], menu[3], menu[4], opts)
