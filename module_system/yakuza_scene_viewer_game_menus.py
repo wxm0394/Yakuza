@@ -1,7 +1,12 @@
 # -*- coding: utf-8 -*-
-# In-game Scene Viewer entry point in mnu_reports (ported/enhanced from Meio1493)
+# In-game Scene Viewer entry point in mnu_reports + Phase 4 Preview Scenes submenu
 from header_operations import *
 from header_game_menus import *
+
+try:
+    from yakuza_preview_scenes import PREVIEW_SCENE_META
+except ImportError:
+    PREVIEW_SCENE_META = []
 
 scene_viewer_report_option = (
     "scene_viewer",
@@ -24,6 +29,77 @@ camp_horse_track_option = (
     ]
 )
 
+preview_imported_open_option = (
+    "prv_imported_open",
+    [],
+    ">> [NEW] Imported Preview Scenes (Kyoto/Onsen/Subway/Industrial) <<",
+    [
+        (jump_to_menu, "mnu_preview_imported_0"),
+    ]
+)
+
+
+def _build_preview_menus():
+    menus = []
+    if not PREVIEW_SCENE_META:
+        return menus
+    per_page = 12
+    total = len(PREVIEW_SCENE_META)
+    num_pages = (total + per_page - 1) // per_page
+    for p in range(num_pages):
+        chunk = PREVIEW_SCENE_META[p * per_page : (p + 1) * per_page]
+        opts = [
+            (
+                "prv_back",
+                [],
+                "Back to Scene Viewer",
+                [(jump_to_menu, "mnu_choose_scenes_0")],
+            )
+        ]
+        if p > 0:
+            opts.append(
+                (
+                    "prv_prev",
+                    [],
+                    "Previous Page...",
+                    [(jump_to_menu, "mnu_preview_imported_%d" % (p - 1))],
+                )
+            )
+        if p + 1 < num_pages:
+            opts.append(
+                (
+                    "prv_next",
+                    [],
+                    "Next Page...",
+                    [(jump_to_menu, "mnu_preview_imported_%d" % (p + 1))],
+                )
+            )
+        for idx_in_page, (scn_id, label) in enumerate(chunk):
+            opts.append(
+                (
+                    "prv_scn_%d_%d" % (p, idx_in_page),
+                    [],
+                    label,
+                    [
+                        (set_jump_mission, "mt_scene_viewer"),
+                        (jump_to_scene, "scn_%s" % scn_id),
+                        (change_screen_mission),
+                    ],
+                )
+            )
+        menus.append(
+            (
+                "preview_imported_%d" % p,
+                0,
+                "Imported Preview Scenes (Page %d of %d) -- Press Tab in scene to return." % (p + 1, num_pages),
+                "none",
+                [],
+                opts,
+            )
+        )
+    return menus
+
+
 def modmerge(var_set):
     try:
         var_name_1 = "game_menus"
@@ -31,6 +107,8 @@ def modmerge(var_set):
     except KeyError:
         errstring = "Variable set does not contain expected variable: \"%s\"." % var_name_1
         raise ValueError(errstring)
+
+    has_preview = bool(PREVIEW_SCENE_META)
 
     for idx, menu in enumerate(orig_game_menus):
         if menu[0] == "reports":
@@ -45,6 +123,22 @@ def modmerge(var_set):
                 orig_game_menus[idx] = (menu[0], menu[1], menu[2], menu[3], menu[4], opts)
         elif menu[0] == "choose_scenes_0":
             opts = list(menu[5])
+            if has_preview:
+                # Keep choose_scenes_0 <= 16 options by moving camp_horse_track to choose_scenes_52
+                opts = [o for o in opts if o[0] not in ("choose_scene_camp_horse_track", "prv_imported_open")]
+                opts.insert(0, preview_imported_open_option)
+            else:
+                if not any(o[0] == "choose_scene_camp_horse_track" for o in opts):
+                    opts.append(camp_horse_track_option)
+            orig_game_menus[idx] = (menu[0], menu[1], menu[2], menu[3], menu[4], opts)
+        elif menu[0] == "choose_scenes_52" and has_preview:
+            opts = list(menu[5])
             if not any(o[0] == "choose_scene_camp_horse_track" for o in opts):
                 opts.append(camp_horse_track_option)
                 orig_game_menus[idx] = (menu[0], menu[1], menu[2], menu[3], menu[4], opts)
+
+    existing_menu_ids = set(m[0] for m in orig_game_menus)
+    for pm in _build_preview_menus():
+        if pm[0] not in existing_menu_ids:
+            orig_game_menus.append(pm)
+            existing_menu_ids.add(pm[0])

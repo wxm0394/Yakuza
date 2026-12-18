@@ -1,5 +1,5 @@
 scenesfile version 1
- 674
+ 693
 scn_random_scene random_scene 1792 none none 0.000000 0.000000 240.000000 240.000000 -0.500000 0x00000000300005000002589600004f5a00000e4000003525 
   0 
   0 
@@ -2696,3 +2696,79 @@ scn_town_23_arena_alternate town_23_arena_alternate 256 none none 0.000000 0.000
   0 
   0 
  outer_terrain_plain 
+scn_prv_l50_kyoto prv_l50_kyoto 256 none none 0.000000 0.000000 200.000000 200.000000 -100.000000 0x00000007200005004009c5a200000f5200005bd50000739d 
+  0 
+  0 
+ pl50_outer_terrain_plain 
+scn_prv_l50_gifu prv_l50_gifu 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300214100003ecfb00002b930000051900002c29 
+  0 
+  0 
+ pl50_outer_terrain_plain 
+scn_prv_l50_kiyosu prv_l50_kiyosu 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
+  0 
+  0 
+ pl50_outer_terrain_plain 
+scn_prv_l50_odawara prv_l50_odawara 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x400790b20002c8b0000050d500006f8c00006dbd 
+  0 
+  0 
+ pl50_outer_terrain_plain 
+scn_prv_l50_castle_1 prv_l50_castle_1 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_prv_l50_castle_3 prv_l50_castle_3 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_prv_l50_castle_5 prv_l50_castle_5 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_prv_l50_castle_8 prv_l50_castle_8 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_prv_l50_tavern_1 prv_l50_tavern_1 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_prv_tp_onsen prv_tp_onsen 256 none none 0.000000 0.000000 200.000000 200.000000 -0.500000 0x000000003a07b232000258960000013c00001fe100006dff 
+  0 
+  0 
+ ptp_outer_terrain_steppe 
+scn_prv_cz_subway_md prv_cz_subway_md 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x30054da28004050000005a76800022aa00002e3b 
+  0 
+  0 
+ pcz_headhunters_plain 
+scn_prv_cz_subway prv_cz_subway 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x30054da28004050000005a76800022aa00002e3b 
+  0 
+  0 
+ pcz_headhunters_plain 
+scn_prv_cz_sewers prv_cz_sewers 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000005ad7400005ab600002ab200004262 
+  0 
+  0 
+ pcz_outer_terrain_plain 
+scn_prv_cz_hospital prv_cz_hospital 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000b00005008006dd240000621e00005913000041aa 
+  0 
+  0 
+ pcz_headhunters_plain 
+scn_prv_cz_hangar prv_cz_hangar 4097 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ pcz_outer_terrain_plain 
+scn_prv_cz_building prv_cz_building 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
+  0 
+  0 
+ pcz_headhunters_plain 
+scn_prv_cz_moneda prv_cz_moneda 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000378cf00002b18000067240000052f 
+  0 
+  0 
+ pcz_outer_terrain_plain 
+scn_prv_bw_ind_street prv_bw_ind_street 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
+  0 
+  0 
+ pbw_outer_terrain_city 
+scn_prv_bw_container_port prv_bw_container_port 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
+  0 
+  0 
+ pbw_outer_terrain_city 
