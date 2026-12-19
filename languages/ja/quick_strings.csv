@@ -183,3 +183,4 @@ qstr_{reg0}_village{reg1?|街区 {reg0}{reg1?:}
 qstr_{reg0}_castle{reg1?s|拠点 {reg0}{reg1?:}
 qstr_{reg0}_castle{reg1?s:|拠点 {reg0}{reg1?:}、{s0}
 qstr_{reg0}_town{reg1?s:}|地区 {reg0}{reg1?:}
+qstr_Expressway_ramp_acce|ICランプが封鎖されている：近くに通行可能な高速レーンが見つからない。
