@@ -1,5 +1,5 @@
 scenesfile version 1
- 693
+ 699
 scn_random_scene random_scene 1792 none none 0.000000 0.000000 240.000000 240.000000 -0.500000 0x00000000300005000002589600004f5a00000e4000003525 
   0 
   0 
@@ -2772,3 +2772,27 @@ scn_prv_bw_container_port prv_bw_container_port 256 none none 0.000000 0.000000 
   0 
   0 
  pbw_outer_terrain_city 
+scn_b1_landmarks_showcase b1_landmarks_showcase 256 none none 0.000000 0.000000 200.000000 200.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
+  0 
+  0 
+ outer_terrain_plain 
+scn_b1_yakuza_office b1_yakuza_office 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_b1_showa_bar b1_showa_bar 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_b1_underground_casino b1_underground_casino 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+  0 
+  0 
+ 0 
+scn_b2_osaka90s_showcase b2_osaka90s_showcase 256 none none 0.000000 0.000000 200.000000 200.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
+  0 
+  0 
+ outer_terrain_plain 
+scn_b2_osaka90s_street_demo b2_osaka90s_street_demo 256 none none 0.000000 0.000000 200.000000 200.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
+  0 
+  0 
+ outer_terrain_plain 

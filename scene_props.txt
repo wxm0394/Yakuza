@@ -1,5 +1,5 @@
 scene_propsfile version 1
- 2969
+ 3037
 spr_invalid_object 0 0 question_mark 0 0
 
 
@@ -6953,7 +6953,7 @@ spr_pl50_z_wushiwu 0 0 pl50_wushiwu pl50_bo_wushiwu 0
 spr_pl50_z_50_hei 0 0 pl50_hei pl50_bo_hei 0
 
 
-spr_pl50_z_gate1 0 0 pl50_gate1 0 0
+spr_pl50_z_gate1 0 0 pl50_gate1 pl50_bo_gate1 0
 
 
 spr_pl50_zj_tatami 0 0 pl50_tatami pl50_bo_tatami 0
@@ -6965,10 +6965,10 @@ spr_pl50_zj_house_3 0 0 pl50_house_3 pl50_bo_house_3 0
 spr_pl50_z_50_g_gate2 0 0 pl50_g_gate2 pl50_bo_g_gate2 0
 
 
-spr_pl50_z_gate2 0 0 pl50_gate2 0 0
+spr_pl50_z_gate2 0 0 pl50_gate2 pl50_bo_gate2 0
 
 
-spr_pl50_z_mumen 0 0 pl50_mumen 0 0
+spr_pl50_z_mumen 0 0 pl50_mumen pl50_bo_mumen 0
 
 
 spr_pl50_jwood_bridge 0 0 pl50_jwood_bridge pl50_bo_jwood_bridge 0
@@ -7121,7 +7121,7 @@ spr_pl50_z_dou_ishigaki_s_large 0 0 pl50_dou_ishigaki_s_large pl50_bo_dou_ishiga
 spr_pl50_z_dou_ishigaki_t_large 0 0 pl50_dou_ishigaki_t_large pl50_bo_dou_ishigaki_t_large 0
 
 
-spr_pl50_z_qiang4 0 0 pl50_qiang4 0 0
+spr_pl50_z_qiang4 0 0 pl50_qiang4 pl50_bo_qiang4 0
 
 
 spr_pl50_z_yagura_corner_new_5 0 0 pl50_yagura_corner_new_5 pl50_bo_yagura_corner_new_5 0
@@ -7130,16 +7130,16 @@ spr_pl50_z_yagura_corner_new_5 0 0 pl50_yagura_corner_new_5 pl50_bo_yagura_corne
 spr_pl50_z_damen 0 0 pl50_damen pl50_bo_damen 0
 
 
-spr_pl50_z_qiang5 0 0 pl50_qiang5 0 0
+spr_pl50_z_qiang5 0 0 pl50_qiang5 pl50_bo_qiang5 0
 
 
-spr_pl50_z_qiang2 0 0 pl50_qiang2 0 0
+spr_pl50_z_qiang2 0 0 pl50_qiang2 pl50_bo_qiang2 0
 
 
 spr_pl50_banner_a 0 0 0 0 0
 
 
-spr_pl50_z_dizuo 0 0 pl50_dizuo 0 0
+spr_pl50_z_dizuo 0 0 pl50_dizuo pl50_bo_dizuo 0
 
 
 spr_pl50_z_nmdian_c 0 0 pl50_nmdian_c pl50_bo_nmdian_c 0
@@ -7175,13 +7175,13 @@ spr_pl50_z_japanese_village_house 0 0 pl50_japanese_village_house pl50_bo_japane
 spr_pl50_z_nmdian 0 0 pl50_nmdian pl50_bo_nmdian 0
 
 
-spr_pl50_z_opengate 0 0 pl50_opengate 0 0
+spr_pl50_z_opengate 0 0 pl50_opengate pl50_bo_opengate 0
 
 
 spr_pl50_z_yagura_extension_1 0 0 pl50_yagura_extension_1 pl50_bo_yagura_extension_1 0
 
 
-spr_pl50_z_shanlan1 0 0 pl50_shanlan1 0 0
+spr_pl50_z_shanlan1 0 0 pl50_shanlan1 pl50_bo_shanlan1 0
 
 
 spr_pl50_z_yagura_n_qianniao 0 0 pl50_yagura_n_qianniao pl50_bo_yagura_n_qianniao 0
@@ -7247,10 +7247,10 @@ spr_pl50_z_tree_sakura 0 0 pl50_tree_sakura_1 pl50_bo_tree_sakura_1 0
 spr_pl50_mat_c 0 0 pl50_mat_c 0 0
 
 
-spr_pl50_z_shanlan3 0 0 pl50_shanlan3 0 0
+spr_pl50_z_shanlan3 0 0 pl50_shanlan3 pl50_bo_shanlan3 0
 
 
-spr_pl50_z_qiang1 0 0 pl50_qiang1 0 0
+spr_pl50_z_qiang1 0 0 pl50_qiang1 pl50_bo_qiang1 0
 
 
 spr_pl50_tree_a01 0 0 pl50_tree_a01 pl50_bo_tree_a01 0
@@ -7283,7 +7283,7 @@ spr_pl50_j_dom_test 0 0 pl50_j_dom_test pl50_bo_j_dom_test 0
 spr_pl50_j_cast_shield2 0 0 pl50_j_cast_shield2 0 0
 
 
-spr_pl50_z_baishe 0 0 pl50_baishe 0 0
+spr_pl50_z_baishe 0 0 pl50_baishe pl50_bo_baishe 0
 
 
 spr_pl50_jcity_palankin3 0 0 pl50_jcity_palankin3 pl50_bo_jcity_palankin3 0
@@ -7502,13 +7502,13 @@ spr_pl50_candle_b 0 0 0 0 0
 spr_pl50_mat_a 0 0 0 0 0
 
 
-spr_pl50_z_baishe_hei 0 0 pl50_baishe_hei 0 0
+spr_pl50_z_baishe_hei 0 0 pl50_baishe_hei pl50_bo_baishe_hei 0
 
 
 spr_pl50_jcastl_ins29 0 0 pl50_jcastl_ins29 pl50_bo_jcastl_ins29 0
 
 
-spr_pl50_z_qiao 0 0 pl50_qiao 0 0
+spr_pl50_z_qiao 0 0 pl50_qiao pl50_bo_qiao 0
 
 
 spr_pl50_z_dou_morituti_s_small 0 0 pl50_dou_morituti_s_small pl50_bo_dou_morituti_s_small 0
@@ -7640,7 +7640,7 @@ spr_ptp_arena_barrier_c 0 0 ptp_arena_barrier_c ptp_bo_arena_barrier_bc 0
 spr_pcz_mtro 0 0 pcz_mtro pcz_bo_mtro 0
 
 
-spr_pcz_zzz_headhunters_prop9 0 0 0 0 0
+spr_pcz_zzz_headhunters_prop9 0 0 pcz_Tent pcz_bo_Tent 0
 
 
 spr_pcz_riel 0 0 pcz_riel pcz_bo_riel 0
@@ -7655,16 +7655,16 @@ spr_pcz_trene_2 0 0 pcz_trene_2 pcz_bo_trene_2 0
 spr_pcz_trene 0 0 pcz_trene pcz_bo_trene 0
 
 
-spr_pcz_zzz_headhunters_prop20 0 0 pcz_schrank_1 0 0
+spr_pcz_zzz_headhunters_prop20 0 0 pcz_schrank_1 pcz_bo_schrank_1 0
 
 
 spr_pcz_zombie_scn_prop_trash_bin_1 0 0 pcz_scn_prop_trash_bin_1 pcz_bo_scn_prop_trash_bin_1 0
 
 
-spr_pcz_zzz_headhunters_prop27 0 0 pcz_metal_plate_d 0 0
+spr_pcz_zzz_headhunters_prop27 0 0 pcz_metal_plate_d pcz_bo_metal_plate_d 0
 
 
-spr_pcz_zzz_headhunters_prop33 0 0 pcz_garbage_can_a 0 0
+spr_pcz_zzz_headhunters_prop33 0 0 pcz_garbage_can_a pcz_bo_garbage_can_a 0
 
 
 spr_pcz_zombie_crate 0 0 pcz_scn_prop_crate pcz_bo_scn_prop_crate 0
@@ -7673,10 +7673,10 @@ spr_pcz_zombie_crate 0 0 pcz_scn_prop_crate pcz_bo_scn_prop_crate 0
 spr_pcz_zombie_scn_prop_SH_door 0 0 pcz_scn_prop_SH_door pcz_bo_scn_prop_SH_door 0
 
 
-spr_pcz_zzz_headhunters_prop34 0 0 pcz_garbage_can_b 0 0
+spr_pcz_zzz_headhunters_prop34 0 0 pcz_garbage_can_b pcz_bo_garbage_can_b 0
 
 
-spr_pcz_zzz_headhunters_prop46 0 0 pcz_wire_net_stick 0 0
+spr_pcz_zzz_headhunters_prop46 0 0 pcz_wire_net_stick pcz_bo_wire_net_stick 0
 
 
 spr_pcz_zombie_road_line_single 0 0 pcz_scn_prop_road_line_single pcz_bo_scn_prop_road_line_single 0
@@ -7730,7 +7730,7 @@ spr_pcz_zombie_durak 0 0 pcz_scn_prop_durak pcz_bo_scn_prop_durak 0
 spr_pcz_zombie_scn_prop_container_1 0 0 pcz_scn_prop_container_1 pcz_bo_scn_prop_container_1 0
 
 
-spr_pcz_zzz_headhunters_prop19 0 0 pcz_stair_b 0 0
+spr_pcz_zzz_headhunters_prop19 0 0 pcz_stair_b pcz_bo_stair_a 0
 
 
 spr_pcz_zombie_scn_prop_container_2 0 0 pcz_scn_prop_container_2 pcz_bo_scn_prop_container_2 0
@@ -7757,10 +7757,10 @@ spr_pcz_zombie_m1_abram 0 0 pcz_m1_abram pcz_bo_m1_abram 0
 spr_pcz_zombie_scn_prop_light_pole 0 0 pcz_scn_prop_light_pole pcz_bo_scn_prop_light_pole 0
 
 
-spr_pcz_zzz_headhunters_prop36 0 0 pcz_column_a 0 0
+spr_pcz_zzz_headhunters_prop36 0 0 pcz_column_a pcz_bo_column_a 0
 
 
-spr_pcz_zzz_headhunters_prop17 0 0 pcz_tower_big 0 0
+spr_pcz_zzz_headhunters_prop17 0 0 pcz_tower_big pcz_bo_tower_big 0
 
 
 spr_pcz_litter_paper3 0 0 pcz_litter_paper3 0 0
@@ -7775,13 +7775,13 @@ spr_pcz_fordminera 0 0 pcz_fordminera pcz_bo_fordminera 0
 spr_pcz_doorframe 0 0 pcz_doorframe pcz_bo_doorframe 0
 
 
-spr_pcz_protector 0 0 pcz_protector 0 0
+spr_pcz_protector 0 0 pcz_protector pcz_bo_protector 0
 
 
-spr_pcz_ammobag 0 0 0 0 0
+spr_pcz_ammobag 0 0 pcz_ammobag 0 0
 
 
-spr_pcz_ingamingdrink 0 0 0 0 0
+spr_pcz_ingamingdrink 0 0 pcz_ingamingdrink pcz_bo_ingamingdrink 0
 
 
 spr_pcz_zombie_military_HQ 0 0 pcz_scn_prop_military_HQ pcz_bo_scn_prop_military_HQ 0
@@ -7820,7 +7820,7 @@ spr_pcz_hospital_direction 0 0 pcz_hospital_direction pcz_bo_hospital_direction 
 spr_pcz_hospital_corridor 0 0 pcz_hospital_corridor pcz_bo_hospital_corridor 0
 
 
-spr_pcz_zzz_headhunters_prop48 0 0 pcz_wall_short_e 0 0
+spr_pcz_zzz_headhunters_prop48 0 0 pcz_wall_short_e pcz_bo_wall_short_e 0
 
 
 spr_pcz_hospital_heart_mon 0 0 pcz_hospital_heart_mon pcz_bo_hospital_heart_mon 0
@@ -7907,16 +7907,16 @@ spr_pcz_zombie_supermarket 0 0 pcz_scn_prop_supermarket pcz_bo_supermarket 0
 spr_pcz_zombie_car_3 0 0 pcz_scn_prop_car_3 pcz_bo_scn_prop_car_3 0
 
 
-spr_pcz_zzz_headhunters_prop47 0 0 pcz_wire_net 0 0
+spr_pcz_zzz_headhunters_prop47 0 0 pcz_wire_net pcz_bo_wire_net 0
 
 
-spr_pcz_zzz_headhunters_prop50 0 0 pcz_wall_short_d 0 0
+spr_pcz_zzz_headhunters_prop50 0 0 pcz_wall_short_d pcz_bo_wall_short_d 0
 
 
 spr_pcz_zzz_headhunters_prop54 0 0 pcz_wall_short_b 0 0
 
 
-spr_pcz_zzz_headhunters_prop7 0 0 0 0 0
+spr_pcz_zzz_headhunters_prop7 0 0 pcz_battlehangar pcz_bo_battlehangar 0
 
 
 spr_pcz_zombie_scn_prop_fence_1 0 0 pcz_scn_prop_fence_1 pcz_bo_scn_prop_fence_1 0
@@ -7934,7 +7934,7 @@ spr_pcz_zombie_tent 0 0 pcz_scn_prop_tent pcz_bo_scn_prop_tent 0
 spr_pcz_zombie_blockade 0 0 pcz_scn_prop_blockade pcz_bo_scn_prop_blockade 0
 
 
-spr_pcz_zzz_headhunters_special1 0 0 0 0 0
+spr_pcz_zzz_headhunters_special1 0 0 pcz_headhunters_gun pcz_bo_headhunters_gun 0
 
 
 spr_pcz_zombie_barrel 0 0 pcz_invisible 0 0
@@ -7949,16 +7949,16 @@ spr_pcz_zombie_car_2 0 0 pcz_scn_prop_car_2 pcz_bo_scn_prop_car_2 0
 spr_pcz_grua 0 0 pcz_grua pcz_bo_grua 0
 
 
-spr_pcz_zzz_headhunters_prop40 0 0 pcz_box_equipment_b 0 0
+spr_pcz_zzz_headhunters_prop40 0 0 pcz_box_equipment_b pcz_bo_box_equipment_b 0
 
 
 spr_pcz_chain_5m 0 0 0 0 0
 
 
-spr_pcz_zombie_med_bag 0 0 0 0 0
+spr_pcz_zombie_med_bag 0 0 pcz_medic_bag 0 0
 
 
-spr_pcz_zzz_headhunters_prop35 0 0 pcz_fireplug 0 0
+spr_pcz_zzz_headhunters_prop35 0 0 pcz_fireplug pcz_bo_fireplug 0
 
 
 spr_pcz_car5 0 0 pcz_car5 pcz_bo_car5 0
@@ -7976,37 +7976,37 @@ spr_pcz_car4 0 0 pcz_car4 pcz_bo_car4 0
 spr_pcz_car3 0 0 pcz_car3 pcz_bo_car3 0
 
 
-spr_pcz_zzz_headhunters_prop23 0 0 pcz_oil_can 0 0
+spr_pcz_zzz_headhunters_prop23 0 0 pcz_oil_can pcz_bo_oil_can 0
 
 
-spr_pcz_zzz_headhunters_prop38 0 0 pcz_box_middle_b 0 0
+spr_pcz_zzz_headhunters_prop38 0 0 pcz_box_middle_b pcz_bo_box_middle_b 0
 
 
 spr_pcz_camionetamina 0 0 pcz_camionetamina pcz_bo_camionetamina 0
 
 
-spr_pcz_zzz_headhunters_prop37 0 0 pcz_box_middle_a 0 0
+spr_pcz_zzz_headhunters_prop37 0 0 pcz_box_middle_a pcz_bo_box_middle_a 0
 
 
-spr_pcz_zzz_headhunters_prop26 0 0 pcz_metal_plate_c 0 0
+spr_pcz_zzz_headhunters_prop26 0 0 pcz_metal_plate_c pcz_bo_metal_plate_c 0
 
 
-spr_pcz_zzz_headhunters_prop25 0 0 pcz_metal_plate_b 0 0
+spr_pcz_zzz_headhunters_prop25 0 0 pcz_metal_plate_b pcz_bo_metal_plate_b 0
 
 
-spr_pcz_zzz_headhunters_prop24 0 0 pcz_metal_plate_a 0 0
+spr_pcz_zzz_headhunters_prop24 0 0 pcz_metal_plate_a pcz_bo_metal_plate_a 0
 
 
-spr_pcz_zzz_headhunters_prop41 0 0 pcz_box_big_b 0 0
+spr_pcz_zzz_headhunters_prop41 0 0 pcz_box_big_b pcz_bo_box_big_b 0
 
 
-spr_pcz_zzz_headhunters_prop14 0 0 0 0 0
+spr_pcz_zzz_headhunters_prop14 0 0 pcz_truck pcz_bo_truck 0
 
 
-spr_pcz_zzz_headhunters_prop13 0 0 0 0 0
+spr_pcz_zzz_headhunters_prop13 0 0 pcz_Humvee pcz_bo_Humvee 0
 
 
-spr_pcz_zzz_headhunters_prop43 0 0 pcz_barrier_b bo_barrier_b 0
+spr_pcz_zzz_headhunters_prop43 0 0 pcz_barrier_b pcz_bo_barrier_b 0
 
 
 spr_pcz_body_bag_2d 0 0 pcz_body_bag_2d 0 0
@@ -8048,13 +8048,13 @@ spr_pcz_prop_traffic_light2 0 0 pcz_prop_traffic_light2 pcz_bo_prop_traffic_ligh
 spr_pcz_hospital_sign_2 0 0 pcz_hospital_sign_2 pcz_bo_hospital_sign_2 0
 
 
-spr_pcz_trash_bag 0 0 0 0 0
+spr_pcz_trash_bag 0 0 pcz_trash_bag 0 0
 
 
 spr_pcz_skeleton_a 0 0 0 bo_skeleton_a 0
 
 
-spr_pcz_zzz_headhunters_prop32 0 0 pcz_metal_light 0 0
+spr_pcz_zzz_headhunters_prop32 0 0 pcz_metal_light pcz_bo_metal_light 0
 
 
 spr_pcz_banner_bu 0 0 pcz_banner_b21 0 0
@@ -8078,7 +8078,7 @@ spr_pcz_zzz_headhunters_interior1 0 0 pcz_bunkiers pcz_bo_bunkiers 0
 spr_pcz_zombie_tv 0 0 pcz_tv pcz_bo_tv 0
 
 
-spr_pcz_zzz_headhunters_prop21 0 0 pcz_schrank_2 0 0
+spr_pcz_zzz_headhunters_prop21 0 0 pcz_schrank_2 pcz_bo_schrank_2 0
 
 
 spr_pcz_chair_castle_a 0 0 0 bo_chair_castle_a 0
@@ -8234,19 +8234,19 @@ spr_pbw_prop_wall_big_a 0 0 pbw_prop_wall_big_a 0 0
 spr_pbw_prop_wall_d 0 0 pbw_prop_wall_d pbw_bo_prop_wall_a 0
 
 
-spr_pbw_prop_jeep_rusty_4 0 0 0 pbw_bo_jeep_army_full_1 0
+spr_pbw_prop_jeep_rusty_4 0 0 pbw_prop_jeep_rusty_4 pbw_bo_jeep_army_full_1 0
 
 
-spr_pbw_prop_jeep_rusty_2 0 0 0 pbw_bo_jeep_army_full_1 0
+spr_pbw_prop_jeep_rusty_2 0 0 pbw_prop_jeep_rusty_2 pbw_bo_jeep_army_full_1 0
 
 
-spr_pbw_prop_jeep_rusty_1b 0 0 0 pbw_bo_jeep_army_full_1 0
+spr_pbw_prop_jeep_rusty_1b 0 0 pbw_prop_jeep_rusty_1b pbw_bo_jeep_army_full_1 0
 
 
-spr_pbw_prop_truck5 0 0 pbw_truck5 0 0
+spr_pbw_prop_truck5 0 0 pbw_truck5 pbw_bo_truck5 0
 
 
-spr_pbw_prop_bus_brown 0 0 0 0 0
+spr_pbw_prop_bus_brown 0 0 pbw_prop_bus_brown pbw_bo_prop_bus 0
 
 
 spr_pbw_prop_road_barriers_2b 0 0 pbw_prop_road_barriers_2b pbw_bo_prop_road_barriers_2b 0
@@ -8438,10 +8438,10 @@ spr_pbw_prop_tavern_sign_1 0 0 pbw_tavern_sign_1 pbw_bo_tavern_sign_1 0
 spr_pbw_dungeon_door_cell_a 0 0 pbw_dungeon_door_cell_a pbw_bo_dungeon_door_cell_a 0
 
 
-spr_pbw_prop_jeep_full_3 0 0 0 0 0
+spr_pbw_prop_jeep_full_3 0 0 pbw_jeep_full_3 pbw_bo_jeep_full 0
 
 
-spr_pbw_prop_jeep_full_2 0 0 0 0 0
+spr_pbw_prop_jeep_full_2 0 0 pbw_jeep_full_2 pbw_bo_jeep_full 0
 
 
 spr_pbw_prop_a_crate 0 0 pbw_a_crate pbw_bo_a_crate 0
@@ -8573,7 +8573,7 @@ spr_pbw_stand_cloth 0 0 pbw_stand_cloth pbw_bo_stand_cloth 0
 spr_pbw_prop_door_metal1 0 0 pbw_door_metal1 pbw_bo_scn_prop_SH_door 0
 
 
-spr_pbw_prop_starting_backpack 0 0 0 pbw_bo_backpack_ammo 0
+spr_pbw_prop_starting_backpack 0 0 pbw_backpack_ammo pbw_bo_backpack_ammo 0
 
 
 spr_pbw_prop_starting_tent 0 0 pbw_tc_tent_1 pbw_bo_tc_tent_1 0
@@ -8828,7 +8828,7 @@ spr_pbw_prop_litter_can2 0 0 pbw_litter_can2 0 0
 spr_pbw_prop_litter_bottles1 0 0 pbw_litter_bottles1 0 0
 
 
-spr_pbw_prop_jeep_rusty_3 0 0 0 pbw_bo_jeep_army_full_1 0
+spr_pbw_prop_jeep_rusty_3 0 0 pbw_prop_jeep_rusty_3 pbw_bo_jeep_army_full_1 0
 
 
 spr_pbw_skull_c 0 0 pbw_skull_c 0 0
@@ -9009,5 +9009,209 @@ spr_pbw_prop_litter_bottles2 0 0 pbw_litter_bottles2 0 0
 
 
 spr_pbw_prop_cerveza_cristal 0 0 pbw_cerveza 0 0
+
+
+spr_b1l_j_castle_keep 0 0 b1l_j_castle_keep b1l_bo_j_castle_keep 0
+
+
+spr_b1l_zj_matsumoto 0 0 b1l_matsumoto b1l_bo_matsumoto 0
+
+
+spr_b1l_zj_tianshoukong 0 0 b1l_tianshoukong b1l_bo_tianshoukong 0
+
+
+spr_b1l_zj_tianshouneijing 0 0 b1l_tianshouneijing b1l_bo_tianshouneijing 0
+
+
+spr_b1l_z_yagura_twostories 0 0 b1l_yagura_twostories b1l_bo_yagura_twostories 0
+
+
+spr_b1l_z_50_yagura_double 0 0 b1l_yagura_double b1l_bo_yagura_double 0
+
+
+spr_b1l_z_50_yagura_double_2 0 0 b1l_yagura_double_2 b1l_bo_yagura_double_2 0
+
+
+spr_b1l_z_yagura_n_qianniao 0 0 b1l_yagura_n_qianniao b1l_bo_yagura_n_qianniao 0
+
+
+spr_b1l_z_dou_ishigaki_k_large 0 0 b1l_dou_ishigaki_k_large b1l_bo_dou_ishigaki_k_large 0
+
+
+spr_b1l_z_dou_ishigaki_s_large 0 0 b1l_dou_ishigaki_s_large b1l_bo_dou_ishigaki_s_large 0
+
+
+spr_b1l_z_dou_ishigaki_t_large 0 0 b1l_dou_ishigaki_t_large b1l_bo_dou_ishigaki_t_large 0
+
+
+spr_b1l_zj_shiyuan_indiv1 0 0 b1l_shiyuan_indiv1 b1l_bo_shiyuan_indiv1 0
+
+
+spr_b1l_zj_shiyuan_corner1 0 0 b1l_shiyuan_corner1 b1l_bo_shiyuan_corner1 0
+
+
+spr_b1l_zj_shiyuan_gate 0 0 b1l_shiyuan_gate b1l_bo_shiyuan_gate 0
+
+
+spr_b1l_zj_matsumoto_wall 0 0 b1l_matsumoto_wall b1l_bo_matsumoto_wall 0
+
+
+spr_b1l_zj_matsumoto_wall_corner 0 0 b1l_matsumoto_wall_corner b1l_bo_matsumoto_wall_corner 0
+
+
+spr_b1l_z_50_hei_1 0 0 b1l_hei_1 b1l_bo_hei_1 0
+
+
+spr_b1l_z_50_monn_01 0 0 b1l_monn_01 b1l_bo_monn_01 0
+
+
+spr_b1l_j_city_templeopen 0 0 b1l_j_city_templeopen b1l_bo_j_city_templeopen 0
+
+
+spr_b1l_j_city_templeopen_kiot 0 0 b1l_j_city_templeopen_kiot b1l_bo_j_city_templeopen_kiot 0
+
+
+spr_b1l_j_torii_red 0 0 b1l_j_torii_red b1l_bo_j_torii_red 0
+
+
+spr_b1l_j_torii_stone 0 0 b1l_j_torii_stone b1l_bo_j_torii_stone 0
+
+
+spr_b1l_zj_shrine_1 0 0 b1l_shrine_1 b1l_bo_shrine_1 0
+
+
+spr_b1l_zj_shrine_2 0 0 b1l_shrine_2 b1l_bo_shrine_2 0
+
+
+spr_b1l_zj_shrine_water 0 0 b1l_shrine_water b1l_bo_shrine_water 0
+
+
+spr_b1l_j_stone_lantern_1 0 0 b1l_j_stone_lantern_1 b1l_bo_j_stone_lantern_1 0
+
+
+spr_b1l_j_stone_lantern_2 0 0 0 0 0
+
+
+spr_b1l_j_fonar 0 0 b1l_j_fonar 0 0
+
+
+spr_b1l_j_fonar3 0 0 b1l_j_fonar3 b1l_bo_j_fonar3 0
+
+
+spr_b1l_z_dou_bridge1 0 0 b1l_dou_bridge1 b1l_bo_dou_bridge1 0
+
+
+spr_b1l_jwood_bridge 0 0 b1l_jwood_bridge b1l_bo_jwood_bridge 0
+
+
+spr_b1l_zj_mai_bridge 0 0 b1l_mai_bridge b1l_bo_mai_bridge 0
+
+
+spr_b2o_neon_01 0 0 b2o_neon_01 bo_b2o_neon_01 0
+
+
+spr_b2o_neon_02 0 0 b2o_neon_02 bo_b2o_neon_02 0
+
+
+spr_b2o_neon_03 0 0 b2o_neon_03 bo_b2o_neon_03 0
+
+
+spr_b2o_neon_04 0 0 b2o_neon_04 bo_b2o_neon_04 0
+
+
+spr_b2o_neon_05 0 0 b2o_neon_05 bo_b2o_neon_05 0
+
+
+spr_b2o_neon_06 0 0 b2o_neon_06 bo_b2o_neon_06 0
+
+
+spr_b2o_neon_07 0 0 b2o_neon_07 bo_b2o_neon_07 0
+
+
+spr_b2o_neon_08 0 0 b2o_neon_08 bo_b2o_neon_08 0
+
+
+spr_b2o_neon_09 0 0 b2o_neon_09 bo_b2o_neon_09 0
+
+
+spr_b2o_neon_10 0 0 b2o_neon_10 bo_b2o_neon_10 0
+
+
+spr_b2o_neon_11 0 0 b2o_neon_11 bo_b2o_neon_11 0
+
+
+spr_b2o_neon_12 0 0 b2o_neon_12 bo_b2o_neon_12 0
+
+
+spr_b2o_neon_13 0 0 b2o_neon_13 bo_b2o_neon_13 0
+
+
+spr_b2o_neon_14 0 0 b2o_neon_14 bo_b2o_neon_14 0
+
+
+spr_b2o_neon_15 0 0 b2o_neon_15 bo_b2o_neon_15 0
+
+
+spr_b2o_neon_16 0 0 b2o_neon_16 bo_b2o_neon_16 0
+
+
+spr_b2o_arcade_straight_10m 0 0 b2o_arcade_straight_10m bo_b2o_arcade_straight_10m 0
+
+
+spr_b2o_arcade_straight_20m 0 0 b2o_arcade_straight_20m bo_b2o_arcade_straight_20m 0
+
+
+spr_b2o_arcade_cross 0 0 b2o_arcade_cross bo_b2o_arcade_cross 0
+
+
+spr_b2o_arcade_gate 0 0 b2o_arcade_gate bo_b2o_arcade_gate 0
+
+
+spr_b2o_vending_red 0 0 b2o_vending_red bo_b2o_vending_red 0
+
+
+spr_b2o_vending_blue 0 0 b2o_vending_blue bo_b2o_vending_blue 0
+
+
+spr_b2o_vending_white 0 0 b2o_vending_white bo_b2o_vending_white 0
+
+
+spr_b2o_ntt_phone_booth 0 0 b2o_ntt_phone_booth bo_b2o_ntt_phone_booth 0
+
+
+spr_b2o_utility_pole 0 0 b2o_utility_pole bo_b2o_utility_pole 0
+
+
+spr_b2o_powerlines_20m 0 0 b2o_powerlines_20m 0 0
+
+
+spr_b2o_koban 0 0 b2o_koban bo_b2o_koban 0
+
+
+spr_b2o_konbini_front 0 0 b2o_konbini_front bo_b2o_konbini_front 0
+
+
+spr_b2o_noren_red 0 0 b2o_noren_red 0 0
+
+
+spr_b2o_noren_navy 0 0 b2o_noren_navy 0 0
+
+
+spr_b2o_danchi_a 0 0 b2o_danchi_a bo_b2o_danchi_a 0
+
+
+spr_b2o_danchi_b 0 0 b2o_danchi_b bo_b2o_danchi_b 0
+
+
+spr_b2o_danchi_c 0 0 b2o_danchi_c bo_b2o_danchi_c 0
+
+
+spr_b2o_hanshin_viaduct_20m 0 0 b2o_hanshin_viaduct_20m bo_b2o_hanshin_viaduct_20m 0
+
+
+spr_b2o_hanshin_ramp_20m 0 0 b2o_hanshin_ramp_20m bo_b2o_hanshin_ramp_20m 0
+
+
+spr_b2o_tsutenkaku_tower 0 0 b2o_tsutenkaku_tower bo_b2o_tsutenkaku_tower 0
 
 

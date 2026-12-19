@@ -55,7 +55,9 @@ mods_active = [
 	"yakuza_gear",
     "yakuza_preview",
     "yakuza_scene_viewer",
-	"yakuza_rgg"
+	"yakuza_rgg",
+	"yakuza_batch1",
+	"yakuza_batch2"
 ]
 
 

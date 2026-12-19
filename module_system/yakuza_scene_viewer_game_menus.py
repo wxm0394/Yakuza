@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# In-game Scene Viewer entry point in mnu_reports + Phase 4 Preview Scenes submenu
+# In-game Scene Viewer entry point in mnu_reports + Phase 4 / Batch 1 / Batch 2 Preview Scenes submenu
 from header_operations import *
 from header_game_menus import *
 
@@ -7,6 +7,18 @@ try:
     from yakuza_preview_scenes import PREVIEW_SCENE_META
 except ImportError:
     PREVIEW_SCENE_META = []
+
+try:
+    from yakuza_batch1_scenes import BATCH1_SCENE_META
+except ImportError:
+    BATCH1_SCENE_META = []
+
+try:
+    from yakuza_batch2_scenes import BATCH2_SCENE_META
+except ImportError:
+    BATCH2_SCENE_META = []
+
+ALL_PREVIEW_SCENE_META = list(PREVIEW_SCENE_META) + list(BATCH1_SCENE_META) + list(BATCH2_SCENE_META)
 
 scene_viewer_report_option = (
     "scene_viewer",
@@ -32,7 +44,7 @@ camp_horse_track_option = (
 preview_imported_open_option = (
     "prv_imported_open",
     [],
-    ">> [NEW] Imported Preview Scenes (Kyoto/Onsen/Subway/Industrial) <<",
+    ">> [NEW] Imported Preview Scenes (Kyoto/Onsen/Subway/Batch1/Osaka90s) <<",
     [
         (jump_to_menu, "mnu_preview_imported_0"),
     ]
@@ -41,13 +53,13 @@ preview_imported_open_option = (
 
 def _build_preview_menus():
     menus = []
-    if not PREVIEW_SCENE_META:
+    if not ALL_PREVIEW_SCENE_META:
         return menus
     per_page = 12
-    total = len(PREVIEW_SCENE_META)
+    total = len(ALL_PREVIEW_SCENE_META)
     num_pages = (total + per_page - 1) // per_page
     for p in range(num_pages):
-        chunk = PREVIEW_SCENE_META[p * per_page : (p + 1) * per_page]
+        chunk = ALL_PREVIEW_SCENE_META[p * per_page : (p + 1) * per_page]
         opts = [
             (
                 "prv_back",
@@ -108,7 +120,7 @@ def modmerge(var_set):
         errstring = "Variable set does not contain expected variable: \"%s\"." % var_name_1
         raise ValueError(errstring)
 
-    has_preview = bool(PREVIEW_SCENE_META)
+    has_preview = bool(ALL_PREVIEW_SCENE_META)
 
     for idx, menu in enumerate(orig_game_menus):
         if menu[0] == "reports":
@@ -124,7 +136,6 @@ def modmerge(var_set):
         elif menu[0] == "choose_scenes_0":
             opts = list(menu[5])
             if has_preview:
-                # Keep choose_scenes_0 <= 16 options by moving camp_horse_track to choose_scenes_52
                 opts = [o for o in opts if o[0] not in ("choose_scene_camp_horse_track", "prv_imported_open")]
                 opts.insert(0, preview_imported_open_option)
             else:
