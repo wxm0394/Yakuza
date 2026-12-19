@@ -113,3 +113,73 @@ qstr_OSAKA_1993:_Kurogane_F|【大阪1993】黒金金融がトイチ帳簿を持
 qstr_ANIKI_KENJI:_No_swea|【健二の兄貴】気にすんな――質屋の情報屋から《黒金金融トイチ帳簿》の控えを引っ張ってきてやったぞ。
 qstr_OSAKA_1993:_Kurogane_Fi|【大阪1993】黒金金融がトイチ帳簿持ちの増援ヒットマン組（第{reg1}/3波）を投入した！
 qstr_OSAKA_1993:_Kurogane_s_|【大阪1993】黒金ヒットマン組が街で立て続けに壊滅――健二の兄貴の情報屋がどさくさでトイチ帳簿をくすねて渡してくれた！いずれかの地区で兄貴に会え。
+qstr_Your_relation_with_{|{s1}との関係が改善した。
+qstr_Game_Rules:^|ゲームルール：^
+qstr_Show_game_rules|ゲームルールを表示
+qstr_Candidate_#1:_{s1}|候補者 #1：{s1}
+qstr_Candidate_#2:_{s1}|候補者 #2：{s1}
+qstr_{s3}_of_{s4}_wishes_|{s4}の{s3}が新たな総指揮官（若頭）を選出しようとしている。候補は{s1}と{s2}だ。
+qstr_Who_do_you_wish_to_s|誰を推挙する？
+qstr_{s1}_gives_his_suppo|{s1}は{s2}を支持した。
+qstr_Number_of_Supporters|支持者数：{reg0}
+qstr_{s2}_has_heard_his_v|{s2}は幹部たちの意見を聞き入れ、{s3}の総指揮官に{s1}を選出した。
+qstr_Stand_Ground|その場を守れ
+qstr_Hold_This_Position|この位置を死守しろ
+qstr_Stand_Closer|陣形を詰めろ
+qstr_Fire_At_Will|自由射撃
+qstr_Hold_Your_Fire|射撃中止
+qstr_Use_Blunt_Weapons|鈍器・非殺傷武器を使え
+qstr_Use_Any_Weapon|武器は自由に使え
+qstr_Number_of_men_knocke|倒した人数：{reg1}
+qstr_Number_of_men_left:_|残り人数：{reg1}
+qstr_Opponents_Beaten:_{r|撃破した相手：{reg1}
+qstr_Opponents_Remaining:|残りの相手：{reg1}
+qstr_Remain_in_retirement|このまま引退する。
+qstr_Go_back_to_the_adven|大阪の街へ戻る。
+qstr_You_have_retired_at_|{reg5}日間の戦いの末、レベル{reg4}で引退した。
+qstr_Effect_on_Score|スコアへの影響
+qstr_Settlements_owned_by|所有するシマ（拠点）：{reg0}
+qstr_Friendly_Settlements|友好的な拠点：{reg0}
+qstr_Hostile_Settlements:|敵対的な拠点：{reg0}
+qstr_Friendly_Lords:_{reg|友好的な幹部：{reg0}
+qstr_Enemy_Lords:_{reg0}|敵対する幹部：{reg0}
+qstr_Victories:_{reg0}|勝利数：{reg0}
+qstr_Defeats:_{reg0}|敗北数：{reg0}
+qstr_Quests_Completed:_{r|達成した仕事：{reg0}
+qstr_Companions_Found:_{r|合流した仲間：{reg0}
+qstr_Companions_Lost/Depa|離脱・行方不明の仲間：{reg0}
+qstr_Wealth:_{reg0}_denar|所持金：{reg0}円
+qstr_Inventory:_{reg0}_de|所持品総額：{reg0}円
+qstr_Renown:_{reg0}|名声：{reg0}
+qstr_Experience:_{reg0}|経験値：{reg0}
+qstr_Days_Passed:_{reg0}|経過日数：{reg0}
+qstr_Difficulty:_{reg0}%|難易度：{reg0}%
+qstr_TOTAL_SCORE:_{reg0}|総合スコア：{reg0}
+qstr_{s1}_of_{s3}_was_def|{s3}の{s1}は戦闘に敗北したが、辛くも逃げ延びた。
+qstr_{s54}_is_a_claimant_|{s54}は{s56}の正当な跡目候補だ。
+qstr_nowhere|居場所不明
+qstr_{s57}_and_{s58}|{s57}と{s58}
+qstr_The_town_of_{s50}|{s50}地区
+qstr_The_village_of_{s50}|{s52}近郊の{s50}
+qstr_{s51}_belongs_to_{s1|{s51}は{s2}の{s1}のシマだ。^
+qstr_{s7}_and_{s8}|{s7}と{s8}
+qstr_{s2}It_has_no_villag|{s2}付属地区はない。^
+qstr_{s2}{reg0?Its_villag|{s2}{reg0?付属地区：:付属地区：}{s8}^
+qstr_{s2}Its_prosperity_i|{s2}繁栄度：{s50}
+qstr_{s9}_and_{s10}|{s9}と{s10}
+qstr_{s5}_has_been_defeat|{s5}は撃破された！
+qstr_{s7}_opened_the_gate|{s7}がゲートを開けた
+qstr_{s7}_closed_the_gate|{s7}がゲートを閉じた
+qstr_+{reg1}_to_party_mor|部隊の士気 +{reg1}
+qstr_Requires_{reg1}_inte|必要知力：{reg1}
+qstr_Reading_Progress:_{r|読了率：{reg1}%
+qstr_wound_treament|傷の治療
+qstr_+1_to_{s1}_while_in_|所持中 {s1} +1
+qstr_Move_here|ここへ移動
+qstr_View_notes|記録を見る
+qstr_{s0}^TOTAL:_{reg3}__|{s0}^合計：{reg3}（{s2}）
+qstr_nothing|なし
+qstr_{reg0}_village{reg1?|街区 {reg0}{reg1?:}
+qstr_{reg0}_castle{reg1?s|拠点 {reg0}{reg1?:}
+qstr_{reg0}_castle{reg1?s:|拠点 {reg0}{reg1?:}、{s0}
+qstr_{reg0}_town{reg1?s:}|地区 {reg0}{reg1?:}

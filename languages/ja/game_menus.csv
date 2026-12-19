@@ -1,7 +1,6 @@
 menu_start_game_0|1993年・大阪へようこそ。ゲームを始める前に、自分の素性を決める必要がある。ここはバブル崩壊直後の関西――カネとシマとメンツがすべてを支配する街だ。
 mno_continue|次へ……
 mno_go_back|戻る
-mno_go_back_dot|戻る。
 menu_start_phase_2|道頓堀の錆びた足場から冷たい雨が滴り落ちる。1993年――バブルは弾け、不良債権が関西の銀行を蝕み、五大勢力（大阪府警マル暴・浪速会・西成釜ヶ崎自警団・大阪湾平成暴走族・関西都市銀行債権回収団）が街を食い合っている。どの地区から動き出す？
 mno_town_1|梅田へ向かう（大阪府警マル暴の管轄）。
 mno_town_2|神戸・三宮へ向かう（関西都市銀行のシマ）。
@@ -10,12 +9,8 @@ mno_town_4|難波・道頓堀へ向かう（浪速会の本拠地）。
 mno_town_5|芦屋・六麓荘へ向かう（高級住宅街）。
 mno_town_6|大手前・府警本部へ向かう。
 menu_start_game_3|大阪カスタムバトル — 勢力対抗戦^^自軍：{s1}^敵軍：{s2}^規模：{s3}^現場：{s4}
-mno_cb_cycle_player_fac|自軍勢力を変更 ({s1})
-mno_cb_cycle_enemy_fac|敵軍勢力を変更 ({s2})
-mno_cb_cycle_size|戦闘規模を変更 ({s3})
-mno_cb_cycle_scene|抗争現場を変更 ({s4})
-mno_cb_start_battle|カチコミ開始！
 menu_tutorial|地元の道場兼ジムにやってきた。ここでは武器の扱いを練習できる。変なプロレス技を試すと笑われるぞ。
+mno_go_back_dot|戻る。
 menu_reports|名声：{reg5}^仁義・評判：{reg6}^組の士気：{reg8}^編成上限：{reg7}^闇金残債：{reg9}円^
 mno_view_character_report|仲間・幹部の状態を確認する。
 mno_view_party_size_report|編成上限の内訳を確認する。
@@ -26,6 +21,7 @@ mno_lord_relations|面識のある顔役との関係を見る。
 mno_courtship_relations|個人的な関係を見る。
 mno_view_faction_relations_report|五大勢力の力関係を見る。
 mno_resume_travelling|街へ戻る。
+menu_custom_battle_scene|カスタム戦場
 menu_custom_battle_end|抗争は終わった。{s1}　味方は敵を{reg5}人叩きのめし、{reg6}人が倒れた。お前自身は{reg7}人をシメた。
 menu_start_game_1|1993年、大阪。バブルは弾けた。日経平均は暴落し、梅田の高層ビルの半分は不良債権を抱えて空き家同然。新設の暴対法が、街のシノギを借金とシマをめぐる無言の抗争へと変えた。雨のネオン街へ踏み出す前、お前は何者だ？
 mno_start_male|男 — 平成不況を生き抜く一匹狼。
@@ -52,6 +48,22 @@ mno_peddler|元・地上げ屋の用心棒だった。
 mno_craftsman|西成の現場で働く鳶職（建設作業員）だった。
 mno_poacher|フリーの債権回収屋（取り立て屋）だった。
 menu_start_character_4|{s12}^^そして1993年。不況は容赦なく牙を剥く。お前が大阪で自分の組を旗揚げした本当の理由は？
+mno_revenge|都市銀行による差押えと裏切りへの復讐。
+mno_death|梅田の高層ビルから飛び降りた親友の無念。
+mno_wanderlust|バブル期の住宅ローンと闇金地獄からの脱出（借金1,500円スタート）。
+mno_disown|企業の不正隠蔽を拒み、業界から追放された恨み。
+mno_greed|金で大阪を買い占めるという叶わぬ野望。
+menu_choose_skill|{s13}
+mno_begin_adventuring|大阪の街へ繰り出す！
+menu_past_life_explanation|{s3}
+mno_view_next|{s5}
+menu_morale_report|{s1}
+menu_courtship_relations|{s1}
+menu_lord_relations|{s1}
+menu_companion_report|{s7}{s1}
+menu_character_report|{s9}
+menu_party_size_report|{s1}
+menu_faction_relations_report|{s1}
 menu_camp|路地裏で一息ついている。どう動く？
 mno_camp_action|行動を起こす。
 mno_camp_wait_here|しばらくここで様子を見る。
@@ -60,18 +72,210 @@ menu_camp_cheat|チート項目を選択：
 mno_camp_cheat_find_item|アイテムを検索する……
 menu_camp_action|行動を選択：
 mno_camp_recruit_prisoners|捕虜・人質を脅して組に引き入れる。
+mno_action_read_book|本を選んで読む。
+mno_action_rename_kingdom|自分の組織名を変更する
+mno_action_retire|裏社会から足を洗う（引退）。
 mno_camp_action_4|待機メニューに戻る。
 menu_camp_recruit_prisoners|話が分かる奴なら、大関の酒でも奢って組に引き入れられる。{s18}
 mno_camp_recruit_prisoners_accept|仲間に入れる。
 mno_camp_recruit_prisoners_reject|やめておく。
 menu_camp_no_prisoners|勧誘できる捕虜・人質がいない。
 menu_camp_action_read_book|読む本を選ぶ：
-mno_camp_action_1|チート：周囲を歩き回る。
-mno_camp_cheat_1|名声を上げる。
-mno_camp_disembark|高速道路を降りる（徒歩に戻る）
+mno_action_read_book_1|{s1}.
+mno_action_read_book_2|{s1}.
+mno_action_read_book_3|{s1}.
+mno_action_read_book_4|{s1}.
+mno_action_read_book_5|{s1}.
+mno_action_read_book_6|{s1}.
+mno_action_read_book_7|{s1}.
+menu_camp_action_read_book_start|{s1}
+menu_retirement_verify|現在{reg0}日目です。現在の運勢スコアは{reg1}です。本当に裏社会から引退しますか？
+mno_retire_yes|はい、引退する。
+mno_retire_no|不。
+menu_end_game|決断は下された。あんたは血なまぐさい裏社会から足を洗い、静かに暮らすことを選んだ。武器やブツを処分し、残った貯金をまとめて大阪の喧騒を後にする……
+mno_end_game_bye|さらば、大阪。
+menu_cattle_herd|路上で物資の運搬隊（家畜・荷物）を見かけた。
+mno_cattle_drive_away|隊列を誘導して付いてこさせる。
+mno_cattle_stop|その場で待機させる。
+mno_cattle_kill|物資（食料）を解体・確保する。
+mno_leave|立ち去る。
+menu_cattle_herd_kill|いくつ分の食料を確保しますか？
+mno_cattle_kill_1|一。
+mno_cattle_kill_2|二。
+mno_cattle_kill_3|三。
+mno_cattle_kill_4|四。
+mno_cattle_kill_5|五。
+menu_arena_duel_fight|あんたと相手は面子と誇りを賭けてタイマンに臨む。
+menu_simple_encounter|{s2}こちらの戦闘可能人員は{reg10}人、敵は{reg11}人だ。
+mno_encounter_attack|カチコミをかける！
+mno_encounter_order_attack|自分は後ろに下がり、手下に突撃を命じる。
+mno_encounter_leave|ここは手を引いて立ち去る。
+mno_encounter_retreat|殿（しんがり）を残して撤退する。
+mno_encounter_surrender|投降する。
+menu_encounter_retreat_confirm|撤退判断に長けた者（{reg2}）として、{reg3?あんたは:{s3}は}主力を逃がすために{reg4}人を殿に残す計画を立てた。
+mno_leave_behind|やむを得ない、実行しろ。
+mno_dont_leave_behind|いや、仲間を見捨てるわけにはいかない。
+menu_encounter_retreat|あんたは{reg4}人の仲間に足止めを命じ、その隙に戦場から離脱した。
+menu_order_attack_begin|手下たちはいつでも突入できる態勢だ。
+mno_order_attack_begin|突撃しろ！
+mno_call_back|引き返させる。
+menu_order_attack_2|{s4}^^我方伤亡：{s8}^^敌方伤亡：{s9}
+mno_order_attack_continue|手下に戦闘続行を命じる。
+mno_order_retreat|撤退を命じる。
+menu_battle_debrief|{s11}^^我方伤亡：{s8}{s10}^^敌方伤亡：{s9}
+menu_total_victory|完全勝利！{s9}
+menu_enemy_slipped_away|{s17}
+menu_permanent_damage|{s0}
+mno_s0|{s0}
+menu_pre_join|{s2}と{s1}が激しく抗争している現場に出くわした。どうする……
+mno_pre_join_help_attackers|{s2}側に加勢する。
+mno_pre_join_help_defenders|{s1}側に加勢する。
+mno_pre_join_leave|警察が来る前にその場を離れる。
+menu_join_battle|{s2}に加勢して{s1}と戦う。こちらの戦闘可能人員は{reg10}人、敵は{reg11}人だ。
+mno_join_attack|突撃する！
+mno_join_order_attack|手下を味方と一緒に突撃させ、自分は後方で見守る。
+mno_join_leave|戦場から離脱する。
+menu_join_order_attack|{s4}^^我方伤亡：{s8}^^友方伤亡：{s9}^^敌方伤亡：{s10}
+menu_zendar|旧市街の拠点に入った。
+mno_zendar_enter|
+mno_zendar_enter_door|広場へ出る。
+mno_zendar_tavern|居酒屋へ行く
+mno_zendar_tavern_door|居酒屋に入る。
+mno_zendar_merchant|商店へ行く
+mno_zendar_merchant_door|商店に入る。
+mno_zendar_arena|闘技場へ行く
+mno_zendar_arena_door|闘技場に入る。
 mno_town_1_leave|この地区を離れる
+menu_salt_mine|寂れた埋立地の奥へ進むと、かつて大阪一帯に電力を供給していた廃発電所が姿を現した。数年前の大火災で閉鎖されて以来、近寄る者はほとんどいない。手下たちは怯えて外で待つと言い張っている。
+mno_enter|中に入る。
+menu_four_ways_inn|四辻の古びた宿場に辿り着いた。
+menu_test_scene|テストシーンに入る。
+menu_dhorak_keep|荒れ果てた廃工場の要塞が目の前にそびえている。
+menu_join_siege_outside|{s1}が{s2}の襲撃を受けている。
+mno_approach_besiegers|包囲陣営に近づく。
+mno_pass_through_siege|包囲網を突破して{s1}の中へ入る。
+menu_cut_siege_without_fight|誰も知らない裏道を通って中へ潜り込んだ。
+menu_besiegers_camp_with_allies|{s1}はまだ包囲中だ。{s2}の連中は一服しながら、あんたと手下を歓迎した。
+mno_talk_to_siege_commander|指揮官との面会を求める。
+mno_join_siege_with_allies|次の強襲に参加する。
+mno_join_siege_stay_back|手下だけを次の強襲に参加させる。
+menu_castle_outside|{s2}の外に到着した。{s11}{s3}{s4}
+mno_approach_gates|正面のゲートへ近づく。
 mno_town_sneak|カタギに変装して地区へ潜入する。
+mno_castle_start_siege|{reg6?地区:拠点}にカチコミ（包囲戦）を仕掛ける。
+mno_castle_leave|立ち去る。
+menu_castle_guard|このエリアに近づくと、周囲から鋭い視線が刺さる。
+mno_request_shelter|中へ入る。
+mno_request_meeting_commander|この地区の責任者との面会を求める。
+mno_guard_leave|立ち去る。
+menu_castle_entry_granted|誰にも邪魔されずにエリア内へ入ることができた。
+menu_castle_entry_denied|敵対勢力の縄張りのため出入り禁止だ。これ以上近づけば即座に抗争になる。
+menu_castle_meeting|誰と面会する？
+mno_guard_meet_s5|{s5}.
+mno_forget_it|やっぱりやめておく。
+menu_castle_meeting_selected|仲介役を通じて面会を申し入れた結果、{s6}が中立の場所で会うことに同意した。
+menu_castle_besiege|{s1}を包囲している。{s2}{s3}
+mno_siege_request_meeting|この地区の責任者との交渉を求める。
+mno_wait_24_hours|翌日まで待機する。
+mno_castle_lead_attack|総攻撃を開始する！
+mno_attack_stay_back|手下に突入を命じ、自分は後方で指揮を執る。
+mno_build_ladders|突入用のハシゴ・突破資材を準備する。
+mno_build_siege_tower|装甲突入車（攻城機材）を組み立てる。
+mno_lift_siege|包囲を解いて撤収する。
+menu_siege_attack_meets_sally|守備側が打って出てきた！迎え撃て！
+menu_castle_besiege_inner_battle|{s1}
+menu_construct_ladders|工兵技術が最も高い者（{reg2}）として、{reg3?あんたは:{s3}は}突入資材の準備に{reg4}時間かかると見積もった。
+mno_build_ladders_cont|準備を開始する。
+menu_construct_siege_tower|工兵技術が最も高い者（{reg2}）として、{reg3?あんたは:{s3}は}大型突入機材の組み立てに{reg4}時間かかると見積もった。
+mno_build_siege_tower_cont|組み立てを開始する。
+menu_castle_attack_walls_simulate|{s4}^^我方伤亡：{s8}^^敌方伤亡：{s9}
+menu_castle_attack_walls_with_allies_simulate|{s4}^^我方伤亡：{s8}^^友方伤亡：{s9}^^敌方伤亡：{s10}
+menu_castle_taken_by_friends|ここはすでに味方の支配下にある。
+menu_castle_taken|{s3}を制圧し、この地区を完全に手中に収めた。{reg1?今なら誰にも邪魔されずにこのシマを自分のものにできる。:誰にこのシマを任せるか決める必要がある。}
+menu_castle_taken_2|{s3}已经落入你的军队手中，你现在完全控制了这个地方。是时候向{s9}发送有关您胜利的消息了。{s5}
+mno_castle_taken_claim|{s3}のシマを自分に譲るよう要求する。
+mno_castle_taken_claim_2|{s3}のシマを配偶者に任せるよう要求する。
+mno_castle_taken_no_claim|見返りは求めない。
+menu_requested_castle_granted_to_player|組長{s3}から通達が届いた。^^{reg4?彼女:彼}はあんたのこれまでの働きを認め、今回の要求を正式に承認すると伝えてきた。
+menu_requested_castle_granted_to_player_husband|組長{s3}から通達が届いた。^^{reg4?彼女:彼}は{s2}{reg3?および隣接する{s4}:}のシマをあんたの配偶者{s7}に任せることに決めた。
+menu_requested_castle_granted_to_another|組長{s3}から通達が届いた。^^「{s2}制圧の働きは見事だった。だがすまん、あんたにはすでに十分なシマを与えている。代わりに軍資金として{reg6}円を送るが、{s2}のシマは{s5}に任せることにした。」
+mno_accept_decision|決定を受け入れる。
+mno_leave_faction|納得できん！盃を返して独立する！
+menu_requested_castle_granted_to_another_female|組長{s3}から通達が届いた。^^「{s2}制圧の働きは見事だった。だがご主人はすでに十分なシマを持っているため、今回は軍資金として{reg6}円を送る。{s2}のシマは{s5}に任せることにした。」
+menu_leave_faction|盃を返して組織を抜けるのは重大な裏切りだ。組長は激怒し、シマと資産を没収しようとするだろう。ただし自らシマを返上すれば、抗争を避けられるかもしれない。
+mno_leave_faction_give_back|盃を返し、すべてのシマを返上して抜ける。
+mno_leave_faction_hold|盃を返し、{s2}を含む自分のシマを保持したまま独立する！
+mno_leave_faction_cancel|思いとどまり、決定を受け入れる。
+menu_give_center_to_player|組長からシマ拡大の打診が届いた！{s1}はあんたの忠誠に応え、{s2}の支配権を任せたいと伝えてきている。どう答える？
+mno_give_center_to_player_accept|ありがたく引き受ける。
+mno_give_center_to_player_reject|辞退する。{s2}は不要だ。
+menu_give_center_to_player_2|簡単な手打ち式を経て、あんたは正式に{s2}{reg3?および隣接する{s4}:}の新たな責任者となった。{reg3?これら:ここ}は今後、あんたの大切なシノギの基盤となる。
+menu_oath_fulfilled|{s1}との用心棒契約が満期を迎えた。どうする？
+mno_renew_oath|{s1}との契約をもう一ヶ月延長する。
+mno_dont_renew_oath|契約を終え、自由の身に戻る。
+menu_siege_started_defender|{s1}が{s2}へ総攻撃を仕掛けてきた！こちらの戦力は{reg10}人、敵は{reg11}人だ。どうする……
+mno_siege_defender_join_battle|防衛戦に加わる！
+mno_siege_defender_troops_join_battle|手下に防衛を任せ、自分は後方に下がる。
+menu_siege_join_defense|{s4}^^我方伤亡：{s8}^^友方伤亡：{s9}^^敌方伤亡：{s10}
+menu_enter_your_own_castle|あんたが近づくと、地元の連中が顔を上げて挨拶し、新しい{lord/lady}を歓迎した。
+menu_village|{s10}{s11}{s6}{s7}
+mno_village_manage|この地区の運営・改修を行う。
+mno_recruit_volunteers|地元で若い衆を集める。
+mno_village_center|商店街・通りを歩く。
+mno_village_center_door|地区の中心部へ入る。
+mno_village_buy_food|地元の商店で物資・食料を買う。
+mno_village_attack_bandits|暴れているチンピラを叩き潰す！
+mno_village_wait|この地区の居酒屋で一休みする。
+mno_collect_taxes_qst|{s1}の依頼で{reg5?みかじめ料の徴収を続ける:みかじめ料を徴収する}。
+mno_train_peasants_against_bandits_qst|地元の自警団を鍛える。
+mno_village_hostile_action|強硬手段（敵対行動）に出る。
+mno_village_leave|立ち去る……
+menu_village_hostile_action|この地区に対してどんな強硬手段に出る？
+mno_village_take_food|店から食料と物資を無理やり徴発する。
+mno_village_steal_cattle|倉庫から物資・家畜を強奪する。
+mno_village_loot|地区を徹底的に荒らし、焼き討ちにする。
+menu_recruit_volunteers|{s18}
+mno_continue_not_enough_gold|所持金が足りない……
+mno_recruit_them|彼らを雇う（{reg6}円）。
+menu_village_hunt_down_fugitive_defeated|逃亡犯の一撃を食らって地面に叩きつけられ、視界が暗転した。しばらくして目を覚ますと全身傷だらけだったが、幸い致命傷は免れたようだ。
+menu_village_infest_bandits_result|{s9}
+menu_village_infestation_removed|激しい乱闘の末、あんたと手下は地区を荒らしていたチンピラどもを一掃した。不景気で余裕のない地元だが、世話役は感謝の印にありったけの物資を差し出してくれた。
+mno_village_bandits_defeated_accept|ありがたく礼を受け取る。
+mno_village_bandits_defeated_cont|礼は要らない、地元のために使えと断る。
+menu_center_manage|{s19}^{reg6?^^現在、{s7}を建設中（完成まであと{reg8}日{reg9?間:}）。:}
+mno_center_build_manor|組事務所（控え所）を建てる。
+mno_center_build_fish_pond|商店街の市場（加工場）を整備する。
+mno_center_build_watch_tower|監視所（見張り台）を設置する。
+mno_center_build_school|公民館・道場を建てる。
+mno_center_build_messenger_post|連絡所（無線中継局）を設置する。
+mno_center_build_prisoner_tower|厳重留置施設を増設する。
+menu_center_improve|{s19}工兵技術が最も高い者（{reg2}）として、{reg3?あんたは:{s3}は}{s4}の整備に{reg5}円、工期{reg6}日かかると見積もった。
+mno_improve_cont|着工する。
+mno_improve_not_enough_gold|資金が足りない。
+menu_town_bandits_failed|{s4} {s5}
+menu_town_bandits_succeeded|襲いかかってきたチンピラどもを次々と叩きのめした！倒れた連中の懐を調べると、前の被害者から巻き上げたらしい現金が出てきた。
+menu_village_steal_cattle_confirm|略奪スキルが最も高い者（{reg2}）として、{reg3?あんたは:{s1}は}最大{reg4}単位の物資を奪えると見積もった。
+mno_village_steal_cattle_confirm|決行する。
+menu_village_steal_cattle|{s1}
+menu_village_take_food_confirm|店主たちを脅して食料や酒を吐き出させるには、少なくとも一時間はかかりそうだ。
+mno_village_take_food_confirm|強行する。
+menu_village_take_food|居酒屋の主人は渋々ながら、熱々のたこ焼きと大阪の地酒を差し出した。
+mno_take_supplies|すべて巻き上げる。
+mno_let_them_keep_it|やはり手を引いて返す。
+menu_village_start_attack|怒りに燃えた地元の連中が鉄パイプや角材を手に取り、抵抗の構えを見せている！
+mno_village_raid_attack|構わず叩き潰せ！
+mno_village_raid_leave|手を引いて立ち去る。
+menu_village_loot_no_resist|地元の連中は人数が少なく怯えきっており、あっという間に逃げ散った。この地区はあんたの意のままだ。
+menu_village_loot_complete|あんたの命令で手下たちは地区を徹底的に荒らし回り、金目のものを根こそぎ奪った。あんたの取り分は{reg1}円だ。
+menu_village_loot_defeat|地元の連中は必死の団結を見せ、あんたの部隊を地区の外へ追い返した。
+menu_village_loot_continue|このまま略奪を続けるか？
+mno_disembark_yes|はい。
+mno_disembark_no|不。
+menu_close|閉じる。
 menu_town|{s10}{s11}{s12}{s13}
+mno_castle_castle|組事務所（本部ホール）へ行く。
+mno_castle_castle_door|本部ホールに入る。
+mno_join_tournament|地下闘技場大会に参加する
 mno_town_castle|事務所の顔役（親分）に挨拶する。
 mno_town_castle_door|組事務所の入口。
 mno_town_center|街を歩いて回る。
@@ -84,31 +288,291 @@ mno_town_arena|地下格闘場へ向かう。
 mno_town_arena_door|格闘場の入口。
 mno_town_dungeon|留置所・監禁部屋へ行く。
 mno_town_dungeon_door|留置所の扉。
+mno_castle_inspect|拠点周辺を視察する
+mno_castle_inspect_door|拠点内部へ入る。
 mno_town_enterprise|自分の{s3}を視察する。
 mno_town_enterprise_door|自分の店の入口。
+mno_visit_lady|女性（関係者）に面会を求める。
+mno_visit_lady_door|応接室へ入る。
+mno_trade_with_merchants|商店街で取引する
+mno_walled_center_manage|この拠点の管理・改修を行う。
+mno_walled_center_move_court|ここへ本拠地（組本部）を移す。
+mno_castle_station_troops|ここに守備要員（手下）を配置する。
+mno_castle_wait|ここでしばらく待機する{s1}。
 mno_town_leave|立ち去る……
 mno_town_leave_door|ここを出る。
-mno_town_talk_tavernkeeper|居酒屋の大将と話す。
-mno_town_talk_mayor|地区の顔役（街区代表）と直接話す。
-mno_town_yamikin|裏路地の闇金事務所（トイチ）へ行く。
-mno_town_alley|チート：裏路地へ行く。
-mno_town_shipyard|地下モータースへ行く（高速車両の手配）
-mno_town_brothel|会員制クラブ／飛田新地の個室へ向かう。
-mno_town_osaka_nightlife|北新地クラブ・シノギ経営・地下闘技場へ行く。
-mno_town_osaka_report_aniki|裏路地の居酒屋で健二の兄貴に会う（黒金帳簿を渡す）。
-menu_town_trade|商店街・市場へやってきた。
-menu_town_trade_assessment_begin|地元の商人たちが相場について話している。耳を澄まして旨味のある取引を探った。
-menu_town_trade_assessment|商才スキルが最も高いメンバー（{reg2}）として、{reg3?お前は:{s1}は}稼げる取引を探り出した。{s2}
+menu_cannot_enter_court|本部ホールでは盛大な宴が開かれているが、あんたはまだ顔が利かないため門前払いされた。名声を上げるか、闘技場で優勝して招待を勝ち取れ。
+menu_lady_visit|誰に面会する？
+mno_visit_lady_1|{s12}に面会する
+mno_visit_lady_2|{s12}に面会する
+mno_visit_lady_3|{s12}に面会する
+mno_visit_lady_3_door|応接室へ入る。
+mno_visit_lady_4|{s12}に面会する
+mno_visit_lady_5|{s12}に面会する
+mno_visit_lady_6|{s12}に面会する
+mno_visit_lady_7|{s12}に面会する
+mno_visit_lady_8|{s12}に面会する
 menu_town_tournament_lost|トーナメントで敗退した。
 menu_town_tournament_won|{s3}の大会を制覇した！　歓声を浴びながら、名声と賞金{reg9}円を手に入れた。{s8}
 menu_town_tournament_won_by_another|無敗を貫いた{s1}が今大会の優勝者となった。
 menu_town_tournament|{s1}現在第{reg0}回戦、残り{reg1}名。次の試合は{reg2}チーム（各{reg3}名）で行われる。
+mno_tournament_view_participants|出場者一覧を見る。
+mno_tournament_bet|自分に賭ける。
+mno_tournament_join_next_fight|次の試合に出場する。
+mno_leave_tournament|大会を棄権する。
+menu_tournament_withdraw_verify|本当に地下闘技場大会を棄権しますか？
+mno_tournament_withdraw_yes|ああ、今回は降りる。
+mno_tournament_withdraw_no|いや、まだ勝ち目はある！
+menu_tournament_bet|現在のあんたのオッズは{reg5}対{reg6}だ。{reg1?すでに{reg1}円賭けており、優勝すれば{reg2}円手に入る。:}いくら賭ける？
+mno_bet_100_denars|100円賭ける。
+mno_bet_50_denars|50円賭ける。
+mno_bet_20_denars|20円賭ける。
+mno_bet_10_denars|10円賭ける。
+mno_bet_5_denars|5円賭ける。
+menu_tournament_bet_confirm|{reg1}円賭けて優勝すれば、配当は{reg2}円になる。これでいいか？
+mno_tournament_bet_accept|それで頼む。
+mno_tournament_bet_cancel|やっぱりやめる。
+menu_tournament_participants|呼び込みに出場者リストを聞いた。今回の顔ぶれは以下の通りだ：^{s11}
+menu_collect_taxes|交渉・取引スキルが最も高い者（{reg2}）として、{reg3?あんたは:{s1}は}みかじめ料の回収に{reg4}日かかると見込んだ……
+mno_start_collecting|回収を始める。
+mno_collect_later|後回しにする。
+menu_collect_taxes_complete|{s3}から合計{reg3}円のみかじめ料を回収した。{s19}が受け取りを待っているはずだ。
+menu_collect_taxes_rebels_killed|迅速な実力行使で反発をねじ伏せた。今後、あんたに逆らおうとする者はそうそう現れないだろう。
+menu_collect_taxes_failed|暴動が起きる前に{s3}から回収できたのは{reg3}円だけだった。{s1}は不満だろうが、手ぶらよりはマシだ……
+menu_collect_taxes_revolt_warning|{s3}の住民たちは過酷な取り立てに激怒し、不穏な空気が漂っている。このまま強行すれば暴動になりかねない。
+mno_continue_collecting_taxes|構わず回収を続ける。
+mno_halve_taxes|取り立て額を半分に減額する（{s1}は不満に思うだろう）。
+menu_collect_taxes_revolt|{s3}で取り立てを行っている最中、怒り狂った{reg9?地元民:商店街の連中}が鉄パイプや角材を振りかざして押し寄せてきた！
+menu_train_peasants_against_bandits|訓練スキルが最も高い者（{reg2}）として、{reg3?あんたは:{s1}は}地元民に護身術を仕込むのに{reg4}時間かかると見積もった。
+mno_make_preparation|手本を見せて鍛え始める。
+mno_train_later|後回しにする。
+menu_train_peasants_against_bandits_ready|地元民たちに立ち回りと防御の基本を叩き込んだ。{reg0}人が実戦形式の稽古に挑む準備ができている（{reg1?複数名:一名}）。
+mno_peasant_start_practice|実戦稽古を始める。
+menu_train_peasants_against_bandits_training_result|{s0}
+menu_train_peasants_against_bandits_attack|稽古を続けようとした矢先、地元の男が血相を変えて飛び込んできた！チンピラどもが地区に戻ってきて住民を脅しているという。世話役は鍛えたばかりの地元衆と一緒に追い払ってくれと懇願している！
+mno_peasants_against_bandits_attack_resist|迎え撃つぞ、準備しろ！
+menu_train_peasants_against_bandits_attack_result|{s9}
+menu_train_peasants_against_bandits_success|チンピラどもは鍛えられた地元衆の勢いに恐れをなし、蜘蛛の子を散らすように路地裏へ逃げ去った。世話役は感謝を述べ、ありったけの差し入れを差し出してくれた。
+menu_disembark|高速のランプに車を停め、徒歩で移動しますか？
+menu_ship_reembark|車に乗り込んで再び阪神高速へ入りますか？
+mno_reembark_yes|はい。
+mno_reembark_no|不。
+menu_center_reports|地区名：{s1}^みかじめ料収入：{reg1}円^商取引・関税収入：{reg2}円^備蓄物資：{reg3}日分
+mno_to_price_and_productions|相場と生産品を表示する。
+menu_price_and_production|生産品：^{s1}^^価格係数：^{s2}
+menu_town_trade|商店街・市場へやってきた。
+mno_assess_prices|この地区の相場を調査する。
+mno_trade_with_arms_merchant|武器・闇銃器商と取引する。
+mno_trade_with_armor_merchant|防具・スーツ商と取引する。
+mno_trade_with_horse_merchant|車両・馬商と取引する。
+mno_trade_with_goods_merchant|雑貨・食料商と取引する。
+mno_back_to_town_menu|地区メニューへ戻る。
+menu_town_trade_assessment_begin|地元の商人たちが相場について話している。耳を澄まして旨味のある取引を探った。
+menu_town_trade_assessment|商才スキルが最も高いメンバー（{reg2}）として、{reg3?お前は:{s1}は}稼げる取引を探り出した。{s2}
+menu_sneak_into_town_suceeded|港湾作業員のツナギに変装し、検問の目をかいくぐって地区内へ潜入した。
+menu_sneak_into_town_caught|潜入を試みた瞬間、地元の見張りに顔を見破られた！敵の連中が押し寄せる前に切り抜けるしかない！
+mno_sneak_caught_fight|活路を切り開く！
+mno_sneak_caught_surrender|大人しく投降する。
+menu_sneak_into_town_caught_dispersed_guards|追っ手を叩き伏せ、顔を隠して入り組んだ路地裏へ逃げ込んだ。
+menu_sneak_into_town_caught_ran_away|間一髪で逃げ切った。
+menu_enemy_offer_ransom_for_prisoner|{s2}から連絡が入った。捕虜の{s1}を解放するなら、身代金として{reg12}円を支払うという。
+mno_ransom_accept|身代金を受け取って解放する。
+mno_ransom_reject|断る。
+menu_training_ground|フェンスの隙間を抜けて裏の空き地（訓練場）に入った。
+mno_camp_trainer|師範と話す。
+mno_camp_train_melee|組手・近接戦の稽古をする。
+mno_camp_train_archery|遠距離射撃訓練（本Modでは非対応）。
+mno_camp_train_mounted|騎乗訓練（本Modでは非対応）。
+menu_training_ground_selection_details_melee_1|何人の相手と組手を行う？
+mno_camp_train_melee_num_men_1|一。
+mno_camp_train_melee_num_men_2|二。
+mno_camp_train_melee_num_men_3|三。
+mno_camp_train_melee_num_men_4|四。
+menu_training_ground_selection_details_melee_2|対戦相手#{reg1}を選択：
+mno_training_ground_selection_details_melee_random|ランダムに選ぶ。
+menu_training_ground_selection_details_mounted|どの武器で訓練する？
+mno_camp_train_mounted_details_1|片手武器。
+mno_camp_train_mounted_details_2|長柄武器。
+mno_camp_train_mounted_details_3|弓。
+mno_camp_train_mounted_details_4|投擲武器。
+menu_training_ground_selection_details_ranged_1|どの遠距離武器で訓練する？
+mno_camp_train_ranged_weapon_bow|弓矢。
+mno_camp_train_ranged_weapon_crossbow|弩。
+mno_camp_train_ranged_weapon_thrown|投げナイフ。
+menu_training_ground_selection_details_ranged_2|どの距離で練習する？
+mno_camp_train_ranged_details_1|10ヤード。
+mno_camp_train_ranged_details_2|20ヤード。
+mno_camp_train_ranged_details_3|30ヤード。
+mno_camp_train_ranged_details_4|40ヤード。
+mno_camp_train_ranged_details_5|50ヤード。
+mno_camp_train_ranged_details_6|60ヤード。
+mno_camp_train_ranged_details_7|70ヤード。
+menu_training_ground_description|{s0}
+menu_training_ground_training_result|{s7}{s2}
+menu_marshall_selection_candidate_ask|{s15}は間もなく{s23}の新たな総指揮官（若頭）を選出する。何人かの幹部があんたを候補に推している。
+mno_marshall_candidate_accept|{s15}に引き受ける意思を伝える。
+mno_marshall_candidate_reject|今は手が離せないと辞退する。
+menu_captivity_avoid_wilderness|突然視界が暗転した。数時間後、目を覚ますと倒れた場所にそのまま放置されていた。敵はあんたが死んだと思い込んだらしい。体中が痛むが、何とか歩けそうだ。
+menu_captivity_start_wilderness|存根
+menu_captivity_start_wilderness_surrender|存根
+menu_captivity_start_wilderness_defeat|手痛い敗北を喫し、敵に捕らえられてしまった。
+menu_captivity_start_castle_surrender|存根
+menu_captivity_start_castle_defeat|存根
+menu_captivity_start_under_siege_defeat|包囲戦に敗れ、敵に身柄を押さえられた。
+menu_captivity_wilderness_taken_prisoner|敵に拘束され、連行されてしまった。
+menu_captivity_wilderness_check|存根
+menu_captivity_end_wilderness_escape|屈辱的な拘束生活の末、見張りの隙を突いて脱走に成功した！
+menu_captivity_castle_taken_prisoner|敵に囲まれて武装を解除され、暗い留置場へ放り込まれた。
+menu_captivity_rescue_lord_taken_prisoner|変装を見破られ、看守に激しく殴りつけられた挙げ句、再び留置場へ放り込まれた……
+menu_captivity_castle_check|存根
+menu_captivity_end_exchanged_with_prisoner|手打ちと身柄交換の交渉が成立し、留置場から放り出された。
+menu_captivity_end_propose_ransom|薄暗い留置場で長い夜を過ごしていると、看守がやってきて保釈・釈放の条件を持ちかけてきた。どうする……
+mno_captivity_end_ransom_accept|条件を飲んで釈放される。
+mno_captivity_end_ransom_deny|断って留置場に留まる。
+menu_captivity_castle_remain|薄暗い留置場でさらに幾日も過ぎた。粗末な差し入れと看守の冷たい視線に耐えながら、脱出の機会をうかがう……
+menu_kingdom_army_quest_report_to_army|{s8}から動員命令が届いた。新たな抗争作戦に参加するため、最低{reg13}人の手下を連れて合流せよとのことだ。
+menu_kingdom_army_quest_messenger|{s8}から急ぎの連絡が届いた。任せたい仕事があるので至急会いに来てほしいとのことだ。
+menu_kingdom_army_quest_join_siege_order|{s8}から総攻撃命令が届いた。{s9}の包囲戦に合流し、何としても{s9}を制圧せよとのことだ。
+menu_kingdom_army_follow_failed|あんたは{s8}の動員命令を無視した。激怒した相手はあんたを作戦から外し、この件は忘れないと厳しく警告してきた。
+menu_invite_player_to_faction_without_center|組織への勧誘状が届いた！^^{s9}の{s8}から使いが来て、あんたを{s9}の正式な幹部（{lord/lady}）として迎え入れたいので、{s8}の元へ顔を出してほしいと伝えてきた。
+mno_faction_accept|受諾する！
+mno_faction_reject|辞退する。
+menu_invite_player_to_faction|組織への勧誘状が届いた！^^{s9}の{s8}から使いが来て、あんたを{s9}の正式な幹部（{lord/lady}）として迎え入れ、シマを任せたいので{s8}の元へ来てほしいと伝えてきた。
+menu_invite_player_to_faction_accepted|盃を交わすため、まず{s3}の元へ向かって直接会う必要がある。{s5}
+menu_question_peace_offer|手打ち（停戦）の申し入れ^^{s1}が停戦交渉を申し入れてきた。どう答える？
+mno_peace_offer_accept|接受
+mno_peace_offer_reject|拒绝
+menu_notification_truce_expired|停戦協定の満了^^{s1}と{s2}の停戦協定が期限切れとなった。
+menu_notification_feast_quest_expired|{s10}
+menu_notification_sortie_possible|迎撃の好機：{s4}の外に敵影を確認。{s5}と味方幹部が出撃を準備している。望むなら合流できる。
+menu_notification_casus_belli_expired|報復見送り^^{s1}は{s2}の挑発に応じなかったため、{s3}は{reg4?彼女:彼}配下の武闘派から威信を失った……
+menu_notification_lord_defects|寝返り：{s4}が{s5}を裏切り、シマごと{s7}へ寝返った（{reg4?彼女:彼}の管轄地を含む）。
+menu_notification_treason_indictment|破門・追放通告^^{s9}
+menu_notification_border_incident|シマ争い発生^^伝えられるところでは、{s9}。真偽は定かではないが、この一件は{s4}内部に波紋を広げ、{s3}との抗争が一触即発となっている……
+menu_notification_player_faction_active|あんたはどの組織にも属さず、独自のシマを構えた独立勢力となった！大阪の六大勢力は新参者を潰そうと狙ってくるだろう。側近（相談役）を任命して組織を固めろ。
+mno_appoint_spouse|配偶者の{s10}を相談役に任命する……
+mno_appoint_npc1|{s10}を任命する
+mno_appoint_npc2|{s10}を任命する
+mno_appoint_npc3|{s10}を任命する
+mno_appoint_npc4|{s10}を任命する
+mno_appoint_npc5|{s10}を任命する
+mno_appoint_npc6|{s10}を任命する
+mno_appoint_npc7|{s10}を任命する
+mno_appoint_npc8|{s10}を任命する
+mno_appoint_npc9|{s10}を任命する
+mno_appoint_npc10|{s10}を任命する
+mno_appoint_npc11|{s10}を任命する
+mno_appoint_npc12|{s10}を任命する
+mno_appoint_npc13|{s10}を任命する
+mno_appoint_npc14|{s10}を任命する
+mno_appoint_npc15|{s10}を任命する
+mno_appoint_npc16|{s10}を任命する
+mno_appoint_default|地元の有力者を相談役に立てる……
+menu_minister_confirm|{s9}が{s12}の組本部で待機している。組織内の不満が膨らむ前に、こまめに相談して懸案を片付けておけ。
+menu_notification_court_lost|{s12}
+menu_notification_player_faction_deactive|あんたはすべてのシマを失った。
+menu_notification_player_wedding_day|{s8}からの連絡——{s10}での祝言の準備が整った。できるだけ早く顔を出してほしいとのことだ。
+menu_notification_player_kingdom_holds_feast|{s11}
+menu_notification_center_under_siege|{s1}が{s3}の{s2}に包囲されている！
+menu_notification_village_raided|シマが荒らされた^^{s1}が{s2}（{s3}）の襲撃を受けた！
+menu_notification_village_raid_started|シマが襲撃されている！^^{s3}の{s2}が{s1}を荒らしている。
+menu_notification_one_faction_left|大阪統一^^{s1}がすべての敵対勢力を制圧し、大阪唯一の覇者となった！
+menu_notification_oath_renounced_faction_defeated|旧組織を打倒^^あんたは{s1}との抗争に勝利し、盃を返して以来の因縁に決着をつけた！
+menu_notification_center_lost|シマを失った^^あんたは{s1}を{s2}に奪われた。
+menu_notification_troop_left_players_faction|離反！^^{s1}が{s2}を抜け、{s3}へ寝返った。
+menu_notification_troop_joined_players_faction|朗報！^^{s1}が{s2}を抜け、{s3}へ合流した。
+menu_notification_war_declared|抗争勃発^^{s1}が{s2}に対して宣戦布告した！
+menu_notification_peace_declared|手打ち成立^^{s1}と{s2}の間で停戦協定が結ばれた！
+menu_notification_faction_defeated|勢力壊滅^^{s1}は大阪の裏社会から完全に姿を消した！
+menu_notification_rebels_switched_to_faction|下剋上成功^^あんたの反乱は勝利に終わった！{s11}の名跡とシマは完全に手中に収まり、{s12}が新たな頂点となった。
+menu_notification_player_should_consult|相談役から急ぎの連絡が入った。組織内で懸案が持ち上がっており、放置すれば求心力が揺らぐ恐れがある。早急に本拠地で面談せよ。
+menu_notification_player_feast_in_progress|宴会準備中^^配偶者が{s11}の本部ホールで宴会の準備を進めている。
+menu_notification_lady_requests_visit|使いの老婆が封書を届けてきた。差出人は{s15}だ。「先日は楽しいひとときでした。{s14}。今は{s10}におります、{s12}。」
+menu_garden|{s12}
+mno_nurse|その場で待つ
+menu_kill_local_merchant_begin|標的の姿を確認し、人通りの少ない裏路地へ曲がったところで距離を詰めた。仕留めるなら今しかない。
+menu_debug_alert_from_s65|デバッグ通知：{s65}
+menu_auto_return_to_map|存根
+menu_bandit_lair|{s3}
+mno_continue_1|アジトへ突入する……
+mno_leave_no_attack|立ち去る……
+mno_leave_victory|続ける……
+mno_leave_defeat|続ける……
+menu_notification_player_faction_political_issue_resolved|幹部会での協議の結果、{s10}は{s11}のシマを{s12}に任せることを決定した。
+menu_notification_player_faction_political_issue_resolved_for_player|幹部会での協議の結果、{s10}は{s11}のシマをあんたに任せることを決定した。辞退することもできるが、しばらく新たなシマは回ってこないかもしれない。{s12}
+mno_accept|受諾する
+mno_decline|辞退する
+menu_start_phase_3|{s16}^^ようやく{s1}の安宿に辿り着いたあんたは泥のように眠り込んだ。だが夜明け前に目が覚め、1993年の大阪で生き抜くための第一歩を踏み出す時が来たと感じた。
+menu_start_phase_4|{s11}
+menu_lost_tavern_duel|{s11}
+menu_establish_court|{s4}に組の本部を移すには事務所の改装が必要だ。工具一式と高級品（ベルベット／会員権）を用意し、少し時間をかける必要がある。
+mno_establish|{s4}に組本部を移す
+menu_notification_relieved_as_marshal|{s4}から通達が届いた。過去{reg4}日間の総指揮官としての働きに感謝し、{reg8?彼女:彼}は慰労金として{reg5}円を贈ったうえで、今回をもって任を解くとのことだ。
+mno_tutorial_cheat|チート！
+mno_cb_cycle_player_fac|自軍勢力を変更 ({s1})
+mno_cb_cycle_enemy_fac|敵軍勢力を変更 ({s2})
+mno_cb_cycle_size|戦闘規模を変更 ({s3})
+mno_cb_cycle_scene|抗争現場を変更 ({s4})
+mno_cb_start_battle|カチコミ開始！
+mno_tutorial_1|チュートリアル #1：基本操作と武器切替 {s1}
+mno_tutorial_2|チュートリアル #2：防暴盾を使った戦闘 {s2}
+mno_tutorial_3|チュートリアル #3：盾なしの近接戦 {s3}
+mno_tutorial_3b|チュートリアル 3b
+mno_tutorial_5|チュートリアル #5：部下の部隊指揮 {s5}
+mno_cheat_faction_orders|チート：勢力命令
+menu_custom_battle_2|{s16}
+mno_custom_battle_go|戦闘開始！
+mno_leave_custom_battle_2|設定画面へ戻る
+menu_auto_return|自動復帰メニュー。
+menu_faction_orders|{s9}
+mno_faction_orders_next_faction|次の勢力を選択。
+mno_faction_orders_defend|強制防衛命令。
+mno_faction_orders_gather|強制動員命令。
+mno_faction_orders_increase_time|最終攻撃時刻を24時間延長。
+mno_faction_orders_rethink|AI判断を強制再計算。
+mno_faction_orders_rethink_all|全勢力のAI判断を強制再計算。
+mno_camp_action_1|チート：周囲を歩き回る。
+mno_camp_cheat_1|名声を上げる。
+mno_action_modify_banner|チート：代紋（旗）を変更する。
+menu_pay_day|{s1}.
+menu_cattle_herd_kill_end|完了。
+menu_total_defeat|全滅した……
+menu_battlefields|戦場を選択……
+mno_enter_f1|场1
+mno_enter_f2|场2
+mno_enter_f3|场3
+mno_enter_f4|场4
+mno_enter_f5|戦場 5
+mno_cheat_castle_start_siege|チート：{reg6?地区:拠点}を包囲する……
+mno_castle_cheat_interior|チート：内部へ移動。
+mno_castle_cheat_exterior|チート：外部へ移動。
+mno_castle_cheat_town_walls|チート：外壁へ移動。
+mno_cheat_castle_lead_attack|チート：突入機材を即時完成。
+mno_village_reports|チート：地区レポート表示。
+menu_center_tax|定期の上がり（みかじめ料・支援金）として{reg1}円が入った。
+mno_town_talk_tavernkeeper|居酒屋の大将と話す。
+mno_town_yamikin|裏路地の闇金事務所（トイチ）へ行く。
+mno_town_alley|チート：裏路地へ行く。
+mno_castle_cheat_town_exterior|チート：街区外部へ移動。
+mno_castle_cheat_dungeon|チート：留置場へ移動。
+mno_cheat_town_start_siege|チート：{reg6?地区:拠点}を包囲する……
+mno_center_reports|チート：拠点レポート表示。
+mno_sail_from_port|闇車屋へ行く（高速車両の購入）
+mno_go_to_track|チート：トラックへ移動。
+mno_go_to_range|チート：射撃場へ移動。
+mno_back|戻る。
+mno_next|次へ……
+mno_previous|前へ……
 menu_yamikin_office|パチンコ屋の上にある薄暗いコンクリート打ちっぱなしの事務所。外でネオン管が唸り、肩パッドの張ったスーツ姿の男がそろばんを弾いている。^^現在の闇金残債：{reg1}円^次のトイチ（+10%%）利子発生まで：{reg2}日^滞納回数：{reg3}回
 mno_yamikin_borrow_1000|1,000円借りる（トイチ：10日ごとに+10%）。
 mno_yamikin_borrow_5000|5,000円借りる（トイチ：10日ごとに+10%）。
 mno_yamikin_repay_1000|1,000円返済する。
 mno_yamikin_repay_all|全額返済する（{reg4}円）— 借金を完済してケリをつける。
 mno_yamikin_leave|闇金事務所を出る。
+mno_village_talk_elder|地元の顔役（町内会長）と直接話す
+mno_tutorial_4|チュートリアル #4：単車・騎乗訓練 {s4}
+mno_town_talk_mayor|地区の顔役（街区代表）と直接話す。
+mno_town_osaka_report_aniki|裏路地の居酒屋で健二の兄貴に会う（黒金帳簿を渡す）。
 menu_osaka_1993_opening|平成五年（1993）—— バブル崩壊後の大阪^^日経バブルは完全に弾け飛んだ。道頓堀と西成のネオンは今も光り続けているが、^銀行の不良債権と地上げ屋が関西の街を一触即発の火薬庫に変えてしまった。^お前の実家が西成で細々と営んできた店も、悪徳闇金「黒金金融」のトイチ地獄に呑み込まれようとしている……
 mno_osaka_opening_accept|19番コインロッカーから装備を取り出し、黒金金融とケリをつける（1993大阪ストーリー開始）。
 mno_osaka_opening_skip|公衆電話を切って、独りで街へ飛び出す（フリーサンドボックス）。
@@ -117,29 +581,98 @@ mno_osaka_finale_yakuza|極道の道：極道ドスとバブルダブルスー�
 mno_osaka_finale_syndicate|港湾密輸の道：グロック22とギャングコートを受け取り、{s12}と縁を結ぶ（友好+10）。
 mno_osaka_finale_police|マル暴協力者の道：SIG P229と刑事トレンチを受け取り、{s13}と縁を結ぶ（友好+10）。
 mno_osaka_finale_nishinari|釜ヶ崎の道：モスバーグ930と作業ジャンパーを受け取り、{s14}と縁を結ぶ（友好+10）。
-mno_osaka_finale_recover_ledger|健二の兄貴に帳簿を紛失したと伝え、情報屋から控えを取り寄せてもらう。
-mno_osaka_finale_leave|通りへ出る。
+mno_town_brothel|会員制クラブ／飛田新地の個室へ向かう。
+mno_town_osaka_nightlife|北新地クラブ・シノギ経営・地下闘技場へ行く。
 menu_osaka_nightlife_hub|1993 大阪ナイトライフ＆シノギ帝国 — {s1} ネオン街^^濡れたアスファルトにピンクのネオンが映り、ベルベットのボックス席からバブル期のジャズが流れる。カウンターのママは、この地区の不動産シノギ・裏情報網、そして地下闘技場への裏ルートを握っている。^^当地区のシノギ ({s1})：{s2}{s3}^大阪シノギ週間総純益：{reg1}円/週^現在の闇金トイチ残債：{reg2}円
 mno_nightlife_buy_intel|ママに300円払って裏情報を買う（ヒットマン組や敵幹部の動きを探る）。
 mno_nightlife_bottle_service|VIP席で仲間たちにサントリーウイスキーを奢る（400円：士気+15、体力全回復）。
 mno_nightlife_demand_mikajime|みかじめ料を要求する（即時500円、以降週800円。敵地区では府警に目をつけられる）。
 mno_nightlife_invest_club|Lv.1 居酒屋・スナックの権利を買収する（2,000円 -> 週+1,100円、地区友好+3）。
+mno_nightlife_goto_yamikin|上の階の闇金事務所でトイチ債務を清算する。
+mno_nightlife_leave|店を出てネオン街へ戻る。
+mno_town_shipyard|地下モータースへ行く（高速車両の手配）
+mno_ship_a|黒塗りセダン（5,000円）
+mno_ship_b|改造スポーツカー（7,000円）
+mno_ship_c|装甲トラック（10,000円）
+mno_ship_d|極道バン（8,000円）
+mno_buy_ship_leave|車屋を出る
+mno_camp_disembark|高速道路を降りる（徒歩に戻る）
+mno_village_ic_enter_expressway|このICランプから阪神高速へ乗り入れる（車両移動）。
+mno_village_ic_exit_expressway|このICランプから阪神高速を降りて駐車する。
+mno_choose_scene|シーンビューアー（Scene Viewer）
+mno_scene_viewer|シーンビューアー
+menu_choose_scenes_0|シーンビューアー：確認するシーンを選択（1 / 5ページ）
+menu_choose_scenes_13|シーンビューアー：確認するシーンを選択（2 / 5ページ）
+menu_choose_scenes_26|シーンビューアー：確認するシーンを選択（3 / 5ページ）
+menu_choose_scenes_39|シーンビューアー：確認するシーンを選択（4 / 5ページ）
+menu_choose_scenes_52|シーンビューアー：確認するシーンを選択（5 / 5ページ）
+mno_choose_scene_0|シーン選択 0
+mno_choose_scene_1|シーン選択 1
+mno_choose_scene_2|シーン選択 2
+mno_choose_scene_3|シーン選択 3
+mno_choose_scene_4|シーン選択 4
+mno_choose_scene_5|シーン選択 5
+mno_choose_scene_6|シーン選択 6
+mno_choose_scene_7|シーン選択 7
+mno_choose_scene_8|シーン選択 8
+mno_choose_scene_9|シーン選択 9
+mno_choose_scene_10|シーン選択 10
+mno_choose_scene_11|シーン選択 11
+mno_choose_scene_12|シーン選択 12
+mno_choose_scene_13|シーン選択 13
+mno_choose_scene_14|シーン選択 14
+mno_choose_scene_15|シーン選択 15
+mno_choose_scene_16|シーン選択 16
+mno_choose_scene_17|シーン選択 17
+mno_choose_scene_18|シーン選択 18
+mno_choose_scene_19|シーン選択 19
+mno_choose_scene_20|シーン選択 20
+mno_choose_scene_21|シーン選択 21
+mno_choose_scene_22|シーン選択 22
+mno_choose_scene_23|シーン選択 23
+mno_choose_scene_24|シーン選択 24
+mno_choose_scene_25|シーン選択 25
+mno_choose_scene_26|シーン選択 26
+mno_choose_scene_27|シーン選択 27
+mno_choose_scene_28|シーン選択 28
+mno_choose_scene_29|シーン選択 29
+mno_choose_scene_30|シーン選択 30
+mno_choose_scene_31|シーン選択 31
+mno_choose_scene_32|シーン選択 32
+mno_choose_scene_33|シーン選択 33
+mno_choose_scene_34|シーン選択 34
+mno_choose_scene_35|シーン選択 35
+mno_choose_scene_36|シーン選択 36
+mno_choose_scene_37|シーン選択 37
+mno_choose_scene_38|シーン選択 38
+mno_choose_scene_39|シーン選択 39
+mno_choose_scene_40|シーン選択 40
+mno_choose_scene_41|シーン選択 41
+mno_choose_scene_42|シーン選択 42
+mno_choose_scene_43|シーン選択 43
+mno_choose_scene_44|シーン選択 44
+mno_choose_scene_45|シーン選択 45
+mno_choose_scene_46|シーン選択 46
+mno_choose_scene_47|シーン選択 47
+mno_choose_scene_48|シーン選択 48
+mno_choose_scene_49|シーン選択 49
+mno_choose_scene_50|シーン選択 50
+mno_choose_scene_51|シーン選択 51
+mno_choose_scene_52|シーン選択 52
+mno_choose_scene_53|シーン選択 53
+mno_choose_scene_54|シーン選択 54
+mno_choose_scene_55|シーン選択 55
+mno_choose_scene_56|シーン選択 56
 mno_nightlife_defend_club|【緊急防衛】敵対組織が店にカチコミをかけてきた！裏路地で追い払う（+1,500円・週収復活）。
 mno_nightlife_goto_arena|秘密のエレベーターで地下闘技場へ降りる（銃器厳禁・素手＆冷兵器デスマッチ）。
 mno_nightlife_upgrade_pachinko|Lv.2 バブル期パチンコ店へ改装（5,000円 -> 週+2,200円、地区友好+3、名声+8）。
 mno_nightlife_upgrade_cabaret|Lv.3 蒼天堀級キャバレーへ拡大（12,000円 -> 週+4,200円、地区友好+5、名声+15）。
 mno_nightlife_upgrade_tower|Lv.4 ネオン商業ビルを買収（25,000円 -> 週+7,500円、地区友好+8、名声+25）。
-mno_nightlife_goto_yamikin|上の階の闇金事務所でトイチ債務を清算する。
-mno_nightlife_leave|店を出てネオン街へ戻る。
 menu_osaka_underground_arena|1993 大阪地下闘技場 — {s1} 金網リング^^ネオン街の地下深く、札束を握りしめた裏ギャンブラーたちが金網リングを取り囲む。ここでの鉄則はただ一つ――銃器一切厳禁、冷兵器と度胸だけで決着をつけろ！^^闘技場の称号：{s2}
 mno_arena_bout_tier1|【軽量級ストリートファイト】参戦（参加費500円 -> 賞金2,500円・名声+8／街頭格闘家3名）。
 mno_arena_bout_tier2|【極道冷兵器デスマッチ】参戦（参加費1,500円 -> 賞金7,500円・名声+18／武闘派4名）。
 mno_arena_bout_tier3|【地下闘技場タイトル戦・猛虎鬼島】挑戦（参加費3,000円 -> 賞金18,000円・名声+35／王者用心棒解放）。
 mno_arena_hire_bodyguard|【地下闘技場チャンピオン用心棒】を雇う（3,000円・Lv32精鋭が組に加入）。
 mno_arena_back_nightlife|秘密のエレベーターで地上へ戻る。
-mno_choose_scene|シーンビューアー（Scene Viewer）
-menu_choose_scenes_0|シーンビューアー：確認するシーンを選択（1 / 5ページ）
-menu_choose_scenes_13|シーンビューアー：確認するシーンを選択（2 / 5ページ）
-menu_choose_scenes_26|シーンビューアー：確認するシーンを選択（3 / 5ページ）
-menu_choose_scenes_39|シーンビューアー：確認するシーンを選択（4 / 5ページ）
-menu_choose_scenes_52|シーンビューアー：確認するシーンを選択（5 / 5ページ）
+mno_osaka_finale_recover_ledger|健二の兄貴に帳簿を紛失したと伝え、情報屋から控えを取り寄せてもらう。
+mno_osaka_finale_leave|通りへ出る。
