@@ -1,0 +1,145 @@
+menu_start_game_0|1993年・大阪へようこそ。ゲームを始める前に、自分の素性を決める必要がある。ここはバブル崩壊直後の関西――カネとシマとメンツがすべてを支配する街だ。
+mno_continue|次へ……
+mno_go_back|戻る
+mno_go_back_dot|戻る。
+menu_start_phase_2|道頓堀の錆びた足場から冷たい雨が滴り落ちる。1993年――バブルは弾け、不良債権が関西の銀行を蝕み、五大勢力（大阪府警マル暴・浪速会・西成釜ヶ崎自警団・大阪湾平成暴走族・関西都市銀行債権回収団）が街を食い合っている。どの地区から動き出す？
+mno_town_1|梅田へ向かう（大阪府警マル暴の管轄）。
+mno_town_2|神戸・三宮へ向かう（関西都市銀行のシマ）。
+mno_town_3|吹田・千里へ向かう（北大阪ニュータウン）。
+mno_town_4|難波・道頓堀へ向かう（浪速会の本拠地）。
+mno_town_5|芦屋・六麓荘へ向かう（高級住宅街）。
+mno_town_6|大手前・府警本部へ向かう。
+menu_start_game_3|大阪カスタムバトル — 勢力対抗戦^^自軍：{s1}^敵軍：{s2}^規模：{s3}^現場：{s4}
+mno_cb_cycle_player_fac|自軍勢力を変更 ({s1})
+mno_cb_cycle_enemy_fac|敵軍勢力を変更 ({s2})
+mno_cb_cycle_size|戦闘規模を変更 ({s3})
+mno_cb_cycle_scene|抗争現場を変更 ({s4})
+mno_cb_start_battle|カチコミ開始！
+menu_tutorial|地元の道場兼ジムにやってきた。ここでは武器の扱いを練習できる。変なプロレス技を試すと笑われるぞ。
+menu_reports|名声：{reg5}^仁義・評判：{reg6}^組の士気：{reg8}^編成上限：{reg7}^闇金残債：{reg9}円^
+mno_view_character_report|仲間・幹部の状態を確認する。
+mno_view_party_size_report|編成上限の内訳を確認する。
+mno_view_npc_mission_report|派遣中の仲間の報告を見る。
+mno_view_weekly_budget_report|週間収支・シノギ報告を見る。
+mno_view_morale_report|組の士気報告を見る。
+mno_lord_relations|面識のある顔役との関係を見る。
+mno_courtship_relations|個人的な関係を見る。
+mno_view_faction_relations_report|五大勢力の力関係を見る。
+mno_resume_travelling|街へ戻る。
+menu_custom_battle_end|抗争は終わった。{s1}　味方は敵を{reg5}人叩きのめし、{reg6}人が倒れた。お前自身は{reg7}人をシメた。
+menu_start_game_1|1993年、大阪。バブルは弾けた。日経平均は暴落し、梅田の高層ビルの半分は不良債権を抱えて空き家同然。新設の暴対法が、街のシノギを借金とシマをめぐる無言の抗争へと変えた。雨のネオン街へ踏み出す前、お前は何者だ？
+mno_start_male|男 — 平成不況を生き抜く一匹狼。
+mno_start_female|女 — バブルの焼け跡に自らの道を切り拓く。
+menu_start_character_1|1991年にバブルが弾けるまで、誰もが土地神話は終わらないと信じていた。お前の親父は……
+mno_start_noble|バブル期の不動産屋幹部（地上げ屋）だった。
+mno_start_merchant|銀行の融資に首が回らなくなった商店街の店主だった。
+mno_start_guard|大阪府警・マル暴のベテラン刑事だった。
+mno_start_forester|西成・釜ヶ崎の日雇い労働者だった。
+mno_start_nomad|阪神高速の深夜チューナー（整備士）だった。
+mno_start_thief|裏路地の闇金（トイチ）取り立て屋だった。
+menu_start_character_2|{s10}^^バブル狂乱の最後の日々、お前は青春時代をこうして過ごした……
+mno_page|北浜の証券会社で見習いディーラーをしていた。
+mno_apprentice|難波のパチンコ屋で釘師見習いをしていた。
+mno_stockboy|道頓堀のネオン街でキャッチ（客引き）をしていた。
+mno_urchin|新世界の路地裏でパシリ（使いっ走り）をしていた。
+mno_nomad|大阪湾の埠頭で単車の改造を手伝っていた。
+menu_start_character_3|{s11}^^1991〜1992年、ついにバブルが崩壊した時、お前の生業は……
+mno_squire|謹慎処分を食らった元・マル暴刑事だった。
+mno_lady|謹慎処分を食らった元・マル暴刑事だった。
+mno_troubadour|闇金から逃げ回る倒産スナックのマスター（借金1,500円スタート）。
+mno_student|商社をリストラされた元サラリーマン（借金1,500円スタート）。
+mno_peddler|元・地上げ屋の用心棒だった。
+mno_craftsman|西成の現場で働く鳶職（建設作業員）だった。
+mno_poacher|フリーの債権回収屋（取り立て屋）だった。
+menu_start_character_4|{s12}^^そして1993年。不況は容赦なく牙を剥く。お前が大阪で自分の組を旗揚げした本当の理由は？
+menu_camp|路地裏で一息ついている。どう動く？
+mno_camp_action|行動を起こす。
+mno_camp_wait_here|しばらくここで様子を見る。
+mno_camp_cheat|デバッグ・チートメニュー
+menu_camp_cheat|チート項目を選択：
+mno_camp_cheat_find_item|アイテムを検索する……
+menu_camp_action|行動を選択：
+mno_camp_recruit_prisoners|捕虜・人質を脅して組に引き入れる。
+mno_camp_action_4|待機メニューに戻る。
+menu_camp_recruit_prisoners|話が分かる奴なら、大関の酒でも奢って組に引き入れられる。{s18}
+mno_camp_recruit_prisoners_accept|仲間に入れる。
+mno_camp_recruit_prisoners_reject|やめておく。
+menu_camp_no_prisoners|勧誘できる捕虜・人質がいない。
+menu_camp_action_read_book|読む本を選ぶ：
+mno_camp_action_1|チート：周囲を歩き回る。
+mno_camp_cheat_1|名声を上げる。
+mno_camp_disembark|高速道路を降りる（徒歩に戻る）
+mno_town_1_leave|この地区を離れる
+mno_town_sneak|カタギに変装して地区へ潜入する。
+menu_town|{s10}{s11}{s12}{s13}
+mno_town_castle|事務所の顔役（親分）に挨拶する。
+mno_town_castle_door|組事務所の入口。
+mno_town_center|街を歩いて回る。
+mno_town_center_door|大通りへ出る。
+mno_town_tavern|居酒屋へ行く。
+mno_town_tavern_door|居酒屋の暖簾をくぐる。
+mno_town_merchant|商店街・闇市で買い物をする。
+mno_town_merchant_door|商店の入口。
+mno_town_arena|地下格闘場へ向かう。
+mno_town_arena_door|格闘場の入口。
+mno_town_dungeon|留置所・監禁部屋へ行く。
+mno_town_dungeon_door|留置所の扉。
+mno_town_enterprise|自分の{s3}を視察する。
+mno_town_enterprise_door|自分の店の入口。
+mno_town_leave|立ち去る……
+mno_town_leave_door|ここを出る。
+mno_town_talk_tavernkeeper|居酒屋の大将と話す。
+mno_town_talk_mayor|地区の顔役（街区代表）と直接話す。
+mno_town_yamikin|裏路地の闇金事務所（トイチ）へ行く。
+mno_town_alley|チート：裏路地へ行く。
+mno_town_shipyard|地下モータースへ行く（高速車両の手配）
+mno_town_brothel|会員制クラブ／飛田新地の個室へ向かう。
+mno_town_osaka_nightlife|北新地クラブ・シノギ経営・地下闘技場へ行く。
+mno_town_osaka_report_aniki|裏路地の居酒屋で健二の兄貴に会う（黒金帳簿を渡す）。
+menu_town_trade|商店街・市場へやってきた。
+menu_town_trade_assessment_begin|地元の商人たちが相場について話している。耳を澄まして旨味のある取引を探った。
+menu_town_trade_assessment|商才スキルが最も高いメンバー（{reg2}）として、{reg3?お前は:{s1}は}稼げる取引を探り出した。{s2}
+menu_town_tournament_lost|トーナメントで敗退した。
+menu_town_tournament_won|{s3}の大会を制覇した！　歓声を浴びながら、名声と賞金{reg9}円を手に入れた。{s8}
+menu_town_tournament_won_by_another|無敗を貫いた{s1}が今大会の優勝者となった。
+menu_town_tournament|{s1}現在第{reg0}回戦、残り{reg1}名。次の試合は{reg2}チーム（各{reg3}名）で行われる。
+menu_yamikin_office|パチンコ屋の上にある薄暗いコンクリート打ちっぱなしの事務所。外でネオン管が唸り、肩パッドの張ったスーツ姿の男がそろばんを弾いている。^^現在の闇金残債：{reg1}円^次のトイチ（+10%%）利子発生まで：{reg2}日^滞納回数：{reg3}回
+mno_yamikin_borrow_1000|1,000円借りる（トイチ：10日ごとに+10%）。
+mno_yamikin_borrow_5000|5,000円借りる（トイチ：10日ごとに+10%）。
+mno_yamikin_repay_1000|1,000円返済する。
+mno_yamikin_repay_all|全額返済する（{reg4}円）— 借金を完済してケリをつける。
+mno_yamikin_leave|闇金事務所を出る。
+menu_osaka_1993_opening|平成五年（1993）—— バブル崩壊後の大阪^^日経バブルは完全に弾け飛んだ。道頓堀と西成のネオンは今も光り続けているが、^銀行の不良債権と地上げ屋が関西の街を一触即発の火薬庫に変えてしまった。^お前の実家が西成で細々と営んできた店も、悪徳闇金「黒金金融」のトイチ地獄に呑み込まれようとしている……
+mno_osaka_opening_accept|19番コインロッカーから装備を取り出し、黒金金融とケリをつける（1993大阪ストーリー開始）。
+mno_osaka_opening_skip|公衆電話を切って、独りで街へ飛び出す（フリーサンドボックス）。
+menu_osaka_1993_finale|西成・裏路地の居酒屋 — 深夜^^おでんの湯気が立ち上るカウンターで、健二の兄貴は黒金ヒットマン組から奪い返した^血染めのトイチ帳簿をめくった。お前の実家の借用書を破り捨てて灰皿に放り込み、^ジッポーで火をつける。^^「上出来や、ようやったな。ここから先は、お前がどの道で名を上げるか次第や」
+mno_osaka_finale_yakuza|極道の道：極道ドスとバブルダブルスーツを受け取り、{s11}と縁を結ぶ（友好+10）。
+mno_osaka_finale_syndicate|港湾密輸の道：グロック22とギャングコートを受け取り、{s12}と縁を結ぶ（友好+10）。
+mno_osaka_finale_police|マル暴協力者の道：SIG P229と刑事トレンチを受け取り、{s13}と縁を結ぶ（友好+10）。
+mno_osaka_finale_nishinari|釜ヶ崎の道：モスバーグ930と作業ジャンパーを受け取り、{s14}と縁を結ぶ（友好+10）。
+mno_osaka_finale_recover_ledger|健二の兄貴に帳簿を紛失したと伝え、情報屋から控えを取り寄せてもらう。
+mno_osaka_finale_leave|通りへ出る。
+menu_osaka_nightlife_hub|1993 大阪ナイトライフ＆シノギ帝国 — {s1} ネオン街^^濡れたアスファルトにピンクのネオンが映り、ベルベットのボックス席からバブル期のジャズが流れる。カウンターのママは、この地区の不動産シノギ・裏情報網、そして地下闘技場への裏ルートを握っている。^^当地区のシノギ ({s1})：{s2}{s3}^大阪シノギ週間総純益：{reg1}円/週^現在の闇金トイチ残債：{reg2}円
+mno_nightlife_buy_intel|ママに300円払って裏情報を買う（ヒットマン組や敵幹部の動きを探る）。
+mno_nightlife_bottle_service|VIP席で仲間たちにサントリーウイスキーを奢る（400円：士気+15、体力全回復）。
+mno_nightlife_demand_mikajime|みかじめ料を要求する（即時500円、以降週800円。敵地区では府警に目をつけられる）。
+mno_nightlife_invest_club|Lv.1 居酒屋・スナックの権利を買収する（2,000円 -> 週+1,100円、地区友好+3）。
+mno_nightlife_defend_club|【緊急防衛】敵対組織が店にカチコミをかけてきた！裏路地で追い払う（+1,500円・週収復活）。
+mno_nightlife_goto_arena|秘密のエレベーターで地下闘技場へ降りる（銃器厳禁・素手＆冷兵器デスマッチ）。
+mno_nightlife_upgrade_pachinko|Lv.2 バブル期パチンコ店へ改装（5,000円 -> 週+2,200円、地区友好+3、名声+8）。
+mno_nightlife_upgrade_cabaret|Lv.3 蒼天堀級キャバレーへ拡大（12,000円 -> 週+4,200円、地区友好+5、名声+15）。
+mno_nightlife_upgrade_tower|Lv.4 ネオン商業ビルを買収（25,000円 -> 週+7,500円、地区友好+8、名声+25）。
+mno_nightlife_goto_yamikin|上の階の闇金事務所でトイチ債務を清算する。
+mno_nightlife_leave|店を出てネオン街へ戻る。
+menu_osaka_underground_arena|1993 大阪地下闘技場 — {s1} 金網リング^^ネオン街の地下深く、札束を握りしめた裏ギャンブラーたちが金網リングを取り囲む。ここでの鉄則はただ一つ――銃器一切厳禁、冷兵器と度胸だけで決着をつけろ！^^闘技場の称号：{s2}
+mno_arena_bout_tier1|【軽量級ストリートファイト】参戦（参加費500円 -> 賞金2,500円・名声+8／街頭格闘家3名）。
+mno_arena_bout_tier2|【極道冷兵器デスマッチ】参戦（参加費1,500円 -> 賞金7,500円・名声+18／武闘派4名）。
+mno_arena_bout_tier3|【地下闘技場タイトル戦・猛虎鬼島】挑戦（参加費3,000円 -> 賞金18,000円・名声+35／王者用心棒解放）。
+mno_arena_hire_bodyguard|【地下闘技場チャンピオン用心棒】を雇う（3,000円・Lv32精鋭が組に加入）。
+mno_arena_back_nightlife|秘密のエレベーターで地上へ戻る。
+mno_choose_scene|シーンビューアー（Scene Viewer）
+menu_choose_scenes_0|シーンビューアー：確認するシーンを選択（1 / 5ページ）
+menu_choose_scenes_13|シーンビューアー：確認するシーンを選択（2 / 5ページ）
+menu_choose_scenes_26|シーンビューアー：確認するシーンを選択（3 / 5ページ）
+menu_choose_scenes_39|シーンビューアー：確認するシーンを選択（4 / 5ページ）
+menu_choose_scenes_52|シーンビューアー：確認するシーンを選択（5 / 5ページ）

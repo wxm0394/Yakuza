@@ -3572,5 +3572,33 @@
     <character code="65373" page="0" u="786" v="1882" w="810" h="1905" preshift="0" yadjust="20" postshift="24" />
     <character code="65374" page="0" u="814" v="1890" w="838" h="1902" preshift="0" yadjust="12" postshift="24" />
     <character code="65509" page="0" u="842" v="1884" w="866" h="1903" preshift="0" yadjust="18" postshift="24" />
+    <character code="20124" page="0" u="4" v="1913" w="28" h="1935" preshift="0" yadjust="22" postshift="26" />
+    <character code="21585" page="0" u="32" v="1913" w="56" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="24427" page="0" u="60" v="1913" w="84" h="1936" preshift="0" yadjust="23" postshift="26" />
+    <character code="25161" page="0" u="88" v="1913" w="111" h="1937" preshift="0" yadjust="24" postshift="25" />
+    <character code="25334" page="0" u="115" v="1913" w="139" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="26152" page="0" u="143" v="1913" w="166" h="1937" preshift="0" yadjust="24" postshift="25" />
+    <character code="28006" page="0" u="170" v="1913" w="194" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="28096" page="0" u="198" v="1913" w="222" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="28271" page="0" u="226" v="1913" w="250" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="28760" page="0" u="254" v="1913" w="278" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="30399" page="0" u="282" v="1913" w="306" h="1932" preshift="0" yadjust="19" postshift="26" />
+    <character code="30403" page="0" u="310" v="1913" w="334" h="1935" preshift="0" yadjust="22" postshift="26" />
+    <character code="30568" page="0" u="338" v="1913" w="361" h="1937" preshift="0" yadjust="24" postshift="25" />
+    <character code="31047" page="0" u="365" v="1913" w="389" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="31975" page="0" u="393" v="1913" w="417" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="33446" page="0" u="421" v="1913" w="444" h="1937" preshift="0" yadjust="24" postshift="25" />
+    <character code="33980" page="0" u="448" v="1913" w="472" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="34001" page="0" u="476" v="1913" w="500" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="34382" page="0" u="504" v="1913" w="527" h="1937" preshift="0" yadjust="24" postshift="25" />
+    <character code="35641" page="0" u="531" v="1913" w="555" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="36649" page="0" u="559" v="1913" w="581" h="1937" preshift="0" yadjust="24" postshift="24" />
+    <character code="36676" page="0" u="585" v="1913" w="609" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="37101" page="0" u="613" v="1913" w="637" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="37320" page="0" u="641" v="1913" w="665" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="38917" page="0" u="669" v="1913" w="693" h="1936" preshift="0" yadjust="23" postshift="26" />
+    <character code="38956" page="0" u="697" v="1913" w="721" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="40182" page="0" u="725" v="1913" w="749" h="1937" preshift="0" yadjust="24" postshift="26" />
+    <character code="65295" page="0" u="753" v="1913" w="777" h="1936" preshift="0" yadjust="23" postshift="26" />
 </FontDetails>
 </FontData>
