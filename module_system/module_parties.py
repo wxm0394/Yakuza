@@ -344,13 +344,13 @@ parties = [
   ("reserved_4"                  ,"{!}foreign_merchant_sp",    pf_disabled|pf_is_static, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(24.00, 102.00),[(trp_looter,15,0)]),
   ("reserved_5"                  ,"{!}last_spawn_point",    pf_disabled|pf_is_static, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(0., 0),[(trp_looter,15,0)]),
   #ports
-  ("port_1"                  ,"Umeda_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(-2.00, 64.00),[(trp_looter,15,0)]), 
-  ("port_2"                  ,"Kobe_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(-150.00, 56.00),[(trp_looter,15,0)]), 
-  ("port_6"                  ,"Otemae_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(50.00, 14.00),[(trp_looter,15,0)]),
-  ("port_12"                  ,"Higashiosaka_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(88.00, 2.00),[(trp_looter,15,0)]), 
-  ("port_13"                  ,"Kyoto_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(84.00, 102.00),[(trp_looter,15,0)]),
-  ("port_15"                  ,"Yokohama_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(-150.00, -16.00),[(trp_looter,15,0)]), 
-  ("port_19"                  ,"Tennoji_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(-2.00, -64.00),[(trp_looter,15,0)]),
+  ("port_1"                  ,"Umeda_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(-10.00, 64.00),[(trp_looter,15,0)]), 
+  ("port_2"                  ,"Kobe_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(-142.00, 56.00),[(trp_looter,15,0)]), 
+  ("port_6"                  ,"Otemae_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(42.00, 14.00),[(trp_looter,15,0)]),
+  ("port_12"                  ,"Higashiosaka_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(88.00, 10.00),[(trp_looter,15,0)]), 
+  ("port_13"                  ,"Kyoto_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(84.00, 110.00),[(trp_looter,15,0)]),
+  ("port_15"                  ,"Yokohama_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(-142.00, -16.00),[(trp_looter,15,0)]), 
+  ("port_19"                  ,"Tennoji_IC",    icon_village_snow_a|pf_is_static|pf_always_visible|pf_hide_defenders|pf_label_small, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(6.00, -64.00),[(trp_looter,15,0)]),
   
   ("ports_end"                  ,"{!}last_port",    pf_disabled|pf_is_static, no_menu, pt_none, fac_commoners,0,ai_bhvr_hold,0,(0., 0),[(trp_looter,15,0)]),
   ]

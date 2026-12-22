@@ -184,3 +184,10 @@ qstr_{reg0}_castle{reg1?s|拠点 {reg0}{reg1?:}
 qstr_{reg0}_castle{reg1?s:|拠点 {reg0}{reg1?:}、{s0}
 qstr_{reg0}_town{reg1?s:}|地区 {reg0}{reg1?:}
 qstr_Expressway_ramp_acce|ICランプが封鎖されている：近くに通行可能な高速レーンが見つからない。
+qstr_Exited_Hanshin_Expres|阪神高速のIC出口から一般道へ降りた。
+qstr_Entered_Hanshin_Expre|IC料金所から阪神高速へ合流した！
+qstr_Expressway_lane_bloc|付近の高速車線が封鎖されている。
+qstr_You_need_a_vehicle_t|阪神高速へ乗るには車が必要だ。近くの大地区ガレージで用意しろ。
+qstr_Expressway_guardrail!|【高速ガードレール規制】ここには出口がない！最寄りのIC（{s1}）から降りろ。
+qstr_Expressway_guardrail!_|【高速ガードレール規制】高速道路はICランプか料金所からしか降りられない。
+qstr_Your_vehicle_was_con|車は敵に没収された！最寄りの一般道へ徒歩で脱出した。

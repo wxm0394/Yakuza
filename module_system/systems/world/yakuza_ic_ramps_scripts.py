@@ -3,6 +3,7 @@
 from header_common import *
 from header_operations import *
 from header_parties import *
+from header_terrain_types import *
 from module_constants import *
 
 yakuza_ic_ramps_scripts = [
@@ -282,6 +283,38 @@ yakuza_ic_ramps_scripts = [
             (party_get_slot, ":best_reg", ":cur_c", slot_center_osaka_region),
         (try_end),
         (assign, reg0, ":best_reg"),
+    ]),
+    # script_osaka_confiscate_vehicle_to_shore
+    # Called on capture/escape/release: if player was on expressway (or had vehicle / on water/guardrail),
+    # confiscate vehicle and place player cleanly on foot at the nearest passable roadside land.
+    ("osaka_confiscate_vehicle_to_shore", [
+        (party_get_current_terrain, ":cur_ter", "p_main_party"),
+        (party_get_slot, ":ship_type", "p_main_party", slot_party_ship_type),
+        (try_begin),
+            (this_or_next|eq, "$g_player_icon_state", pis_ship),
+            (this_or_next|gt, ":ship_type", 0),
+            (this_or_next|eq, ":cur_ter", rt_water),
+            (eq, ":cur_ter", rt_mountain),
+            (party_set_slot, "p_main_party", slot_party_ship_type, 0),
+            (try_begin),
+                (gt, "$g_main_ship_party", 0),
+                (party_is_active, "$g_main_ship_party"),
+                (remove_party, "$g_main_ship_party"),
+                (assign, "$g_main_ship_party", 0),
+            (try_end),
+            (assign, "$g_player_icon_state", pis_normal),
+            (party_set_flags, "p_main_party", pf_is_ship, 0),
+            (party_get_position, pos1, "p_main_party"),
+            (try_begin),
+                (map_get_land_position_around_position, pos2, pos1, 20),
+            (else_try),
+                (map_get_land_position_around_position, pos2, pos1, 45),
+            (else_try),
+                (party_get_position, pos2, "p_town_1"),
+            (try_end),
+            (party_set_position, "p_main_party", pos2),
+            (display_message, "@Your vehicle was confiscated! You are back on foot at the nearest roadside.", 0xFFFF8844),
+        (try_end),
     ]),
 ]
 

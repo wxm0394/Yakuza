@@ -1203,3 +1203,4 @@ script_osaka_init_ic_ramps = 1201
 script_osaka_check_near_ic_ramp = 1202
 script_osaka_find_nearest_region_ramp = 1203
 script_osaka_get_party_region = 1204
+script_osaka_confiscate_vehicle_to_shore = 1205

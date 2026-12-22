@@ -281,7 +281,7 @@ yakuza_ic_ramps_simple_triggers = [
                 (assign, ":retarget", 1),
             (else_try),
                 (store_distance_to_party_from_party, ":d_port", ":party_no", ":cur_dest"),
-                (lt, ":d_port", 8),
+                (lt, ":d_port", 12),
                 (assign, ":retarget", 1),
             (try_end),
 
@@ -301,7 +301,12 @@ yakuza_ic_ramps_simple_triggers = [
                 (assign, ":cur_dest", ":next_port"),
             (try_end),
 
-            (party_get_position, pos1, ":cur_dest"),
+            (party_get_position, pos0, ":cur_dest"),
+            (try_begin),
+                (map_get_water_position_around_position, pos1, pos0, 14),
+            (else_try),
+                (copy_position, pos1, pos0),
+            (try_end),
             (party_set_flags, ":party_no", pf_default_behavior, 0),
             (party_set_flags, ":party_no", pf_is_ship, 1),
             (party_set_ai_behavior, ":party_no", ai_bhvr_travel_to_point),
