@@ -220,10 +220,10 @@ scn_town_1_center town_1_center 256 none none 0.000000 0.000000 100.000000 100.0
   0 
   1  921 
  outer_terrain_steppe 
-scn_town_2_center town_2_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_town_2_center town_2_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000378cf00002b18000067240000052f 
   0 
   1  921 
- 0 
+ pcz_outer_terrain_plain 
 scn_town_3_center town_3_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
@@ -256,18 +256,18 @@ scn_town_10_center town_10_center 256 none none 0.000000 0.000000 100.000000 100
   0 
   0 
  outer_terrain_town_thir_1 
-scn_town_11_center town_11_center 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x00000000300005000004290d000041740000111800003fad 
+scn_town_11_center town_11_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_town_12_center town_12_center 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x00000000300005000004290d000041740000111800003fad 
+ pbw_outer_terrain_city 
+scn_town_12_center town_12_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_town_13_center town_13_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000004290d000041740000111800003fad 
+ pbw_outer_terrain_city 
+scn_town_13_center town_13_center 256 none none 0.000000 0.000000 200.000000 200.000000 -100.000000 0x00000007200005004009c5a200000f5200005bd50000739d 
   0 
   1  919 
- outer_terrain_plain 
+ pl50_outer_terrain_plain 
 scn_town_14_center town_14_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
@@ -276,34 +276,34 @@ scn_town_15_center town_15_center 256 none none 0.000000 0.000000 100.000000 100
   0 
   0 
  outer_terrain_plain 
-scn_town_16_center town_16_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130001887000334d0000073ed00004f1a00007a35 
+scn_town_16_center town_16_center 256 none none 0.000000 0.000000 200.000000 200.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
  outer_terrain_plain 
-scn_town_17_center town_17_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000044d130000066b000057aa000049fd 
+scn_town_17_center town_17_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x400790b20002c8b0000050d500006f8c00006dbd 
+  0 
+  0 
+ pl50_outer_terrain_plain 
+scn_town_18_center town_18_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
+  0 
+  0 
+ pbw_outer_terrain_city 
+scn_town_19_center town_19_center 256 none none 0.000000 0.000000 200.000000 200.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
  outer_terrain_plain 
-scn_town_18_center town_18_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_town_20_center town_20_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_town_19_center town_19_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000430000500400816080000000100000eb200000001 
+ pbw_outer_terrain_city 
+scn_town_21_center town_21_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_town_thir 
-scn_town_20_center town_20_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000044d130000066b000057aa000049fd 
+ pl50_outer_terrain_plain 
+scn_town_22_center town_22_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300214100003ecfb00002b930000051900002c29 
   0 
   0 
- outer_terrain_plain 
-scn_town_21_center town_21_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
-  0 
-  0 
- outer_terrain_plain 
-scn_town_22_center town_22_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
-  0 
-  0 
- outer_terrain_plain 
+ pl50_outer_terrain_plain 
 scn_town_23_center town_23_center 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
   0 
   0 
@@ -316,15 +316,15 @@ scn_town_2_castle town_2_castle 1 policechiefsroomdone bo_policechiefsroomdone -
   1  100000 
   1  526 
  0 
-scn_town_3_castle town_3_castle 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
+scn_town_3_castle town_3_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  527 
  0 
-scn_town_4_castle town_4_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_4_castle town_4_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  528 
  0 
-scn_town_5_castle town_5_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_5_castle town_5_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  529 
  0 
@@ -332,67 +332,67 @@ scn_town_6_castle town_6_castle 1 policechiefsroomdone bo_policechiefsroomdone -
   1  100000 
   1  530 
  0 
-scn_town_7_castle town_7_castle 256 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0x30050d0d0002d4b300000e2f000027d200005f66 
+scn_town_7_castle town_7_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  531 
  0 
-scn_town_8_castle town_8_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_8_castle town_8_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  532 
  0 
-scn_town_9_castle town_9_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_9_castle town_9_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  533 
  0 
-scn_town_10_castle town_10_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_10_castle town_10_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  534 
  0 
-scn_town_11_castle town_11_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_11_castle town_11_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  535 
  0 
-scn_town_12_castle town_12_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_12_castle town_12_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  536 
  0 
-scn_town_13_castle town_13_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_13_castle town_13_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  537 
  0 
-scn_town_14_castle town_14_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_14_castle town_14_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  538 
  0 
-scn_town_15_castle town_15_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_15_castle town_15_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  539 
  0 
-scn_town_16_castle town_16_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_16_castle town_16_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  540 
  0 
-scn_town_17_castle town_17_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_17_castle town_17_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  541 
  0 
-scn_town_18_castle town_18_castle 256 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0x00000007300005000002308c00004a840000624700004fda 
+scn_town_18_castle town_18_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  542 
  0 
-scn_town_19_castle town_19_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_19_castle town_19_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  543 
  0 
-scn_town_20_castle town_20_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_20_castle town_20_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  544 
  0 
-scn_town_21_castle town_21_castle 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_21_castle town_21_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  545 
  0 
-scn_town_22_castle town_22_castle 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_22_castle town_22_castle 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  546 
  0 
@@ -400,15 +400,15 @@ scn_town_23_castle town_23_castle 1 re2meetingroom bo_re2meetingroom -100.000000
   0 
   0 
  0 
-scn_town_1_tavern town_1_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_1_tavern town_1_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_2_tavern town_2_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_2_tavern town_2_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_3_tavern town_3_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_3_tavern town_3_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -416,27 +416,27 @@ scn_town_4_tavern town_4_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -
   1  100000 
   0 
  0 
-scn_town_5_tavern town_5_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_5_tavern town_5_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_6_tavern town_6_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_6_tavern town_6_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_7_tavern town_7_tavern 256 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0x30050d0d0002d4b300000e2f000027d200005f66 
+scn_town_7_tavern town_7_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_8_tavern town_8_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_8_tavern town_8_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_9_tavern town_9_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_9_tavern town_9_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_10_tavern town_10_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_10_tavern town_10_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -444,15 +444,15 @@ scn_town_11_tavern town_11_tavern 1 re2meetingroom bo_re2meetingroom -100.000000
   1  100000 
   0 
  0 
-scn_town_12_tavern town_12_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_12_tavern town_12_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_13_tavern town_13_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_13_tavern town_13_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_14_tavern town_14_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_14_tavern town_14_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -464,11 +464,11 @@ scn_town_16_tavern town_16_tavern 1 re2meetingroom bo_re2meetingroom -100.000000
   1  100000 
   0 
  0 
-scn_town_17_tavern town_17_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_17_tavern town_17_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_18_tavern town_18_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_18_tavern town_18_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -476,15 +476,15 @@ scn_town_19_tavern town_19_tavern 1 re2meetingroom bo_re2meetingroom -100.000000
   1  100000 
   0 
  0 
-scn_town_20_tavern town_20_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_20_tavern town_20_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_21_tavern town_21_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_21_tavern town_21_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
-scn_town_22_tavern town_22_tavern 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+scn_town_22_tavern town_22_tavern 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -516,7 +516,7 @@ scn_town_6_store town_6_store 1 policedeptfoodstorage bo_policedeptfoodstorage -
   1  100000 
   0 
  0 
-scn_town_7_store town_7_store 256 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0x30050d0d0002d4b300000e2f000027d200005f66 
+scn_town_7_store town_7_store 1 policedeptfoodstorage bo_policedeptfoodstorage -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   0 
  0 
@@ -976,11 +976,11 @@ scn_castle_2_prison castle_2_prison 1 policedeptcellsdone bo_policedeptcellsdone
   0 
   0 
  0 
-scn_castle_3_exterior castle_3_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
+scn_castle_3_exterior castle_3_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x400790b20002c8b0000050d500006f8c00006dbd 
   0 
   0 
- 0 
-scn_castle_3_interior castle_3_interior 256 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
+ pl50_outer_terrain_plain 
+scn_castle_3_interior castle_3_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  550 
  0 
@@ -1012,11 +1012,11 @@ scn_castle_5_prison castle_5_prison 1 policedeptcellsdone bo_policedeptcellsdone
   0 
   0 
  0 
-scn_castle_6_exterior castle_6_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_6_exterior castle_6_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x400790b20002c8b0000050d500006f8c00006dbd 
   0 
   0 
- outer_terrain_plain 
-scn_castle_6_interior castle_6_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pl50_outer_terrain_plain 
+scn_castle_6_interior castle_6_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  553 
  0 
@@ -1024,11 +1024,11 @@ scn_castle_6_prison castle_6_prison 1 policedeptcellsdone bo_policedeptcellsdone
   0 
   0 
  0 
-scn_castle_7_exterior castle_7_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_7_exterior castle_7_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
   0 
   0 
- outer_terrain_plain 
-scn_castle_7_interior castle_7_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_7_interior castle_7_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  554 
  0 
@@ -1036,11 +1036,11 @@ scn_castle_7_prison castle_7_prison 1 policedeptcellsdone bo_policedeptcellsdone
   0 
   0 
  0 
-scn_castle_8_exterior castle_8_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_8_exterior castle_8_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300214100003ecfb00002b930000051900002c29 
   0 
   0 
- outer_terrain_plain 
-scn_castle_8_interior castle_8_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pl50_outer_terrain_plain 
+scn_castle_8_interior castle_8_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  555 
  0 
@@ -1048,11 +1048,11 @@ scn_castle_8_prison castle_8_prison 1 policedeptcellsdone bo_policedeptcellsdone
   0 
   0 
  0 
-scn_castle_9_exterior castle_9_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_9_exterior castle_9_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000378cf00002b18000067240000052f 
   0 
   0 
- outer_terrain_town_plain 
-scn_castle_9_interior castle_9_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_outer_terrain_plain 
+scn_castle_9_interior castle_9_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  556 
  0 
@@ -1060,10 +1060,10 @@ scn_castle_9_prison castle_9_prison 1 policedeptcellsdone bo_policedeptcellsdone
   0 
   0 
  0 
-scn_castle_10_exterior castle_10_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_10_exterior castle_10_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
+ pbw_outer_terrain_city 
 scn_castle_10_interior castle_10_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  557 
@@ -1072,10 +1072,10 @@ scn_castle_10_prison castle_10_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_11_exterior castle_11_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_11_exterior castle_11_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000378cf00002b18000067240000052f 
   0 
   0 
- outer_terrain_plain 
+ pcz_outer_terrain_plain 
 scn_castle_11_interior castle_11_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  558 
@@ -1096,11 +1096,11 @@ scn_castle_12_prison castle_12_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_13_exterior castle_13_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_13_exterior castle_13_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x400790b20002c8b0000050d500006f8c00006dbd 
   0 
   0 
- outer_terrain_plain 
-scn_castle_13_interior castle_13_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pl50_outer_terrain_plain 
+scn_castle_13_interior castle_13_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  560 
  0 
@@ -1108,11 +1108,11 @@ scn_castle_13_prison castle_13_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_14_exterior castle_14_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_14_exterior castle_14_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
   0 
   0 
- outer_terrain_town_plain 
-scn_castle_14_interior castle_14_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_14_interior castle_14_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  561 
  0 
@@ -1120,11 +1120,11 @@ scn_castle_14_prison castle_14_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_15_exterior castle_15_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_15_exterior castle_15_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x30054da28004050000005a76800022aa00002e3b 
   0 
   0 
- outer_terrain_plain 
-scn_castle_15_interior castle_15_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_15_interior castle_15_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  562 
  0 
@@ -1132,11 +1132,11 @@ scn_castle_15_prison castle_15_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_16_exterior castle_16_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_16_exterior castle_16_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
   0 
   0 
- outer_terrain_plain 
-scn_castle_16_interior castle_16_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_16_interior castle_16_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  563 
  0 
@@ -1144,11 +1144,11 @@ scn_castle_16_prison castle_16_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_17_exterior castle_17_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_17_exterior castle_17_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_castle_17_interior castle_17_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_17_interior castle_17_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  564 
  0 
@@ -1156,11 +1156,11 @@ scn_castle_17_prison castle_17_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_18_exterior castle_18_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_18_exterior castle_18_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
   0 
   0 
- outer_terrain_plain 
-scn_castle_18_interior castle_18_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_18_interior castle_18_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  565 
  0 
@@ -1168,11 +1168,11 @@ scn_castle_18_prison castle_18_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_19_exterior castle_19_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_19_exterior castle_19_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300214100003ecfb00002b930000051900002c29 
   0 
   0 
- outer_terrain_town_plain 
-scn_castle_19_interior castle_19_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pl50_outer_terrain_plain 
+scn_castle_19_interior castle_19_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  566 
  0 
@@ -1180,11 +1180,11 @@ scn_castle_19_prison castle_19_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_20_exterior castle_20_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_20_exterior castle_20_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x30054da28004050000005a76800022aa00002e3b 
   0 
   0 
- outer_terrain_plain 
-scn_castle_20_interior castle_20_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_20_interior castle_20_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  567 
  0 
@@ -1192,11 +1192,11 @@ scn_castle_20_prison castle_20_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_21_exterior castle_21_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_21_exterior castle_21_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000378cf00002b18000067240000052f 
   0 
   0 
- outer_terrain_plain 
-scn_castle_21_interior castle_21_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_outer_terrain_plain 
+scn_castle_21_interior castle_21_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  568 
  0 
@@ -1204,11 +1204,11 @@ scn_castle_21_prison castle_21_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_22_exterior castle_22_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_22_exterior castle_22_exterior 4097 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
- outer_terrain_plain 
-scn_castle_22_interior castle_22_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_outer_terrain_plain 
+scn_castle_22_interior castle_22_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  569 
  0 
@@ -1216,10 +1216,10 @@ scn_castle_22_prison castle_22_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_23_exterior castle_23_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_23_exterior castle_23_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
   0 
   0 
- outer_terrain_plain 
+ pcz_headhunters_plain 
 scn_castle_23_interior castle_23_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  570 
@@ -1228,10 +1228,10 @@ scn_castle_23_prison castle_23_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_24_exterior castle_24_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_24_exterior castle_24_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000b00005008006dd240000621e00005913000041aa 
   0 
   0 
- outer_terrain_town_plain 
+ pcz_headhunters_plain 
 scn_castle_24_interior castle_24_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  571 
@@ -1240,11 +1240,11 @@ scn_castle_24_prison castle_24_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_25_exterior castle_25_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_25_exterior castle_25_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x400790b20002c8b0000050d500006f8c00006dbd 
   0 
   0 
- outer_terrain_plain 
-scn_castle_25_interior castle_25_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pl50_outer_terrain_plain 
+scn_castle_25_interior castle_25_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  572 
  0 
@@ -1252,11 +1252,11 @@ scn_castle_25_prison castle_25_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_26_exterior castle_26_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_26_exterior castle_26_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
   0 
   0 
- outer_terrain_plain 
-scn_castle_26_interior castle_26_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_26_interior castle_26_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  573 
  0 
@@ -1264,11 +1264,11 @@ scn_castle_26_prison castle_26_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_27_exterior castle_27_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_27_exterior castle_27_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
   0 
   0 
- outer_terrain_plain 
-scn_castle_27_interior castle_27_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_27_interior castle_27_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  574 
  0 
@@ -1276,10 +1276,10 @@ scn_castle_27_prison castle_27_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_28_exterior castle_28_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_28_exterior castle_28_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_town_plain 
+ pbw_outer_terrain_city 
 scn_castle_28_interior castle_28_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  575 
@@ -1288,11 +1288,11 @@ scn_castle_28_prison castle_28_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_29_exterior castle_29_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_29_exterior castle_29_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
   0 
   0 
- outer_terrain_plain 
-scn_castle_29_interior castle_29_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_29_interior castle_29_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  576 
  0 
@@ -1300,11 +1300,11 @@ scn_castle_29_prison castle_29_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_30_exterior castle_30_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_30_exterior castle_30_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
   0 
   0 
- outer_terrain_plain 
-scn_castle_30_interior castle_30_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_30_interior castle_30_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  577 
  0 
@@ -1312,10 +1312,10 @@ scn_castle_30_prison castle_30_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_31_exterior castle_31_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_31_exterior castle_31_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000378cf00002b18000067240000052f 
   0 
   0 
- outer_terrain_plain 
+ pcz_outer_terrain_plain 
 scn_castle_31_interior castle_31_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  578 
@@ -1324,11 +1324,11 @@ scn_castle_31_prison castle_31_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_32_exterior castle_32_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_32_exterior castle_32_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
   0 
   0 
- outer_terrain_town_plain 
-scn_castle_32_interior castle_32_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_32_interior castle_32_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  579 
  0 
@@ -1336,11 +1336,11 @@ scn_castle_32_prison castle_32_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_33_exterior castle_33_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_33_exterior castle_33_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000200016da000364d9000060f500007591000064e7 
   0 
   0 
- outer_terrain_plain 
-scn_castle_33_interior castle_33_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_33_interior castle_33_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  580 
  0 
@@ -1348,11 +1348,11 @@ scn_castle_33_prison castle_33_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_34_exterior castle_34_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_34_exterior castle_34_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x30054da28004050000005a76800022aa00002e3b 
   0 
   0 
- outer_terrain_plain 
-scn_castle_34_interior castle_34_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_34_interior castle_34_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  581 
  0 
@@ -1372,11 +1372,11 @@ scn_castle_35_prison castle_35_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_36_exterior castle_36_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_36_exterior castle_36_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
   0 
   0 
- outer_terrain_plain 
-scn_castle_36_interior castle_36_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_36_interior castle_36_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  583 
  0 
@@ -1384,11 +1384,11 @@ scn_castle_36_prison castle_36_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_37_exterior castle_37_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_37_exterior castle_37_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_town_plain 
-scn_castle_37_interior castle_37_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_37_interior castle_37_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  584 
  0 
@@ -1396,11 +1396,11 @@ scn_castle_37_prison castle_37_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_38_exterior castle_38_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_38_exterior castle_38_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000500005000003c0ea00005b650000278500005f72 
   0 
   0 
- outer_terrain_plain 
-scn_castle_38_interior castle_38_interior 256 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0x00000007300005000002308c00004a840000624700004fda 
+ pcz_headhunters_plain 
+scn_castle_38_interior castle_38_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  585 
  0 
@@ -1408,11 +1408,11 @@ scn_castle_38_prison castle_38_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_39_exterior castle_39_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_39_exterior castle_39_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_castle_39_interior castle_39_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_39_interior castle_39_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  586 
  0 
@@ -1420,11 +1420,11 @@ scn_castle_39_prison castle_39_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_40_exterior castle_40_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_40_exterior castle_40_exterior 4097 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0 
   0 
   0 
- outer_terrain_plain 
-scn_castle_40_interior castle_40_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_outer_terrain_plain 
+scn_castle_40_interior castle_40_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  587 
  0 
@@ -1432,10 +1432,10 @@ scn_castle_40_prison castle_40_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_41_exterior castle_41_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_41_exterior castle_41_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000b00005008006dd240000621e00005913000041aa 
   0 
   0 
- outer_terrain_town_plain 
+ pcz_headhunters_plain 
 scn_castle_41_interior castle_41_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  588 
@@ -1444,11 +1444,11 @@ scn_castle_41_prison castle_41_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_42_exterior castle_42_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_42_exterior castle_42_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000b00005008006dd240000621e00005913000041aa 
   0 
   0 
- outer_terrain_plain 
-scn_castle_42_interior castle_42_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_42_interior castle_42_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  589 
  0 
@@ -1456,10 +1456,10 @@ scn_castle_42_prison castle_42_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_43_exterior castle_43_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_43_exterior castle_43_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
+ pbw_outer_terrain_city 
 scn_castle_43_interior castle_43_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  590 
@@ -1468,11 +1468,11 @@ scn_castle_43_prison castle_43_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_44_exterior castle_44_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_44_exterior castle_44_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_castle_44_interior castle_44_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_44_interior castle_44_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  591 
  0 
@@ -1480,11 +1480,11 @@ scn_castle_44_prison castle_44_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_45_exterior castle_45_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_45_exterior castle_45_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000b00005008006dd240000621e00005913000041aa 
   0 
   0 
- outer_terrain_town_plain 
-scn_castle_45_interior castle_45_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_45_interior castle_45_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  592 
  0 
@@ -1492,11 +1492,11 @@ scn_castle_45_prison castle_45_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_46_exterior castle_46_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_46_exterior castle_46_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_castle_46_interior castle_46_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_46_interior castle_46_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  593 
  0 
@@ -1504,11 +1504,11 @@ scn_castle_46_prison castle_46_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_47_exterior castle_47_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
+scn_castle_47_exterior castle_47_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000b00005008006dd240000621e00005913000041aa 
   0 
   0 
- outer_terrain_plain 
-scn_castle_47_interior castle_47_interior 1 re2meetingroom bo_re2meetingroom -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pcz_headhunters_plain 
+scn_castle_47_interior castle_47_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  594 
  0 
@@ -1516,11 +1516,11 @@ scn_castle_47_prison castle_47_prison 1 policedeptcellsdone bo_policedeptcellsdo
   0 
   0 
  0 
-scn_castle_48_exterior castle_48_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300005000002589600004f5a00000e4000003525 
+scn_castle_48_exterior castle_48_exterior 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_castle_48_interior castle_48_interior 1 policechiefsroomdone bo_policechiefsroomdone -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
+ pbw_outer_terrain_city 
+scn_castle_48_interior castle_48_interior 1 none none -100.000000 -100.000000 100.000000 100.000000 -100.000000 0 
   1  100000 
   1  595 
  0 
@@ -1828,410 +1828,410 @@ scn_village_9 village_9 256 none none 0.000000 0.000000 100.000000 100.000000 -1
   0 
   0 
  outer_terrain_plain 
-scn_village_10 village_10 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013005dad40005f57b0000543e0000279d000052b4 
+scn_village_10 village_10 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_11 village_11 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000220029c4400077de100002dcc00002edf00003925 
+ 0 
+scn_village_11 village_11 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_steppe 
-scn_village_12 village_12 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002200213e300077ddf000019d3000034520000626e 
+ 0 
+scn_village_12 village_12 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_steppe 
-scn_village_13 village_13 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300265e3400691a400005e4d80006dfa00003bc8 
+ pl50_outer_terrain_plain 
+scn_village_13 village_13 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_14 village_14 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230029ce30004912400002acc000040d7000077db 
+ pbw_outer_terrain_city 
+scn_village_14 village_14 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_15 village_15 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300029d4000691a4000015148000335800004190 
+ 0 
+scn_village_15 village_15 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
+ 0 
 scn_village_16 village_16 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
   0 
   0 
  outer_terrain_plain 
-scn_village_17 village_17 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002c003131700066da00000484c000008630000613d 
+scn_village_17 village_17 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
+  0 
+  0 
+ pl50_outer_terrain_plain 
+scn_village_18 village_18 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
+  0 
+  0 
+ pbw_outer_terrain_city 
+scn_village_19 village_19 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
  0 
-scn_village_18 village_18 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000024003561a00070dbe000016f8000010ca000069f8 
+scn_village_20 village_20 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_snow 
-scn_village_19 village_19 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000024003991e0006f1bc000055cc0000085600001563 
+ 0 
+scn_village_21 village_21 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_snow 
-scn_village_20 village_20 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000024003d7d20007d1f40000374100001e120000097b 
-  0 
-  0 
- outer_terrain_snow 
-scn_village_21 village_21 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000240024d3800074dcc0000488b0000016100002047 
-  0 
-  0 
- outer_terrain_snow 
+ pl50_outer_terrain_plain 
 scn_village_22 village_22 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
   0 
   0 
  outer_terrain_plain 
-scn_village_23 village_23 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300415380007b5e600005f7b00000a9200001615 
+scn_village_23 village_23 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
+  0 
+  0 
+ pbw_outer_terrain_city 
+scn_village_24 village_24 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
  0 
-scn_village_24 village_24 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002e1ad00048924000031e70000677500002a0c 
+scn_village_25 village_25 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_25 village_25 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002d0021ede000775dd000032670000173700007c40 
+ 0 
+scn_village_26 village_26 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_steppe 
-scn_village_26 village_26 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230020a008005294c000063fc0000771c0000216f 
+ pl50_outer_terrain_plain 
+scn_village_27 village_27 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_27 village_27 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013001b2320004a52900004d390000518c00001ab1 
+ pbw_outer_terrain_city 
+scn_village_28 village_28 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_28 village_28 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000022002de4c00077ddd00007e1300000af400006de1 
+ 0 
+scn_village_29 village_29 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_steppe 
-scn_village_29 village_29 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023007b2320004f93c000023ed000053e500002949 
+ 0 
+scn_village_30 village_30 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_30 village_30 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230025e0a0004dd3700004822000032ea0000011b 
+ pl50_outer_terrain_plain 
+scn_village_31 village_31 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_31 village_31 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300619e38003a8ec00004c8380005c6600001cb5 
+ pbw_outer_terrain_city 
+scn_village_32 village_32 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_32 village_32 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300619e30003a8ec00004c8380007de100001cb5 
+ 0 
+scn_village_33 village_33 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_33 village_33 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130001700000649920000423900007768000062c3 
+ 0 
+scn_village_34 village_34 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_34 village_34 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300323e3000611860000392d00005c05000067e1 
+ pl50_outer_terrain_plain 
+scn_village_35 village_35 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_35 village_35 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230079cb20005394e00001ef90000753000000731 
+ pbw_outer_terrain_city 
+scn_village_36 village_36 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_town_thir_1 
-scn_village_36 village_36 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013003a1560006118d00003ce300004123000043b2 
+ 0 
+scn_village_37 village_37 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_37 village_37 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000022004d36300077dd600002e08000036ab00004651 
+ 0 
+scn_village_38 village_38 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_steppe 
-scn_village_38 village_38 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013003e21e0005fd7f000028920000650500005c53 
+ pl50_outer_terrain_plain 
+scn_village_39 village_39 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_39 village_39 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013003e5990005fd78000069670000446c00007476 
+ pbw_outer_terrain_city 
+scn_village_40 village_40 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_40 village_40 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000220031f6300076dda000056f100004f6d000070b3 
+ 0 
+scn_village_41 village_41 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_steppe 
-scn_village_41 village_41 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000022000a3e300062d8d0000444e0000276e00006eb1 
+ 0 
+scn_village_42 village_42 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_steppe 
-scn_village_42 village_42 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000022007b23200062d8d000060b900003b8b00006c93 
+ pl50_outer_terrain_plain 
+scn_village_43 village_43 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_steppe 
-scn_village_43 village_43 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000022000320e0005856300001d770000792700002aa1 
+ pbw_outer_terrain_city 
+scn_village_44 village_44 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_steppe 
-scn_village_44 village_44 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002200020200005c574000075480000002d00004be7 
+ 0 
+scn_village_45 village_45 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_steppe 
-scn_village_45 village_45 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000012007a3df0004e52b0000167700005180000051ea 
+ 0 
+scn_village_46 village_46 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_steppe 
-scn_village_46 village_46 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013007a03200061184000058d20000717a00001af0 
+ pl50_outer_terrain_plain 
+scn_village_47 village_47 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_47 village_47 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000000300621b100051d47000034e300007926000048d3 
+ pbw_outer_terrain_city 
+scn_village_48 village_48 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_48 village_48 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001b0051ebc00062d8b0000570d00005b3900001ae1 
+ 0 
+scn_village_49 village_49 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_49 village_49 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000140029bbc0006799b000009cb0000720000006555 
+ 0 
+scn_village_50 village_50 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_snow 
-scn_village_50 village_50 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000140029bbc0006799b000009cb0000720000006555 
+ pl50_outer_terrain_plain 
+scn_village_51 village_51 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_snow 
-scn_village_51 village_51 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002b0e30006a5a90000722700002f5200005e2b 
+ pbw_outer_terrain_city 
+scn_village_52 village_52 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_52 village_52 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000220011de30005655900002c2300003b2400000d47 
+ 0 
+scn_village_53 village_53 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_steppe 
-scn_village_53 village_53 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023002dd19000691a40000566a000012a000001037 
+ 0 
+scn_village_54 village_54 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_54 village_54 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300032300005c5740000243e000056aa00003a7a 
+ pl50_outer_terrain_plain 
+scn_village_55 village_55 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_55 village_55 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300019500006c1b4000065c700002bea0000154e 
+ pbw_outer_terrain_city 
+scn_village_56 village_56 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_56 village_56 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300296320006b5aa00006f3200003a5000004fed 
+ 0 
+scn_village_57 village_57 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_town_thir_1 
-scn_village_57 village_57 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300027b200065d9700004dcf0000212800001bf0 
+ 0 
+scn_village_58 village_58 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_58 village_58 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300018e38005e58300000376000027e70000015c 
+ pl50_outer_terrain_plain 
+scn_village_59 village_59 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_59 village_59 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300022a60005314c0000428100007e0100002e97 
+ pbw_outer_terrain_city 
+scn_village_60 village_60 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_60 village_60 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230079c3200060d860000428100007e01000071b4 
+ 0 
+scn_village_61 village_61 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_61 village_61 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300325350006659e0000603500006b0200005676 
+ 0 
+scn_village_62 village_62 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_62 village_62 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000143c08f060004e53a00000a500000187700007c9b 
+ pl50_outer_terrain_plain 
+scn_village_63 village_63 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_snow 
-scn_village_63 village_63 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013007a6b20006258b00006bb8000074df00002f18 
+ pbw_outer_terrain_city 
+scn_village_64 village_64 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_64 village_64 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_65 village_65 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_65 village_65 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013004d8320006358b00006d2b000005d5000023e5 
-  0 
-  0 
- outer_terrain_plain 
+ 0 
 scn_village_66 village_66 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
   0 
   0 
  outer_terrain_town_plain 
-scn_village_67 village_67 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013003e02d0005ed7800002c2e0000688800005fe4 
+scn_village_67 village_67 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_68 village_68 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130079a3200062d8b0000297c00000def000067b7 
+ pl50_outer_terrain_plain 
+scn_village_68 village_68 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_69 village_69 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300022a60005314c0000428100007e0100002e97 
+ pbw_outer_terrain_city 
+scn_village_69 village_69 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_70 village_70 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230079c3200060d860000428100007e01000071b4 
+ 0 
+scn_village_70 village_70 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_71 village_71 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000630079ab20005fd7f0000687300007190000006df 
+ 0 
+scn_village_71 village_71 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_72 village_72 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000006300654ac00062d910000635800007c9600005d35 
+ pl50_outer_terrain_plain 
+scn_village_72 village_72 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_73 village_73 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230079db200050d4500001b4b00007cf400001973 
+ pbw_outer_terrain_city 
+scn_village_73 village_73 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_74 village_74 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002300794320005f17c00003187000051540000350a 
+ 0 
+scn_village_74 village_74 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_75 village_75 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000002400798b20005ed7b000019160000650f000072d2 
+ 0 
+scn_village_75 village_75 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_snow 
-scn_village_76 village_76 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000022007a7b200045d19000004920000076d00003b0a 
+ pl50_outer_terrain_plain 
+scn_village_76 village_76 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_steppe 
-scn_village_77 village_77 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023009629a0005615800005564000023590000579e 
+ pbw_outer_terrain_city 
+scn_village_77 village_77 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_78 village_78 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000023004561e00069da700000f490000256b000058b5 
+ 0 
+scn_village_78 village_78 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_79 village_79 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230084fac00057d5f00002ba900004a7a000060be 
+ 0 
+scn_village_79 village_79 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_80 village_80 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013001b21e0004f13e000042b2000058e400007fce 
+ pl50_outer_terrain_plain 
+scn_village_80 village_80 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_81 village_81 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000230079ab20005fd7f0000621700007190000006df 
+ pbw_outer_terrain_city 
+scn_village_81 village_81 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_82 village_82 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013002541c00062d8b00000a01000068cb00006d9b 
+ 0 
+scn_village_82 village_82 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_83 village_83 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013007b2320005956300001e640000462c00003a51 
+ 0 
+scn_village_83 village_83 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_84 village_84 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000130069b270004dd390000689b00002d3b00001876 
+ pl50_outer_terrain_plain 
+scn_village_84 village_84 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
+ pbw_outer_terrain_city 
 scn_village_85 village_85 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
   0 
   0 
  outer_terrain_plain 
-scn_village_86 village_86 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000014007b26300059563000051e000001aa4000034ee 
+scn_village_86 village_86 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_snow 
-scn_village_87 village_87 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000013001c98a0004dd3000001a5e00005c6200001ec9 
+ 0 
+scn_village_87 village_87 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_88 village_88 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000012007a83200049924000049bd00001f7a00006c57 
+ 0 
+scn_village_88 village_88 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_steppe 
-scn_village_89 village_89 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001200513940005314c00001f6d00006d7700006698 
+ pl50_outer_terrain_plain 
+scn_village_89 village_89 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_steppe 
-scn_village_90 village_90 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000012002cd900005314c00001f6d00006d7700003493 
+ pbw_outer_terrain_city 
+scn_village_90 village_90 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_steppe 
-scn_village_91 village_91 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_91 village_91 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_92 village_92 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_92 village_92 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_93 village_93 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pl50_outer_terrain_plain 
+scn_village_93 village_93 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_94 village_94 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pbw_outer_terrain_city 
+scn_village_94 village_94 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_95 village_95 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_95 village_95 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_96 village_96 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_96 village_96 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_97 village_97 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pl50_outer_terrain_plain 
+scn_village_97 village_97 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_98 village_98 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pbw_outer_terrain_city 
+scn_village_98 village_98 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_99 village_99 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_99 village_99 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_100 village_100 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_100 village_100 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_101 village_101 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pl50_outer_terrain_plain 
+scn_village_101 village_101 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_102 village_102 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pbw_outer_terrain_city 
+scn_village_102 village_102 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_103 village_103 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_103 village_103 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_104 village_104 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_104 village_104 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_105 village_105 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pl50_outer_terrain_plain 
+scn_village_105 village_105 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_106 village_106 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pbw_outer_terrain_city 
+scn_village_106 village_106 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
-scn_village_107 village_107 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_107 village_107 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
   0 
   0 
- outer_terrain_plain 
-scn_village_108 village_108 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ 0 
+scn_village_108 village_108 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001300785320004c93200002bc700005e48000008d2 
   0 
   0 
- outer_terrain_plain 
-scn_village_109 village_109 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pl50_outer_terrain_plain 
+scn_village_109 village_109 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000007500000000004b12c00007a0700007b7e00007a55 
   0 
   0 
- outer_terrain_plain 
-scn_village_110 village_110 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x00000001500410320005a96800006b5300004edc00000d11 
+ pbw_outer_terrain_city 
+scn_village_110 village_110 256 none none 0.000000 0.000000 120.000000 120.000000 -100.000000 0x30401ee300059966000001bf0000299a0000638f 
   0 
   0 
- outer_terrain_plain 
+ 0 
 scn_village_111 village_111 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0x000000043000050000029caa00000001000048c000001029 
   0 
   0 
