@@ -36,20 +36,20 @@ def modmerge(var_set):
 	except NameError:
 		try:
 			bandit_troop = bandits_begin[4:]
-			print
-			print "Looter not found, inserting custom troops before " + bandits_begin[4:]
+			print()
+			print("Looter not found, inserting custom troops before " + bandits_begin[4:])
 		except NameError:
-			print
-			print "Couldn't find Looter or bandits_begin, adding custom troops at end of troop list"
+			print()
+			print("Couldn't find Looter or bandits_begin, adding custom troops at end of troop list")
 			bandit_troop = -1
 	
 	# Add the custom troop trees from cstm_troop_trees.py
 	for tree in CUSTOM_TROOP_TREES:
 		for skin in CSTM_SKINS:
-			faction_troops_end_index = find_troop(orig_troops, bandit_troop) if bandit_troop > 0 else -1
+			faction_troops_end_index = find_troop(orig_troops, bandit_troop) if (isinstance(bandit_troop, str) or bandit_troop > 0) else -1
 			tree.add_to_troop_list_with_skin(orig_troops, skin, faction_troops_end_index)
 	
-	faction_troops_end_index = find_troop(orig_troops, bandit_troop) if bandit_troop > 0 else -1
+	faction_troops_end_index = find_troop(orig_troops, bandit_troop) if (isinstance(bandit_troop, str) or bandit_troop > 0) else -1
 	for troop in orig_troops[faction_troops_end_index:]:
 		if len(troop) >= 15:
 			troop[14] += 1
@@ -62,7 +62,7 @@ def modmerge(var_set):
 		orig_troops.append([id, id, id, skin.id|tf_guarantee_all, 0, 0, fac_commoners, [], level(1)|def_attrib, 0, 0, skin.face_code_1, skin.face_code_2])
 	
 	# Add markers of custom troops/dummies ending
-	faction_troops_end_index = find_troop(orig_troops, bandit_troop) if bandit_troop > 0 else -1
+	faction_troops_end_index = find_troop(orig_troops, bandit_troop) if (isinstance(bandit_troop, str) or bandit_troop > 0) else -1
 	orig_troops.insert(faction_troops_end_index, blank_troop("cstm_custom_troops_end"))
 	orig_troops.append(blank_troop("cstm_custom_troop_dummies_end"))
 	

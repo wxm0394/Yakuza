@@ -387,7 +387,7 @@ def modmerge_game_menus(orig_game_menus, check_duplicates = False):
 		codeblock.Append(join_siege_outside_freelancer)			
 	except:
 		import sys
-		print "Injecton 1 failed:", sys.exc_info()[1]
+		print("Injecton 1 failed:", sys.exc_info()[1])
 		raise
 		
 	try: #victory processing
@@ -406,7 +406,7 @@ def modmerge_game_menus(orig_game_menus, check_duplicates = False):
 		codeblock.InsertAfter(pos, not_enlisted )  #prevents player's actions from having political consequences when in party	
 	except:
 		import sys
-		print "Injecton 2 failed:", sys.exc_info()[1]
+		print("Injecton 2 failed:", sys.exc_info()[1])
 		raise
 	
 	try: #extra menu options
@@ -434,7 +434,7 @@ def modmerge_game_menus(orig_game_menus, check_duplicates = False):
 		codeblock.extend(join_wounded_freelancer)	
 	except:
 		import sys
-		print "Injecton 3 failed:", sys.exc_info()[1]
+		print("Injecton 3 failed:", sys.exc_info()[1])
 		raise
 
 	try: #disabling menu options
@@ -464,7 +464,7 @@ def modmerge_game_menus(orig_game_menus, check_duplicates = False):
 				codeblock.InsertBefore(0, not_in_party)	
 	except:
 		import sys
-		print "Injecton 4 failed:", sys.exc_info()[1]
+		print("Injecton 4 failed:", sys.exc_info()[1])
 		raise
 		
 	if( not check_duplicates ):

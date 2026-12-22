@@ -88,7 +88,7 @@ def add_dialog(dialogs, new_dialog, bottom_offset):
   else:
     state = new_dialog[1]
     indices = []
-    for i in xrange(0, len(dialogs)):
+    for i in range(0, len(dialogs)):
       dialog = dialogs[i]
       if dialog[1] == state:
         indices.append(i)

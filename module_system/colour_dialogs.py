@@ -260,7 +260,7 @@ colour_change_dialogs = [
 	],
 ]
 
-for group_colour_text, colours in colour_varieties.iteritems():
+for group_colour_text, colours in colour_varieties.items():
 	quick_colour = colours[group_colour_text]
 	colour_change_dialogs.append([anyone|plyr, "cstm_dplmc_constable_change_colour_quick_select",
 		[
@@ -285,7 +285,7 @@ for group_colour_text, colours in colour_varieties.iteritems():
 		[]
 	])
 	
-	for specific_colour_text, colour in colours.iteritems():
+	for specific_colour_text, colour in colours.items():
 		colour_change_dialogs.append([anyone|plyr, "cstm_dplmc_constable_change_colour_specific_select_" + group_colour_text.lower(),
 			[
 				(faction_get_color, ":colour", "fac_player_supporters_faction"),

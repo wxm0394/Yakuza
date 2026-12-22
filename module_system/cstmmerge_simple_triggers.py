@@ -26,9 +26,9 @@ new_simple_triggers = [
 
 def operation_matches(operation, arg_tuple):
 	matches = False
-	if type(operation) == tuple and len(operation) == len(arg_tuple):
+	if isinstance(operation, tuple) and len(operation) == len(arg_tuple):
 		matches = True
-		for i in xrange(len(arg_tuple)):
+		for i in range(len(arg_tuple)):
 			if arg_tuple[i] != '?' and arg_tuple[i] != operation[i]:
 				matches = False
 				break
@@ -50,7 +50,7 @@ def modmerge(var_set):
 	try:
 		# Make Diplomacy recruiters go to player faction villages
 		dplmc_recruiter_trigger = [trigger for trigger in simple_triggers if len([operation for operation in trigger.operations if operation_matches(operation, (party_slot_eq, '?', slot_party_type, dplmc_spt_recruiter))]) > 0][0]
-		get_faction_operations = [(i, operation) for i, operation in enumerate(dplmc_recruiter_trigger.operations) if type(operation) == tuple and operation[0] == party_get_slot and operation[3] == slot_center_original_faction]
+		get_faction_operations = [(i, operation) for i, operation in enumerate(dplmc_recruiter_trigger.operations) if isinstance(operation, tuple) and operation[0] == party_get_slot and operation[3] == slot_center_original_faction]
 		for operation_tuple in get_faction_operations[::-1]:
 			index = operation_tuple[0]
 			operation = operation_tuple[1]
@@ -67,7 +67,7 @@ def modmerge(var_set):
 				(try_end),
 			]
 	except NameError:
-		print "Diplomacy Recruiter party type not found, disregarding changes to recruiter trigger"
+		print("Diplomacy Recruiter party type not found, disregarding changes to recruiter trigger")
 	
 	del orig_simple_triggers[:]
 	orig_simple_triggers.extend([simple_trigger.convert_to_tuple() for simple_trigger in simple_triggers])

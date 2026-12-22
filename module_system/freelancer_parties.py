@@ -19,7 +19,7 @@ def modmerge_parties(orig_parties, check_duplicates = False):
 		OpBlockWrapper(orig_parties).InsertBefore(find_i, parties)		
 	except:
 		import sys
-		print "Injecton 1 failed:", sys.exc_info()[1]
+		print("Injecton 1 failed:", sys.exc_info()[1])
 		raise
 	
 # Used by modmerger framework version >= 200 to merge stuff

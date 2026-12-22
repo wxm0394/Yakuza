@@ -52,7 +52,7 @@ new_start_operations = [
 
 # Record the required points for each proficiency level
 previous_requirement = 0
-for i in xrange(max(cstm_proficiency_requirements.keys()) + 1):
+for i in range(max(cstm_proficiency_requirements.keys()) + 1):
 	requirement = previous_requirement
 	if i in cstm_proficiency_requirements:
 		requirement = cstm_proficiency_requirements[i]
@@ -62,7 +62,7 @@ for i in xrange(max(cstm_proficiency_requirements.keys()) + 1):
 	#print "troop_set_slot, trp_cstm_proficiency_requirements, %d, %d" % (i, requirement)
 
 # Set the allocated equipment funds for each troop level
-for i in xrange(64):
+for i in range(64):
 	inventory_value = equipment_funds_available(i)
 	new_start_operations.append((troop_set_slot, "trp_cstm_inventory_values", i, inventory_value))
 	#print "Setting inventory value for level %d to %d" % (i, inventory_value)
@@ -73,7 +73,7 @@ for tree in CUSTOM_TROOP_TREES:
 		new_start_operations.extend(custom_tree_start_slot_operations(tree, skin))
 
 # Set item types of arrays
-for item_type in cstm_item_type_strings.keys():
+for item_type in list(cstm_item_type_strings.keys()):
 	new_start_operations.append((troop_set_slot, "trp_" + cstm_items_array_id(item_type), cstm_slot_array_item_type, item_type))
 
 new_scripts = [
@@ -2468,7 +2468,7 @@ get_items_array = ("cstm_get_items_array",
 		(assign, reg0, -1),
 		(try_begin),
 	])
-for item_type in cstm_item_type_strings.keys():
+for item_type in list(cstm_item_type_strings.keys()):
 	array = "trp_" + cstm_items_array_id(item_type)
 	get_items_array[1].extend([
 			(eq, ":item_type", item_type),

@@ -88,7 +88,7 @@ def devowel(word, table=''.join(chr(i) for i in range(256)), vowels="aeiou"):
 # inverts a dictionary with value as list of keys of original dictionary 
 def inverted_list_dict(d):
     inv = {}
-    for k, v in d.iteritems():
+    for k, v in d.items():
         keys = inv.setdefault(v, [])
         keys.append(k)
     return inv
@@ -96,7 +96,7 @@ def inverted_list_dict(d):
 # inverts a dictionary with value as a key of original dictionary 
 # assumes 1-1 mapping between keys and values
 def inverted_dict(d):
-    return dict([v,k] for k,v in d.iteritems())
+    return dict([v,k] for k,v in d.items())
 
 	
 	

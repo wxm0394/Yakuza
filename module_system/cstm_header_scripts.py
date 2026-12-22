@@ -16,7 +16,7 @@ class Script:
 		elif param_no == 2:
 			store_script_param_operations.append(store_script_param_2)
 		
-		script_params = [operation[1] for operation in self.operations if type(operation) == tuple and operation[0] in store_script_param_operations and (operation[0] != store_script_param or operation[2] == param_no)]
+		script_params = [operation[1] for operation in self.operations if isinstance(operation, tuple) and operation[0] in store_script_param_operations and (operation[0] != store_script_param or operation[2] == param_no)]
 		
 		if len(script_params) == 0:
 			raise ValueError("Tried to get script parameter %d of script %s, but no store_script_param operation could be found" % (param_no, self.id))
@@ -30,7 +30,7 @@ class Script:
 		elif param_no == 2:
 			store_script_param_operations.append(store_script_param_2)
 		
-		store_script_param_tuples = [operation for operation in self.operations if type(operation) == tuple and operation[0] in store_script_param_operations and (operation[0] != store_script_param or operation[2] == param_no)]
+		store_script_param_tuples = [operation for operation in self.operations if isinstance(operation, tuple) and operation[0] in store_script_param_operations and (operation[0] != store_script_param or operation[2] == param_no)]
 		
 		if len(store_script_param_tuples) == 0:
 			raise ValueError("Tried to get script parameter %d of script %s, but no store_script_param operation could be found" % (param_no, self.id))
@@ -40,8 +40,8 @@ class Script:
 def custom_tree_start_slot_operations(custom_troop_tree, skin):
 		operations = []
 		
-		for tier in xrange(custom_troop_tree.num_tiers):
-			for branch in xrange(min(tier + 1, custom_troop_tree.num_branches)):
+		for tier in range(custom_troop_tree.num_tiers):
+			for branch in range(min(tier + 1, custom_troop_tree.num_branches)):
 				custom_troop_id = "trp_" + custom_troop_tree.get_custom_troop_id(skin, branch, tier)
 				dummy_id = "trp_" + custom_troop_tree.get_custom_troop_dummy_id(skin, branch, tier)
 				

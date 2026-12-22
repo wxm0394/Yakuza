@@ -1,5 +1,9 @@
 .mcp-trash/
 *.bak*
+*.pyc
+__pycache__/
+.pytest_cache/
+build/
 _backup_pre_modern/
 archives/
 _backup_pre_gear_pack/

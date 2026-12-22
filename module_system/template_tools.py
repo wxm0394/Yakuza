@@ -55,17 +55,17 @@ class Game_Menu_Template(object):
           "list_len" : len(input_list),
           "list_item": input_list[page_group + page],
           "list_index": page_group + page,
-          "current_page": page_group/pagelen + 1,
-          "num_pages": len(input_list)/pagelen + 1,
+          "current_page": page_group // pagelen + 1,
+          "num_pages": len(input_list) // pagelen + 1,
       }
       
-      if type(str_or_obj) == str:
+      if isinstance(str_or_obj, str):
         return str_or_obj.format(**format_fields)
       else:
         formatted_obj = []
         try:
           formatted_obj = [format_strings(sub_obj) for sub_obj in str_or_obj]
-          if type(str_or_obj) == tuple: formatted_obj = tuple(formatted_obj)
+          if isinstance(str_or_obj, tuple): formatted_obj = tuple(formatted_obj)
           return formatted_obj
         except TypeError: return str_or_obj
 
@@ -73,7 +73,7 @@ class Game_Menu_Template(object):
     
     menus = []
 
-    for page_group in xrange(0, len(input_list), pagelen):
+    for page_group in range(0, len(input_list), pagelen):
       page = 0
       optns = []
       next_page = page_group + pagelen
@@ -114,7 +114,7 @@ class Game_Menu_Template(object):
 def get_flags_from_bitmap(header_module, flag_prefix, bitmap):
   flags = []
   header_dict = header_module.__dict__
-  for key in header_dict.keys():
+  for key in list(header_dict.keys()):
     if key.startswith(flag_prefix):
       flag_bitmap = header_dict[key]
       if bitmap & flag_bitmap != 0: flags.append(key)

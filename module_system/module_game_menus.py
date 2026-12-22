@@ -23172,7 +23172,7 @@ def _sv_is_in_use(scn_id):
 
 _unused_scenes = [s for s in scenes if not _sv_is_in_use(s[0])]
 sorted_scenes = sorted(_unused_scenes)
-for i in xrange(len(sorted_scenes)):
+for i in range(len(sorted_scenes)):
   current_scene = list(sorted_scenes[i])
   current_scene[1] = get_flags_from_bitmap(header_scenes, "sf_", current_scene[1])
   sorted_scenes[i] = tuple(current_scene)

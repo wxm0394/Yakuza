@@ -42,40 +42,40 @@ class BaseWrapper:
         return self.data[i] # no range check.
 
     def SetElement(self, i, value): # NOTE: Can fail if data is tuple!!!
-		self.data[i] = value # no range check.
-		# try:
-			# self.data[i] = value # no range check.
-		# except TypeError: ##handle setting item in tuple #Caba'drin addition
-			# block = list(self.Unwrap())
-			# block[i] = value
-			# self.data = list(self.data)
-			# self.data[i] = value
-			# self.data = tuple(self.data)
+                self.data[i] = value # no range check.
+                # try:
+                        # self.data[i] = value # no range check.
+                # except TypeError: ##handle setting item in tuple #Caba'drin addition
+                        # block = list(self.Unwrap())
+                        # block[i] = value
+                        # self.data = list(self.data)
+                        # self.data[i] = value
+                        # self.data = tuple(self.data)
 
 # op block directive masks
-D_SEARCH_START_MASK  	= 0x000F
-D_SEARCH_METHOD_MASK 	= 0x00F0
+D_SEARCH_START_MASK     = 0x000F
+D_SEARCH_METHOD_MASK    = 0x00F0
 D_SEARCH_DIR_MASK        = 0x0F00
-D_INSERT_METHOD_MASK 	= 0xF000
+D_INSERT_METHOD_MASK    = 0xF000
 
 # op block search op_block_directives
-D_SEARCH_START_TOP	= 0x0001 # default. indicates that search is from top
-D_SEARCH_START_BOTTOM	= 0x0002 # indicates that search is from bottom
+D_SEARCH_START_TOP      = 0x0001 # default. indicates that search is from top
+D_SEARCH_START_BOTTOM   = 0x0002 # indicates that search is from bottom
 
-D_SEARCH_LINENUMBER 	= 0x0010 # default. flag indicating that <position_value_1> is integer that indicates number of lines, used with FROM_TOP/FROM_BOTTOM flags
-D_SEARCH_SCRIPTLINE	= 0x0020 # flag indicating that <position_value_1> is script line (tuple) that is used for matching, used with FROM_TOP/FROM_BOTTOM flags
+D_SEARCH_LINENUMBER     = 0x0010 # default. flag indicating that <position_value_1> is integer that indicates number of lines, used with FROM_TOP/FROM_BOTTOM flags
+D_SEARCH_SCRIPTLINE     = 0x0020 # flag indicating that <position_value_1> is script line (tuple) that is used for matching, used with FROM_TOP/FROM_BOTTOM flags
 
-D_SEARCH_DOWN		    = 0x0100 # indicates search upwards
-D_SEARCH_UP 		    = 0x0200 # indicates search upwards
+D_SEARCH_DOWN               = 0x0100 # indicates search upwards
+D_SEARCH_UP                 = 0x0200 # indicates search upwards
 
 
-D_SEARCH_FROM_TOP		= D_SEARCH_START_TOP | D_SEARCH_DOWN
-D_SEARCH_FROM_BOTTOM	= D_SEARCH_START_BOTTOM | D_SEARCH_UP
+D_SEARCH_FROM_TOP               = D_SEARCH_START_TOP | D_SEARCH_DOWN
+D_SEARCH_FROM_BOTTOM    = D_SEARCH_START_BOTTOM | D_SEARCH_UP
 
 # op block modifying op_block_directives
 
-D_INSERT_BEFORE  	= 0x1000 # default.
-D_INSERT_AFTER   	= 0x2000
+D_INSERT_BEFORE         = 0x1000 # default.
+D_INSERT_AFTER          = 0x2000
 
 
 class OpBlockWrapper(BaseWrapper):
@@ -83,7 +83,7 @@ class OpBlockWrapper(BaseWrapper):
     """Mount and Blade: Warband ver 1143"""
 
     def __init__(self, _data):
-        if( not isinstance(_data,ListType)):
+        if( not isinstance(_data,list)):
             raise ValueError("OpBlockWrapper: Wrapped must be a list.")
         BaseWrapper.__init__(self,_data)
     
@@ -112,27 +112,27 @@ class OpBlockWrapper(BaseWrapper):
 
     # replace operation at line number
     def SetLineContent(self, line_no, line_content):
-        if( not isinstance(line_content,TupleType)):
+        if( not isinstance(line_content,tuple)):
             raise ValueError("OpBlockWrapper: Wrapped must be a list.")
         elif( line_no >= 0 and line_no < self.GetLength()):
             #self.data[line_no] = line_content
-			self.SetElement(line_no, line_content)
+                        self.SetElement(line_no, line_content)
         else:
-			raise IndexError("OpBlockWrapper: Line number out of range")
+                        raise IndexError("OpBlockWrapper: Line number out of range")
 
     # search the op block according to some directives
     # Return: line no if found, -1 if not found
     def FindLine(self, search_directives, search_arg_1, search_arg_2):
         #i_search = op_block_search( self.Unwrap(), search_directives, search_arg1, search_arg2 )
-        d_startpos 		= (search_directives & D_SEARCH_START_MASK)
-        d_searchmethod 	= (search_directives & D_SEARCH_METHOD_MASK)
-        d_searchdir 	= (search_directives & D_SEARCH_DIR_MASK)
+        d_startpos              = (search_directives & D_SEARCH_START_MASK)
+        d_searchmethod  = (search_directives & D_SEARCH_METHOD_MASK)
+        d_searchdir     = (search_directives & D_SEARCH_DIR_MASK)
         
-        i_search = -1 # default to not found    	
+        i_search = -1 # default to not found            
         op_block = self.Unwrap()
 
         op_block_len = len(op_block)
-        #print "op block length = ", op_block_len	
+        #print "op block length = ", op_block_len       
        
         
         # set up default for START_TOP and SEARCHDIR_DOWN
@@ -154,7 +154,7 @@ class OpBlockWrapper(BaseWrapper):
             searchstep = 1
         elif( d_searchdir == D_SEARCH_UP ):
             #print "search up"
-            searchstep = -1	
+            searchstep = -1     
             
         #print "d_searchmethod=%s, search_begin=%d search_end=%d searchstep=%d"%(hex(d_searchmethod), search_begin, search_endi, searchstep)# DEBUG
             
@@ -164,7 +164,7 @@ class OpBlockWrapper(BaseWrapper):
             if( num_lines is None ): num_lines = 0
             i_search = search_begin + searchstep * num_lines
             if( i_search < 0 or i_search >= op_block_len ) : i_search = -1
-        elif( d_searchmethod == D_SEARCH_SCRIPTLINE ):				
+        elif( d_searchmethod == D_SEARCH_SCRIPTLINE ):                          
             searchtarget = search_arg_1
             skipcount = search_arg_2
 
@@ -183,7 +183,7 @@ class OpBlockWrapper(BaseWrapper):
                         #print "match!" # DEBUG  
                         i_result = i_search
                         break
-                    else:					# otherwise, 
+                    else:                                       # otherwise, 
                         skipcount -= 1
                 i_search += searchstep            
             # while 
@@ -301,7 +301,7 @@ class SimpleTriggerWrapper(BaseWrapper):
         """Mount and Blade: Warband ver 1143"""
         def __init__(self, _data):
             # verify _data
-            if( not isinstance(_data,TupleType)) and len(_data) == 2:
+            if( not isinstance(_data,tuple)) and len(_data) == 2:
                 raise ValueError("SimpleTriggerWrapper: Wrapped must be a tuple.")
             BaseWrapper.__init__(self,_data)
 
@@ -331,7 +331,7 @@ class TriggerWrapper(BaseWrapper):
         """Mount and Blade: Warband ver 1143"""
         def __init__(self, _data):
             # verify _data
-            if( not isinstance(_data,TupleType)) or len(_data) < 5:
+            if( not isinstance(_data,tuple)) or len(_data) < 5:
                 raise ValueError("TriggerWrapper: Wrapped must be a trigger record.")
             BaseWrapper.__init__(self,_data)
 
@@ -408,7 +408,7 @@ class ScriptWrapper(BaseWrapper):
         """a wrapper for script tuple"""
         """Mount and Blade: Warband ver 1143"""
         def __init__(self, _data):
-            if( not isinstance(_data,TupleType)) and len(_data) == 2:                        
+            if( not isinstance(_data,tuple)) and len(_data) == 2:                        
                 raise ValueError("ScriptWrapper: Wrapped must be a tuple.")            
             BaseWrapper.__init__(self,_data)
 
@@ -424,7 +424,7 @@ class ItemWrapper(BaseWrapper):
         """a wrapper for item record"""
         """Mount and Blade: Warband ver 1143"""
         def __init__(self, _data):
-            if( not isinstance(_data,ListType)) and len(_data) >= 8:
+            if( not isinstance(_data,list)) and len(_data) >= 8:
                 raise ValueError("ScriptWrapper: Wrapped must be a item record.")            
             BaseWrapper.__init__(self,_data)
 
@@ -458,12 +458,12 @@ class ItemWrapper(BaseWrapper):
         def GetTriggers(self):
             while self.GetLength() < 9:
                 self.Unwrap().append([])
-            return self.GetElement(8)    		
-			
+            return self.GetElement(8)                   
+                        
         def GetItemTrigger(self, i):
             # return SimpleTriggerWrapper(self.data[3])
             return SimpleTriggerWrapper(self.GetTriggers()[i]) # no range check
-		
+                
         def GetItemFactions(self):
             while self.GetLength() < 10:
                 self.Unwrap().append([])
@@ -475,7 +475,7 @@ class GameMenuWrapper(BaseWrapper):
         """a wrapper for game menu record"""
         """Mount and Blade: Warband ver 1143"""
         def __init__(self, _data):
-            if( not isinstance(_data,TupleType)) and len(_data) < 6:
+            if( not isinstance(_data,tuple)) and len(_data) < 6:
                 raise ValueError("GameMenuWrapper: Wrapped must be a game menu record.")            
             BaseWrapper.__init__(self,_data)
 
@@ -500,9 +500,9 @@ class GameMenuWrapper(BaseWrapper):
         def GetMenuOption(self, menu_option_id):
             from util_common import list_find_first_match_i
             find_i = list_find_first_match_i(self.GetMenuOptions(), menu_option_id)
-            if find_i <> -1:
+            if find_i != -1:
                 #return self.GetMenuOptions()[find_i]
-				return GameMenuOptionWrapper(self.GetMenuOptions()[find_i]) ##Caba'drin
+                                return GameMenuOptionWrapper(self.GetMenuOptions()[find_i]) ##Caba'drin
 
             return None # cannot find the option
             
@@ -511,7 +511,7 @@ class MissionTemplateWrapper(BaseWrapper):
         """a wrapper for mission template record"""
         """Mount and Blade: Warband ver 1143"""
         def __init__(self, _data):
-            if( not isinstance(_data,TupleType)) and len(_data) < 6:
+            if( not isinstance(_data,tuple)) and len(_data) < 6:
                 raise ValueError("MissionTemplateWrapper: Wrapped must be a mission template record.")            
             BaseWrapper.__init__(self,_data)
 
@@ -554,7 +554,7 @@ class MissionTemplateWrapper(BaseWrapper):
                     i_search += 1
             # while
             return None
-		##Added by Caba'drin -- allows inserting a trigger above another trigger, for instance
+                ##Added by Caba'drin -- allows inserting a trigger above another trigger, for instance
         def FindTrigger_i(self, cinterval=None, dinterval=None, rinterval=None, conditionblock=None, consequenceblock=None, start=0, end=None):
             search_end = end
             if( search_end is None or search_end > len(self.GetTriggers()) ): ##Caba'drin fix, GetLength() didn't work for the list
@@ -573,97 +573,97 @@ class MissionTemplateWrapper(BaseWrapper):
             # while
             return None
 
-			
+                        
 ##Added by Caba`drin -- tested and functioning
 class DialogWrapper(BaseWrapper):
-		"""a wrapper for dialog tuple"""
-		"""Mount and Blade: Warband ver 1143"""
-		def __init__(self, _data):
+                """a wrapper for dialog tuple"""
+                """Mount and Blade: Warband ver 1143"""
+                def __init__(self, _data):
             # verify _data
-			if( not isinstance(_data,ListType)): #or len(_data) != 6) :	cannot get the length to check out for the life of me, so poor error handling
-				raise ValueError("DialogWrapper: Wrapped must be a dialog record.")
-			BaseWrapper.__init__(self,_data)
+                        if( not isinstance(_data,list)): #or len(_data) != 6) :     cannot get the length to check out for the life of me, so poor error handling
+                                raise ValueError("DialogWrapper: Wrapped must be a dialog record.")
+                        BaseWrapper.__init__(self,_data)
 
-		def GetPartner(self):
-			return self.GetElement(0)
+                def GetPartner(self):
+                        return self.GetElement(0)
 
-		def GetStartState(self):
-			return self.GetElement(1)
+                def GetStartState(self):
+                        return self.GetElement(1)
 
-		def GetConditionBlock(self):
-			return OpBlockWrapper(self.GetElement(2))
-		
-		def GetText(self):
-			return self.GetElement(3)
+                def GetConditionBlock(self):
+                        return OpBlockWrapper(self.GetElement(2))
+                
+                def GetText(self):
+                        return self.GetElement(3)
 
-		def GetEndState(self):
-			return self.GetElement(4)
+                def GetEndState(self):
+                        return self.GetElement(4)
 
-		def GetConsequenceBlock(self):
-			return OpBlockWrapper(self.GetElement(5))
-			
-		def GetVoiceOver(self):
-			return self.GetElement(6)
+                def GetConsequenceBlock(self):
+                        return OpBlockWrapper(self.GetElement(5))
+                        
+                def GetVoiceOver(self):
+                        return self.GetElement(6)
 
 
 class GameMenuOptionWrapper(BaseWrapper):
-		"""a wrapper for game menu record"""
-		"""Mount and Blade: Warband ver 1143"""
-		def __init__(self, _data):
-			if( not isinstance(_data,TupleType)) and len(_data) < 4:
-				raise ValueError("GameMenuOptionWrapper: Wrapped must be a game menu option record.")            
-			BaseWrapper.__init__(self,_data)
-		
-		def GetId(self):
-			return self.GetElement(0)
+                """a wrapper for game menu record"""
+                """Mount and Blade: Warband ver 1143"""
+                def __init__(self, _data):
+                        if( not isinstance(_data,tuple)) and len(_data) < 4:
+                                raise ValueError("GameMenuOptionWrapper: Wrapped must be a game menu option record.")            
+                        BaseWrapper.__init__(self,_data)
+                
+                def GetId(self):
+                        return self.GetElement(0)
 
-		def GetConditionBlock(self):
-			return OpBlockWrapper(self.GetElement(1))
+                def GetConditionBlock(self):
+                        return OpBlockWrapper(self.GetElement(1))
 
-		def GetText(self):
-			return self.GetElement(2)
+                def GetText(self):
+                        return self.GetElement(2)
 
-		def GetConsequenceBlock(self):
-			return OpBlockWrapper(self.GetElement(3))
+                def GetConsequenceBlock(self):
+                        return OpBlockWrapper(self.GetElement(3))
 
 def FindDialog_i(objlist, partner=None, ststate=None, endstate=None, text=None, conditionblock=None, consequenceblock=None, voiceover=None, start=0, end=None):
-	search_end = end
-	objlist = BaseWrapper(objlist)
-	if( search_end is None or search_end > objlist.GetLength() ):
-		search_end = objlist.GetLength()
-	i_search = start
-	while( i_search < search_end ):
-			dialog = DialogWrapper(objlist.data[i_search])
-			if( (partner is None or partner == dialog.GetPartner())
-				and (ststate is None or ststate == dialog.GetStartState())
-				and (endstate is None or endstate == dialog.GetEndState())
-				and (text is None or text in dialog.GetText()) ##careful, don't need to duplicate text completely
-				and (conditionblock is None or conditionblock == dialog.GetConditionBlock()) 
-				and (consequenceblock is None or consequenceblock == dialog.GetConsequenceBlock()) 
-				and (voiceover is None or voiceover == dialog.GetVoiceOver()) 
-				):
-					return i_search
-			i_search += 1
-	# while
-	return None
-	
+        search_end = end
+        objlist = BaseWrapper(objlist)
+        if( search_end is None or search_end > objlist.GetLength() ):
+                search_end = objlist.GetLength()
+        i_search = start
+        while( i_search < search_end ):
+                        dialog = DialogWrapper(objlist.data[i_search])
+                        if( (partner is None or partner == dialog.GetPartner())
+                                and (ststate is None or ststate == dialog.GetStartState())
+                                and (endstate is None or endstate == dialog.GetEndState())
+                                and (text is None or text in dialog.GetText()) ##careful, don't need to duplicate text completely
+                                and (conditionblock is None or conditionblock == dialog.GetConditionBlock()) 
+                                and (consequenceblock is None or consequenceblock == dialog.GetConsequenceBlock()) 
+                                and (voiceover is None or voiceover == dialog.GetVoiceOver()) 
+                                ):
+                                        return i_search
+                        i_search += 1
+        # while
+        return None
+        
 def FindDialog(objlist, partner=None, ststate=None, endstate=None, text=None, conditionblock=None, consequenceblock=None, voiceover=None, start=0, end=None):
-	search_end = end
-	objlist = BaseWrapper(objlist)
-	if( search_end is None or search_end > objlist.GetLength() ):
-		search_end = objlist.GetLength()
-	i_search = start
-	while( i_search < search_end ):
-			dialog = DialogWrapper(objlist.data[i_search])
-			if( (partner is None or partner == dialog.GetPartner())
-				and (ststate is None or ststate == dialog.GetStartState())
-				and (endstate is None or endstate == dialog.GetEndState())
-				and (text is None or text in dialog.GetText()) ##careful, don't need to duplicate text completely
-				and (conditionblock is None or conditionblock == dialog.GetConditionBlock()) 
-				and (consequenceblock is None or consequenceblock == dialog.GetConsequenceBlock()) 
-				and (voiceover is None or voiceover == dialog.GetVoiceOver()) 
-				):
-					return dialog
-			i_search += 1
-	# while
-	return None
+        search_end = end
+        objlist = BaseWrapper(objlist)
+        if( search_end is None or search_end > objlist.GetLength() ):
+                search_end = objlist.GetLength()
+        i_search = start
+        while( i_search < search_end ):
+                        dialog = DialogWrapper(objlist.data[i_search])
+                        if( (partner is None or partner == dialog.GetPartner())
+                                and (ststate is None or ststate == dialog.GetStartState())
+                                and (endstate is None or endstate == dialog.GetEndState())
+                                and (text is None or text in dialog.GetText()) ##careful, don't need to duplicate text completely
+                                and (conditionblock is None or conditionblock == dialog.GetConditionBlock()) 
+                                and (consequenceblock is None or consequenceblock == dialog.GetConsequenceBlock()) 
+                                and (voiceover is None or voiceover == dialog.GetVoiceOver()) 
+                                ):
+                                        return dialog
+                        i_search += 1
+        # while
+        return None

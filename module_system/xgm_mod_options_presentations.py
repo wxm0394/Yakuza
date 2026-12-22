@@ -190,7 +190,7 @@ def generate_presentation_load_script(_mod_options = mod_options):
             # Create label
             labeltext = aModOption.GetTextLabel()
 	
-            if  (not labeltext is None) and ( labeltext <> ""):	
+            if  (not labeltext is None) and ( labeltext != ""):	
                 textflags = tf_vertical_align_center | aModOption.GetTextLabelFlags()                
                 opblock.Append([
                     (position_set_x, pos1, xgm_mod_options_property_label_posx),
@@ -470,7 +470,7 @@ def generate_presentations():
 
     except:
         import sys
-        print "Injecton failed:", sys.exc_info()[1]
+        print("Injecton failed:", sys.exc_info()[1])
         raise
 
 ##############################    

@@ -544,7 +544,7 @@ class ModOptionWrapper(BaseWrapper):
 
     def __init__(self, _data):
         # verify _data
-        if( not isinstance(_data,TupleType) or (len(_data)<2)):
+        if( not isinstance(_data,tuple) or (len(_data)<2)):
             raise ValueError("ItemSetWrapper: Wrapped must be a tuple.")
         BaseWrapper.__init__(self,_data)
 

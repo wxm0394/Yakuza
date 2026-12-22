@@ -7,8 +7,8 @@ def find_animation(objlist, animation_id):
     return list_find_first_match_i(objlist, animation_id);
 
 def add_anim(objlist, animation, dummy_anim):
-	to_replace = list_find_first_containing_i(objlist, dummy_anim)
-	objlist[to_replace] = animation
+        to_replace = list_find_first_containing_i(objlist, dummy_anim)
+        objlist[to_replace] = animation
 
 def add_animations(orig_animations, add_animations, horse = False, check_duplicates = False):
   if( not horse ):
@@ -16,8 +16,8 @@ def add_animations(orig_animations, add_animations, horse = False, check_duplica
   else:
     dummy_anim = "unused_horse_anim_"
   if( not check_duplicates ):
-	for i in range(len(add_animations)):
-		add_anim(orig_animations, add_animations[i], dummy_anim) # Use this only if there are no replacements (i.e. no duplicated item names)
+        for i in range(len(add_animations)):
+                add_anim(orig_animations, add_animations[i], dummy_anim) # Use this only if there are no replacements (i.e. no duplicated item names)
   else:
     # Use the following loop to replace existing entries with same id
     for i in range(len(add_animations)):

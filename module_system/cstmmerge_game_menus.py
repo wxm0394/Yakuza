@@ -262,7 +262,7 @@ def modmerge(var_set):
 	# Change the text in the "why you left" menu and resulting options to better reflect coming as a king rather than an adventurer
 	menus["start_character_4"].text = "{s12}^^But soon everything changed and you were on your way to a strange land to claim your title of {reg3?Queen:King}. What made you take this decision was..."
 	menus["start_character_4"].operations.append((assign, reg3, "$character_gender"))
-	for option_id, option_text in new_starting_option_texts.iteritems():
+	for option_id, option_text in new_starting_option_texts.items():
 		try:
 			menus["start_character_4"].options[option_id].consequences.extend([
 				(try_begin),
@@ -272,7 +272,7 @@ def modmerge(var_set):
 				(try_end),
 			])
 		except KeyError:
-			print "Could not find reason for setting out as adventurer option: %s. Discarding text." % (option_id)
+			print("Could not find reason for setting out as adventurer option: %s. Discarding text." % (option_id))
 	
 	del orig_menus[:]
 	for menu_id in menus:

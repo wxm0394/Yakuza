@@ -360,7 +360,7 @@ def modmerge_game_menus(orig_game_menus, check_duplicates = True):
 		codeblock.Append(c3_redirect)
 	except:
 		import sys
-		print "Kings Choice Injecton failed:", sys.exc_info()[1]
+		print("Kings Choice Injecton failed:", sys.exc_info()[1])
 		raise
 		
 	if( not check_duplicates ):

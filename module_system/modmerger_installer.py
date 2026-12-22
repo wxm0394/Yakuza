@@ -63,7 +63,7 @@ def line_parse_modmerger_data(line):
 
 def modmerger_data_to_string(data):
     line=""
-    for k in data.keys():
+    for k in list(data.keys()):
         line += " %s=%s"%(k,str(data[k]))
 	
     return line
@@ -195,7 +195,7 @@ def generate_branding201(component_name):
             varstr=""
             for var_i in mod_components3[component_name]:
                 varstr+="\"%s\":%s," % (var_i,var_i)
-            if varstr <> "":	 
+            if varstr != "":	 
                 lines.append("try:")
                 lines.append("    component_name = \"%s\"" % component_name)
                 lines.append("    var_set = { %s }" % varstr)
@@ -337,9 +337,9 @@ def install_modmerger():
     from util_common import logger
     for comp_name in mod_components:    
         if( brand_component_source_file(comp_name) ):
-            print "Successfully branded: module_%s.py" % comp_name
+            print("Successfully branded: module_%s.py" % comp_name)
         else:
-            print "Branding not required: module_%s.py" % comp_name
+            print("Branding not required: module_%s.py" % comp_name)
         
 	
 # remove brands from all module files
@@ -347,9 +347,9 @@ def uninstall_modmerger():
     from util_common import logger
     for comp_name in mod_components:    
         if( unbrand_component_source_file(comp_name) ):
-            print "Branding successfully removed from: module_%s.py" % comp_name
+            print("Branding successfully removed from: module_%s.py" % comp_name)
         else:
-            print "No proper branding detected: module_%s.py" % comp_name
+            print("No proper branding detected: module_%s.py" % comp_name)
      
     
 def remove_backup_files():    
@@ -358,7 +358,7 @@ def remove_backup_files():
     
     for f in dirList:
         if f[-4:] == ".bak":
-            print "Deleting: %s" % f
+            print("Deleting: %s" % f)
             os.remove(f)
 	
  
@@ -370,23 +370,23 @@ def confirm(prompt):
     legal_replies = set(["y","n"])
     reply = ""
     while not reply in legal_replies:
-        reply = raw_input("%s (y/n) >" % prompt).lower()
+        reply = input("%s (y/n) >" % prompt).lower()
         
     return reply
 
 def print_main_menu():
-    print "------------------------------------------------------------"
-    print "Mount and Blade"
-    print "ModMerger framework version %.2f:" %(modmerger_version/100.0)
-    print "by sphere"
-    print "for Mount and Blade Module System"
-    print "------------------------------------------------------------"
-    print "1) Installs ModMerger in the current directory"
-    print "2) Uninstalls ModMerger from the current directory"
-    print "3) Delete all backup files (*.bak) in the current directory"
-    print "4) Meditate..."    
-    print "5) About this installer"
-    print "0) Exit"     
+    print("------------------------------------------------------------")
+    print("Mount and Blade")
+    print("ModMerger framework version %.2f:" %(modmerger_version/100.0))
+    print("by sphere")
+    print("for Mount and Blade Module System")
+    print("------------------------------------------------------------")
+    print("1) Installs ModMerger in the current directory")
+    print("2) Uninstalls ModMerger from the current directory")
+    print("3) Delete all backup files (*.bak) in the current directory")
+    print("4) Meditate...")    
+    print("5) About this installer")
+    print("0) Exit")     
 
 def main_menu():
     import os
@@ -394,10 +394,10 @@ def main_menu():
     legal_replies = set(["0","1","2","3","4","5","9"])
     reply=""    
     print_main_menu()
-    while reply <> "0":
+    while reply != "0":
         reply=""    
         while not reply in legal_replies:
-            reply = raw_input("Make a choice (9 to display menu again) >").lower()
+            reply = input("Make a choice (9 to display menu again) >").lower()
         #if reply == "9": print_main_menu()
         if reply =="1" and confirm("Are you sure you want to install ModMerger framework?") == "y":
             install_modmerger()
@@ -406,11 +406,11 @@ def main_menu():
         elif reply == "3" and confirm("Are you sure you want to delete all files with extension .bak in this directory?") == "y":
             remove_backup_files()          
         elif reply == "4":
-            print
+            print()
             import this
-            print
+            print()
         elif reply == "5":
-            print "\nsphere: I haven't made this kind of 'menu' since the days when I thought basica was a powerful language...\n"
+            print("\nsphere: I haven't made this kind of 'menu' since the days when I thought basica was a powerful language...\n")
         elif reply == "9":
             print_main_menu()
            

@@ -119,7 +119,7 @@ def modmerge(var_set):
 		index = [i for i, dialog in enumerate(orig_dialogs) if dialog[1] == "dplmc_constable_recruits_and_training" and dialog[4] == "dplmc_constable_pretalk"][0]
 		orig_dialogs[index:index] = dplmc_customise_dialogs
 	except IndexError:
-		print "Diplomacy Constable recruits and training dialog not found, giving customise tree dialog to Minister"
+		print("Diplomacy Constable recruits and training dialog not found, giving customise tree dialog to Minister")
 		try:
 			index = [i for i, dialog in enumerate(orig_dialogs) if dialog[1] == "minister_talk" and dialog[4] == "close_window"][0]
 			orig_dialogs[index:index] = default_customise_dialogs

@@ -2711,7 +2711,7 @@ try:
         try:
             logger.info("Importing constants from mod \"%s\"..."%(mod_name))
             code = "from %s_constants import *" % mod_name
-            exec code
+            exec(code)
         except ImportError:
             errstring = "Component \"%s\" not found for mod \"%s\"." % (modcomp_name, mod_name)
             logger.debug(errstring)

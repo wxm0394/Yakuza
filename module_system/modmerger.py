@@ -60,6 +60,30 @@ except NameError:
     
 from modmerger_header import *
 
+_YAKUZA_SYSTEM_PACKAGES = (
+    "systems.economy",
+    "systems.world",
+    "systems.story",
+    "systems.faction",
+    "systems.localization",
+)
+
+def _import_mod_module(src_module_name, globs, locs, fromlist):
+    try:
+        return __import__(src_module_name, globs, locs, fromlist, 0)
+    except ImportError as orig_err:
+        if getattr(orig_err, "name", None) not in (None, src_module_name):
+            raise
+        for pkg in _YAKUZA_SYSTEM_PACKAGES:
+            full_name = "%s.%s" % (pkg, src_module_name)
+            try:
+                return __import__(full_name, globs, locs, fromlist, 0)
+            except ImportError as sub_err:
+                if getattr(sub_err, "name", None) not in (None, full_name, pkg, "systems"):
+                    raise
+        raise orig_err
+
+
 
 
 
@@ -68,7 +92,7 @@ def mod_is_active(modname):
     try:
         mods_active.index(modname)
         return True
-    except ValueError, IndexError:
+    except ValueError as IndexError:
         return False
         
 
@@ -92,7 +116,7 @@ def modmerge_( modcomp_name, orig_objects ):
         if(mod_is_active(x)):
             try:
                 mergefn_name = "modmerge_%s"%(modcomp_name)
-                _temp = __import__( "%s_%s"%(x,modcomp_name) , globals(), locals(), [mergefn_name],-1)
+                _temp = _import_mod_module("%s_%s"%(x,modcomp_name), globals(), locals(), [mergefn_name])
                 logger.info("Merging objects \"%s\" from mod \"%s\"..."%(modcomp_name,x))
                 _temp.__dict__[mergefn_name](orig_objects)
             except ImportError:
@@ -122,7 +146,7 @@ def modmerge_items(mod_name, var_dict):
         errstring = "Expected variable \"%s\" not found in module \"%s\" for mod \"%s\"." % (var_name, src_module_name, mod_name)
         raise KeyError(errstring)    
     try:
-        _temp = __import__( src_module_name , globals(), locals(), vars_to_import,-1)
+        _temp = _import_mod_module(src_module_name, globals(), locals(), vars_to_import)
         item_end = orig_items.pop() # temporary remove item_end
         num_appended, num_replaced, num_ignored = add_objects(orig_items, _temp.items)
         orig_items.append(item_end) # push back item_end
@@ -155,7 +179,7 @@ def modmerge_generic(mod_name, var_dict, modcomp_name, src_module_name, var_name
         raise KeyError(errstring)
     
     try:
-        _temp = __import__( src_module_name , globals(), locals(), vars_to_import,-1)
+        _temp = _import_mod_module(src_module_name, globals(), locals(), vars_to_import)
         num_appended, num_replaced, num_ignored = add_objects(orig_objects, _temp.__dict__[var_name])
         logger.info("Merged \"%s\" from %s: appended=%d, replaced=%d, ignored=%d" % (var_name, src_module_name, num_appended, num_replaced, num_ignored))
         return True
@@ -185,7 +209,7 @@ def modmerge_generic2(mod_name, var_dict, modcomp_name, src_module_name, var_nam
         raise KeyError(errstring)
     
     try:
-        _temp = __import__( src_module_name , globals(), locals(), vars_to_import,-1)
+        _temp = _import_mod_module(src_module_name, globals(), locals(), vars_to_import)
         num_appended, num_replaced, num_ignored = add_objects(orig_objects, _temp.__dict__[var_name], ADDMODE_APPEND)
         logger.info("Merged \"%s\" from %s: appended=%d, replaced=%d, ignored=%d" % (var_name, src_module_name, num_appended, num_replaced, num_ignored))
         return True
@@ -234,7 +258,7 @@ def modmerge__( modcomp_name, var_dict ):
             # 1) try to get localized modmerge() from target module
             try:
                 mergefn_name = "modmerge"
-                _temp = __import__( src_module_name ,{} , {}, [mergefn_name],-1)
+                _temp = _import_mod_module(src_module_name, {}, {}, [mergefn_name])
                 logger.info("Merging objects \"%s\" from mod \"%s\"..."%(modcomp_name,x))
                 _temp.__dict__[mergefn_name](var_dict)
                 done = True

@@ -52,87 +52,87 @@ from header_troops import *
 # 7) Voice-over (string): sound filename for the voice over. Leave here empty for no voice over
 ####################################################################################################################
 
-dialogs	= [   
+dialogs = [   
     ##### QUEST : FLORIS_ACTIVE_TOURNAMENT : BEGIN #####
-	# [anyone,"start",
-		# [
-			# #(eq, "$g_talk_troop", "trp_custom_messenger"),
-			# (eq, "$g_quest_attempt", "qst_floris_active_tournament"),
-			# (neg|check_quest_active, "qst_floris_active_tournament"),
-			# (quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
-			# (str_store_troop_name, s21, ":troop_no"),
-		# ], "Pardon, m'{Lord/Lady}, but I've been sent by {s21} to deliver this message to you.", "qp1_messenger_1", []],
-		
+        # [anyone,"start",
+                # [
+                        # #(eq, "$g_talk_troop", "trp_custom_messenger"),
+                        # (eq, "$g_quest_attempt", "qst_floris_active_tournament"),
+                        # (neg|check_quest_active, "qst_floris_active_tournament"),
+                        # (quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
+                        # (str_store_troop_name, s21, ":troop_no"),
+                # ], "Pardon, m'{Lord/Lady}, but I've been sent by {s21} to deliver this message to you.", "qp1_messenger_1", []],
+                
     # [anyone|plyr,"qp1_messenger_1", [], "I see.  Let's see what this is about.", "qp1_messenger_2", []],
-	
-	# [anyone|plyr,"qp1_messenger_2", 
-		# [
-			# (quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
-			# (str_store_troop_name, s21, ":troop_no"),
-		# ], "Seems we have an engagement awaiting us in {s21}.", "close_window",
-		# [
-			# # Begin Quest
-			# (change_screen_map),
-		# ]],
-	##### QUEST : FLORIS_ACTIVE_TOURNAMENT : END #####
-	
+        
+        # [anyone|plyr,"qp1_messenger_2", 
+                # [
+                        # (quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
+                        # (str_store_troop_name, s21, ":troop_no"),
+                # ], "Seems we have an engagement awaiting us in {s21}.", "close_window",
+                # [
+                        # # Begin Quest
+                        # (change_screen_map),
+                # ]],
+        ##### QUEST : FLORIS_ACTIVE_TOURNAMENT : END #####
+        
 ]
 
 
-lord_talk_addon	= [   
-	##### QUEST : FLORIS_ACTIVE_TOURNAMENT : BEGIN #####
+lord_talk_addon = [   
+        ##### QUEST : FLORIS_ACTIVE_TOURNAMENT : BEGIN #####
     [anyone,"lord_start",
-		[
-			(check_quest_active, "qst_floris_active_tournament"),
-			(quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
-			(eq, "$g_talk_troop", ":troop_no"),
-			(quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_message_received),
-			(quest_set_slot, "qst_floris_active_tournament", slot_quest_current_state, 0),
-			(str_store_troop_name, s21, ":troop_no"),
-		], "I see you received my invitation to our games.  It is good to have you among us.", "lord_talk", []],
-		
+                [
+                        (check_quest_active, "qst_floris_active_tournament"),
+                        (quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
+                        (eq, "$g_talk_troop", ":troop_no"),
+                        (quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_message_received),
+                        (quest_set_slot, "qst_floris_active_tournament", slot_quest_current_state, 0),
+                        (str_store_troop_name, s21, ":troop_no"),
+                ], "I see you received my invitation to our games.  It is good to have you among us.", "lord_talk", []],
+                
     [anyone,"lord_start",
-		[
-			(neg|check_quest_active, "qst_floris_active_tournament"),
-			(quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
-			(eq, "$g_talk_troop", ":troop_no"),
-			(quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_refused_invitation),
-			(quest_set_slot, "qst_floris_active_tournament", slot_quest_current_state, 0),
-			(str_store_troop_name, s21, ":troop_no"),
-		], "So there you are.  It is a shame you couldn't make it out this way for the games.  I would have enjoyed a chance to cross swords with you.", "lord_talk", 
-		[
-			(try_begin),
-				(ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_HIGH),
-				(quest_get_slot, ":town_lord", "qst_floris_active_tournament", slot_quest_giver_troop),
-				(call_script, "script_troop_change_relation_with_troop", "trp_player", ":town_lord", -1),
-			(try_end),
-		]],
-		
+                [
+                        (neg|check_quest_active, "qst_floris_active_tournament"),
+                        (quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
+                        (eq, "$g_talk_troop", ":troop_no"),
+                        (quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_refused_invitation),
+                        (quest_set_slot, "qst_floris_active_tournament", slot_quest_current_state, 0),
+                        (str_store_troop_name, s21, ":troop_no"),
+                ], "So there you are.  It is a shame you couldn't make it out this way for the games.  I would have enjoyed a chance to cross swords with you.", "lord_talk", 
+                [
+                        (try_begin),
+                                (ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_HIGH),
+                                (quest_get_slot, ":town_lord", "qst_floris_active_tournament", slot_quest_giver_troop),
+                                (call_script, "script_troop_change_relation_with_troop", "trp_player", ":town_lord", -1),
+                        (try_end),
+                ]],
+                
     [anyone,"lord_start",
-		[
-			(check_quest_active, "qst_floris_active_tournament"),
-			(quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
-			(eq, "$g_talk_troop", ":troop_no"),
-			(quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_participated_in_tournament),
-			(quest_set_slot, "qst_floris_active_tournament", slot_quest_current_state, 0),
-			(str_store_troop_name, s21, ":troop_no"),
-		], "It was an honor to have you among the participants for our games.", "lord_talk", 
-		[
-			(assign, ":relation_change", 0),
-			(try_begin),
-				(quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_message_received), # If you weren't invited then no one should care if you don't attend.
-				(ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_LOW),
-				(val_add, ":relation_change", 1),
-				(ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_MEDIUM),
-				(val_add, ":relation_change", 1),
-				(ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_HIGH),
-				(val_add, ":relation_change", 1),
-			(try_end),
-			(quest_get_slot, ":town_lord", "qst_floris_active_tournament", slot_quest_giver_troop),
-			(call_script, "script_troop_change_relation_with_troop", "trp_player", ":town_lord", ":relation_change"),
-			(complete_quest, "qst_floris_active_tournament"),
-		]],
-	##### QUEST : FLORIS_ACTIVE_TOURNAMENT : END #####
+                [
+                        (check_quest_active, "qst_floris_active_tournament"),
+                        (quest_get_slot, ":troop_no", "qst_floris_active_tournament", slot_quest_giver_troop),
+                        (eq, "$g_talk_troop", ":troop_no"),
+                        (quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_participated_in_tournament),
+                        (quest_set_slot, "qst_floris_active_tournament", slot_quest_current_state, 0),
+                        (str_store_troop_name, s21, ":troop_no"),
+                ], "It was an honor to have you among the participants for our games.", "lord_talk", 
+                [
+                        (assign, ":relation_change", 0),
+                        (try_begin),
+                                (quest_slot_eq, "qst_floris_active_tournament", slot_quest_current_state, qp1_tournament_message_received), # If you weren't invited then no one should care if you don't attend.
+                                (ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_LOW),
+                                (val_add, ":relation_change", 1),
+                                (ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_MEDIUM),
+                                (val_add, ":relation_change", 1),
+                                (ge, "$tpe_quest_reactions", TPE_QUEST_REACTIONS_HIGH),
+                                (val_add, ":relation_change", 1),
+                        (try_end),
+                        (quest_get_slot, ":town_lord", "qst_floris_active_tournament", slot_quest_giver_troop),
+                        (call_script, "script_troop_change_relation_with_troop", "trp_player", ":town_lord", ":relation_change"),
+                        (complete_quest, "qst_floris_active_tournament"),
+                ]],
+        ##### QUEST : FLORIS_ACTIVE_TOURNAMENT : END #####
 ]
 
 from util_common import *
@@ -141,12 +141,12 @@ from util_wrappers import *
 # Used by modmerger framework version >= 200 to merge stuff
 def modmerge(var_set):
     try:
-		var_name_1 = "dialogs"
-		orig_dialogs = var_set[var_name_1]
-		orig_dialogs.extend(dialogs)
-		pos = FindDialog_i(orig_dialogs, anyone,"lord_start")
-		OpBlockWrapper(orig_dialogs).InsertBefore(pos, lord_talk_addon)
-		##ORIG_DIALOGS is a list, can use OpBlockWrapper and other list operations.
+                var_name_1 = "dialogs"
+                orig_dialogs = var_set[var_name_1]
+                orig_dialogs.extend(dialogs)
+                pos = FindDialog_i(orig_dialogs, anyone,"lord_start")
+                OpBlockWrapper(orig_dialogs).InsertBefore(pos, lord_talk_addon)
+                ##ORIG_DIALOGS is a list, can use OpBlockWrapper and other list operations.
     except KeyError:
         errstring = "Variable set does not contain expected variable: \"%s\"." % var_name_1
         raise ValueError(errstring)

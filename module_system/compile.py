@@ -1,8 +1,9 @@
+import re
 WRECK_VERSION = '1.0.0'
 
 import sys
-if (sys.version_info[0] != 2) or (sys.version_info[1] < 6):
-	exit("\nYou're running Python version {0}.{1}.{2}.\nW.R.E.C.K. requires Python version 2.6.x or 2.7.x to run!\n".format(*sys.version_info[0:3]))
+if sys.version_info[0] < 3:
+	exit("\nYou're running Python version {0}.{1}.{2}.\nW.R.E.C.K. requires Python 3.8+ to run!\n".format(*sys.version_info[0:3]))
 sys.dont_write_bytecode = True
 
 from time import time as gettime
@@ -32,10 +33,10 @@ export_filename = '%s.txt' # How to name export files (only used for some debugg
 WRECK.time_started = gettime()
 
 
-print
-print '{2}*** Warband Refined & Enhanced Compiler Kit (W.R.E.C.K.) version {version!s} ***{0}'.format(*COLORAMA, version = WRECK_VERSION)
-print 'Please report errors, problems and suggestions at {5}http://lav.lomskih.net/wreck/{0}'.format(*COLORAMA)
-print
+print()
+print('{2}*** Warband Refined & Enhanced Compiler Kit (W.R.E.C.K.) version {version!s} ***{0}'.format(*COLORAMA, version = WRECK_VERSION))
+print('Please report errors, problems and suggestions at {5}http://lav.lomskih.net/wreck/{0}'.format(*COLORAMA))
+print()
 
 try:
 
@@ -44,7 +45,7 @@ try:
 # +
 # |
 
-	print 'Loading module...',
+	print('Loading module...', end=' ')
 
 	try:
 
@@ -135,15 +136,15 @@ try:
 		from module_dialogs import *
 		WRECK.current_module = None
 
-	except Exception, e:
-		print '{1}FAILED.\nMODULE `{module!s}` ERROR:\n{error!s}{0}'.format(*COLORAMA, module = WRECK.current_module, error = (e.formatted() if isinstance(e, MSException) else formatted_exception()))
-		if isinstance(e, TypeError) and (('object is not callable' in e.message) or ('indices must be integers' in e.message)):
+	except Exception as e:
+		print('{1}FAILED.\nMODULE `{module!s}` ERROR:\n{error!s}{0}'.format(*COLORAMA, module = WRECK.current_module, error = (e.formatted() if isinstance(e, MSException) else formatted_exception())))
+		if isinstance(e, TypeError) and (('object is not callable' in str(e)) or ('indices must be integers' in str(e))):
 			exc_type, exc_value, exc_traceback = sys.exc_info()
 			error_info = extract_tb(exc_traceback)[-1]
-			print '{6}  Compiler hint: this error is typically caused by a missing comma.\n  Please check that tuples are followed by commas in `{path!s}` above line {line}:\n\n    {5}{code!s}{0}'.format(*COLORAMA, path = path_split(error_info[0])[1], line = error_info[1], code = error_info[3])
+			print('{6}  Compiler hint: this error is typically caused by a missing comma.\n  Please check that tuples are followed by commas in `{path!s}` above line {line}:\n\n    {5}{code!s}{0}'.format(*COLORAMA, path = path_split(error_info[0])[1], line = error_info[1], code = error_info[3]))
 		WRECK.time_loaded = gettime()
 		raise MSException()
-	print '{2}DONE.{0}'.format(*COLORAMA)
+	print('{2}DONE.{0}'.format(*COLORAMA))
 	WRECK.time_loaded = gettime()
 
 # |
@@ -154,12 +155,12 @@ try:
 # +
 # |
 
-	print 'Loading plugins...',
+	print('Loading plugins...', end=' ')
 
 	try:
 		# Check plugin requirements
 		prereq_errors = []
-		for plugin, required_by in WRECK.requirements.iteritems():
+		for plugin, required_by in WRECK.requirements.items():
 			if plugin not in WRECK.plugins:
 				prereq_errors.append('Plugin %s not imported but required by %s.' % (plugin, ', '.join(required_by)))
 		if prereq_errors:
@@ -167,19 +168,19 @@ try:
 		# Process data injections
 		glob = get_globals()
 		for plugin in WRECK.plugins:
-			for parser in parsers.iterkeys():
+			for parser in parsers.keys():
 				if hasattr(glob[plugin], parser):
 					glob[parser].extend(getattr(glob[plugin], parser))
 			injections = getattr(glob[plugin], 'injection', None)
 			if injections:
-				for inj_name, inj_elements in injections.iteritems():
+				for inj_name, inj_elements in injections.items():
 					WRECK.injections.setdefault(inj_name, []).extend(inj_elements)
 					#WRECK.warnings.append('Injection: %d elements for `%s` in `%s`' % (len(inj_elements), inj_name, plugin))
-	except Exception, e:
-		print '{1}FAILED.\nPLUGIN `{module!s}` ERROR:\n{error!s}{0}'.format(*COLORAMA, module = plugin, error = (e.formatted() if isinstance(e, MSException) else formatted_exception()))
+	except Exception as e:
+		print('{1}FAILED.\nPLUGIN `{module!s}` ERROR:\n{error!s}{0}'.format(*COLORAMA, module = plugin, error = (e.formatted() if isinstance(e, MSException) else formatted_exception())))
 		WRECK.time_plugins = gettime()
 		raise MSException()
-	print '{2}DONE.{0}'.format(*COLORAMA)
+	print('{2}DONE.{0}'.format(*COLORAMA))
 	WRECK.time_plugins = gettime()
 
 # |
@@ -190,18 +191,18 @@ try:
 # +
 # |
 
-	print 'Checking module syntax...',
+	print('Checking module syntax...', end=' ')
 
 	try:
-		for entity_name, entity_def in parsers.iteritems():
+		for entity_name, entity_def in parsers.items():
 			WRECK.current_module = entity_name
 			get_globals()[entity_name] = check_syntax(get_globals()[entity_name], [entity_def['parser']], entity_def.get('uid', 0))
 		WRECK.current_module = None
-	except Exception, e:
-		print '{1}FAILED.\nMODULE `{module!s}` ERROR:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, error = (e.formatted() if isinstance(e, MSException) else formatted_exception()))
+	except Exception as e:
+		print('{1}FAILED.\nMODULE `{module!s}` ERROR:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, error = (e.formatted() if isinstance(e, MSException) else formatted_exception())))
 		WRECK.time_syntax = gettime()
 		raise MSException()
-	print '{2}DONE.{0}'.format(*COLORAMA)
+	print('{2}DONE.{0}'.format(*COLORAMA))
 	WRECK.time_syntax = gettime()
 
 	WRECK.anim[7] = animations
@@ -237,7 +238,7 @@ try:
 # +
 # |
 
-	print 'Allocating identifiers...',
+	print('Allocating identifiers...', end=' ')
 
 	try:
 		allocate_global_variables()
@@ -268,15 +269,15 @@ try:
 		calculate_identifiers(troops, trp)
 		undefined = undefined_identifiers()
 		if undefined: raise MSException('undeclared identifiers found in module source:\n * %s' % ('\n * '.join(['%s (referenced by \'%s\')' % (name, '\', \''.join(refs)) for name, refs in undefined])))
-	except Exception, e:
-		print '{1}FAILED.'.format(*COLORAMA)
+	except Exception as e:
+		print('{1}FAILED.'.format(*COLORAMA))
 		if isinstance(e, MSException):
-			print 'MODULE ERROR:\n{error!s}{0}'.format(*COLORAMA, error = e.formatted())
+			print('MODULE ERROR:\n{error!s}{0}'.format(*COLORAMA, error = e.formatted()))
 		else:
-			print 'COMPILER INTERNAL ERROR:\n{error!s}{0}'.format(*COLORAMA, error = formatted_exception())
+			print('COMPILER INTERNAL ERROR:\n{error!s}{0}'.format(*COLORAMA, error = formatted_exception()))
 		WRECK.time_identifiers = gettime()
 		raise MSException()
-	print '{2}DONE.{0}'.format(*COLORAMA)
+	print('{2}DONE.{0}'.format(*COLORAMA))
 	WRECK.time_identifiers = gettime()
 
 # |
@@ -287,7 +288,7 @@ try:
 # +
 # |
 
-	print 'Compiling module...',
+	print('Compiling module...', end=' ')
 
 	try:
 		stage = 0
@@ -299,38 +300,38 @@ try:
 			processor = getattr(glob[plugin], 'preprocess_entities', None)
 			if processor:
 				try: processor(glob)
-				except Exception, e: raise MSException('Error in %r pre-processor script.' % plugin, formatted_exception())
+				except Exception as e: raise MSException('Error in %r pre-processor script.' % plugin, formatted_exception())
 		# Compiling...
 		stage = 2
-		for entity_name, entity_def in parsers.iteritems():
+		for entity_name, entity_def in parsers.items():
 			stage = 3
 			entities = get_globals()[entity_name]
 			stage = 4
-			for index in xrange(len(entities)):
+			for index in range(len(entities)):
 				entities[index] = entity_def['processor'](entities[index], index)
 			stage = 5
 			setattr(WRECK, entity_name, entity_def['aggregator'](entities))
 		# Post-processing (plugins are NOT allowed to do anything here as we are dealing with already compiled code)
 		stage = 6
 		postprocess_entities()
-	except Exception, e:
-		print '{1}FAILED.'.format(*COLORAMA)
+	except Exception as e:
+		print('{1}FAILED.'.format(*COLORAMA))
 		if isinstance(e, MSException):
 			if stage == 0:
-				print 'COMPILER PREPROCESSOR ERROR:\n{error!s}{0}'.format(*COLORAMA, error = e.formatted())
+				print('COMPILER PREPROCESSOR ERROR:\n{error!s}{0}'.format(*COLORAMA, error = e.formatted()))
 			if stage == 1:
-				print 'PLUGIN {module!s} PREPROCESSOR ERROR:\n{error!s}{0}'.format(*COLORAMA, module = plugin, error = e.formatted())
+				print('PLUGIN {module!s} PREPROCESSOR ERROR:\n{error!s}{0}'.format(*COLORAMA, module = plugin, error = e.formatted()))
 			elif stage == 3:
-				print 'MODULE {module!s} ENTITY #{index} COMPILATION ERROR:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, index = index, error = e.formatted())
+				print('MODULE {module!s} ENTITY #{index} COMPILATION ERROR:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, index = index, error = e.formatted()))
 			elif stage == 4:
-				print 'MODULE {module!s} AGGREGATOR ERROR:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, error = e.formatted())
+				print('MODULE {module!s} AGGREGATOR ERROR:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, error = e.formatted()))
 			elif stage == 5:
-				print 'COMPILER POSTPROCESSOR ERROR:\n{error!s}{0}'.format(*COLORAMA, error = e.formatted())
+				print('COMPILER POSTPROCESSOR ERROR:\n{error!s}{0}'.format(*COLORAMA, error = e.formatted()))
 		else:
-			print 'COMPILER INTERNAL ERROR:\n{error!s}{0}'.format(*COLORAMA, error = formatted_exception())
+			print('COMPILER INTERNAL ERROR:\n{error!s}{0}'.format(*COLORAMA, error = formatted_exception()))
 		WRECK.time_compile = gettime()
 		raise MSException()
-	print '{2}DONE.{0}'.format(*COLORAMA)
+	print('{2}DONE.{0}'.format(*COLORAMA))
 	WRECK.time_compile = gettime()
 
 # |
@@ -341,7 +342,7 @@ try:
 # +
 # |
 
-	print 'Exporting module...',
+	print('Exporting module...', end=' ')
 
 	export = {
 		'animations': export_filename % 'actions',
@@ -380,7 +381,7 @@ try:
 	if WRECK.generate_user_hints: export['user_hints'] = 'Languages/en/hints.csv'
 
 	try:
-		for entity_name, filename in export.iteritems():
+		for entity_name, filename in export.items():
 			contents = getattr(WRECK, entity_name)
 			if contents is None:
 				#print 'Module %s has no changes, skipping export.' % entity_name
@@ -389,9 +390,9 @@ try:
 			filename = path_split(filename.replace('\\', '/'))
 			folder = ('%s/%s' % (WRECK.destination, filename[0])) if filename[0] else WRECK.destination
 			if filename[0] and not(path_exists(folder)): makedirs(folder)
-			with open('%s/%s' % (folder, filename[1]), 'w+b') as f: f.write(contents)
-	except Exception, e:
-		print '{1}FAILED.\nCOMPILER INTERNAL ERROR WHILE WRECKING {module!s}:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, error = formatted_exception())
+			with open('%s/%s' % (folder, filename[1]), 'w', encoding='utf-8', newline='\n') as f: f.write(contents)
+	except Exception as e:
+		print('{1}FAILED.\nCOMPILER INTERNAL ERROR WHILE WRECKING {module!s}:\n{error!s}{0}'.format(*COLORAMA, module = entity_name, error = formatted_exception()))
 		WRECK.time_export = gettime()
 		raise MSException()
 
@@ -422,17 +423,17 @@ try:
 			'troops': (WRECK.trp, 'trp_'),
 		}
 		try:
-			for entity_name, (entity, prefix) in export.iteritems():
-				contents = '\n'.join(['%s%s = %d' % (prefix, ref, index) for ref, index in sorted(map(lambda i:(i[0],int(i[1]&0xFFFFFFFF)), entity[0].iteritems()), lambda x,y:cmp(x[1],y[1]))])
-				with open(write_id_files % entity_name, 'w+b') as f:
+			for entity_name, (entity, prefix) in export.items():
+				contents = '\n'.join(['%s%s = %d' % (prefix, re.sub(r'[^0-9A-Za-z_]', '_', ref), index) for ref, index in sorted(((k, int(v & 0xFFFFFFFF)) for k, v in entity[0].items()), key=lambda x: x[1])])
+				with open(write_id_files % entity_name, 'w', encoding='utf-8', newline='\n') as f:
 					f.write(contents)
 					f.write('\n')
-		except Exception, e:
-			print '{1}FAILED.\nCOMPILER INTERNAL ERROR WHILE WRECKING {module!s}:\n{error!s}{0}'.format(*COLORAMA, module = write_id_files % entity_name, error = formatted_exception())
+		except Exception as e:
+			print('{1}FAILED.\nCOMPILER INTERNAL ERROR WHILE WRECKING {module!s}:\n{error!s}{0}'.format(*COLORAMA, module = write_id_files % entity_name, error = formatted_exception()))
 			WRECK.time_export = gettime()
 			raise MSException()
 
-	print '{2}DONE.{0}'.format(*COLORAMA)
+	print('{2}DONE.{0}'.format(*COLORAMA))
 	WRECK.time_export = gettime()
 
 # |
@@ -444,11 +445,11 @@ try:
 except MSException:
 	WRECK.successful = False
 
-print
+print()
 if WRECK.successful:
-	print '{2}COMPILATION SUCCESSFUL.{0}\n'.format(*COLORAMA)
+	print('{2}COMPILATION SUCCESSFUL.{0}\n'.format(*COLORAMA))
 else:
-	print '{1}COMPILATION FAILED.{0}\n'.format(*COLORAMA)
+	print('{1}COMPILATION FAILED.{0}\n'.format(*COLORAMA))
 
 error_reporting_level = 3
 if 'silent' in sys.argv: error_reporting_level = 0
@@ -457,28 +458,28 @@ if ('error' in sys.argv) or ('warnings' in sys.argv): error_reporting_level = 2
 if ('notice' in sys.argv) or ('notices' in sys.argv): error_reporting_level = 3
 
 if WRECK.errors and (error_reporting_level > 0):
-	print 'The following errors were generated during compilation:{1}\n '.format(*COLORAMA),
-	print '\n  '.join(WRECK.errors)
-	print '{0}'.format(*COLORAMA)
+	print('The following errors were generated during compilation:{1}\n '.format(*COLORAMA), end=' ')
+	print('\n  '.join(WRECK.errors))
+	print('{0}'.format(*COLORAMA))
 if WRECK.warnings and (error_reporting_level > 1):
-	print 'The following warnings were generated during compilation:{3}\n '.format(*COLORAMA),
-	print '\n  '.join(WRECK.warnings)
-	print '{0}'.format(*COLORAMA)
+	print('The following warnings were generated during compilation:{3}\n '.format(*COLORAMA), end=' ')
+	print('\n  '.join(WRECK.warnings))
+	print('{0}'.format(*COLORAMA))
 if WRECK.notices and (error_reporting_level > 2):
-	print 'The following notifications were generated during compilation:{6}\n '.format(*COLORAMA),
-	print '\n  '.join(WRECK.notices)
-	print '{0}'.format(*COLORAMA)
+	print('The following notifications were generated during compilation:{6}\n '.format(*COLORAMA), end=' ')
+	print('\n  '.join(WRECK.notices))
+	print('{0}'.format(*COLORAMA))
 if show_performance_data and WRECK.time_loaded:
-	print 'Displaying W.R.E.C.K. performance information.'
-	print 'Use {5}show_performance_data = False{0} directive in {5}module_info.py{0} file to disable.'.format(*COLORAMA)
-	print
-	if WRECK.time_loaded:      print '    %.03f sec spent to load module data.' % (WRECK.time_loaded - WRECK.time_started)
-	if WRECK.time_plugins:     print '    %.03f sec spent to load plugins.' % (WRECK.time_plugins - WRECK.time_loaded)
-	if WRECK.time_syntax:      print '    %.03f sec spent to check module syntax.' % (WRECK.time_syntax - WRECK.time_plugins)
-	if WRECK.time_identifiers: print '    %.03f sec spent to allocate identifiers.' % (WRECK.time_identifiers - WRECK.time_syntax)
-	if WRECK.time_compile:     print '    %.03f sec spent to compile module.' % (WRECK.time_compile - WRECK.time_identifiers)
-	if WRECK.time_export:      print '    %.03f sec spent to export module.' % (WRECK.time_export - WRECK.time_compile)
-	print
-	print '    >>> %.03f sec total time spent. <<<' % (gettime() - WRECK.time_started)
-	print
-if 'wait' in sys.argv: raw_input('Press Enter to finish>')
+	print('Displaying W.R.E.C.K. performance information.')
+	print('Use {5}show_performance_data = False{0} directive in {5}module_info.py{0} file to disable.'.format(*COLORAMA))
+	print()
+	if WRECK.time_loaded:      print('    %.03f sec spent to load module data.' % (WRECK.time_loaded - WRECK.time_started))
+	if WRECK.time_plugins:     print('    %.03f sec spent to load plugins.' % (WRECK.time_plugins - WRECK.time_loaded))
+	if WRECK.time_syntax:      print('    %.03f sec spent to check module syntax.' % (WRECK.time_syntax - WRECK.time_plugins))
+	if WRECK.time_identifiers: print('    %.03f sec spent to allocate identifiers.' % (WRECK.time_identifiers - WRECK.time_syntax))
+	if WRECK.time_compile:     print('    %.03f sec spent to compile module.' % (WRECK.time_compile - WRECK.time_identifiers))
+	if WRECK.time_export:      print('    %.03f sec spent to export module.' % (WRECK.time_export - WRECK.time_compile))
+	print()
+	print('    >>> %.03f sec total time spent. <<<' % (gettime() - WRECK.time_started))
+	print()
+if 'wait' in sys.argv: input('Press Enter to finish>')

@@ -30,7 +30,7 @@ def process_script_directives( orig_scripts, directives ):
     from util_wrappers import OpBlockWrapper
     
     directives_end = len(directives)
-	
+        
     i_directives = 0
     skip = False
     while( i_directives < directives_end ):
@@ -65,12 +65,12 @@ def process_script_directives( orig_scripts, directives ):
                     orig_scripts.pop(find_i) # removes script
               elif( directive_code & SD_RENAME ):
                     # cur_script[0] = cur_directive[2] # renames script
-					# tuples are immutable, so have to replace with a new tuple
-					orig_scripts[find_i] = (cur_directive[2], cur_script[1])
+                                        # tuples are immutable, so have to replace with a new tuple
+                                        orig_scripts[find_i] = (cur_directive[2], cur_script[1])
               elif( directive_code & SD_REPLACE_OPBLOCK ):
                     # cur_script[1] = cur_directive[2] # replace op block
-					# tuples are immutable, so have to replace with a new tuple
-					orig_scripts[find_i] = (cur_script[0], cur_directive[2] )
+                                        # tuples are immutable, so have to replace with a new tuple
+                                        orig_scripts[find_i] = (cur_script[0], cur_directive[2] )
               elif( directive_code & SD_OP_BLOCK_INSERT ):
                     search_directives = cur_directive[2]
                     op_block = OpBlockWrapper(orig_scripts[find_i][1])
@@ -108,10 +108,10 @@ def process_script_directives( orig_scripts, directives ):
                       warnings.warn("Error replacing code from: %s" % (cur_directive[1]) )
                                        
               else: # unhandled directive code
-                    print "process_script_directives: unhandled directive code: ", directive_code
+                    print("process_script_directives: unhandled directive code: ", directive_code)
                     warnings.warn("Unhandled script directive code: %d" % (directive_code) )
             else: # directive failed
-              print "process_script_directives: Script not found: ", cur_directive[1]
+              print("process_script_directives: Script not found: ", cur_directive[1])
               warnings.warn( "Script not found: %s" % (cur_directive[1]) )
       i_directives += 1
 # end of process_script_directives
@@ -124,7 +124,7 @@ def add_scripts(orig_scripts, add_scripts, check_duplicates = True):
     addmode = ADDMODE_REPLACE_EXIST
     if  not check_duplicates:
         addmode = ADDMODE_APPEND
-	
+        
     return add_objects(orig_scripts, add_scripts, addmode)
     
     
@@ -149,7 +149,7 @@ def print_script(_scripts, script_id):
     #next_indent=0
     try:
         target = _scripts[find_i]
-        print ">>> start of script", script_id
+        print(">>> start of script", script_id)
         #for x in target[1]:
             #cur_indent = next_indent
             #if x == (try_begin):
@@ -167,10 +167,10 @@ def print_script(_scripts, script_id):
             #print x
             
         print_opblock(target[1])
-        print "<<< end of script", script_id
+        print("<<< end of script", script_id)
 
     except IndexError:
-        print "script \"%s\" not found." % script_id
+        print("script \"%s\" not found." % script_id)
         
         
         
@@ -193,8 +193,8 @@ def print_opblock(opblock):
         else:
             next_indent = cur_indent
 
-        for i in range(cur_indent): print "  ",
-        print x
+        for i in range(cur_indent): print("  ", end=' ')
+        print(x)
 
 
 

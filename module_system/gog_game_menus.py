@@ -4,7 +4,7 @@ from header_common import *
 from header_game_menus import *
 from header_operations import *
 from module_constants import *
-from yakuza_menu_util import inject_town_menu_option
+from core.menu_util import inject_town_menu_option
 
 town_yamikin_option = (
     "town_yamikin",
