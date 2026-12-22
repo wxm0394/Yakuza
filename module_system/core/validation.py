@@ -309,6 +309,45 @@ def _layer4_yakuza_invariants(ms_dir: pathlib.Path, mod_root: pathlib.Path) -> D
             if "from core.shared_constants import" not in t:
                 errors.append(f"{rel} must import nightlife slots from core.shared_constants")
 
+    # 6) Expressway strict ship pathfinding & single connected rt_water topology
+    ini_path = mod_root / "module.ini"
+    if ini_path.is_file():
+        ini_txt = ini_path.read_text(encoding="utf-8", errors="replace")
+        if not re.search(r"^use_strict_pathfinding_for_ships\s*=\s*1\b", ini_txt, re.M):
+            errors.append("module.ini must set `use_strict_pathfinding_for_ships = 1` to keep expressway vehicles off land")
+    map_path = mod_root / "map.txt"
+    if map_path.is_file():
+        import math as _math
+        from collections import deque as _deque
+        mlines = [ln.strip() for ln in map_path.read_text(encoding="utf-8", errors="replace").splitlines() if ln.strip()]
+        nv = int(mlines[0])
+        mverts = [tuple(map(float, mlines[i].split())) for i in range(1, nv + 1)]
+        nf = int(mlines[nv + 1])
+        wcells = set()
+        for i in range(nv + 2, nv + 2 + nf):
+            ps = mlines[i].split()
+            if int(ps[0]) == 0:
+                v0, v1, v2 = int(ps[3]), int(ps[4]), int(ps[5])
+                cx = (mverts[v0][0] + mverts[v1][0] + mverts[v2][0]) / 3.0
+                cy = (mverts[v0][1] + mverts[v1][1] + mverts[v2][1]) / 3.0
+                wcells.add((_math.floor(cx / 4.0) * 4, _math.floor(cy / 4.0) * 4))
+        wvis = set()
+        wcomp_cnt = 0
+        for c in wcells:
+            if c not in wvis:
+                wcomp_cnt += 1
+                q = _deque([c])
+                wvis.add(c)
+                while q:
+                    ux, uy = q.popleft()
+                    for dx, dy in ((4, 0), (-4, 0), (0, 4), (0, -4)):
+                        nb = (ux + dx, uy + dy)
+                        if nb in wcells and nb not in wvis:
+                            wvis.add(nb)
+                            q.append(nb)
+        if wcomp_cnt != 1:
+            errors.append(f"map.txt rt_water has {wcomp_cnt} disconnected components; expected 1 connected expressway network")
+
     return {
         "status": "PASS" if not errors else "FAIL",
         "errors": errors,

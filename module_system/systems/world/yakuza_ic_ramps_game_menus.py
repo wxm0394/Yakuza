@@ -22,7 +22,7 @@ village_ic_enter_option = (
             (map_get_water_position_around_position, pos2, pos1, 18),
             (assign, ":got_water", 1),
         (else_try),
-            (map_get_water_position_around_position, pos2, pos1, 35),
+            (map_get_water_position_around_position, pos2, pos1, 40),
             (assign, ":got_water", 1),
         (try_end),
         (try_begin),

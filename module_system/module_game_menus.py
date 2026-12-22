@@ -3525,7 +3525,7 @@ TOTAL:  {reg5}"),
        ),
 
       ("camp_disembark", [(eq, "$g_player_icon_state", pis_ship),
-        (call_script, "script_osaka_check_near_ic_ramp", "p_main_party", 12),
+        (call_script, "script_osaka_check_near_ic_ramp", "p_main_party", 18),
         (gt, reg0, 0),
       ], "Park vehicle & exit expressway at IC Ramp.",
        [(party_get_position, pos1, "p_main_party"),
