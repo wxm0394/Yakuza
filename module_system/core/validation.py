@@ -369,11 +369,16 @@ def _layer5_localization_and_assets(mod_root: pathlib.Path, build_mode: str) -> 
         ini_path = mod_root / "module.ini"
         res_dir = mod_root / "Resource"
         if ini_path.is_file() and res_dir.is_dir():
-            existing_brfs = set(os.listdir(res_dir))
+            existing_brfs: Set[str] = set()
+            for dirpath, _, filenames in os.walk(res_dir):
+                rel_dir = os.path.relpath(dirpath, res_dir)
+                for fn in filenames:
+                    rel_path = fn if rel_dir == "." else f"{rel_dir}/{fn}"
+                    existing_brfs.add(rel_path.replace("\\", "/"))
             for ln in ini_path.read_text(encoding="utf-8", errors="replace").splitlines():
                 m = re.match(r"^\s*load_mod_resource\s*=\s*(\S+)", ln)
                 if m:
-                    brf_name = m.group(1) + ".brf"
+                    brf_name = m.group(1).replace("\\", "/") + ".brf"
                     brf_checked += 1
                     if brf_name not in existing_brfs:
                         errors.append(f"module.ini load_mod_resource missing Resource/{brf_name} (case-sensitive)")
