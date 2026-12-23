@@ -215,8 +215,8 @@ def _layer3_slot_isolation(ms_dir: pathlib.Path) -> Dict:
             if sname.startswith(("slot_party_", "slot_town_", "slot_center_", "slot_village_")):
                 party_slots_seen.setdefault(sval, set()).add(sname)
 
-    # Check Yakuza-owned party partitions (465..469, 510..519) have no colliding distinct names
-    for part_name in ("yakuza_nightlife_economy", "yakuza_hanshin_ic_ramps"):
+    # Check Yakuza-owned party partitions (465..469, 510..519, 520..569) have no colliding distinct names
+    for part_name in ("yakuza_nightlife_economy", "yakuza_hanshin_ic_ramps", "yakuza_motorpool_vc"):
         lo, hi = PARTY_SLOT_PARTITIONS[part_name]
         for slot_idx in range(lo, hi + 1):
             names = party_slots_seen.get(slot_idx, set())

@@ -54,8 +54,8 @@ skl_shield|機動盾術
 skl_shield_desc|盾へのダメージを1レベルごとに8%%軽減し、構え速度と防御範囲を広げる。（個人スキル）
 skl_weapon_master|武術の心得
 skl_weapon_master_desc|武器熟練度が伸びやすくなり上限を引き上げる。上限：60・100・140・180・220・260・300・340・380・420。（個人スキル）
-skl_reserved_9|予備スキル9
-skl_reserved_9_desc|未使用の予備スキル。
+skl_driving|運転
+skl_driving_desc|阪神高速での車両走行速度と操作性を高める。（パーティースキル）
 skl_reserved_10|予備スキル10
 skl_reserved_10_desc|未使用の予備スキル。
 skl_reserved_11|予備スキル11
