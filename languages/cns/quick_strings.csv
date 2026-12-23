@@ -819,3 +819,11 @@ qstr_OSAKA_1993:_Kurogane_F|【大阪 1993】铁血金融派出了携带十日�
 qstr_ANIKI_KENJI:_No_swea|【健二大哥】小事一桩——当铺里的线人已经帮你调出了一份《铁血金融十日一割账本》备份。
 qstr_OSAKA_1993:_Kurogane_Fi|【大阪 1993】铁血金融派出了第 {reg1}/3 支携带十日一割账本的增援追杀小队！
 qstr_OSAKA_1993:_Kurogane_s_|【大阪 1993】铁血金融的追杀小队在街头屡遭团灭——健二大哥的线人趁乱顺走了十日一割账本并转交给你！进入任意城镇找他交差。
+qstr_Parked_convoy:_{reg1|停靠车队：{reg1} 辆，总载客量 {reg2} 人。
+qstr_Exit_Expressway_at_I|在 IC 匝道下高速
+qstr_{s1}_s_Parked_Convoy|{s1}的停靠车队
+qstr_Parked_convoy_at_IC_|已将车队停靠在 IC 匝道旁并驶离阪神高速。
+qstr_No_IC_Ramp_nearby._A|附近没有 IC 匝道。请靠近任意 IC 匝道后再下高速。
+qstr_Boarded_parked_convo|已登上停靠车队并驶入阪神高速！
+qstr_Too_many_crew_and_pr|部队与俘虏总人数超过车队最大载客量！
+qstr_Abandoned_parked_con|已放弃该停靠车队。

@@ -2,6 +2,7 @@
 from header_common import *
 from header_operations import *
 from module_constants import *
+from core.shared_constants import cmenu_osaka_exit_expressway, IC_RAMP_RIGHT_CLICK_EXIT_RADIUS
 from module_constants import *
 from header_parties import *
 from header_skills import *
@@ -15023,6 +15024,13 @@ scripts = [
        (neq, ":party_no", "p_main_party"),
        (context_menu_add_item, "@Move here", cmenu_move),
      (try_end),
+     (try_begin),
+       (eq, ":party_no", "p_main_party"),
+       (eq, "$g_player_icon_state", pis_ship),
+       (call_script, "script_osaka_check_near_ic_ramp", "p_main_party", IC_RAMP_RIGHT_CLICK_EXIT_RADIUS),
+       (ge, reg0, 0),
+       (context_menu_add_item, "@Exit Expressway at IC Ramp", cmenu_osaka_exit_expressway),
+     (try_end),
 
      (try_begin),
        (is_between, ":party_no", centers_begin, centers_end),
@@ -15106,6 +15114,9 @@ scripts = [
    [(store_script_param, ":party_no", 1),
     (store_script_param, ":button_value", 2),
     (try_begin),
+      (eq, ":button_value", cmenu_osaka_exit_expressway),
+      (call_script, "script_osaka_right_click_exit_expressway"),
+    (else_try),
       (eq, ":button_value", cmenu_notes),
       #SB : unify this under a single constant
       (try_begin),

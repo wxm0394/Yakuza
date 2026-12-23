@@ -14490,30 +14490,28 @@ TOTAL:  {reg5}"),
 
   (
     "ship_reembark",0,
-    "Do you wish to get back into your vehicle and enter the expressway?",
+    "Your convoy is parked here beside the IC Ramp. What would you like to do?",
     "none",
     [],
     [
       ("reembark_yes", [
-        (party_get_position, pos1, "$g_encountered_party"),
-        (map_get_water_position_around_position, pos2, pos1, 15),
-        (get_distance_between_positions_in_meters, ":dist", pos1, pos2),
-        (lt, ":dist", 15),
-        #(neq, "$g_player_icon_state", pis_ship),
-        ], "Yes.",
-       [(party_get_position, pos1, "$g_encountered_party"),
-        (map_get_water_position_around_position, pos2, pos1, 15),
-        (assign, "$g_player_icon_state", pis_ship),
-        (party_set_flags, "p_main_party", pf_is_ship, 1),
-        (party_set_position, "p_main_party", pos2),
-
-        (call_script, "script_osaka_party_transfer_vehicles", "$g_encountered_party", "p_main_party"),
-
-        (assign, "$g_main_ship_party", "$g_encountered_party"),
-        (disable_party, "$g_encountered_party"),
+        (neq, "$g_player_icon_state", pis_ship),
+        ], "Board convoy and enter Hanshin Expressway.",
+       [
+        (call_script, "script_osaka_reembark_parked_convoy", "$g_encountered_party"),
         (change_screen_return),
         ]),
-      ("reembark_no", [], "No.",
+      ("reembark_inspect", [], "Inspect parked convoy status.",
+       [
+        (call_script, "script_osaka_sync_flagship_cache", "$g_encountered_party"),
+        (display_message, "@Parked convoy: {reg1} vehicle(s), total capacity {reg2}.", 0xFFCCEEFF),
+        ]),
+      ("reembark_scrap", [], "Abandon parked convoy.",
+       [
+        (call_script, "script_osaka_scrap_parked_convoy", "$g_encountered_party"),
+        (change_screen_return),
+        ]),
+      ("reembark_no", [], "Leave it parked here.",
        [(change_screen_return),
         ]),
     ]
