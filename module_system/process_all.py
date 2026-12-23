@@ -22,7 +22,10 @@ os.chdir(str(MS_DIR))
 def main() -> None:
     t0 = time.perf_counter()
     # Stage 1-3: Run Python 3 W.R.E.C.K. compiler
-    runpy.run_path(str(MS_DIR / "compile.py"), run_name="__main__")
+    ns = runpy.run_path(str(MS_DIR / "compile.py"), run_name="__main__")
+    wreck = ns.get("WRECK")
+    if wreck is not None and ((not wreck.successful) or wreck.errors):
+        sys.exit(1)
 
     # Stage 4: Run 5-layer static, semantic, localization & asset validation
     from assembly.compile_modules import verify_and_assemble

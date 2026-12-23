@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""Verify quick_strings.txt index integrity, resolved-text consistency, and CNS coverage.
+"""Verify quick_strings.txt index integrity, resolved-text consistency, and JA/CNS coverage.
 
 Usage:
   python3 tools/verify_qstr_refs.py                                  # Validate bounds + regression checklist
-  python3 tools/verify_qstr_refs.py --snapshot before.json           # Snapshot current resolved texts only (exit 0)
-  python3 tools/verify_qstr_refs.py --compare before.json            # SequenceMatcher diff report (no PASS on drift)
-  python3 tools/verify_qstr_refs.py --compare before.json --strict   # Exit non-zero on any drift (CI/regression gate)
+  python3 tools/verify_qstr_refs.py --snapshot before.json           # Snapshot current resolved texts + qstr keys (exit 0)
+  python3 tools/verify_qstr_refs.py --compare before.json            # SequenceMatcher diff report (no fail on drift)
+  python3 tools/verify_qstr_refs.py --compare before.json --strict   # Allow pure INSERT (still printed); fail on REPLACE/DELETE or missing JA/CNS for new qstrs
 """
 import argparse
 import difflib
@@ -88,18 +88,26 @@ def load_quick_strings(repo_dir):
     return entries
 
 
-def load_cns_qstrs(repo_dir):
-    path = os.path.join(repo_dir, "languages/cns/quick_strings.csv")
-    cns = {}
+def load_lang_qstrs(repo_dir, lang):
+    path = os.path.join(repo_dir, "languages", lang, "quick_strings.csv")
+    entries = {}
     if not os.path.exists(path):
-        return cns
+        return entries
     with open(path, "r", encoding="utf-8-sig") as f:
         for line in f:
             line = line.rstrip("\r\n")
             if "|" in line:
                 k, v = line.split("|", 1)
-                cns[k] = v
-    return cns
+                entries[k] = v
+    return entries
+
+
+def load_cns_qstrs(repo_dir):
+    return load_lang_qstrs(repo_dir, "cns")
+
+
+def load_ja_qstrs(repo_dir):
+    return load_lang_qstrs(repo_dir, "ja")
 
 
 def extract_refs(repo_dir, qstrs):
@@ -151,12 +159,27 @@ def diff_text_sequences(old_texts, new_texts):
     return changes
 
 
+def build_snapshot(per_file, qstrs):
+    return {
+        "__qstr_keys__": [k for k, _ in qstrs],
+        "files": {fn: [r["text"] for r in refs] for fn, refs in per_file.items()},
+    }
+
+
+def parse_snapshot(raw):
+    if isinstance(raw, dict) and "files" in raw and isinstance(raw["files"], dict):
+        return raw["files"], set(raw.get("__qstr_keys__", []))
+    # Legacy flat snapshot format: {filename: [text, ...]}
+    return raw, None
+
+
 def main():
     parser = argparse.ArgumentParser(description="Verify quick_strings.txt references across compiled *.txt files.")
     parser.add_argument("--repo", default=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
     parser.add_argument("--snapshot", help="Write resolved reference snapshot to JSON file (standalone mode skips checklist)")
     parser.add_argument("--compare", help="Compare current resolved texts against a prior JSON snapshot")
-    parser.add_argument("--strict", action="store_true", help="Exit non-zero if --compare detects any resolved-text drift")
+    parser.add_argument("--strict", action="store_true", help="Exit non-zero on REPLACE/DELETE drift or missing JA/CNS for new qstrs (pure INSERT allowed)")
+    parser.add_argument("--skip-checklist", action="store_true", help="Skip Yakuza-specific regression checklist (for synthetic unit tests)")
     parser.add_argument("--max-diff-lines", type=int, default=50, help="Max change items to print per file (0 = unlimited)")
     args = parser.parse_args()
 
@@ -165,13 +188,15 @@ def main():
 
     # Pure snapshot mode: write JSON unconditionally (even if pre-build artifacts are broken) and exit 0
     if args.snapshot and not args.compare:
-        snap = {fn: [r["text"] for r in refs] for fn, refs in per_file.items()}
+        snap = build_snapshot(per_file, qstrs)
         with open(args.snapshot, "w", encoding="utf-8") as f:
             json.dump(snap, f, ensure_ascii=False, indent=2)
-        print(f"[verify_qstr_refs] Wrote snapshot ({sum(len(v) for v in snap.values())} refs) to {args.snapshot}")
+        total_snapped = sum(len(v) for v in snap["files"].values())
+        print(f"[verify_qstr_refs] Wrote snapshot ({total_snapped} refs, {len(qstrs)} qstrs) to {args.snapshot}")
         return
 
     cns = load_cns_qstrs(args.repo)
+    ja = load_ja_qstrs(args.repo)
     errors = []
     if oob:
         for fn, idx in oob:
@@ -190,25 +215,30 @@ def main():
     )
 
     # Targeted regression checklist
-    for fn, expected_keys in REGRESSION_CHECKLIST_REFS.items():
-        found_keys = set(r["key"] for r in per_file.get(fn, []))
-        for ek in expected_keys:
-            if ek not in found_keys:
-                errors.append(f"MISSING regression qstr ref {ek} in {fn}")
-            if ek not in cns:
-                errors.append(f"MISSING CNS translation for {ek} in languages/cns/quick_strings.csv")
+    if not args.skip_checklist:
+        for fn, expected_keys in REGRESSION_CHECKLIST_REFS.items():
+            found_keys = set(r["key"] for r in per_file.get(fn, []))
+            for ek in expected_keys:
+                if ek not in found_keys:
+                    errors.append(f"MISSING regression qstr ref {ek} in {fn}")
+                if ek not in cns:
+                    errors.append(f"MISSING CNS translation for {ek} in languages/cns/quick_strings.csv")
 
     if args.snapshot:
-        snap = {fn: [r["text"] for r in refs] for fn, refs in per_file.items()}
+        snap = build_snapshot(per_file, qstrs)
         with open(args.snapshot, "w", encoding="utf-8") as f:
             json.dump(snap, f, ensure_ascii=False, indent=2)
         print(f"[verify_qstr_refs] Wrote snapshot to {args.snapshot}")
 
     total_changes = 0
+    insert_count = 0
+    replace_delete_count = 0
     drifted_files = 0
     if args.compare:
         with open(args.compare, "r", encoding="utf-8") as f:
-            old_snap = json.load(f)
+            raw_snap = json.load(f)
+        old_snap, old_qstr_keys = parse_snapshot(raw_snap)
+
         for fn in sorted(set(old_snap.keys()) | set(per_file.keys())):
             old_texts = old_snap.get(fn, [])
             new_texts = [r["text"] for r in per_file.get(fn, [])]
@@ -217,6 +247,11 @@ def main():
             drifted_files += 1
             changes = diff_text_sequences(old_texts, new_texts)
             total_changes += len(changes)
+            for kind, _, _, _, _ in changes:
+                if kind == "INSERT":
+                    insert_count += 1
+                else:
+                    replace_delete_count += 1
             print(f"[DIFF] {fn}: {len(changes)} change(s) (old_count={len(old_texts)}, new_count={len(new_texts)})")
             limit = len(changes) if args.max_diff_lines <= 0 else min(len(changes), args.max_diff_lines)
             for kind, oi, ni, a, b in changes[:limit]:
@@ -229,6 +264,17 @@ def main():
             if len(changes) > limit:
                 print(f"  ... ({len(changes) - limit} more change(s) in {fn})")
 
+        # Newly added quick_strings must have BOTH ja and cns translations
+        if old_qstr_keys is not None:
+            new_keys = [k for k, _ in qstrs if k not in old_qstr_keys]
+            if new_keys:
+                print(f"[verify_qstr_refs] Newly added quick_strings: {len(new_keys)} key(s)")
+                for nk in new_keys:
+                    if nk not in ja:
+                        errors.append(f"MISSING JA translation for newly added {nk} in languages/ja/quick_strings.csv")
+                    if nk not in cns:
+                        errors.append(f"MISSING CNS translation for newly added {nk} in languages/cns/quick_strings.csv")
+
         if total_changes == 0:
             print("[verify_qstr_refs] Snapshot comparison: 0 resolved-text drifts.")
 
@@ -238,20 +284,28 @@ def main():
             print("  -", e)
         sys.exit(1)
 
-    if total_changes > 0:
+    if replace_delete_count > 0:
         if args.strict:
             print(
-                f"\n[FAIL] --strict mode: {total_changes} resolved-text change(s) across {drifted_files} file(s)."
+                f"\n[FAIL] --strict mode: {replace_delete_count} REPLACE/DELETE drift(s) "
+                f"({insert_count} INSERT(s)) across {drifted_files} file(s)."
             )
             sys.exit(1)
         print(
-            f"\n[DRIFT] {total_changes} resolved-text change(s) across {drifted_files} file(s) "
-            f"(review changes above; re-run with --strict to fail on drift)."
+            f"\n[DRIFT] {replace_delete_count} REPLACE/DELETE and {insert_count} INSERT change(s) across {drifted_files} file(s) "
+            f"(review changes above; re-run with --strict to fail on REPLACE/DELETE)."
+        )
+        return
+
+    if insert_count > 0:
+        print(
+            f"[PASS] Pure INSERT only: {insert_count} inserted ref(s) across {drifted_files} file(s), "
+            f"0 REPLACE/DELETE, and all new quick_strings covered in JA & CNS."
         )
         return
 
     if args.compare:
-        print("[PASS] All quick_strings bounds, regression checklist, CNS entries, and snapshot comparison clean.")
+        print("[PASS] All quick_strings bounds, regression checklist, JA/CNS entries, and snapshot comparison clean.")
     else:
         print("[PASS] All quick_strings bounds, regression checklist, and CNS entries clean.")
 
