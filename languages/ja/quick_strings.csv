@@ -191,3 +191,11 @@ qstr_You_need_a_vehicle_t|阪神高速へ乗るには車が必要だ。近くの
 qstr_Expressway_guardrail!|【高速ガードレール規制】ここには出口がない！最寄りのIC（{s1}）から降りろ。
 qstr_Expressway_guardrail!_|【高速ガードレール規制】高速道路はICランプか料金所からしか降りられない。
 qstr_Your_vehicle_was_con|車は敵に没収された！最寄りの一般道へ徒歩で脱出した。
+qstr_Parked_convoy:_{reg1|駐車中の車列：{reg1} 台、総定員 {reg2} 名。
+qstr_Exit_Expressway_at_I|ICランプから高速を降りる
+qstr_{s1}_s_Parked_Convoy|{s1}の駐車中の車列
+qstr_Parked_convoy_at_IC_|ICランプ横に車列を駐車し、阪神高速から一般道へ降りた。
+qstr_No_IC_Ramp_nearby._A|近くにICランプがない。最寄りのICランプに近づいてから降りろ。
+qstr_Boarded_parked_convo|駐車中の車列に乗り込み、阪神高速へ合流した！
+qstr_Too_many_crew_and_pr|人員と捕虜の合計が車列の総定員を超えている！
+qstr_Abandoned_parked_con|駐車中の車列を放棄した。

@@ -1214,3 +1214,7 @@ script_osaka_party_set_single_vehicle = 1212
 script_osaka_party_copy_vehicles = 1213
 script_osaka_party_transfer_vehicles = 1214
 script_cf_osaka_crew_fit_in_vehicles = 1215
+script_osaka_park_convoy_at_pos = 1216
+script_osaka_right_click_exit_expressway = 1217
+script_osaka_reembark_parked_convoy = 1218
+script_osaka_scrap_parked_convoy = 1219

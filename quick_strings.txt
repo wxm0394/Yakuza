@@ -1,4 +1,4 @@
-4739
+4747
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4738,3 +4738,11 @@ qstr_You_need_a_vehicle_t You_need_a_vehicle_to_enter_the_Hanshin_Expressway._Bu
 qstr_Expressway_guardrail! Expressway_guardrail!_Drive_to_the_nearest_exit_({s1})_to_leave_the_highway.
 qstr_Expressway_guardrail!_ Expressway_guardrail!_You_can_only_exit_at_an_IC_ramp_or_highway_port.
 qstr_Your_vehicle_was_con Your_vehicle_was_confiscated!_You_are_back_on_foot_at_the_nearest_roadside.
+qstr_Parked_convoy:_{reg1 Parked_convoy:_{reg1}_vehicle(s),_total_capacity_{reg2}.
+qstr_Exit_Expressway_at_I Exit_Expressway_at_IC_Ramp
+qstr_{s1}_s_Parked_Convoy {s1}'s_Parked_Convoy
+qstr_Parked_convoy_at_IC_ Parked_convoy_at_IC_Ramp_and_exited_Hanshin_Expressway.
+qstr_No_IC_Ramp_nearby._A No_IC_Ramp_nearby._Approach_an_IC_Ramp_to_exit_the_expressway.
+qstr_Boarded_parked_convo Boarded_parked_convoy_and_entered_Hanshin_Expressway!
+qstr_Too_many_crew_and_pr Too_many_crew_and_prisoners_for_your_convoy_capacity!
+qstr_Abandoned_parked_con Abandoned_parked_convoy.

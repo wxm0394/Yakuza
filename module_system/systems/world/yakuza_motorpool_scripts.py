@@ -9,6 +9,7 @@ from header_common import *
 from header_operations import *
 from module_constants import *
 from core.shared_constants import (
+    IC_RAMP_RIGHT_CLICK_EXIT_RADIUS,
     MOTORPOOL_MAX_VEHICLES,
     VEH_SPEC_STOCK,
     VEH_TYPE_ARMORED_VAN,
@@ -301,6 +302,130 @@ scripts = [
         (party_get_num_prisoners, ":num_prisoners", ":party_no"),
         (val_add, ":crew_size", ":num_prisoners"),
         (le, ":crew_size", ":total_cap"),
+    ]),
+
+    # ------------------------------------------------------------------
+    # Phase 2: Right-click IC Ramp exit & single roadside parked convoy
+    # ------------------------------------------------------------------
+
+    # script_osaka_park_convoy_at_pos
+    # INPUT: arg1 = player_party ("p_main_party"), arg2 = ramp_party
+    # Enforces global max 1 active parked convoy ($g_main_ship_party): reuses an
+    # existing active parked convoy if present, otherwise spawns pt_parked_convoy.
+    ("osaka_park_convoy_at_pos", [
+        (store_script_param, ":player_party", 1),
+        (store_script_param, ":ramp_party", 2),
+        (party_get_position, pos1, ":player_party"),
+        (party_get_position, pos0, ":ramp_party"),
+        (call_script, "script_osaka_party_get_flagship_type", ":player_party"),
+        (assign, ":flagship", reg0),
+        (try_begin),
+            (gt, "$g_main_ship_party", 0),
+            (party_is_active, "$g_main_ship_party"),
+            (enable_party, "$g_main_ship_party"),
+        (else_try),
+            (set_spawn_radius, 0),
+            (spawn_around_party, ":player_party", "pt_parked_convoy"),
+            (assign, "$g_main_ship_party", reg0),
+            (party_set_flags, "$g_main_ship_party", pf_is_static|pf_always_visible|pf_hide_defenders|pf_is_ship, 1),
+            (party_set_slot, "$g_main_ship_party", slot_party_type, spt_ship),
+        (try_end),
+        (party_set_position, "$g_main_ship_party", pos1),
+        (call_script, "script_osaka_party_transfer_vehicles", ":player_party", "$g_main_ship_party"),
+        (call_script, "script_osaka_party_get_flagship_type", "$g_main_ship_party"),
+        (assign, ":parked_flagship", reg0),
+        (try_begin),
+            (gt, ":parked_flagship", 0),
+            (call_script, "script_osaka_get_vehicle_properties", ":parked_flagship"),
+            (party_set_icon, "$g_main_ship_party", reg3),
+        (else_try),
+            (gt, ":flagship", 0),
+            (call_script, "script_osaka_get_vehicle_properties", ":flagship"),
+            (party_set_icon, "$g_main_ship_party", reg3),
+        (try_end),
+        (str_store_troop_name, s1, "trp_player"),
+        (party_set_name, "$g_main_ship_party", "@{s1}'s Parked Convoy"),
+        (assign, "$g_player_icon_state", pis_normal),
+        (party_set_flags, ":player_party", pf_is_ship, 0),
+        (party_set_position, ":player_party", pos0),
+    ]),
+
+    # script_osaka_right_click_exit_expressway
+    # Called when the player clicks "Exit Expressway at IC Ramp" in the map context menu.
+    # Only exits if player is on expressway (pis_ship) and within IC_RAMP_RIGHT_CLICK_EXIT_RADIUS.
+    ("osaka_right_click_exit_expressway", [
+        (try_begin),
+            (eq, "$g_player_icon_state", pis_ship),
+            (call_script, "script_osaka_check_near_ic_ramp", "p_main_party", IC_RAMP_RIGHT_CLICK_EXIT_RADIUS),
+            (assign, ":ramp_party", reg0),
+            (try_begin),
+                (ge, ":ramp_party", 0),
+                (call_script, "script_osaka_park_convoy_at_pos", "p_main_party", ":ramp_party"),
+                (display_message, "@Parked convoy at IC Ramp and exited Hanshin Expressway.", 0xFF66FF66),
+            (else_try),
+                (display_message, "@No IC Ramp nearby. Approach an IC Ramp to exit the expressway.", 0xFFFF6644),
+            (try_end),
+        (try_end),
+    ]),
+
+    # script_osaka_reembark_parked_convoy
+    # INPUT: arg1 = parked_party
+    # Boards the parked convoy if combined capacity fits companions + prisoners.
+    # Removes the parked party cleanly and resets $g_main_ship_party = 0.
+    ("osaka_reembark_parked_convoy", [
+        (store_script_param, ":parked_party", 1),
+        (call_script, "script_osaka_sync_flagship_cache", ":parked_party"),
+        (assign, ":parked_cap", reg2),
+        (call_script, "script_osaka_sync_flagship_cache", "p_main_party"),
+        (assign, ":player_cap", reg2),
+        (store_add, ":total_cap", ":parked_cap", ":player_cap"),
+        (party_get_num_companions, ":crew_size", "p_main_party"),
+        (party_get_num_prisoners, ":num_prisoners", "p_main_party"),
+        (val_add, ":crew_size", ":num_prisoners"),
+        (try_begin),
+            (gt, ":total_cap", 0),
+            (le, ":crew_size", ":total_cap"),
+            (party_get_position, pos1, ":parked_party"),
+            (assign, ":got_water", 0),
+            (try_begin),
+                (map_get_water_position_around_position, pos2, pos1, 18),
+                (assign, ":got_water", 1),
+            (else_try),
+                (map_get_water_position_around_position, pos2, pos1, 40),
+                (assign, ":got_water", 1),
+            (try_end),
+            (try_begin),
+                (eq, ":got_water", 1),
+                (call_script, "script_osaka_party_transfer_vehicles", ":parked_party", "p_main_party"),
+                (assign, "$g_player_icon_state", pis_ship),
+                (party_set_flags, "p_main_party", pf_is_ship, 1),
+                (party_set_position, "p_main_party", pos2),
+                (try_begin),
+                    (eq, "$g_main_ship_party", ":parked_party"),
+                    (assign, "$g_main_ship_party", 0),
+                (try_end),
+                (remove_party, ":parked_party"),
+                (display_message, "@Boarded parked convoy and entered Hanshin Expressway!", 0xFF88DDFF),
+            (else_try),
+                (display_message, "@Expressway lane blocked nearby.", 0xFFFF6644),
+            (try_end),
+        (else_try),
+            (display_message, "@Too many crew and prisoners for your convoy capacity!", 0xFFFF6644),
+        (try_end),
+    ]),
+
+    # script_osaka_scrap_parked_convoy
+    # INPUT: arg1 = parked_party
+    # Clears and removes a parked convoy party cleanly.
+    ("osaka_scrap_parked_convoy", [
+        (store_script_param, ":parked_party", 1),
+        (call_script, "script_osaka_party_clear_vehicles", ":parked_party"),
+        (try_begin),
+            (eq, "$g_main_ship_party", ":parked_party"),
+            (assign, "$g_main_ship_party", 0),
+        (try_end),
+        (remove_party, ":parked_party"),
+        (display_message, "@Abandoned parked convoy.", 0xFFFFCC44),
     ]),
 ]
 
