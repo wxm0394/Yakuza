@@ -230,6 +230,60 @@ def _layer3_slot_isolation(ms_dir: pathlib.Path) -> Dict:
     }
 
 
+def _check_source_map_icon_ids(ms_dir: pathlib.Path, errors: List[str]) -> None:
+    """Verify every map icon referenced by parties / party_templates source has ID <= MAX_MAP_ICON_ID."""
+    id_icons_path = ms_dir / "ID_map_icons.py"
+    if not id_icons_path.is_file():
+        errors.append("Missing ID_map_icons.py for Layer 4 source map-icon ID check")
+        return
+
+    icon_ids: Dict[str, int] = {}
+    id_tree = ast.parse(id_icons_path.read_text(encoding="utf-8", errors="replace"), filename=str(id_icons_path))
+    for node in id_tree.body:
+        if (
+            isinstance(node, ast.Assign)
+            and len(node.targets) == 1
+            and isinstance(node.targets[0], ast.Name)
+            and node.targets[0].id.startswith("icon_")
+            and isinstance(node.value, ast.Constant)
+            and isinstance(node.value.value, int)
+        ):
+            icon_ids[node.targets[0].id] = node.value.value
+
+    targets: List[pathlib.Path] = [
+        ms_dir / "module_parties.py",
+        ms_dir / "module_party_templates.py",
+    ]
+    systems_dir = ms_dir / "systems"
+    if systems_dir.is_dir():
+        for py in sorted(systems_dir.rglob("*.py")):
+            if "parties" in py.name or "party_templates" in py.name:
+                targets.append(py)
+
+    for src_path in targets:
+        if not src_path.is_file():
+            continue
+        tree = ast.parse(src_path.read_text(encoding="utf-8", errors="replace"), filename=str(src_path))
+        for node in ast.walk(tree):
+            ref_name = None
+            if isinstance(node, ast.Name) and node.id.startswith("icon_"):
+                ref_name = node.id
+            elif (
+                isinstance(node, ast.Attribute)
+                and isinstance(node.value, ast.Name)
+                and node.value.id == "icon"
+            ):
+                ref_name = f"icon_{node.attr}"
+            if ref_name is not None and ref_name in icon_ids:
+                val = icon_ids[ref_name]
+                if val > MAX_MAP_ICON_ID:
+                    rel = src_path.relative_to(ms_dir)
+                    errors.append(
+                        f"Map icon `{ref_name}` (ID {val} > {MAX_MAP_ICON_ID}) referenced at "
+                        f"{rel}:{getattr(node, 'lineno', '?')} overflows pf_icon_mask (0xFF)"
+                    )
+
+
 def _layer4_yakuza_invariants(ms_dir: pathlib.Path, mod_root: pathlib.Path) -> Dict:
     errors: List[str] = []
 
@@ -237,15 +291,11 @@ def _layer4_yakuza_invariants(ms_dir: pathlib.Path, mod_root: pathlib.Path) -> D
     parties_path = mod_root / "parties.txt"
     if parties_path.is_file():
         zendar_found = False
-        max_icon_seen = 0
         for ln in parties_path.read_text(encoding="utf-8", errors="replace").splitlines():
             tokens = ln.split()
             if len(tokens) >= 6 and tokens[0] == "1" and tokens[3].startswith("p_"):
                 pid = tokens[3]
                 flags = int(tokens[5])
-                icon_id = flags & 0xFF
-                if icon_id > max_icon_seen:
-                    max_icon_seen = icon_id
                 if pid == PROTECTED_ZENDAR_PARTY_ID:
                     zendar_found = True
                     if tokens[4] != "Zendar" or flags != 4219938 or tokens[8] != "3":
@@ -255,10 +305,11 @@ def _layer4_yakuza_invariants(ms_dir: pathlib.Path, mod_root: pathlib.Path) -> D
                         )
         if not zendar_found:
             errors.append(f"{PROTECTED_ZENDAR_PARTY_ID} not found in parties.txt")
-        if max_icon_seen > MAX_MAP_ICON_ID:
-            errors.append(f"parties.txt map icon ID {max_icon_seen} exceeds limit {MAX_MAP_ICON_ID}")
     else:
         errors.append("Missing parties.txt")
+
+    # 1b) Source-level parties & party_templates map icon IDs must be <= 255
+    _check_source_map_icon_ids(ms_dir, errors)
 
     # 2) mnu_town must preserve passage indices 0..8 in menus.txt
     menus_path = mod_root / "menus.txt"

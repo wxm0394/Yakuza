@@ -34,6 +34,10 @@ jobs:
           python3 -B module_system/process_all.py
           python3 tools/verify_qstr_refs.py --compare /tmp/yakuza_qstr_baseline.json --strict
 
+      - name: Verify Compiled Artifacts Match Source
+        run: |
+          git diff --exit-code -- '*.txt' 'module_system/ID_*.py'
+
       - name: Unit, Integration & Regression Tests
         run: |
           python -m pytest -q tests

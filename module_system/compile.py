@@ -483,3 +483,5 @@ if show_performance_data and WRECK.time_loaded:
 	print('    >>> %.03f sec total time spent. <<<' % (gettime() - WRECK.time_started))
 	print()
 if 'wait' in sys.argv: input('Press Enter to finish>')
+if (not WRECK.successful) or WRECK.errors:
+	sys.exit(1)
