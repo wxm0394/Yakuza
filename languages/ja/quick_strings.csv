@@ -199,3 +199,25 @@ qstr_No_IC_Ramp_nearby._A|近くにICランプがない。最寄りのICラン�
 qstr_Boarded_parked_convo|駐車中の車列に乗り込み、阪神高速へ合流した！
 qstr_Too_many_crew_and_pr|人員と捕虜の合計が車列の総定員を超えている！
 qstr_Abandoned_parked_con|駐車中の車列を放棄した。
+qstr_Unknown_Vehicle|不明な車両
+qstr_Black_Sedan|黒塗りセダン
+qstr_Tuned_Street_Coupe|改造クーペ
+qstr_Armored_Heavy_Truck|装甲大型トラック
+qstr_Gang_HiAce_Van|組員ハイエースバン
+qstr_Armored_Riot_Van|装甲機動バン
+qstr_Charter_Tour_Bus|大型貸切バス
+qstr_Stock|標準仕様
+qstr_Used|中古
+qstr_Not_enough_yen_to_bu|この車を買う所持金が足りない。
+qstr_Purchased_{s10}_and_|{s10}を購入し、車庫スロット {reg1} に格納した。
+qstr_Your_motorpool_is_fu|車庫が満車（7/7台）だ。先に不要な車を売却しろ。
+qstr_Promoted_{s10}_to_co|{s10}を車列の先頭車に設定した。
+qstr_Vehicle_is_already_a|この車はすでに耐久100%だ。
+qstr_Not_enough_yen_to_re|修理費用が足りない。
+qstr_Repaired_{s10}_to_10|{s10}を耐久100%まで修理した。
+qstr_Vehicle_is_already_at|この車はすでに最高チューン仕様だ。
+qstr_Not_enough_yen_to_tu|チューン費用が足りない。
+qstr_Upgraded_{s10}_spec_|{s10}の仕様を強化し、耐久を100%に回復した。
+qstr_Sold_{s10}_for_{reg1|{s10}を {reg1} 円で売却した。
+qstr_Departed_onto_Hanshi|車列を率いて阪神高速へ出発した！
+qstr_Tuned|チューン済

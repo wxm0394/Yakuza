@@ -827,3 +827,25 @@ qstr_No_IC_Ramp_nearby._A|附近没有 IC 匝道。请靠近任意 IC 匝道后�
 qstr_Boarded_parked_convo|已登上停靠车队并驶入阪神高速！
 qstr_Too_many_crew_and_pr|部队与俘虏总人数超过车队最大载客量！
 qstr_Abandoned_parked_con|已放弃该停靠车队。
+qstr_Unknown_Vehicle|未知车辆
+qstr_Black_Sedan|黑道高级轿车
+qstr_Tuned_Street_Coupe|改装街头跑车
+qstr_Armored_Heavy_Truck|装甲重型卡车
+qstr_Gang_HiAce_Van|帮派海狮面包车
+qstr_Armored_Riot_Van|装甲防暴运兵车
+qstr_Charter_Tour_Bus|大型包车巴士
+qstr_Stock|原厂标配
+qstr_Used|二手车况
+qstr_Not_enough_yen_to_bu|资金不足，无法购买该车辆。
+qstr_Purchased_{s10}_and_|已购入{s10}并停入车队 {reg1} 号车位。
+qstr_Your_motorpool_is_fu|车队已满（7/7 辆），请先出售一辆旧车。
+qstr_Promoted_{s10}_to_co|已将{s10}设为车队旗舰（1号位）。
+qstr_Vehicle_is_already_a|该车辆耐久度已是 100%，无需维修。
+qstr_Not_enough_yen_to_re|资金不足，无法支付维修费。
+qstr_Repaired_{s10}_to_10|已将{s10}维修至 100% 耐久度。
+qstr_Vehicle_is_already_at|该车辆已是最高改装规格。
+qstr_Not_enough_yen_to_tu|资金不足，无法支付改装费。
+qstr_Upgraded_{s10}_spec_|已升级{s10}规格并将耐久度恢复至 100%。
+qstr_Sold_{s10}_for_{reg1|已出售{s10}，获得 {reg1} 日元。
+qstr_Departed_onto_Hanshi|已率领车队驶入阪神高速！
+qstr_Tuned|爆改强化
