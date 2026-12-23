@@ -1,4 +1,4 @@
-4747
+4769
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4746,3 +4746,25 @@ qstr_No_IC_Ramp_nearby._A No_IC_Ramp_nearby._Approach_an_IC_Ramp_to_exit_the_exp
 qstr_Boarded_parked_convo Boarded_parked_convoy_and_entered_Hanshin_Expressway!
 qstr_Too_many_crew_and_pr Too_many_crew_and_prisoners_for_your_convoy_capacity!
 qstr_Abandoned_parked_con Abandoned_parked_convoy.
+qstr_Unknown_Vehicle Unknown_Vehicle
+qstr_Black_Sedan Black_Sedan
+qstr_Tuned_Street_Coupe Tuned_Street_Coupe
+qstr_Armored_Heavy_Truck Armored_Heavy_Truck
+qstr_Gang_HiAce_Van Gang_HiAce_Van
+qstr_Armored_Riot_Van Armored_Riot_Van
+qstr_Charter_Tour_Bus Charter_Tour_Bus
+qstr_Stock Stock
+qstr_Used Used
+qstr_Tuned Tuned
+qstr_Not_enough_yen_to_bu Not_enough_yen_to_buy_this_vehicle.
+qstr_Purchased_{s10}_and_ Purchased_{s10}_and_stored_in_motorpool_slot_{reg1}.
+qstr_Your_motorpool_is_fu Your_motorpool_is_full_(7/7_vehicles)._Sell_a_vehicle_first.
+qstr_Promoted_{s10}_to_co Promoted_{s10}_to_convoy_flagship.
+qstr_Vehicle_is_already_a Vehicle_is_already_at_100%_condition.
+qstr_Not_enough_yen_to_re Not_enough_yen_to_repair_this_vehicle.
+qstr_Repaired_{s10}_to_10 Repaired_{s10}_to_100%_condition.
+qstr_Vehicle_is_already_at Vehicle_is_already_at_Tuned_spec.
+qstr_Not_enough_yen_to_tu Not_enough_yen_to_tune_this_vehicle.
+qstr_Upgraded_{s10}_spec_ Upgraded_{s10}_spec_and_restored_condition_to_100%.
+qstr_Sold_{s10}_for_{reg1 Sold_{s10}_for_{reg1}_yen.
+qstr_Departed_onto_Hanshi Departed_onto_Hanshin_Expressway_with_your_convoy!

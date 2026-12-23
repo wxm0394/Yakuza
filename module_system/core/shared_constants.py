@@ -162,5 +162,5 @@ IC_RAMP_MIN_FALLBACK_WATER_RADIUS = 35
 
 # Phase 2: Right-click IC Ramp exit & single roadside parked convoy constants
 cmenu_osaka_exit_expressway = 20
-IC_RAMP_RIGHT_CLICK_EXIT_RADIUS = 12
+IC_RAMP_RIGHT_CLICK_EXIT_RADIUS = 18
 MOTORPOOL_MAX_PARKED_CONVOYS = 1
