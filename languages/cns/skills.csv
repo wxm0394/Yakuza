@@ -54,8 +54,8 @@ skl_shield|防暴盾
 skl_shield_desc|减少对护盾的伤害（每升一级减少 8%）并提高护盾速度和覆盖范围。 （个人能力）
 skl_weapon_master|武器大师
 skl_weapon_master_desc|使学习武器熟练度变得更容易并提高熟练度限制。限制为：60、100、140、180、220、260、300、340、380、420。（个人技能）
-skl_reserved_9|保留技能9
-skl_reserved_9_desc|这是一个保留技能。
+skl_driving|驾驶
+skl_driving_desc|提高在阪神高速上的车队行驶速度与操控性。（团队技能）
 skl_reserved_10|保留技能10
 skl_reserved_10_desc|这是一个保留技能。
 skl_reserved_11|保留技能11

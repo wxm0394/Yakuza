@@ -289,7 +289,8 @@ yakuza_ic_ramps_scripts = [
     # confiscate vehicle and place player cleanly on foot at the nearest passable roadside land.
     ("osaka_confiscate_vehicle_to_shore", [
         (party_get_current_terrain, ":cur_ter", "p_main_party"),
-        (party_get_slot, ":ship_type", "p_main_party", slot_party_ship_type),
+        (call_script, "script_osaka_party_get_flagship_type", "p_main_party"),
+        (assign, ":ship_type", reg0),
         (assign, ":had_vehicle", 0),
         (try_begin),
             (this_or_next|eq, "$g_player_icon_state", pis_ship),
@@ -300,7 +301,7 @@ yakuza_ic_ramps_scripts = [
             (this_or_next|eq, ":had_vehicle", 1),
             (this_or_next|eq, ":cur_ter", rt_water),
             (eq, ":cur_ter", rt_mountain),
-            (party_set_slot, "p_main_party", slot_party_ship_type, 0),
+            (call_script, "script_osaka_party_clear_vehicles", "p_main_party"),
             (try_begin),
                 (gt, "$g_main_ship_party", 0),
                 (party_is_active, "$g_main_ship_party"),

@@ -27,7 +27,7 @@ skl_riding Riding 1 10 Enables_you_to_ride_horses_of_higher_difficulty_levels_an
 skl_athletics Athletics 1 10 Improves_your_running_speed._(Personal_skill)
 skl_shield Shield 1 10 Reduces_damage_to_shields_(by_8%%_per_skill_level)_and_improves_shield_speed_and_coverage._(Personal_skill)
 skl_weapon_master Weapon_Master 1 10 Makes_it_easier_to_learn_weapon_proficiencies_and_increases_the_proficiency_limits._Limits_go_as:_60,_100,_140,_180,_220,_260,_300,_340,_380,_420._(Personal_skill)
-skl_reserved_9 Reserved_Skill_9 257 10 This_is_a_reserved_skill.
+skl_driving Driving 17 10 Improves_highway_convoy_speed,_maneuverability,_and_vehicle_handling_on_the_Hanshin_Expressway._(Party_skill)
 skl_reserved_10 Reserved_Skill_10 257 10 This_is_a_reserved_skill.
 skl_reserved_11 Reserved_Skill_11 257 10 This_is_a_reserved_skill.
 skl_reserved_12 Reserved_Skill_12 257 10 This_is_a_reserved_skill.
