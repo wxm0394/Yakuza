@@ -92,7 +92,7 @@ def mod_is_active(modname):
     try:
         mods_active.index(modname)
         return True
-    except ValueError as IndexError:
+    except ValueError:
         return False
         
 

@@ -26,12 +26,13 @@ jobs:
         run: |
           python -m compileall -q module_system tools tests
 
-      - name: Module Build & 5-Layer Source Validation (source-only mode)
+      - name: Module Build, 5-Layer Validation & Quick-String Drift Gate
         env:
           YAKUZA_BUILD_MODE: source-only
         run: |
+          python3 tools/verify_qstr_refs.py --snapshot /tmp/yakuza_qstr_baseline.json
           python3 -B module_system/process_all.py
-          python3 tools/verify_qstr_refs.py --strict
+          python3 tools/verify_qstr_refs.py --compare /tmp/yakuza_qstr_baseline.json --strict
 
       - name: Unit, Integration & Regression Tests
         run: |

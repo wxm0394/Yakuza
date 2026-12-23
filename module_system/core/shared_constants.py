@@ -79,4 +79,15 @@ slot_party_hw_exit_y      = 519
 MAX_MAP_ICON_ID = 255
 PROTECTED_ZENDAR_PARTY_ID = "p_town_23"
 REQUIRED_TOWN_PASSAGES = tuple(range(9))  # mnu_town passage indices 0..8
+REQUIRED_TOWN_PASSAGE_IDS = (
+    "mno_castle_castle",
+    "mno_join_tournament",
+    "mno_town_castle",
+    "mno_town_center",
+    "mno_town_tavern",
+    "mno_town_merchant",
+    "mno_town_arena",
+    "mno_town_dungeon",
+    "mno_castle_inspect",
+)
 IC_RAMP_MIN_FALLBACK_WATER_RADIUS = 35

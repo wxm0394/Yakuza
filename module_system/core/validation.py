@@ -48,6 +48,7 @@ from core.shared_constants import (
     PARTY_SLOT_PREFIX_OWNERSHIP,
     PROTECTED_ZENDAR_PARTY_ID,
     REQUIRED_TOWN_PASSAGES,
+    REQUIRED_TOWN_PASSAGE_IDS,
     TROOP_SLOT_PARTITIONS,
 )
 
@@ -270,8 +271,11 @@ def _layer4_yakuza_invariants(ms_dir: pathlib.Path, mod_root: pathlib.Path) -> D
             opt_line = m_match.group(1)
             # Count mno_ entries in menu_town
             mnos = re.findall(r"\bmno_[a-zA-Z0-9_]+\b", opt_line)
-            if len(mnos) < len(REQUIRED_TOWN_PASSAGES):
-                errors.append(f"menu_town has only {len(mnos)} options; expected >= {len(REQUIRED_TOWN_PASSAGES)} for passages 0..8")
+            if tuple(mnos[: len(REQUIRED_TOWN_PASSAGE_IDS)]) != REQUIRED_TOWN_PASSAGE_IDS:
+                errors.append(
+                    f"menu_town passages 0..8 drifted: got {tuple(mnos[:len(REQUIRED_TOWN_PASSAGE_IDS)])}, "
+                    f"expected {REQUIRED_TOWN_PASSAGE_IDS}"
+                )
     else:
         errors.append("Missing menus.txt")
 

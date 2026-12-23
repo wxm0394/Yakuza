@@ -16802,8 +16802,8 @@ goods, and books will never be sold. ^^You can change some settings here freely.
              (party_relocate_near_party, "p_main_party", "$capturer_party", 2),
            (try_end),
            (call_script, "script_set_parties_around_player_ignore_player", 8, 12), #it was radius:2 and hours:12, but players make lots of complains about consequent battle losses after releases from captivity then I changed this.
+           (call_script, "script_osaka_confiscate_vehicle_to_shore"),
            (assign, "$g_player_icon_state", pis_normal),
-        (call_script, "script_osaka_confiscate_vehicle_to_shore"),
            (set_camera_follow_party, "p_main_party"),
            (rest_for_hours, 0, 0, 0), #stop resting
 		   (call_script, "script_simple_remove_disguise"),
@@ -16835,8 +16835,8 @@ goods, and books will never be sold. ^^You can change some settings here freely.
           (party_relocate_near_party, "p_main_party", "$capturer_party", 1),
         (try_end),
         (call_script, "script_set_parties_around_player_ignore_player", 8, 12), #it was radius:2 and hours:6, but players make lots of complains about consequent battle losses after releases from captivity then I changed this.
-        (assign, "$g_player_icon_state", pis_normal),
         (call_script, "script_osaka_confiscate_vehicle_to_shore"),
+        (assign, "$g_player_icon_state", pis_normal),
         (set_camera_follow_party, "p_main_party"),
         (rest_for_hours, 0, 0, 0), #stop resting
         (change_screen_return),
@@ -16882,8 +16882,8 @@ goods, and books will never be sold. ^^You can change some settings here freely.
           (party_relocate_near_party, "p_main_party", "$capturer_party", 1),
         (try_end),
         (call_script, "script_set_parties_around_player_ignore_player", 8, 12), #it was radius:2 and hours:6, but players make lots of complains about consequent battle losses after releases from captivity then I changed this.
-        (assign, "$g_player_icon_state", pis_normal),
         (call_script, "script_osaka_confiscate_vehicle_to_shore"),
+        (assign, "$g_player_icon_state", pis_normal),
         (set_camera_follow_party, "p_main_party"),
         (rest_for_hours, 0, 0, 0), #stop resting
 		(call_script, "script_simple_remove_disguise"),
