@@ -1,5 +1,5 @@
 stringsfile version 1
-4303
+4335
 str_no_string NO_STRING!
 str_empty_string _
 str_yes Yes.
@@ -3676,7 +3676,7 @@ str_skl_athletics Athletics
 str_skl_shield Shield
 str_skl_weapon_master Weapon_Master
 str_skl_driving Driving
-str_skl_reserved_10 Reserved_Skill_10
+str_skl_fleet_command Fleet_Command
 str_skl_reserved_11 Reserved_Skill_11
 str_skl_reserved_12 Reserved_Skill_12
 str_skl_reserved_13 Reserved_Skill_13
@@ -4303,3 +4303,35 @@ str_kct_tip_athletics Increases_your_movement_speed_on_foot.
 str_kct_tip_shield Improves_shield_use_and_blocking.
 str_kct_tip_weapon_master Increases_weapon_proficiency_and_the_proficiency_point_limit.
 str_kct_tip_looting Increases_the_amount_of_loot_obtained.
+str_osaka_veh_name_1 Black_Crow
+str_osaka_veh_name_2 Naniwa_Midnight
+str_osaka_veh_name_3 Hanshin_Ghost
+str_osaka_veh_name_4 Dotonbori_Viper
+str_osaka_veh_name_5 Kansai_Express
+str_osaka_veh_name_6 Tennoji_Demon
+str_osaka_veh_name_7 Umeda_Shadow
+str_osaka_veh_name_8 Shinsekai_Tiger
+str_osaka_veh_name_9 Wangan_Runner
+str_osaka_veh_name_10 Sakai_Iron
+str_osaka_veh_name_11 Kobe_Phantom
+str_osaka_veh_name_12 Yodo_Dragon
+str_osaka_veh_name_13 Nishinari_Wolf
+str_osaka_veh_name_14 Tengachaya_Ace
+str_osaka_veh_name_15 Shinsaibashi_Star
+str_osaka_veh_name_16 Minami_Flash
+str_osaka_veh_name_17 Kitashinchi_Velvet
+str_osaka_veh_name_18 Loop_Line_Fury
+str_osaka_veh_name_19 Heisei_Thunder
+str_osaka_veh_name_20 Kamagasaki_Bull
+str_osaka_veh_name_21 Bayshore_Chairman
+str_osaka_veh_name_22 Abeno_Hawk
+str_osaka_veh_name_23 Tsutenkaku_Flame
+str_osaka_veh_name_24 Osaka_Gold
+str_osaka_veh_names_end Osaka_Cruiser
+str_osaka_paint_0 Jet_Black
+str_osaka_paint_1 Pearl_White
+str_osaka_paint_2 Crimson_Metallic
+str_osaka_paint_3 Midnight_Blue
+str_osaka_paint_4 Champagne_Gold
+str_osaka_pkg_standard Standard_Chassis
+str_osaka_pkg_reinforced Reinforced_Chassis

@@ -95,7 +95,7 @@ game_menus = [
 				#gold and gear
 				(troop_add_gold,"trp_player",25000),
 				(troop_add_item,"trp_player","itm_light_lance",0),
-				(troop_add_item, "trp_player","itm_saddle_horse",0),
+				# Horses removed in 1993 Osaka
 				(troop_add_item, "trp_player","itm_hunting_crossbow",0),
 				(troop_add_item, "trp_player","itm_bolts",0),
 				(troop_add_item,"trp_player","itm_brigandine_red",0),
@@ -128,7 +128,7 @@ game_menus = [
 				(troop_add_item,"trp_player","itm_leather_boots",0),
 				(troop_add_item,"trp_player","itm_tab_shield_round_c",0),
 				(troop_add_item,"trp_player","itm_light_lance",0),
-				(troop_add_item, "trp_player","itm_saddle_horse",0),
+				# Horses removed in 1993 Osaka
 				(troop_add_item,"trp_player","itm_sword_medieval_b",0),
 				(troop_add_item, "trp_player","itm_hunting_crossbow",0),
 				(troop_add_item, "trp_player","itm_bolts",0),
@@ -151,7 +151,7 @@ game_menus = [
 				(troop_add_item,"trp_player","itm_leather_boots",0),
 				(troop_add_item,"trp_player","itm_tab_shield_round_b",0),
 				(troop_add_item,"trp_player","itm_light_lance",0),
-				(troop_add_item, "trp_player","itm_saddle_horse",0),
+				# Horses removed in 1993 Osaka
 				(troop_add_item,"trp_player","itm_sword_medieval_a",0),
 				(troop_add_item, "trp_player","itm_hunting_crossbow",0),
 				(troop_add_item, "trp_player","itm_bolts",0),
@@ -170,7 +170,7 @@ game_menus = [
 				(troop_add_item, "trp_player","itm_leather_cap",0),
 				(troop_add_item, "trp_player","itm_ankle_boots",0),
 				(troop_add_item, "trp_player","itm_tabard",0),
-				(troop_add_item, "trp_player","itm_saddle_horse",0),
+				# Horses removed in 1993 Osaka
 				(troop_add_item, "trp_player","itm_sword_medieval_b_small",0),
 				(troop_add_item, "trp_player","itm_tab_shield_round_a",0),
 				(troop_add_item, "trp_player","itm_hunting_crossbow",0),
@@ -188,7 +188,7 @@ game_menus = [
 				(troop_add_gold, "trp_player", 300),
 				(troop_add_item, "trp_player","itm_blue_hose",0),
 				(troop_add_item, "trp_player","itm_sarranid_dress_a",0),
-				(troop_add_item, "trp_player","itm_saddle_horse",0),
+				# Horses removed in 1993 Osaka
 				(troop_add_item, "trp_player","itm_dagger",0),
 				(troop_add_item, "trp_player","itm_hunting_crossbow",0),
 				(troop_add_item, "trp_player","itm_bolts",0),
@@ -205,7 +205,7 @@ game_menus = [
 				(troop_add_gold, "trp_player", 75),
 				(troop_add_item, "trp_player","itm_wrapping_boots",0),
 				(troop_add_item, "trp_player","itm_coarse_tunic",0),
-				(troop_add_item, "trp_player","itm_sumpter_horse",0),
+				# Horses removed in 1993 Osaka
 				(troop_add_item, "trp_player","itm_hatchet",0),
 				(troop_add_item, "trp_player","itm_hunting_bow",0),
 				(troop_add_item, "trp_player","itm_arrows",0),
@@ -221,7 +221,7 @@ game_menus = [
 				(troop_add_gold, "trp_player", 50),
 				(troop_add_item, "trp_player","itm_woolen_hose",0),
 				(troop_add_item, "trp_player","itm_dress",0),
-				(troop_add_item, "trp_player","itm_sumpter_horse",0),
+				# Horses removed in 1993 Osaka
 				(troop_add_item, "trp_player","itm_cleaver",0),
 				(troop_add_item, "trp_player","itm_pitch_fork",0),
 				

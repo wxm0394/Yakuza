@@ -4649,14 +4649,7 @@ Still I am sorry that I'll leave you soon. You must promise me, you'll come visi
   #SB : add a random lance
   (store_random_in_range, ":item_no", "itm_light_lance", "itm_great_lance"),
   (troop_add_item, "$g_talk_troop", ":item_no", imod_balanced),
-  (troop_get_inventory_slot, ":cur_horse", "$g_talk_troop", ek_horse),
-  (eq, ":cur_horse", -1),
-  (store_random_in_range, ":item_no","itm_arabian_horse_a", "itm_charger"),
-  # (troop_add_item, "$g_talk_troop", ":armor", imod_spirited),
-  (troop_set_inventory_slot, "$g_talk_troop", ek_horse, ":item_no"),
-  (store_random_in_range, ":imod", imod_stubborn, imod_fresh),
-  (troop_set_inventory_slot_modifier, "$g_talk_troop", ek_horse, ":imod"),
-  #doesn't need to equip the horse
+  # Horses removed in 1993 Osaka
 (try_end),
 # (troop_equip_items, "$g_talk_troop"),
 
@@ -31656,8 +31649,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
       (try_begin),
         (troop_get_slot, ":encountered_town", "$g_talk_troop", slot_troop_first_encountered),
         (neg|is_between, ":encountered_town", centers_begin, centers_end),
-        # let's add some objects to this adventurous wife
-        (troop_add_item, "$g_talk_troop","itm_hunter", imod_spirited),
+        # let's add some objects to this adventurous wife (horses removed in 1993 Osaka)
         (troop_add_item, "$g_talk_troop","itm_tribal_warrior_outfit", imod_lordly),
         (troop_add_item, "$g_talk_troop","itm_leather_boots", imod_lordly),
         (troop_add_item, "$g_talk_troop","itm_leather_gloves", imod_lordly),
@@ -31716,8 +31708,7 @@ I suppose there are plenty of bounty hunters around to get the job done . . .", 
       (try_begin),
         (troop_get_slot, ":encountered_town", "$g_talk_troop", slot_troop_first_encountered),
         (neg|is_between, ":encountered_town", centers_begin, centers_end),
-        # let's add some objects to this otherwordly wife
-        (troop_add_item, "$g_talk_troop","itm_saddle_horse", imod_spirited),
+        # let's add some objects to this otherwordly wife (horses removed in 1993 Osaka)
         (troop_add_item, "$g_talk_troop","itm_lady_dress_ruby", imod_lordly),
         (troop_add_item, "$g_talk_troop","itm_light_leather_boots", imod_lordly),
         (troop_add_item, "$g_talk_troop","itm_female_hood", imod_lordly),

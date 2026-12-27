@@ -676,3 +676,6 @@ mno_arena_hire_bodyguard|【地下闘技場チャンピオン用心棒】を雇�
 mno_arena_back_nightlife|秘密のエレベーターで地上へ戻る。
 mno_osaka_finale_recover_ledger|健二の兄貴に帳簿を紛失したと伝え、情報屋から控えを取り寄せてもらう。
 mno_osaka_finale_leave|通りへ出る。
+mno_buy_veh_used_sedan|【中古】黒塗りセダンを購入（定員12名・耐久75%）— 3,500円
+mno_buy_veh_used_coupe|【中古】改造クーペを購入（定員20名・耐久75%）— 4,900円
+mno_buy_veh_used_van|【中古】組員ハイエースバンを購入（定員35名・耐久75%）— 5,600円

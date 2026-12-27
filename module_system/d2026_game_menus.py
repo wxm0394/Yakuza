@@ -3,6 +3,7 @@ from header_parties import *
 from header_items import *
 from header_mission_templates import *
 from header_operations import *
+from header_terrain_types import *
 from module_constants import *
 
 game_menus = [
@@ -814,10 +815,18 @@ game_menus = [
         (party_get_slot, ":local_2", "$g_encounter_is_in_village", 10),
         (jump_to_scene, ":local_2"),
         (else_try),
-        (party_get_slot, ":local_3", "p_main_party", 311),
-        (party_get_slot, ":local_4", "$g_encountered_party", 311),
-        (gt, ":local_3", 0),
-        (gt, ":local_4", 0),
+        (eq, "$g_player_icon_state", pis_ship),
+        (party_get_current_terrain, ":local_3", "p_main_party"),
+        (eq, ":local_3", rt_water),
+        (party_get_current_terrain, ":local_4", "$g_encountered_party"),
+        (eq, ":local_4", rt_water),
+        (call_script, "script_osaka_party_get_flagship_type", "p_main_party"),
+        (gt, reg0, 0),
+        (call_script, "script_osaka_party_get_flagship_type", "$g_encountered_party"),
+        (gt, reg0, 0),
+        (assign, "$g_osaka_cap_enemy_vtype", reg0),
+        (assign, "$g_osaka_cap_checked", 0),
+        (call_script, "script_osaka_apply_convoy_wear", "p_main_party", 8),
         (call_script, "script_setup_random_scene"),
         (else_try),
         (set_jump_mission, 792633534417207305),
@@ -961,10 +970,16 @@ game_menus = [
         (set_battle_advantage, reg0),
         (set_party_battle_mode),
         (try_begin),
-        (party_get_slot, ":local_0", "$g_ally_party", 311),
-        (party_get_slot, ":local_1", "$g_enemy_party", 311),
-        (gt, ":local_0", 0),
-        (gt, ":local_1", 0),
+        (eq, "$g_player_icon_state", pis_ship),
+        (party_get_current_terrain, ":local_0", "$g_ally_party"),
+        (eq, ":local_0", rt_water),
+        (party_get_current_terrain, ":local_1", "$g_enemy_party"),
+        (eq, ":local_1", rt_water),
+        (call_script, "script_osaka_party_get_flagship_type", "$g_ally_party"),
+        (gt, reg0, 0),
+        (call_script, "script_osaka_party_get_flagship_type", "$g_enemy_party"),
+        (gt, reg0, 0),
+        (call_script, "script_osaka_apply_convoy_wear", "p_main_party", 8),
         (call_script, "script_setup_random_scene"),
         (else_try),
         (set_jump_mission, 792633534417207305),

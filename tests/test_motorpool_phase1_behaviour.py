@@ -31,7 +31,7 @@ from core import validation as val  # noqa: E402
 from systems.world import yakuza_motorpool_scripts as mp_scripts  # noqa: E402
 from systems.world import yakuza_motorpool_simple_triggers as mp_triggers  # noqa: E402
 
-REGS = {hc.reg0, hc.reg1, hc.reg2, hc.reg3}
+REGS = {getattr(hc, f"reg{i}") for i in range(20)}
 FLAGS = op.neg | op.this_or_next
 
 
@@ -63,8 +63,13 @@ def _parse_ops(ops):
             cur.append(node)
             stack.append((cur, node))
             cur = node[1][0]
-        elif code == op.try_for_range:
+        elif code in (op.try_for_range, op.try_for_range_backwards):
             node = ("for", t[1:], [])
+            cur.append(node)
+            stack.append((cur, node))
+            cur = node[2]
+        elif code == op.try_for_parties:
+            node = ("for_parties", t[1], [])
             cur.append(node)
             stack.append((cur, node))
             cur = node[2]
@@ -129,6 +134,12 @@ class MotorpoolVM:
                     loc[var_name] = idx
                     self._exec_block(node[2], loc, params)
                 continue
+            if kind == "for_parties":
+                var_name = node[1]
+                for pid in getattr(self.w, "all_parties", ()):
+                    loc[var_name] = pid
+                    self._exec_block(node[2], loc, params)
+                continue
             t = node[1]
             code, args = t[0], t[1:]
             res = self._exec_op(code & ~FLAGS, args, loc, params)
@@ -177,6 +188,8 @@ class MotorpoolVM:
             return None
         if code == op.call_script:
             target = args[0]
+            if target == "script_osaka_refresh_town_dealerships":
+                return None
             call_params = tuple(v(a) for a in args[1:])
             ok = self.call(target, *call_params)
             if target.startswith("script_cf_"):

@@ -55,9 +55,9 @@ skl_shield_desc|盾へのダメージを1レベルごとに8%%軽減し、構え
 skl_weapon_master|武術の心得
 skl_weapon_master_desc|武器熟練度が伸びやすくなり上限を引き上げる。上限：60・100・140・180・220・260・300・340・380・420。（個人スキル）
 skl_driving|運転
-skl_driving_desc|阪神高速での車両走行速度と操作性を高める。（パーティースキル）
-skl_reserved_10|予備スキル10
-skl_reserved_10_desc|未使用の予備スキル。
+skl_driving_desc|1レベルごとに阪神高速での車両走行速度が5%%上がる。（部隊スキル）
+skl_fleet_command|車列統率
+skl_fleet_command_desc|1レベルごとに編成できる車列の上限が増える（1・2・4・6・7台）。（リーダー専用）
 skl_reserved_11|予備スキル11
 skl_reserved_11_desc|未使用の予備スキル。
 skl_reserved_12|予備スキル12

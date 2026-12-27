@@ -1,5 +1,5 @@
 scenesfile version 1
- 699
+ 701
 scn_random_scene random_scene 1792 none none 0.000000 0.000000 240.000000 240.000000 -0.500000 0x00000000300005000002589600004f5a00000e4000003525 
   0 
   0 
@@ -2693,6 +2693,14 @@ scn_town_22_arena_alternate town_22_arena_alternate 256 none none 0.000000 0.000
   0 
  outer_terrain_desert 
 scn_town_23_arena_alternate town_23_arena_alternate 256 none none 0.000000 0.000000 100.000000 100.000000 -100.000000 0xa0001d9300031ccb0000156f000048ba0000361c 
+  0 
+  0 
+ outer_terrain_plain 
+scn_osaka_highway_proving_ground osaka_highway_proving_ground 256 none none 0.000000 0.000000 500.000000 500.000000 -100.000000 0x0000000030000500000d2348000008350000139800006b04 
+  0 
+  0 
+ outer_terrain_plain 
+scn_osaka_kanjo_loop osaka_kanjo_loop 256 none none 0.000000 0.000000 840.000000 840.000000 -100.000000 0x0000000030000500000d2348000000000000000000000000 
   0 
   0 
  outer_terrain_plain 

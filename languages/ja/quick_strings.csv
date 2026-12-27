@@ -221,3 +221,68 @@ qstr_Upgraded_{s10}_spec_|{s10}の仕様を強化し、耐久を100%に回復し
 qstr_Sold_{s10}_for_{reg1|{s10}を {reg1} 円で売却した。
 qstr_Departed_onto_Hanshi|車列を率いて阪神高速へ出発した！
 qstr_Tuned|チューン済
+qstr_Motorpool_wear_alert|車列の耐久：{reg1}%。最寄りの大地区ガレージで修理しろ。
+qstr_Motorpool_stock_boug|車両を購入し、車列スロット {reg1} に格納した。
+qstr_Motorpool_stock_stor|車両を購入し、地区ガレージのスロット {reg1} に格納した。
+qstr_Motorpool_custom_bui|車庫で車両の用意を開始した（{reg2}日）。
+qstr_Motorpool_custom_veh|用意した車両をスロット {reg1} に格納した。
+qstr_Motorpool_vehicle_st|車両を地区ガレージのスロット {reg1} に格納した。
+qstr_Motorpool_vehicle_re|地区ガレージから車両を車列スロット {reg1} に移動した。
+qstr_Motorpool_towing_dis|{reg1} 台の車両を地区ガレージへ移動した（{reg2} 円）。
+qstr_Motorpool_fleet_limi|車列の編成上限だ。車列統率を上げるか地区ガレージに格納しろ。
+qstr_Motorpool_split_vehi|車両をICランプ横に駐車した。
+qstr_Motorpool_charter_tr|{s14} へ移動した（{reg1} 円）。
+qstr_Motorpool_captured_e|敵車両を車列スロット {reg1} に格納した！
+qstr_Motorpool_marshal_co|車列移動：合流 {reg0} 名・合流なし {reg1} 名。
+qstr_Not_enough_yen_to_pa|車両移動の費用が足りない。
+qstr_Not_enough_yen_for_e|高速移動の費用が足りない。
+qstr_Hanshin_Expressway_P|阪神高速テスト場：車両 12 台配置済（新型 7 台 + 既存 5 台）。
+qstr_Controls:_Mount_driv|操作：運転席に乗る／F=銃手席 | G=降車 | Shift=加速 | K=敵車出現 | Tab=終了
+qstr_Turbo_boost_engaged!|ターボ加速発動！（4秒間 速度 135%）
+qstr_Dismounted_vehicle_i|車両から降りて地上戦へ移行した。
+qstr_Crew_boarded_vehicle|銃手席に乗り込んだ人数：{reg1}
+qstr_OSAKA_1993_UNDERGROU|1993 大阪 地下ガレージ管理画面 — {s20}
+qstr_Convoy:_{reg1}/{reg5|車列：{reg1}/{reg5} | 定員：{reg2}（人員：{reg3}） | 速度：{reg14}% | 運転：Lv.{reg4} | 所持金：{reg15} 円
+qstr_ACTIVE_CONVOY_SLOTS_|編成中の車列スロット（1-7）
+qstr_#{reg21}_{s12}_[{s11|#{reg21} {s12} [{s11}] 状態：{reg22}%
+qstr_Lead|先頭
+qstr_Repair|修理
+qstr_Store|格納
+qstr_#{reg21}_[Empty_Bay]|#{reg21} [空き]
+qstr_DEALERSHIP_WEEKLY_ST|今週の在庫車両（1-3）
+qstr_{s10}__{s11}__{reg25|{s10}（{s11}）定員 {reg25} | 状態 {reg24}%
+qstr_Buy__{reg23}_yen_|購入（{reg23} 円）
+qstr_[Lot_Slot_Empty]|[在庫なし]
+qstr_Custom_Build_Worksho|カスタム車両工房（UI）
+qstr_Town_Storage_&_Towin|地区ガレージ格納・車両移動
+qstr_Expressway_Charter_B|高速チャーター便で移動
+qstr_Highway_Chase_&_Phys|高速追撃・衝突テスト場
+qstr_Depart_onto_Expressw|車列で阪神高速へ出発
+qstr_CUSTOM_VEHICLE_BUILD|カスタム車両製造工房
+qstr_Model:_{s10}____Spe|車種：{s10} | 仕様：{s11} | 車体：{s12} | 塗装：{s13}
+qstr_Seats:_{reg5}____Ba|定員：{reg5} | 速度：{reg6}% | 期間：{reg8} 日 | 価格：{reg7} 円 | 所持金：{reg4} 円
+qstr_Cycle_Model:_{s10}|車種変更：{s10}
+qstr_Cycle_Spec:_{s11}|仕様変更：{s11}
+qstr_Toggle_Chassis:_{s12|車体変更：{s12}
+qstr_Cycle_Paint:_{s13}|塗装変更：{s13}
+qstr_Commission_Order__{r|製造を注文（{reg7} 円・{reg8}日）
+qstr_Order_Ready:_Collect|完成：車列へ受け取る
+qstr_Order_Ready:_Store_i|完成：地区ガレージへ格納
+qstr_Build_in_progress:_{|製造中：残り {reg12} 日 / {reg11} 時間
+qstr_Back_to_Garage_Panel|ガレージ画面へ戻る
+qstr_HIGHWAY_SPEED:_0_km/|速度：0 km/h
+qstr_VEHICLE_HULL:_On_Foo|車体状態：徒歩
+qstr_COLLISIONS:_0__LAST|衝突回数：0 | 直近ダメージ：0
+qstr_[F]Gunner_[G]Dismoun|[F]銃手席 [G]降車 [H]乗員搭乗 [Shift]加速 [K]敵車
+qstr_HIGHWAY_SPEED:_{reg1|速度：{reg1} km/h
+qstr_VEHICLE_HULL_HP:_{re|車体耐久 HP：{reg2}
+qstr_COLLISIONS:_{reg3}_|衝突回数：{reg3} | 直近ダメージ：{reg4}
+qstr_Boarded_gunner_seat_|銃手席 {reg1} に搭乗した！自由に射撃可能（Gで降車）。
+qstr_No_open_gunner_seat_|銃手席に空きがない（運転席へ直接乗れ）。
+qstr_Vehicle_wrecked!_Cre|車両が大破した！乗員は地上戦へ移行。
+qstr_Vehicle_collision_im|車両衝突！車体ダメージ：{reg10}
+qstr_Rival_pursuit_wave_{|敵の追撃部隊 {reg1} が出現！（武装車両 2 台 + 敵 4 名）
+qstr_Hanshin_Route_1_Kanj|阪神高速1号環状線（2.37 km 閉鎖コース）：車両 12 台配置済・敵追撃車走行中！
+qstr_LAP_{reg5}__SEC_{re|周回 {reg5} | 区間 {reg6}/4 | 衝突 {reg3} | 損害 {reg4}
+qstr_Kanjo_Loop_pursuit_w|環状線・敵追撃隊 {reg1} が出撃！（Silvia S13 + 銃手搭乗 HiAce）
+qstr_Kanjo_Loop_Lap_{reg1|阪神高速環状線 第 {reg1} 周完了！（2.37 km）

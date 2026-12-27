@@ -7,6 +7,7 @@ from header_terrain_types import *
 #SB : optional menu toggles
 from header_triggers import key_left_shift, key_right_shift
 from module_constants import *
+from core.shared_constants import IC_RAMP_RIGHT_CLICK_EXIT_RADIUS
 
 from compiler import *
 ####################################################################################################################
@@ -1881,7 +1882,6 @@ game_menus = [
         (troop_add_item, "trp_player","itm_hide_boots",0),
         (troop_add_item, "trp_player","itm_hunting_bow",0),
         (troop_add_item, "trp_player","itm_barbed_arrows",0),
-        (troop_add_item, "trp_player","itm_sumpter_horse",imod_heavy),
         (troop_add_item, "trp_player","itm_dried_meat",0),
         (troop_add_item, "trp_player","itm_dried_meat",0),
         (troop_add_item, "trp_player","itm_furs",0),
@@ -1908,7 +1908,6 @@ game_menus = [
         (troop_add_item, "trp_player","itm_bolts",0),
 
         (troop_add_item, "trp_player","itm_tools",0),
-        (troop_add_item, "trp_player","itm_saddle_horse",0),
         (troop_add_item, "trp_player","itm_smoked_fish",0),
     (else_try),
         (eq,"$background_answer_3",cb3_peddler),
@@ -1929,8 +1928,6 @@ game_menus = [
         (troop_add_item, "trp_player","itm_staff",0),
         (troop_add_item, "trp_player","itm_hunting_crossbow",0),
         (troop_add_item, "trp_player","itm_bolts",0),
-        (troop_add_item, "trp_player","itm_saddle_horse",0),
-        (troop_add_item, "trp_player","itm_sumpter_horse",0),
 
         (troop_add_item, "trp_player","itm_linen",0),
         (troop_add_item, "trp_player","itm_pottery",0),
@@ -1974,7 +1971,6 @@ game_menus = [
         (troop_add_item, "trp_player","itm_sword_medieval_a", imod_rusty),
         (troop_add_item, "trp_player","itm_hunting_crossbow", 0),
         (troop_add_item, "trp_player","itm_bolts", 0),
-        (troop_add_item, "trp_player","itm_saddle_horse",imod_swaybacked),
         (troop_add_item, "trp_player","itm_smoked_fish",0),
     (else_try),
         (eq,"$background_answer_3",cb3_squire),
@@ -1999,7 +1995,6 @@ game_menus = [
         (troop_add_item, "trp_player","itm_sword_medieval_a", imod_rusty),
         (troop_add_item, "trp_player","itm_hunting_crossbow",0),
         (troop_add_item, "trp_player","itm_bolts",0),
-        (troop_add_item, "trp_player","itm_saddle_horse",imod_swaybacked),
         (troop_add_item, "trp_player","itm_smoked_fish",0),
     (else_try),
         (eq,"$background_answer_3",cb3_lady_in_waiting),
@@ -2014,7 +2009,6 @@ game_menus = [
         (troop_add_item, "trp_player","itm_dagger", 0),
         (troop_add_item, "trp_player","itm_hunting_crossbow",0),
         (troop_add_item, "trp_player","itm_bolts",0),
-        (troop_add_item, "trp_player","itm_courser", imod_spirited),
         (troop_add_item, "trp_player","itm_woolen_hood",imod_sturdy),
         (troop_add_item, "trp_player","itm_woolen_dress",imod_sturdy),
         (troop_add_gold, "trp_player", 100),
@@ -2039,7 +2033,6 @@ game_menus = [
         (troop_add_item, "trp_player","itm_sword_medieval_a", imod_rusty),
         (troop_add_item, "trp_player","itm_hunting_crossbow", 0),
         (troop_add_item, "trp_player","itm_bolts", 0),
-        (troop_add_item, "trp_player","itm_saddle_horse",imod_swaybacked),
         (troop_add_item, "trp_player","itm_smoked_fish",0),
         (store_random_in_range, ":book_no", books_begin, books_end),
         (troop_add_item, "trp_player",":book_no",0),
@@ -3525,48 +3518,19 @@ TOTAL:  {reg5}"),
        ),
 
       ("camp_disembark", [(eq, "$g_player_icon_state", pis_ship),
-        (call_script, "script_osaka_check_near_ic_ramp", "p_main_party", 18),
-        (gt, reg0, 0),
+        (call_script, "script_osaka_check_near_ic_ramp", "p_main_party", IC_RAMP_RIGHT_CLICK_EXIT_RADIUS),
+        (ge, reg0, 0),
       ], "Park vehicle & exit expressway at IC Ramp.",
-       [(party_get_position, pos1, "p_main_party"),
-        (map_get_land_position_around_position, pos0, pos1, 10),
-        (assign, "$g_player_icon_state", pis_normal),
-        (party_set_flags, "p_main_party", pf_is_ship, 0),
-        (party_set_position, "p_main_party", pos0),
-        (call_script, "script_osaka_party_get_flagship_type", "p_main_party"),
-        (assign, ":ship_type", reg0),
+       [(call_script, "script_osaka_check_near_ic_ramp", "p_main_party", IC_RAMP_RIGHT_CLICK_EXIT_RADIUS),
+        (assign, ":ramp_party", reg0),
         (try_begin),
-          (le, "$g_main_ship_party", 0),
-          (set_spawn_radius, 0),
-          (spawn_around_party, "p_main_party", "pt_none"),
-          (assign, "$g_main_ship_party", reg0),
-          (party_set_flags, "$g_main_ship_party", pf_is_static|pf_always_visible|pf_hide_defenders|pf_is_ship, 1),
-          (str_store_troop_name, s1, "trp_player"),
-          (party_set_name, "$g_main_ship_party", "@{s1}'s Vehicle"),
-          (party_set_icon, "$g_main_ship_party", "icon_ship"),
-          (party_set_slot, "$g_main_ship_party", slot_party_type, spt_ship),
-
-          (try_begin),
-            (eq, ":ship_type", 1),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Black Sedan"),
-          (else_try),
-            (eq, ":ship_type", 2),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Tuned Coupe"),
-          (else_try),
-            (eq, ":ship_type", 3),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Armored Truck"),
-          (else_try),
-            (eq, ":ship_type", 4),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Gang Van"),
-          (try_end),
-
+          (ge, ":ramp_party", 0),
+          (call_script, "script_osaka_park_convoy_at_pos", "p_main_party", ":ramp_party"),
+          (change_screen_return),
+        (else_try),
+          (display_message, "@No IC Ramp nearby. Approach an IC Ramp to exit the expressway.", 0xFFFF6644),
+          (change_screen_return),
         (try_end),
-        (enable_party, "$g_main_ship_party"),
-        (party_set_position, "$g_main_ship_party", pos1),
-        (party_set_icon, "$g_main_ship_party", "icon_ship_on_land"),
-        (call_script, "script_osaka_party_transfer_vehicles", "p_main_party", "$g_main_ship_party"),
-        (assign, "$g_main_ship_party", -1),
-        (change_screen_return),
         ]),
 
 
@@ -14422,51 +14386,20 @@ TOTAL:  {reg5}"),
     [],
     [
       ("disembark_yes", [], "Yes.",
-       [(assign, "$g_player_icon_state", pis_normal),
-        (party_set_flags, "p_main_party", pf_is_ship, 0),
-        (party_get_position, pos1, "p_main_party"),
+       [(call_script, "script_osaka_check_near_ic_ramp", "p_main_party", IC_RAMP_RIGHT_CLICK_EXIT_RADIUS),
+        (assign, ":ramp_party", reg0),
         (try_begin),
-          (map_get_land_position_around_position, pos2, pos0, 16),
+          (ge, ":ramp_party", 0),
+          (call_script, "script_osaka_park_convoy_at_pos", "p_main_party", ":ramp_party"),
         (else_try),
-          (map_get_land_position_around_position, pos2, pos1, 24),
-        (else_try),
-          (copy_position, pos2, pos0),
-        (try_end),
-        (party_set_position, "p_main_party", pos2),
-        (call_script, "script_osaka_party_get_flagship_type", "p_main_party"),
-        (assign, ":ship_type", reg0),
-        (try_begin),
-          (le, "$g_main_ship_party", 0),
-          (set_spawn_radius, 0),
-          (spawn_around_party, "p_main_party", "pt_none"),
-          (assign, "$g_main_ship_party", reg0),
-          (party_set_flags, "$g_main_ship_party", pf_is_static|pf_always_visible|pf_hide_defenders|pf_is_ship, 1),
-          (str_store_troop_name, s1, "trp_player"),
-          (party_set_name, "$g_main_ship_party", "@{s1}'s Vehicle"),
-          (party_set_icon, "$g_main_ship_party", "icon_ship"),
-          (party_set_slot, "$g_main_ship_party", slot_party_type, spt_ship),
-
+          (party_get_position, pos1, "p_main_party"),
           (try_begin),
-            (eq, ":ship_type", 1),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Black Sedan"),
-          (else_try),
-            (eq, ":ship_type", 2),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Tuned Coupe"),
-          (else_try),
-            (eq, ":ship_type", 3),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Armored Truck"),
-          (else_try),
-            (eq, ":ship_type", 4),
-            (party_set_name, "$g_main_ship_party", "@{s1}'s Gang Van"),
+            (map_get_water_position_around_position, pos2, pos1, 6),
+            (party_set_position, "p_main_party", pos2),
           (try_end),
-
-
+          (party_set_ai_behavior, "p_main_party", ai_bhvr_hold),
+          (display_message, "@Expressway guardrail! You can only exit at an IC ramp or highway port.", 0xFFFF6644),
         (try_end),
-        (enable_party, "$g_main_ship_party"),
-        (party_set_position, "$g_main_ship_party", pos1),
-        (party_set_icon, "$g_main_ship_party", "icon_ship_on_land"),
-        (call_script, "script_osaka_party_transfer_vehicles", "p_main_party", "$g_main_ship_party"),
-        (assign, "$g_main_ship_party", -1),
         (change_screen_return),
         ]),
       ("disembark_no", [
@@ -22926,10 +22859,10 @@ goods, and books will never be sold. ^^You can change some settings here freely.
 
   (
     "buy_ship",0,
-    "{s22}^^Motorpool: {reg1}/7 vehicles | Total Capacity: {reg2} | Crew+Prisoners: {reg3} | Driving Skill: Lv.{reg4}",
+    "{s22}^^Active Convoy: {reg1}/{reg5} (max 7) | Capacity: {reg2} | Crew+Prisoners: {reg3} | Driving: Lv.{reg4}^Stored in This Garage: {reg6}/7 | Dealership Lot: {reg10}/3",
     "none",
     [
-      (call_script, "script_osaka_garage_format_summary"),
+      (call_script, "script_osaka_garage_format_vc_hub"),
       (try_begin),
         (gt, "$sneaked_into_town", disguise_none),
         (str_store_string, s22, "@Buying a gang vehicle while disguised in enemy turf will certainly attract too much attention..."),
@@ -22938,12 +22871,47 @@ goods, and books will never be sold. ^^You can change some settings here freely.
       (try_end),
     ],
     [
+      ("garage_graphical_ui", [
+        (le, "$sneaked_into_town", disguise_none),
+      ], "Open Graphical Motorpool Panel (UI Overview & Fleet Control).", [
+        (start_presentation, "prsnt_osaka_garage_ui"),
+      ]),
+      ("garage_kanjo_loop", [
+        (le, "$sneaked_into_town", disguise_none),
+      ], "Enter Hanshin Route 1 Kanjo Loop (2.37 km Circuit Chase & Physics Test).", [
+        (modify_visitors_at_site, "scn_osaka_kanjo_loop"),
+        (reset_visitors),
+        (set_visitor, 0, "trp_player"),
+        (set_jump_mission, "mt_osaka_kanjo_loop_chase"),
+        (jump_to_scene, "scn_osaka_kanjo_loop"),
+        (change_screen_mission),
+      ]),
+      ("garage_proving_ground", [
+        (le, "$sneaked_into_town", disguise_none),
+      ], "Enter Hanshin Expressway Chase & Collision Physics Test (12 Vehicles).", [
+        (modify_visitors_at_site, "scn_osaka_highway_proving_ground"),
+        (reset_visitors),
+        (set_visitor, 0, "trp_player"),
+        (set_jump_mission, "mt_osaka_highway_proving_ground"),
+        (jump_to_scene, "scn_osaka_highway_proving_ground"),
+        (change_screen_mission),
+      ]),
       ("garage_depart", [
         (le, "$sneaked_into_town", disguise_none),
         (gt, reg1, 0),
         (neq, "$g_player_icon_state", pis_ship),
       ], "Depart onto Hanshin Expressway with Convoy ({reg1} vehicle(s)).", [
         (call_script, "script_osaka_garage_depart_expressway"),
+      ]),
+      ("garage_stock_menu", [
+        (le, "$sneaked_into_town", disguise_none),
+      ], "Dealership Lot: Ready-to-Buy Stock ({reg10}/3 available).", [
+        (jump_to_menu, "mnu_osaka_garage_stock"),
+      ]),
+      ("garage_custom_menu", [
+        (le, "$sneaked_into_town", disguise_none),
+      ], "Custom Build Workshop (Order / Collect Custom Vehicle).", [
+        (jump_to_menu, "mnu_osaka_garage_custom"),
       ]),
       ("garage_buy_menu", [
         (le, "$sneaked_into_town", disguise_none),
@@ -22953,8 +22921,18 @@ goods, and books will never be sold. ^^You can change some settings here freely.
       ("garage_fleet_menu", [
         (le, "$sneaked_into_town", disguise_none),
         (gt, reg1, 0),
-      ], "Manage Motorpool (Set Flagship / Repair / Tune / Sell).", [
+      ], "Manage Motorpool (Flagship / Rename / Repair / Tune / Park / Sell).", [
         (jump_to_menu, "mnu_osaka_garage_fleet"),
+      ]),
+      ("garage_storage_menu", [
+        (le, "$sneaked_into_town", disguise_none),
+      ], "Town Garage Storage ({reg6}/7) & Remote Towing Dispatch.", [
+        (jump_to_menu, "mnu_osaka_garage_storage"),
+      ]),
+      ("garage_charter_menu", [
+        (le, "$sneaked_into_town", disguise_none),
+      ], "Expressway Charter Bus / Ferry Transit (Travel to Another Hub).", [
+        (jump_to_menu, "mnu_osaka_garage_charter"),
       ]),
       ("leave",[],"Leave the garage.",[(jump_to_menu, "mnu_town")]),
     ]

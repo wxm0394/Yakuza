@@ -34,7 +34,7 @@ from core import shared_constants as sc  # noqa: E402
 from systems.world import yakuza_motorpool_party_templates as mp_pts  # noqa: E402
 from systems.world import yakuza_motorpool_scripts as mp_scripts  # noqa: E402
 
-REGS = {hc.reg0, hc.reg1, hc.reg2, hc.reg3}
+REGS = {getattr(hc, f"reg{i}") for i in range(20)}
 FLAGS = op.neg | op.this_or_next
 
 
@@ -79,6 +79,11 @@ def _parse_ops(ops):
             cur = node[1][0]
         elif code in (op.try_for_range, op.try_for_range_backwards):
             node = ("for", t[1:], [])
+            cur.append(node)
+            stack.append((cur, node))
+            cur = node[2]
+        elif code == op.try_for_parties:
+            node = ("for_parties", t[1], [])
             cur.append(node)
             stack.append((cur, node))
             cur = node[2]
@@ -156,6 +161,12 @@ class Phase2VM:
                     loc[var_name] = idx
                     self._exec_block(node[2], loc, params)
                 continue
+            if kind == "for_parties":
+                var_name = node[1]
+                for pid in getattr(self.w, "all_parties", ()):
+                    loc[var_name] = pid
+                    self._exec_block(node[2], loc, params)
+                continue
             t = node[1]
             code, args = t[0], t[1:]
             res = self._exec_op(code & ~FLAGS, args, loc, params)
@@ -209,6 +220,9 @@ class Phase2VM:
         if code == op.party_get_position:
             self.w.positions[args[0]] = self.w.party_positions.get(v(args[1]), (0, 0))
             return None
+        if code == op.copy_position:
+            self.w.positions[args[0]] = self.w.positions.get(args[1], (0, 0))
+            return None
         if code == op.party_set_position:
             self.w.party_positions[v(args[0])] = self.w.positions.get(args[1], (0, 0))
             return None
@@ -232,6 +246,8 @@ class Phase2VM:
             self.w.spawned_parties.append((pid, v(args[1])))
             self.w.regs[hc.reg0] = pid
             return None
+        if code == op.check_quest_active:
+            return False
         if code == op.party_is_active:
             return bool(self.w.active_parties.get(v(args[0]), False))
         if code == op.enable_party:
@@ -269,20 +285,18 @@ class Phase2VM:
             return v(args[0]) == v(args[1])
         if code == op.neq:
             return v(args[0]) != v(args[1])
-        if code == op.gt:
+        if code in (op.gt, op.ge, op.lt, op.le):
             a, b = v(args[0]), v(args[1])
-            return (a > b) if isinstance(a, int) and isinstance(b, int) else False
-        if code == op.ge:
-            a, b = v(args[0]), v(args[1])
-            if isinstance(a, str) and b == 0:
-                return True  # party ID string (e.g. "p_ramp_1") is valid >= 0
-            return (a >= b) if isinstance(a, int) and isinstance(b, int) else False
-        if code == op.lt:
-            a, b = v(args[0]), v(args[1])
-            return (a < b) if isinstance(a, int) and isinstance(b, int) else False
-        if code == op.le:
-            a, b = v(args[0]), v(args[1])
-            return (a <= b) if isinstance(a, int) and isinstance(b, int) else False
+            if isinstance(a, str) != isinstance(b, str):
+                a = (0 if a in ("", "p_main_party") else 1) if isinstance(a, str) else a
+                b = (0 if b in ("", "p_main_party") else 1) if isinstance(b, str) else b
+            if code == op.gt:
+                return a > b
+            if code == op.ge:
+                return a >= b
+            if code == op.lt:
+                return a < b
+            return a <= b
         raise NotImplementedError(f"Unsupported opcode {code} with args {args!r}")
 
 
@@ -373,7 +387,7 @@ def test_right_click_exit_parks_single_convoy_and_reuses_on_second_park():
 
     assert len(w.spawned_parties) == 1, "Must enforce global max 1 active parked convoy"
     assert w.g["$g_main_ship_party"] == parked_id
-    assert w.party_positions[parked_id] == (30, 40)
+    assert w.party_positions[parked_id] == (99, 88)  # anchored at IC ramp water berth, not mid-road (30, 40)
     assert w.get_slot(parked_id, sc.slot_party_veh_1_type) == sc.VEH_TYPE_COUPE
     assert w.get_slot(parked_id, sc.slot_party_veh_2_type) == sc.VEH_TYPE_VAN
 

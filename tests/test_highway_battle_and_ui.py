@@ -1,0 +1,357 @@
+# -*- coding: utf-8 -*-
+"""Integration tests for Phase 2: Highway Chase/Collision Proving Ground, Asset Mapping & Graphical UI."""
+import json
+import pathlib
+import struct
+import sys
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+MS_DIR = ROOT / "module_system"
+if str(MS_DIR) not in sys.path:
+    sys.path.insert(0, str(MS_DIR))
+
+
+def test_highway_asset_mapping_and_brf_pack_complete():
+    report_path = ROOT / "build" / "reports" / "highway_asset_mapping.json"
+    assert report_path.is_file(), "Missing highway_asset_mapping.json"
+    data = json.loads(report_path.read_text(encoding="utf-8"))
+
+    assert len(data["new_yakuza_assets_vehicles"]) == 7
+    assert len(data["legacy_openbrf_vehicles"]) == 5
+    assert len(data["highway_props"]) == 6
+
+    # All new vehicle dimensions must be normalized to realistic 1:1 meters
+    for v in data["new_yakuza_assets_vehicles"]:
+        dims = v["dims_m"]
+        assert 4.0 <= dims["length_y"] <= 10.0, f"Abnormal length for {v['mesh_name']}: {dims}"
+        assert 1.5 <= dims["width_x"] <= 3.0, f"Abnormal width for {v['mesh_name']}: {dims}"
+        assert 1.0 <= dims["height_z"] <= 3.8, f"Abnormal height for {v['mesh_name']}: {dims}"
+        assert v["collision_boxes"] >= 1
+        for tex_rel in v["textures"].values():
+            assert (ROOT / tex_rel).is_file(), f"Missing copied DDS texture {tex_rel}"
+
+    # All 3 BRF packs exist and are registered in module.ini
+    ini_text = (ROOT / "module.ini").read_text(encoding="utf-8", errors="replace")
+    for brf_rel in data["brf_outputs"]:
+        p = ROOT / brf_rel
+        assert p.is_file() and p.stat().st_size > 100
+        assert f"load_mod_resource = {p.stem}" in ini_text
+
+
+def test_proving_ground_sco_binary_valid():
+    sco_path = ROOT / "SceneObj" / "scn_osaka_highway_proving_ground.sco"
+    assert sco_path.is_file()
+    raw = sco_path.read_bytes()
+    magic, ver, nobj = struct.unpack_from("<iii", raw, 0)
+    assert magic == -717
+    assert ver == 4
+    assert nobj >= 4
+    assert len(raw) > 20000  # includes connected 20x20 AIMesh
+
+
+def test_compiled_ids_contain_all_12_vehicles_ui_presentations_and_proving_ground():
+    items_src = (MS_DIR / "ID_items.py").read_text(encoding="utf-8")
+    for itm in (
+        "itm_hw_car_cressida_x80",
+        "itm_hw_car_silvia_s13",
+        "itm_hw_car_skyline_r32",
+        "itm_hw_car_cargo_truck",
+        "itm_hw_car_hiace_1996",
+        "itm_hw_car_osaka_bus",
+        "itm_hw_car_city_bus",
+        "itm_hw_car_legacy_01",
+        "itm_hw_car_legacy_sedan2",
+        "itm_hw_car_legacy_van3",
+        "itm_hw_car_legacy_pickup",
+        "itm_hw_car_legacy_ford",
+    ):
+        assert f"{itm} =" in items_src
+
+    props_src = (MS_DIR / "ID_scene_props.py").read_text(encoding="utf-8")
+    for spr in (
+        "spr_hw_veh_cressida_x80",
+        "spr_hw_veh_silvia_s13",
+        "spr_hw_veh_skyline_r32",
+        "spr_hw_veh_cargo_truck",
+        "spr_hw_veh_hiace_1996",
+        "spr_hw_veh_osaka_bus",
+        "spr_hw_veh_city_bus",
+        "spr_hw_veh_legacy_car_01",
+        "spr_hw_veh_legacy_car_2",
+        "spr_hw_veh_legacy_car_3",
+        "spr_hw_veh_legacy_utility_truck",
+        "spr_hw_veh_legacy_fordminera",
+        "spr_ykz_hw_road_segment",
+        "spr_ykz_hw_steel_barrier",
+        "spr_ykz_hw_toll_barrier",
+    ):
+        assert f"{spr} =" in props_src
+
+    prsnts_src = (MS_DIR / "ID_presentations.py").read_text(encoding="utf-8")
+    for prsnt in ("prsnt_osaka_garage_ui", "prsnt_osaka_custom_build_ui", "prsnt_osaka_highway_hud"):
+        assert f"{prsnt} =" in prsnts_src
+
+    mt_src = (MS_DIR / "ID_mission_templates.py").read_text(encoding="utf-8")
+    assert "mt_osaka_highway_proving_ground =" in mt_src
+    # Existing sandbox combat templates remain intact!
+    assert "mt_ship_battle =" in mt_src
+    assert "mt_ship_battle_reversed =" in mt_src
+
+    scn_src = (MS_DIR / "ID_scenes.py").read_text(encoding="utf-8")
+    assert "scn_osaka_highway_proving_ground =" in scn_src
+
+
+def test_garage_and_camp_menus_expose_graphical_ui_and_proving_ground():
+    buy_ship_src = (MS_DIR / "module_game_menus.py").read_text(encoding="utf-8")
+    idx = buy_ship_src.index('"buy_ship",0,')
+    snippet = buy_ship_src[idx : idx + 2500]
+    assert 'prsnt_osaka_garage_ui' in snippet
+    assert 'mt_osaka_kanjo_loop_chase' in snippet
+    assert 'mt_osaka_highway_proving_ground' in snippet
+
+    mp_menus_src = (MS_DIR / "systems/world/yakuza_motorpool_game_menus.py").read_text(encoding="utf-8")
+    assert 'camp_osaka_kanjo_loop' in mp_menus_src
+    assert 'hw_camp_kanjo_loop' in mp_menus_src
+    assert 'camp_osaka_highway_proving_ground' in mp_menus_src
+    assert 'hw_camp_proving' in mp_menus_src
+
+
+def test_kanjo_loop_2370m_circuit_assets_sco_and_compiled_ids():
+    report = json.loads((ROOT / "build/reports/highway_asset_mapping.json").read_text(encoding="utf-8"))
+    kc = report["kanjo_loop_circuit"]
+    assert 2300.0 <= kc["perimeter_m"] <= 2600.0
+    assert kc["lane_width_m"] >= 20.0
+    assert (ROOT / "Textures/ykz_hw_asphalt_diff.dds").is_file()
+    assert (ROOT / "Textures/ykz_hw_guardrail_diff.dds").is_file()
+
+    sco_path = ROOT / "SceneObj/scn_osaka_kanjo_loop.sco"
+    assert sco_path.is_file()
+    raw = sco_path.read_bytes()
+    magic, ver, nobj = struct.unpack_from("<iii", raw, 0)
+    assert magic == -717 and ver == 4 and nobj >= 100
+    assert len(raw) > 40000  # 384-quad annular AIMesh + 131 scene objects
+
+    assert "scn_osaka_kanjo_loop =" in (MS_DIR / "ID_scenes.py").read_text(encoding="utf-8")
+    assert "mt_osaka_kanjo_loop_chase =" in (MS_DIR / "ID_mission_templates.py").read_text(encoding="utf-8")
+    props_src = (MS_DIR / "ID_scene_props.py").read_text(encoding="utf-8")
+    assert "spr_ykz_kanjo_track_surface =" in props_src
+    assert "spr_ykz_kanjo_guardrails =" in props_src
+
+
+def test_runtime_stability_fixes_no_flying_cars_no_wse_opcode_clean_linux_shaders_and_troop_tree_ui():
+    # 1. Zero Windows-only missing shaders left in yakuza_prv_materials.brf
+    prv_mat = (ROOT / "Resource/yakuza_prv_materials.brf").read_bytes()
+    assert b"interior_shader" not in prv_mat
+    assert b"specular_shader_noskin_nobump_high" not in prv_mat
+
+    # 2. All new highway BRF materials use tangentless Linux-safe nobump shader
+    hw_mat = (ROOT / "Resource/yakuza_hw_materials.brf").read_bytes()
+    assert b"standart_shader_bump_nospec" not in hw_mat
+    assert b"standart_shader_nobump_nospec" in hw_mat
+
+    # 3. Vehicles attach natively (agent_set_attached_scene_prop), no dynamic physics explosion, no WSE opcode 3313
+    hw_scripts = (MS_DIR / "systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
+    assert "agent_set_attached_scene_prop" in hw_scripts
+    assert "(agent_set_horse," not in hw_scripts
+    assert "hw_snap_kanjo_world_to_ground" in hw_scripts
+
+    hw_props_code = "\n".join(
+        line.split("#", 1)[0]
+        for line in (MS_DIR / "systems/world/yakuza_highway_battle_scene_props.py")
+        .read_text(encoding="utf-8")
+        .splitlines()
+    )
+    assert "sokf_dynamic_physics" not in hw_props_code
+
+    troops_ids = (MS_DIR / "ID_troops.py").read_text(encoding="utf-8")
+    assert "trp_kanjo_driver_s13 =" in troops_ids
+    assert "trp_kanjo_driver_hiace =" in troops_ids
+
+    # 4. Troop tree viewer uses stride=20 (no 10-slot overflow on Outlaws), initializes ALL roots, centers X/Y & scrolls
+    trees_src = (MS_DIR / "trees_scripts.py").read_text(encoding="utf-8")
+    assert '(troop_get_slot, ":root_cnt", "trp_temp_array_a", 500)' in trees_src
+    assert '(assign, ":left_x"' in trees_src or '(store_sub, ":left_x"' in trees_src
+    assert "tf_scrollable" in trees_src
+
+
+def test_strict_ic_ramp_no_roadside_disembark_no_horses_and_alexander_driving_port():
+    from core import shared_constants as sc
+
+    # 1. Strict IC-ramp-only exit: game_on_disembark blocks roadside landing unconditionally
+    scripts_src = (MS_DIR / "module_scripts.py").read_text(encoding="utf-8")
+    gd_idx = scripts_src.index('("game_on_disembark",')
+    gd_body = scripts_src[gd_idx : gd_idx + 1200]
+    assert 'jump_to_menu, "mnu_disembark"' not in gd_body
+    assert 'jump_to_menu, "mnu_auto_return"' in gd_body
+
+    menus_src = (MS_DIR / "module_game_menus.py").read_text(encoding="utf-8")
+    dy_idx = menus_src.index('("disembark_yes",')
+    dy_body = menus_src[dy_idx : dy_idx + 900]
+    assert "script_osaka_check_near_ic_ramp" in dy_body
+    assert "map_get_land_position_around_position" not in dy_body
+    assert sc.IC_RAMP_RIGHT_CLICK_EXIT_RADIUS <= 10
+
+    # 2. Zero non-vehicle horses in shops/troops (horse skeleton & riding anims preserved for bicycles)
+    items_txt = (ROOT / "item_kinds1.txt").read_text(encoding="utf-8", errors="ignore").splitlines()
+    banned_horse_indices = set()
+    idx = 0
+    for line in items_txt[2:]:
+        s = line.strip()
+        if s.startswith("itm_"):
+            toks = s.split()
+            iid = toks[0]
+            mcnt = int(toks[3])
+            flags = int(toks[4 + mcnt * 2])
+            if (flags & 0xFF) == 1 and not iid.startswith("itm_hw_car_"):
+                assert (flags & 0x10000) == 0, f"Non-vehicle horse {iid} still has itp_merchandise"
+                banned_horse_indices.add(idx)
+            idx += 1
+
+    troops_txt = (ROOT / "troops.txt").read_text(encoding="utf-8", errors="ignore").splitlines()
+    i = 2
+    allowed_drivers = {"trp_kanjo_driver_s13", "trp_kanjo_driver_hiace"}
+    while i < len(troops_txt):
+        s = troops_txt[i].strip()
+        if s.startswith("trp_"):
+            toks = s.split()
+            tid = toks[0]
+            flags = int(toks[4])
+            inv = [int(x) for x in troops_txt[i + 1].split()]
+            eq_horses = [inv[j] for j in range(0, len(inv), 2) if inv[j] in banned_horse_indices]
+            if tid not in allowed_drivers:
+                assert (flags & 0x00000400) == 0, f"{tid} still has tf_mounted"
+                assert (flags & 0x01000000) == 0, f"{tid} still has tf_guarantee_horse"
+                assert not eq_horses, f"{tid} still carries horse items {eq_horses}"
+            i += 7
+        else:
+            i += 1
+
+    # Horse & riding animations preserved for future bicycles
+    anims_ids = (MS_DIR / "ID_animations.py").read_text(encoding="utf-8")
+    for anim in (
+        "anim_horse_stand =",
+        "anim_horse_pace_1 =",
+        "anim_ride_0 =",
+        "anim_bike_rider =",
+        "anim_car_driver_left =",
+        "anim_truck_apc_driver =",
+        "anim_car_enter_left =",
+        "anim_car_passenger_sit =",
+        "anim_veh_deck_stand =",
+        "anim_modern_engine_idle =",
+        "anim_modern_engine_drive =",
+    ):
+        assert anim in anims_ids, f"Missing {anim} in ID_animations.py"
+
+    # 3. Ported Alexander_test vehicle anim BRF, engine sounds, seated pose & muted hoofbeats
+    assert (ROOT / "Resource/yakuza_vehicle_anim.brf").exists()
+    assert "load_mod_resource = yakuza_vehicle_anim" in (ROOT / "module.ini").read_text(encoding="utf-8")
+    for wav in ("veh_car_loop.ogg", "veh_apc_loop.ogg", "veh_explosion.wav", "chariot_crash_1.ogg", "chariot_grind_1.ogg"):
+        assert (ROOT / "Sounds" / wav).exists(), f"Missing Sounds/{wav}"
+
+    snd_ids = (MS_DIR / "ID_sounds.py").read_text(encoding="utf-8")
+    for snd in ("snd_veh_car_loop =", "snd_veh_apc_loop =", "snd_veh_explosion =", "snd_veh_crash =", "snd_veh_grind ="):
+        assert snd in snd_ids, f"Missing {snd} in ID_sounds.py"
+
+    hw_scripts = (MS_DIR / "systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
+    assert "anim_modern_engine_idle" in hw_scripts
+    assert "anim_modern_engine_drive" in hw_scripts
+    assert "prop_instance_play_sound" in hw_scripts
+    assert "prop_instance_stop_sound" in hw_scripts
+    assert "anim_car_passenger_sit" in hw_scripts
+    assert "slot_hw_veh_driver_anim" in hw_scripts
+
+
+def test_kanjo_loop_840m_flat_road_winding_gantry_scale_moveable_and_upright_skyline():
+    import struct
+
+    # 1. True 840x840m zero-hill zero-tree flat terrain code (seg2=0x000d2348 -> 840x840m, s3..s5=0)
+    scenes_src = (MS_DIR / "systems/world/yakuza_highway_battle_scenes.py").read_text(encoding="utf-8")
+    assert "0x0000000030000500000d2348000000000000000000000000" in scenes_src
+
+    # 2. All snapped track/guardrail/gantry/skyline props carry sokf_moveable so ground snapping works
+    hw_props = (MS_DIR / "systems/world/yakuza_highway_battle_scene_props.py").read_text(encoding="utf-8")
+    for prop in ("ykz_kanjo_track_surface", "ykz_kanjo_guardrails", "ykz_hw_overhead_sign"):
+        assert f'("{prop}",' in hw_props and "sokf_moveable" in hw_props.split(f'("{prop}",')[1].splitlines()[0]
+
+    b2_props = (MS_DIR / "systems/world/yakuza_batch2_scene_props.py").read_text(encoding="utf-8")
+    for prop in ("b2o_tsutenkaku_tower", "b2o_danchi_a", "b2o_utility_pole", "b2o_koban", "b2o_konbini_front"):
+        assert f"('{prop}', sokf_moveable," in b2_props
+
+    # 3. Verify BRF track/guardrail 100% outward CCW winding & 29m gantry scale (not 121m giant!)
+    brf = (ROOT / "Resource/yakuza_hw_vehicles.brf").read_bytes()
+
+    def _inspect_mesh(name: str):
+        pat = struct.pack("<I", len(name)) + name.encode()
+        pos = brf.find(pat)
+        assert pos >= 0, f"Missing {name} in yakuza_hw_vehicles.brf"
+        off = pos + len(pat) + 4
+        mlen = struct.unpack_from("<I", brf, off)[0]
+        off += 4 + mlen
+        npos = struct.unpack_from("<I", brf, off)[0]
+        off += 4
+        pts = [struct.unpack_from("<3f", brf, off + i * 12) for i in range(npos)]
+        off += npos * 12
+        nb = struct.unpack_from("<I", brf, off)[0]
+        off += 4
+        for _ in range(nb):
+            _, nw = struct.unpack_from("<II", brf, off)
+            off += 8 + nw * 8
+        nef = struct.unpack_from("<I", brf, off)[0]
+        off += 4
+        for _ in range(nef):
+            _, nv = struct.unpack_from("<II", brf, off)
+            off += 8 + nv * 12
+            nn = struct.unpack_from("<I", brf, off)[0]
+            off += 4 + nn * 12
+        nvtx = struct.unpack_from("<I", brf, off)[0]
+        off += 4
+        v_pi, v_nrm = [], []
+        for i in range(nvtx):
+            pi, _col, nx, ny, nz = struct.unpack_from("<II3f", brf, off + i * 36)
+            v_pi.append(pi)
+            v_nrm.append((nx, ny, nz))
+        off += nvtx * 36
+        ntris = struct.unpack_from("<I", brf, off)[0]
+        off += 4
+        ccw = cw = 0
+        for i in range(ntris):
+            t0, t1, t2 = struct.unpack_from("<3I", brf, off + i * 12)
+            p0, p1, p2 = pts[v_pi[t0]], pts[v_pi[t1]], pts[v_pi[t2]]
+            ux, uy, uz = p1[0] - p0[0], p1[1] - p0[1], p1[2] - p0[2]
+            vx, vy, vz = p2[0] - p0[0], p2[1] - p0[1], p2[2] - p0[2]
+            cx, cy, cz = uy * vz - uz * vy, uz * vx - ux * vz, ux * vy - uy * vx
+            nx, ny, nz = v_nrm[t0]
+            if cx * nx + cy * ny + cz * nz >= 0:
+                ccw += 1
+            else:
+                cw += 1
+        xs = [p[0] for p in pts]
+        zs = [p[2] for p in pts]
+        return max(xs) - min(xs), max(zs) - min(zs), ccw, cw
+
+    _, _, t_ccw, t_cw = _inspect_mesh("ykz_kanjo_track_surface")
+    assert t_ccw == 192 and t_cw == 0
+    _, _, g_ccw, g_cw = _inspect_mesh("ykz_kanjo_guardrails")
+    assert g_ccw == 1152 and g_cw == 0
+    gw, gh, _, _ = _inspect_mesh("ykz_hw_overhead_sign")
+    assert 25.0 <= gw <= 33.0 and 7.0 <= gh <= 10.5
+
+    # 4. Verify all Y-up b2o_* skyline props in scn_osaka_kanjo_loop.sco stand upright (r1.z == 1.0)
+    sco = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
+    _magic, _ver, nobj = struct.unpack_from("<iii", sco, 0)
+    off = 12
+    yup_count = 0
+    for _ in range(nobj):
+        off += 12  # ot, sid, unk
+        m = struct.unpack_from("<12f", sco, off)
+        off += 48
+        slen = struct.unpack_from("<i", sco, off)[0]
+        off += 4
+        sname = sco[off : off + slen].decode("latin1", "replace")
+        off += slen + 20
+        assert sname != "spr_ykz_hw_bridge_overpass", "Diagonal clutter overpass must be removed"
+        if sname.startswith("spr_b2o_"):
+            assert abs(m[5] - 1.0) < 1e-4, f"{sname} is lying sideways instead of upright!"
+            yup_count += 1
+    assert yup_count >= 80
