@@ -914,3 +914,4 @@ qstr_Hanshin_Route_1_Kanj|阪神高速 1 号环状线（2.37 km 闭合高架）�
 qstr_LAP_{reg5}__SEC_{re|圈数 {reg5} | 区间 {reg6}/4 | 碰撞 {reg3} | 伤害 {reg4}
 qstr_Kanjo_Loop_pursuit_w|环状线敌方追车波次 {reg1} 已出动！（Silvia S13 + 满载枪手 HiAce）
 qstr_Kanjo_Loop_Lap_{reg1|阪神高速环状线第 {reg1} 圈完成！（2.37 km）
+qstr_Turbo_recharging..._|涡轮增压冷却中…（剩余 {reg1} 秒）

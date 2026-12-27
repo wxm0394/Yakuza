@@ -16,31 +16,35 @@ ALLOWED_VEHICLE_DRIVER_TROOPS = {
 }
 
 
-def _collect_banned_horse_items():
+def _collect_banned_horse_items(items=None):
     """Return (banned_indices, banned_names) for all non-`hw_car_` itp_type_horse items."""
     banned_indices = set()
     banned_names = set()
-    try:
+
+    if items is None:
         import module_items
-        for idx, it in enumerate(module_items.items):
-            iid = it[0]
-            if iid.startswith("hw_car_"):
-                continue
-            if (it[3] & 0xFF) == itp_type_horse:
-                banned_indices.add(idx)
-                banned_names.add(iid)
-                banned_names.add("itm_" + iid)
-    except Exception:
-        pass
+        items = module_items.items
+
+    for idx, it in enumerate(items):
+        iid = it[0]
+        if iid.startswith("hw_car_"):
+            continue
+        if (it[3] & 0xFF) == itp_type_horse:
+            banned_indices.add(idx)
+            banned_names.add(iid)
+            banned_names.add("itm_" + iid)
+
     try:
         import ID_items
+    except ImportError:
+        ID_items = None
+
+    if ID_items is not None:
         for name in list(banned_names):
-            if hasattr(ID_items, name):
-                val = getattr(ID_items, name)
-                if isinstance(val, int):
-                    banned_indices.add(val)
-    except Exception:
-        pass
+            val = getattr(ID_items, name, None)
+            if isinstance(val, int):
+                banned_indices.add(val)
+
     return banned_indices, banned_names
 
 
@@ -64,7 +68,7 @@ def modmerge(var_set):
     troops = var_set.get("troops")
     if troops is None:
         return
-    banned_indices, banned_names = _collect_banned_horse_items()
+    banned_indices, banned_names = _collect_banned_horse_items(var_set.get("items"))
     strip_mask = ~(tf_mounted | tf_guarantee_horse)
     for idx, trp in enumerate(troops):
         tid = trp[0]

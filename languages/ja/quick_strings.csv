@@ -286,3 +286,4 @@ qstr_Hanshin_Route_1_Kanj|阪神高速1号環状線（2.37 km 閉鎖コース）
 qstr_LAP_{reg5}__SEC_{re|周回 {reg5} | 区間 {reg6}/4 | 衝突 {reg3} | 損害 {reg4}
 qstr_Kanjo_Loop_pursuit_w|環状線・敵追撃隊 {reg1} が出撃！（Silvia S13 + 銃手搭乗 HiAce）
 qstr_Kanjo_Loop_Lap_{reg1|阪神高速環状線 第 {reg1} 周完了！（2.37 km）
+qstr_Turbo_recharging..._|ターボ再充填中…（残り {reg1} 秒）

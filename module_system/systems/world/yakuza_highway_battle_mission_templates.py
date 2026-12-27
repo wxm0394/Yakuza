@@ -19,6 +19,72 @@ from core.shared_constants import (
     slot_hw_veh_horse,
 )
 
+_HW_TURBO_BOOST_TRIGGER = (
+    0, 0, 0,
+    [(key_clicked, key_left_shift)],
+    [
+        (get_player_agent_no, ":player"),
+        (ge, ":player", 0),
+        (agent_is_active, ":player"),
+        (agent_is_alive, ":player"),
+        (gt, "$g_osaka_hw_player_horse", -1),
+        (agent_is_active, "$g_osaka_hw_player_horse"),
+        (agent_is_alive, "$g_osaka_hw_player_horse"),
+        (agent_get_horse, ":p_horse", ":player"),
+        (eq, ":p_horse", "$g_osaka_hw_player_horse"),
+        (store_mission_timer_a, ":now_s"),
+        (agent_get_slot, ":boost_until", "$g_osaka_hw_player_horse", slot_agent_hw_boost_until),
+        (try_begin),
+            # 4s boost + 8s cooldown = 12s cycle; boost_until == 0 allows immediate first boost
+            (gt, ":boost_until", 0),
+            (store_add, ":ready_at", ":boost_until", 8),
+            (lt, ":now_s", ":ready_at"),
+            (store_sub, reg1, ":ready_at", ":now_s"),
+            (display_message, "@Turbo recharging... ({reg1}s)", 0xFFFF9966),
+        (else_try),
+            (store_add, ":until", ":now_s", 4),
+            (agent_set_slot, "$g_osaka_hw_player_horse", slot_agent_hw_boost_until, ":until"),
+            (agent_set_horse_speed_factor, "$g_osaka_hw_player_horse", 135),
+            (display_message, "@Turbo boost engaged! (135% speed for 4s)", 0xFFFFDD44),
+        (try_end),
+    ],
+)
+
+_HW_CREW_BOARD_TRIGGER = (
+    0, 0, 0,
+    [(key_clicked, key_h)],
+    [
+        (get_player_agent_no, ":player"),
+        (ge, ":player", 0),
+        (agent_is_active, ":player"),
+        (agent_is_alive, ":player"),
+        (gt, "$g_osaka_hw_player_veh_inst", 0),
+        (prop_instance_is_valid, "$g_osaka_hw_player_veh_inst"),
+        (agent_get_horse, ":p_horse", ":player"),
+        (ge, ":p_horse", 0),
+        (eq, ":p_horse", "$g_osaka_hw_player_horse"),
+        (prop_instance_get_position, pos41, "$g_osaka_hw_player_veh_inst"),
+        (assign, ":boarded", 0),
+        (try_for_agents, ":a"),
+            (agent_is_active, ":a"),
+            (agent_is_alive, ":a"),
+            (agent_is_human, ":a"),
+            (agent_is_non_player, ":a"),
+            (agent_get_team, ":tm", ":a"),
+            (eq, ":tm", 0),
+            (neg|agent_slot_ge, ":a", slot_agent_hw_pax_of, 1),
+            (agent_get_position, pos42, ":a"),
+            (get_distance_between_positions, ":d", pos41, pos42),
+            (lt, ":d", 1500),
+            (call_script, "script_hw_board_passenger", ":a", "$g_osaka_hw_player_veh_inst"),
+            (gt, reg0, 0),
+            (val_add, ":boarded", 1),
+        (try_end),
+        (assign, reg1, ":boarded"),
+        (display_message, "@Crew boarded vehicle gunner seats: {reg1}", 0xFF66FF66),
+    ],
+)
+
 highway_battle_mission_templates = [
     (
         "osaka_highway_proving_ground",
@@ -69,16 +135,7 @@ highway_battle_mission_templates = [
             ]),
 
             # 5. Left Shift: 4-second Turbo Sprint boost (135% speed) when driving a vehicle
-            (0, 0, 0, [(key_clicked, key_left_shift)], [
-                (gt, "$g_osaka_hw_player_horse", -1),
-                (agent_is_active, "$g_osaka_hw_player_horse"),
-                (agent_is_alive, "$g_osaka_hw_player_horse"),
-                (store_mission_timer_a, ":now_s"),
-                (store_add, ":until", ":now_s", 4),
-                (agent_set_slot, "$g_osaka_hw_player_horse", slot_agent_hw_boost_until, ":until"),
-                (agent_set_horse_speed_factor, "$g_osaka_hw_player_horse", 135),
-                (display_message, "@Turbo boost engaged! (135% speed for 4s)", 0xFFFFDD44),
-            ]),
+            _HW_TURBO_BOOST_TRIGGER,
 
             # 6. Key G: Dismount from drive-by gunner seat into ground combat
             (0, 0, 0, [(key_clicked, key_g)], [
@@ -96,29 +153,7 @@ highway_battle_mission_templates = [
             ]),
 
             # 8. Key H: Auto-board nearest friendly gunners into player's current vehicle
-            (0, 0, 0, [(key_clicked, key_h)], [
-                (gt, "$g_osaka_hw_player_veh_inst", 0),
-                (prop_instance_is_valid, "$g_osaka_hw_player_veh_inst"),
-                (prop_instance_get_position, pos41, "$g_osaka_hw_player_veh_inst"),
-                (assign, ":boarded", 0),
-                (try_for_agents, ":a"),
-                    (agent_is_active, ":a"),
-                    (agent_is_alive, ":a"),
-                    (agent_is_human, ":a"),
-                    (agent_is_non_player, ":a"),
-                    (agent_get_team, ":tm", ":a"),
-                    (eq, ":tm", 0),
-                    (neg|agent_slot_ge, ":a", slot_agent_hw_pax_of, 1),
-                    (agent_get_position, pos42, ":a"),
-                    (get_distance_between_positions, ":d", pos41, pos42),
-                    (lt, ":d", 1500),
-                    (call_script, "script_hw_board_passenger", ":a", "$g_osaka_hw_player_veh_inst"),
-                    (gt, reg0, 0),
-                    (val_add, ":boarded", 1),
-                (try_end),
-                (assign, reg1, ":boarded"),
-                (display_message, "@Crew boarded vehicle gunner seats: {reg1}", 0xFF66FF66),
-            ]),
+            _HW_CREW_BOARD_TRIGGER,
 
             # 9. Clean exit via Tab
             (ti_tab_pressed, 0, 0, [], [
@@ -173,16 +208,7 @@ highway_battle_mission_templates = [
                 (call_script, "script_hw_ai_kanjo_loop_tactics"),
             ]),
 
-            (0, 0, 0, [(key_clicked, key_left_shift)], [
-                (gt, "$g_osaka_hw_player_horse", -1),
-                (agent_is_active, "$g_osaka_hw_player_horse"),
-                (agent_is_alive, "$g_osaka_hw_player_horse"),
-                (store_mission_timer_a, ":now_s"),
-                (store_add, ":until", ":now_s", 4),
-                (agent_set_slot, "$g_osaka_hw_player_horse", slot_agent_hw_boost_until, ":until"),
-                (agent_set_horse_speed_factor, "$g_osaka_hw_player_horse", 135),
-                (display_message, "@Turbo boost engaged! (135% speed for 4s)", 0xFFFFDD44),
-            ]),
+            _HW_TURBO_BOOST_TRIGGER,
 
             (0, 0, 0, [(key_clicked, key_g)], [
                 (get_player_agent_no, ":player"),
@@ -202,29 +228,7 @@ highway_battle_mission_templates = [
                 (call_script, "script_hw_spawn_kanjo_pursuit_wave", ":wp_ahead"),
             ]),
 
-            (0, 0, 0, [(key_clicked, key_h)], [
-                (gt, "$g_osaka_hw_player_veh_inst", 0),
-                (prop_instance_is_valid, "$g_osaka_hw_player_veh_inst"),
-                (prop_instance_get_position, pos41, "$g_osaka_hw_player_veh_inst"),
-                (assign, ":boarded", 0),
-                (try_for_agents, ":a"),
-                    (agent_is_active, ":a"),
-                    (agent_is_alive, ":a"),
-                    (agent_is_human, ":a"),
-                    (agent_is_non_player, ":a"),
-                    (agent_get_team, ":tm", ":a"),
-                    (eq, ":tm", 0),
-                    (neg|agent_slot_ge, ":a", slot_agent_hw_pax_of, 1),
-                    (agent_get_position, pos42, ":a"),
-                    (get_distance_between_positions, ":d", pos41, pos42),
-                    (lt, ":d", 1500),
-                    (call_script, "script_hw_board_passenger", ":a", "$g_osaka_hw_player_veh_inst"),
-                    (gt, reg0, 0),
-                    (val_add, ":boarded", 1),
-                (try_end),
-                (assign, reg1, ":boarded"),
-                (display_message, "@Crew boarded vehicle gunner seats: {reg1}", 0xFF66FF66),
-            ]),
+            _HW_CREW_BOARD_TRIGGER,
 
             (ti_tab_pressed, 0, 0, [], [
                 (finish_mission, 0),

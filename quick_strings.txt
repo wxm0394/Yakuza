@@ -1,4 +1,4 @@
-4834
+4835
 qstr_Auto_upgrade_complet Auto-upgrade_complete:_{reg6}_troops_upgraded_for_{reg7}_denars.
 qstr_You_have_deserted_fr You_have_deserted_from_the_party_of_{s13}!
 qstr_Notice! Notice!
@@ -4833,3 +4833,4 @@ qstr_Hanshin_Route_1_Kanj Hanshin_Route_1_Kanjo_Loop_(2.37_km_closed_expressway)
 qstr_LAP_{reg5}__SEC_{re LAP_{reg5}_|_SEC_{reg6}/4_|_HIT_{reg3}_|_DMG_{reg4}
 qstr_Kanjo_Loop_pursuit_w Kanjo_Loop_pursuit_wave_{reg1}_rolling!_(Silvia_S13_+_HiAce_Van_with_gunners)
 qstr_Kanjo_Loop_Lap_{reg1 Kanjo_Loop_Lap_{reg1}_completed!_(2.37_km_Hanshin_Route_1)
+qstr_Turbo_recharging..._ Turbo_recharging..._({reg1}s)
