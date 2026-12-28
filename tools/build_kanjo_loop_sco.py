@@ -225,16 +225,17 @@ def build_kanjo_sco():
         ox = CX + lx + rx * 44.0
         oy = CY + ly + ry * 44.0
         if 40.0 <= ox <= 800.0 and 40.0 <= oy <= 800.0:
-            objs.append(make_prop(props_lower, b_prop, ox, oy, 0.0, yaw, 1.3, 1.35, 1.3, y_up=True))
+            # yaw + 90 aligns 28.2m wide front (local X) parallel to expressway with facade (+Z) facing road
+            objs.append(make_prop(props_lower, b_prop, ox, oy, 0.0, yaw + 90.0, 1.3, 1.35, 1.3, y_up=True))
         # Inner high-rise danchi block
         if bi % 2 == 1:
             ix = CX + lx - rx * 48.0
             iy = CY + ly - ry * 48.0
-            objs.append(make_prop(props_lower, danchi_types[(bi + 1) % 3], ix, iy, 0.0, yaw + 180.0, 1.25, 1.3, 1.25, y_up=True))
+            objs.append(make_prop(props_lower, danchi_types[(bi + 1) % 3], ix, iy, 0.0, yaw - 90.0, 1.25, 1.3, 1.25, y_up=True))
 
-    # Upright Koban police box & Konbini storefront flanking the South Straight starting grid
-    objs.append(make_prop(props_lower, "spr_b2o_koban", CX + lx0 - 24.0, CY + ly0 - 28.0, 0.0, 0.0, 1.25, 1.25, 1.25, y_up=True))
-    objs.append(make_prop(props_lower, "spr_b2o_konbini_front", CX + lx0 + 26.0, CY + ly0 - 28.0, 0.0, 0.0, 1.25, 1.25, 1.25, y_up=True))
+    # Upright Koban police box & Konbini storefront flanking the South Straight starting grid (yaw=180 faces North toward road)
+    objs.append(make_prop(props_lower, "spr_b2o_koban", CX + lx0 - 24.0, CY + ly0 - 28.0, 0.0, 180.0, 1.25, 1.25, 1.25, y_up=True))
+    objs.append(make_prop(props_lower, "spr_b2o_konbini_front", CX + lx0 + 26.0, CY + ly0 - 28.0, 0.0, 180.0, 1.25, 1.25, 1.25, y_up=True))
 
     # 7. Connected 128 x 3 = 384-quad Annular AIMesh covering the full 2.37 km x 22m driving surface
     ai = AIMeshBuilder()
