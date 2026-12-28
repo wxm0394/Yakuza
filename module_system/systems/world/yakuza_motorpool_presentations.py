@@ -646,7 +646,7 @@ presentations = [
                 (overlay_set_size, reg1, pos1),
                 (troop_set_slot, "trp_temp_array_a", _UI_HUD_TELEM, reg1),
 
-                (create_text_overlay, reg1, "@[F]Gunner [G]Dismount [H]Crew [Shift]Turbo [K]Chase", 0),
+                (create_text_overlay, reg1, "@[F]Gunner [G]Exit [V]Cam [H]Crew [Shift]Turbo [K]Chase", 0),
                 (overlay_set_color, reg1, 0xAADDEE),
                 (position_set_x, pos1, 705),
                 (position_set_y, pos1, 608),

@@ -14,6 +14,9 @@ from header_mission_templates import *
 from header_triggers import *
 from header_items import *
 from core.shared_constants import (
+    HW_CAM_MODE_CHASE,
+    HW_CAM_MODE_COCKPIT,
+    HW_CAM_MODE_NATIVE,
     slot_agent_hw_boost_until,
     slot_agent_hw_pax_of,
     slot_hw_veh_horse,
@@ -85,6 +88,60 @@ _HW_CREW_BOARD_TRIGGER = (
     ],
 )
 
+
+_HW_CAMERA_TOGGLE_TRIGGER = (
+    0, 0, 0,
+    [(key_clicked, key_v)],
+    [
+        (get_player_agent_no, ":player"),
+        (ge, ":player", 0),
+        (agent_is_active, ":player"),
+        (agent_is_alive, ":player"),
+        (gt, "$g_osaka_hw_player_horse", -1),
+        (agent_is_active, "$g_osaka_hw_player_horse"),
+        (agent_is_alive, "$g_osaka_hw_player_horse"),
+        (val_add, "$g_osaka_hw_cam_mode", 1),
+        (try_begin),
+            (gt, "$g_osaka_hw_cam_mode", HW_CAM_MODE_COCKPIT),
+            (assign, "$g_osaka_hw_cam_mode", HW_CAM_MODE_NATIVE),
+        (try_end),
+        (try_begin),
+            (eq, "$g_osaka_hw_cam_mode", HW_CAM_MODE_NATIVE),
+            (mission_cam_set_mode, 0),
+            (assign, "$g_osaka_hw_cam_active", 0),
+            (display_message, "@Camera: Native Warband View (Press V to switch)", 0xFF88DDFF),
+        (else_try),
+            (eq, "$g_osaka_hw_cam_mode", HW_CAM_MODE_CHASE),
+            (display_message, "@Camera: GTA Chase View (Press V to switch)", 0xFF66FF99),
+        (else_try),
+            (display_message, "@Camera: Cabin Cockpit / Co-Driver View (Press V to switch)", 0xFFFFDD66),
+        (try_end),
+    ],
+)
+
+_HW_CAMERA_DISMOUNT_TRIGGER = (
+    ti_on_agent_dismount, 0, 0, [],
+    [
+        (store_trigger_param_1, ":rider"),
+        (neg|agent_is_non_player, ":rider"),
+        (eq, "$g_osaka_hw_cam_active", 1),
+        (mission_cam_set_mode, 0),
+        (assign, "$g_osaka_hw_cam_active", 0),
+    ],
+)
+
+_HW_CAMERA_DEATH_TRIGGER = (
+    ti_on_agent_killed_or_wounded, 0, 0, [],
+    [
+        (store_trigger_param_1, ":agent"),
+        (this_or_next|neg|agent_is_non_player, ":agent"),
+        (eq, ":agent", "$g_osaka_hw_player_horse"),
+        (eq, "$g_osaka_hw_cam_active", 1),
+        (mission_cam_set_mode, 0),
+        (assign, "$g_osaka_hw_cam_active", 0),
+    ],
+)
+
 highway_battle_mission_templates = [
     (
         "osaka_highway_proving_ground",
@@ -106,6 +163,8 @@ highway_battle_mission_templates = [
                 (assign, "$g_osaka_hw_total_collisions", 0),
                 (assign, "$g_osaka_hw_last_impact_dmg", 0),
                 (assign, "$g_osaka_hw_enemy_wave_cnt", 0),
+                (assign, "$g_osaka_hw_cam_mode", HW_CAM_MODE_NATIVE),
+                (assign, "$g_osaka_hw_cam_active", 0),
                 (get_player_agent_no, ":player"),
                 (try_begin),
                     (gt, ":player", -1),
@@ -116,7 +175,7 @@ highway_battle_mission_templates = [
                 (call_script, "script_hw_spawn_proving_ground_fleet"),
                 (start_presentation, "prsnt_osaka_highway_hud"),
                 (display_message, "@Hanshin Expressway Proving Ground: 12 vehicles ready (7 new 90s JDM/Bus/Truck + 5 legacy).", 0xFF66FF66),
-                (display_message, "@Controls: Mount driver seat OR press F for gunner seat | G=Dismount | Shift=Turbo | K=Spawn Rival Pursuit | Tab=Exit", 0xFF88DDFF),
+                (display_message, "@Controls: Mount driver seat OR press F for gunner seat | G=Dismount | V=Camera | Shift=Turbo | K=Spawn Rival Pursuit | Tab=Exit", 0xFF88DDFF),
             ]),
 
             # 2. Every-frame vehicle & drive-by passenger synchronization
@@ -154,6 +213,9 @@ highway_battle_mission_templates = [
 
             # 8. Key H: Auto-board nearest friendly gunners into player's current vehicle
             _HW_CREW_BOARD_TRIGGER,
+            _HW_CAMERA_TOGGLE_TRIGGER,
+            _HW_CAMERA_DISMOUNT_TRIGGER,
+            _HW_CAMERA_DEATH_TRIGGER,
 
             # 9. Clean exit via Tab
             (ti_tab_pressed, 0, 0, [], [
@@ -183,6 +245,8 @@ highway_battle_mission_templates = [
                 (assign, "$g_osaka_hw_total_collisions", 0),
                 (assign, "$g_osaka_hw_last_impact_dmg", 0),
                 (assign, "$g_osaka_hw_enemy_wave_cnt", 0),
+                (assign, "$g_osaka_hw_cam_mode", HW_CAM_MODE_NATIVE),
+                (assign, "$g_osaka_hw_cam_active", 0),
                 (get_player_agent_no, ":player"),
                 (try_begin),
                     (gt, ":player", -1),
@@ -193,7 +257,7 @@ highway_battle_mission_templates = [
                 (call_script, "script_hw_spawn_kanjo_loop_grid"),
                 (start_presentation, "prsnt_osaka_highway_hud"),
                 (display_message, "@Hanshin Route 1 Kanjo Loop (2.37 km closed expressway): 12 vehicles on starting grid + rival pursuit active!", 0xFF66FF66),
-                (display_message, "@Controls: Mount driver seat OR press F for gunner seat | G=Dismount | Shift=Turbo | K=Spawn Rival Pursuit | Tab=Exit", 0xFF88DDFF),
+                (display_message, "@Controls: Mount driver seat OR press F for gunner seat | G=Dismount | V=Camera | Shift=Turbo | K=Spawn Rival Pursuit | Tab=Exit", 0xFF88DDFF),
             ]),
 
             (0, 0, 0, [], [
@@ -229,6 +293,9 @@ highway_battle_mission_templates = [
             ]),
 
             _HW_CREW_BOARD_TRIGGER,
+            _HW_CAMERA_TOGGLE_TRIGGER,
+            _HW_CAMERA_DISMOUNT_TRIGGER,
+            _HW_CAMERA_DEATH_TRIGGER,
 
             (ti_tab_pressed, 0, 0, [], [
                 (finish_mission, 0),

@@ -239,3 +239,7 @@ HW_SEAT_PROFILE_SEDAN = 0
 HW_SEAT_PROFILE_VAN   = 1
 HW_SEAT_PROFILE_TRUCK = 2
 HW_SEAT_PROFILE_BUS   = 3
+
+HW_CAM_MODE_NATIVE  = 0  # Native Warband mounted camera
+HW_CAM_MODE_CHASE   = 1  # GTA / Racing angled rear chase camera
+HW_CAM_MODE_COCKPIT = 2  # Cabin driver (RHD) / co-driver passenger cockpit camera

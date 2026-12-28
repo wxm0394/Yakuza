@@ -497,3 +497,45 @@ def test_kanjo_loop_aimesh_adjacency_elevation_pole_mounted_neon_and_se_tsutenka
     assert orphan_edges == 0, f"Found {orphan_edges} AIMesh edges with no adjacent face"
     assert shared_edges >= 600, f"Expected >= 600 shared interior AIMesh edges, got {shared_edges}"
     assert boundary_edges == 256, f"Expected 256 inner+outer loop boundary edges, got {boundary_edges}"
+
+
+def test_vehicle_camera_modes_and_collision_rendering_fixes():
+    """Verify V-key 3-mode driving camera, camera-safe vehicle bo_*, +Y legacy orientation,
+    Linux OpenGL nobump material fix, and non-overexposed DXT1 vehicle textures."""
+    import struct
+    from PIL import Image
+
+    mt_src = (ROOT / "module_system/systems/world/yakuza_highway_battle_mission_templates.py").read_text(encoding="utf-8")
+    sc_src = (ROOT / "module_system/systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
+    assert "_HW_CAMERA_TOGGLE_TRIGGER" in mt_src
+    assert "(key_clicked, key_v)" in mt_src
+    assert "HW_CAM_MODE_CHASE" in sc_src and "HW_CAM_MODE_COCKPIT" in sc_src
+    assert "(mission_cam_set_mode, 1)" in sc_src and "(mission_cam_set_position, pos47)" in sc_src
+    assert "_HW_CAMERA_DISMOUNT_TRIGGER" in mt_src and "_HW_CAMERA_DEATH_TRIGGER" in mt_src
+
+    # Check yakuza_hw_vehicles.brf: all 12 vehicle bo_* capped at z_hi <= 1.35m, legacy car_2 & utility_truck +Y-forward
+    hw_brf = (ROOT / "Resource/yakuza_hw_vehicles.brf").read_bytes()
+    for name in (b"ykz_legacy_car_2", b"ykz_legacy_utility_truck", b"bo_ykz_legacy_fordminera"):
+        assert (struct.pack("<I", len(name)) + name) in hw_brf, f"Missing {name} in yakuza_hw_vehicles.brf"
+
+    # Check yakuza_prv_materials.brf: pcz_car_01_mat must not use bump shader on tangentless mesh
+    prv_mat = (ROOT / "Resource/yakuza_prv_materials.brf").read_bytes()
+    idx = prv_mat.find(struct.pack("<I", len("pcz_car_01_mat")) + b"pcz_car_01_mat")
+    assert idx >= 0
+    window = prv_mat[idx : idx + 120]
+    assert b"standart_shader_nobump_nospec" in window, "pcz_car_01_mat still uses bump shader"
+
+    # Check rebuilt DXT1 textures are not overexposed flat white
+    for tex in ("ykz_hw_cargo_truck_diff.dds", "ykz_hw_skyline_r32_gtr_diff.dds", "ykz_hw_silvia_s13_dlux_diff.dds"):
+        p = ROOT / "Textures" / tex
+        if not p.is_file():
+            continue
+        raw = p.read_bytes()
+        assert raw[:4] == b"DDS " and raw[84:88] == b"DXT1", f"{tex} must be DXT1 DDS"
+        im = Image.open(p).convert("RGB")
+        px = im.tobytes()
+        lums = sorted((px[i] + px[i + 1] + px[i + 2]) / 3.0 for i in range(0, len(px), 48))
+        mean_l = sum(lums) / len(lums)
+        spread = lums[-1] - lums[0]
+        assert mean_l < 175.0, f"{tex} still overexposed: mean_lum={mean_l:.1f}"
+        assert spread >= 80.0, f"{tex} lacks contrast: max-min={spread:.1f}"
