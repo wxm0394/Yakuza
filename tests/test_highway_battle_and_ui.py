@@ -370,3 +370,59 @@ def test_kanjo_loop_840m_flat_road_winding_gantry_scale_moveable_and_upright_sky
             assert abs(m[5] - 1.0) < 1e-4, f"{sname} is lying sideways instead of upright!"
             yup_count += 1
     assert yup_count >= 80
+
+
+def test_kanjo_loop_cw_direction_straightaway_gantries_flush_z_guardrails_and_boost_cd():
+    import sys
+    sys.path.insert(0, str(ROOT / "tools"))
+    from build_highway_assets import (
+        KANJO_CENTER_X,
+        KANJO_CENTER_Y,
+        KANJO_CORNER_R,
+        KANJO_HALF_SPAN,
+        kanjo_loop_point,
+    )
+
+    # 1. Clockwise (CW) loop direction: signed shoelace area < 0, South straight moves West (-X)
+    pts = [kanjo_loop_point(i / 64.0) for i in range(64)]
+    area2 = sum(
+        pts[i][0] * pts[(i + 1) % 64][1] - pts[(i + 1) % 64][0] * pts[i][1]
+        for i in range(64)
+    )
+    assert area2 < 0.0, f"Kanjo loop must be clockwise (area2 < 0), got {area2}"
+    assert pts[0][2] == -1.0 and pts[0][3] == 0.0, f"South straight must face West (-X), got {pts[0][2:4]}"
+
+    # 2. All 8 overhead gantry signs in scn_osaka_kanjo_loop.sco sit strictly on straightaways (0 on corners)
+    sco = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
+    magic, ver, nobj = struct.unpack_from("<iii", sco, 0)
+    assert magic == -717 and ver == 4
+    off = 12
+    gantry_coords = []
+    inner = KANJO_HALF_SPAN - KANJO_CORNER_R
+    for _ in range(nobj):
+        ot, sid = struct.unpack_from("<ii", sco, off)
+        off += 8
+        _mflag, *mvals = struct.unpack_from("<I12f", sco, off)
+        off += 52
+        slen = struct.unpack_from("<i", sco, off)[0]
+        off += 4
+        sname = sco[off : off + slen].decode("latin1")
+        off += slen
+        off += 8 + 12  # v1, v2, scale
+        if ot == 0 and sname == "spr_ykz_hw_overhead_sign":
+            gantry_coords.append((mvals[9], mvals[10]))
+    assert len(gantry_coords) == 8, f"Expected 8 overhead gantries, found {len(gantry_coords)}"
+    for gx, gy in gantry_coords:
+        dx, dy = abs(gx - KANJO_CENTER_X), abs(gy - KANJO_CENTER_Y)
+        on_straight = (dx <= inner + 1.0 and abs(dy - KANJO_HALF_SPAN) < 1.0) or (
+            dy <= inner + 1.0 and abs(dx - KANJO_HALF_SPAN) < 1.0
+        )
+        assert on_straight, f"Gantry at ({gx:.1f}, {gy:.1f}) sits on a corner arc instead of a straightaway"
+
+    # 3. Flush Z snapping (no +22cm offset burying wheels), O(1) guardrail containment & Shift cooldown retention
+    hw_src = (MS_DIR / "systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
+    assert '(assign, ":road_z", ":ground_z")' in hw_src
+    assert '(assign, ":guard_z", ":ground_z")' in hw_src
+    assert '("hw_enforce_kanjo_guardrails",' in hw_src
+    assert '(call_script, "script_hw_enforce_kanjo_guardrails",' in hw_src
+    assert '(store_add, ":cd_end", ":boost_end", 8)' in hw_src

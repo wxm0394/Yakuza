@@ -169,7 +169,7 @@ def build_kanjo_sco():
     objs.append(make_prop(props_lower, "spr_ykz_kanjo_track_surface", CX, CY, 0.0, 0.0))
     objs.append(make_prop(props_lower, "spr_ykz_kanjo_guardrails", CX, CY, 0.0, 0.0))
 
-    # 2. EP 0: Player spawn on South Straight start grid, facing East (+X)
+    # 2. EP 0: Player spawn on South Straight start grid, facing West (-X, Clockwise Hanshin Route 1)
     lx0, ly0, tx0, ty0, _ = kanjo_loop_point(0.0)
     objs.append(make_ep(0, CX + lx0, CY + ly0, 0.14, tangent_to_yaw_deg(tx0, ty0)))
 
@@ -178,16 +178,18 @@ def build_kanjo_sco():
         lx, ly, tx, ty, _ = kanjo_loop_point(wi / 32.0)
         objs.append(make_ep(10 + wi, CX + lx, CY + ly, 0.14, tangent_to_yaw_deg(tx, ty)))
 
-    # 4. 8 Overhead Highway Gantry Signs cleanly straddling the 24m 4-lane track
-    # (ykz_hw_overhead_sign is pre-baked at 29.0m span x 8.6m tall with open center clearance)
-    for gi in range(8):
-        lx, ly, tx, ty, _ = kanjo_loop_point((gi + 0.5) / 8.0)
-        objs.append(make_prop(props_lower, "spr_ykz_hw_overhead_sign", CX + lx, CY + ly, 0.0, tangent_to_yaw_deg(tx, ty), 1.0, 1.0, 1.0))
+    # 4. 8 Overhead Highway Gantry Signs placed strictly on the 4 straightaways (2 per straight, 0 on corners)
+    # Each quarter spans 0.25 with straightaway in [q*0.25, q*0.25 + 0.1771]; 0.059 & 0.118 sit cleanly
+    # at 1/3 and 2/3 of each 420m straightaway, also clear of 1/32 utility poles.
+    for q in range(4):
+        for frac in (0.059, 0.118):
+            lx, ly, tx, ty, _ = kanjo_loop_point(q * 0.25 + frac)
+            objs.append(make_prop(props_lower, "spr_ykz_hw_overhead_sign", CX + lx, CY + ly, 0.0, tangent_to_yaw_deg(tx, ty), 1.0, 1.0, 1.0))
 
     # 5. Upright Roadside Utility Light Poles & 1993 Osaka Neon Signs (b2o_* meshes are Y-up -> y_up=True)
     for pi in range(32):
         lx, ly, tx, ty, _ = kanjo_loop_point(pi / 32.0)
-        rx, ry = ty, -tx
+        rx, ry = -ty, tx
         yaw = tangent_to_yaw_deg(tx, ty)
         # Outer flank utility pole (10.5m tall, standing upright just outside outer guardrail at 14.5m)
         objs.append(make_prop(props_lower, "spr_b2o_utility_pole", CX + lx + rx * 14.5, CY + ly + ry * 14.5, 0.0, yaw, 1.1, 1.1, 1.1, y_up=True))
@@ -207,7 +209,7 @@ def build_kanjo_sco():
     # Outer city ring (~44m outside centerline, safe 22m+ clearance beyond guardrails) + inner ring (~48m inside)
     for bi in range(24):
         lx, ly, tx, ty, _ = kanjo_loop_point(bi / 24.0)
-        rx, ry = ty, -tx
+        rx, ry = -ty, tx
         yaw = tangent_to_yaw_deg(tx, ty)
         b_prop = danchi_types[bi % 3]
         # Outer high-rise danchi block (28m wide x 19.6m tall raw -> 1.35x = 26.5m tall upright)
@@ -222,8 +224,8 @@ def build_kanjo_sco():
             objs.append(make_prop(props_lower, danchi_types[(bi + 1) % 3], ix, iy, 0.0, yaw + 180.0, 1.25, 1.3, 1.25, y_up=True))
 
     # Upright Koban police box & Konbini storefront flanking the South Straight starting grid
-    objs.append(make_prop(props_lower, "spr_b2o_koban", CX + lx0 - 16.0, CY + ly0 - 22.0, 0.0, 0.0, 1.25, 1.25, 1.25, y_up=True))
-    objs.append(make_prop(props_lower, "spr_b2o_konbini_front", CX + lx0 + 26.0, CY + ly0 - 24.0, 0.0, 0.0, 1.25, 1.25, 1.25, y_up=True))
+    objs.append(make_prop(props_lower, "spr_b2o_koban", CX + lx0 - 24.0, CY + ly0 - 28.0, 0.0, 0.0, 1.25, 1.25, 1.25, y_up=True))
+    objs.append(make_prop(props_lower, "spr_b2o_konbini_front", CX + lx0 + 26.0, CY + ly0 - 28.0, 0.0, 0.0, 1.25, 1.25, 1.25, y_up=True))
 
     # 7. Connected 128 x 3 = 384-quad Annular AIMesh covering the full 2.37 km x 22m driving surface
     ai = AIMeshBuilder()
@@ -232,7 +234,7 @@ def build_kanjo_sco():
     rings = []
     for i in range(N_SEG):
         lx, ly, tx, ty, _ = kanjo_loop_point(i / N_SEG)
-        rx, ry = ty, -tx
+        rx, ry = -ty, tx
         row = [(CX + lx + rx * off, CY + ly + ry * off, 0.0) for off in lane_offsets]
         rings.append(row)
     for i in range(N_SEG):

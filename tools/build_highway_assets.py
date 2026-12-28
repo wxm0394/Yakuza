@@ -690,9 +690,10 @@ KANJO_HALF_WIDTH = 12.0   # 24m wide 4-6 lane expressway
 
 
 def kanjo_loop_point(s_norm: float) -> Tuple[float, float, float, float, float]:
-    """Evaluate closed CCW rounded-square Hanshin Kanjo Loop at s_norm in [0, 1).
+    """Evaluate closed Clockwise (CW) rounded-square Hanshin Route 1 Kanjo Loop at s_norm in [0, 1).
 
-    Starts on South straight moving +X (East), turns North -> West -> South -> East.
+    Matches real Osaka Hanshin Expressway Route 1 clockwise one-way flow:
+    Starts on South straight moving -X (West), turns North -> East -> South -> West.
     Returns (x, y, tx, ty, arc_len_m) in local loop coordinates centered at (0, 0).
     """
     straight = 2.0 * (KANJO_HALF_SPAN - KANJO_CORNER_R)  # 420m per side
@@ -702,36 +703,36 @@ def kanjo_loop_point(s_norm: float) -> Tuple[float, float, float, float, float]:
     inner = KANJO_HALF_SPAN - KANJO_CORNER_R             # 210m
     R = KANJO_CORNER_R
 
-    # 8 segments: South straight (+X), SE arc, East straight (+Y), NE arc,
-    #             North straight (-X), NW arc, West straight (-Y), SW arc
+    # 8 CW segments: South straight (-X), SW arc, West straight (+Y), NW arc,
+    #                North straight (+X), NE arc, East straight (-Y), SE arc
     if d < straight:
-        x = -inner + d
+        x = inner - d
         y = -KANJO_HALF_SPAN
-        return x, y, 1.0, 0.0, d
+        return x, y, -1.0, 0.0, d
     d -= straight
     if d < arc:
-        ang = -0.5 * math.pi + d / R
-        return inner + R * math.cos(ang), -inner + R * math.sin(ang), -math.sin(ang), math.cos(ang), s_norm * total
+        ang = -0.5 * math.pi - d / R
+        return -inner + R * math.cos(ang), -inner + R * math.sin(ang), math.sin(ang), -math.cos(ang), s_norm * total
     d -= arc
     if d < straight:
-        return KANJO_HALF_SPAN, -inner + d, 0.0, 1.0, s_norm * total
+        return -KANJO_HALF_SPAN, -inner + d, 0.0, 1.0, s_norm * total
     d -= straight
     if d < arc:
-        ang = 0.0 + d / R
-        return inner + R * math.cos(ang), inner + R * math.sin(ang), -math.sin(ang), math.cos(ang), s_norm * total
+        ang = math.pi - d / R
+        return -inner + R * math.cos(ang), inner + R * math.sin(ang), math.sin(ang), -math.cos(ang), s_norm * total
     d -= arc
     if d < straight:
-        return inner - d, KANJO_HALF_SPAN, -1.0, 0.0, s_norm * total
+        return -inner + d, KANJO_HALF_SPAN, 1.0, 0.0, s_norm * total
     d -= straight
     if d < arc:
-        ang = 0.5 * math.pi + d / R
-        return -inner + R * math.cos(ang), inner + R * math.sin(ang), -math.sin(ang), math.cos(ang), s_norm * total
+        ang = 0.5 * math.pi - d / R
+        return inner + R * math.cos(ang), inner + R * math.sin(ang), math.sin(ang), -math.cos(ang), s_norm * total
     d -= arc
     if d < straight:
-        return -KANJO_HALF_SPAN, inner - d, 0.0, -1.0, s_norm * total
+        return KANJO_HALF_SPAN, inner - d, 0.0, -1.0, s_norm * total
     d -= straight
-    ang = math.pi + d / R
-    return -inner + R * math.cos(ang), -inner + R * math.sin(ang), -math.sin(ang), math.cos(ang), s_norm * total
+    ang = 0.0 - d / R
+    return inner + R * math.cos(ang), -inner + R * math.sin(ang), math.sin(ang), -math.cos(ang), s_norm * total
 
 
 def kanjo_loop_perimeter() -> float:
@@ -846,7 +847,7 @@ def build_kanjo_loop_meshes_and_body(mat_asphalt: str, mat_guard: str) -> Tuple[
     tile_m = 16.0  # repeat asphalt texture every 16 meters
     for i in range(N + 1):
         cx, cy, tx, ty, _ = ring[i % N]
-        rx, ry = ty, -tx  # outward right normal
+        rx, ry = -ty, tx  # outward left normal for CW loop
         s_m = (i / N) * perim
         v_uv = s_m / tile_m
         p_in = (cx - rx * KANJO_HALF_WIDTH, cy - ry * KANJO_HALF_WIDTH, z_road)
@@ -859,9 +860,9 @@ def build_kanjo_loop_meshes_and_body(mat_asphalt: str, mat_guard: str) -> Tuple[
         if i > 0:
             a, b = (i - 1) * 2, (i - 1) * 2 + 1
             c, d = i * 2, i * 2 + 1
-            # Upward-facing (+Z) winding
-            r_tris.append((a, b, d))
-            r_tris.append((a, d, c))
+            # Upward-facing (+Z) CCW winding for CW loop traversal
+            r_tris.append((a, d, b))
+            r_tris.append((a, c, d))
 
     road_mesh = {
         "name": "ykz_kanjo_track_surface",
@@ -907,8 +908,8 @@ def build_kanjo_loop_meshes_and_body(mat_asphalt: str, mat_guard: str) -> Tuple[
         for i in range(N):
             cx0, cy0, tx0, ty0, _ = ring[i]
             cx1, cy1, tx1, ty1, _ = ring[(i + 1) % N]
-            rx0, ry0 = ty0, -tx0
-            rx1, ry1 = ty1, -tx1
+            rx0, ry0 = -ty0, tx0
+            rx1, ry1 = -ty1, tx1
 
             a0 = (cx0 + rx0 * r_near, cy0 + ry0 * r_near)
             a1 = (cx1 + rx1 * r_near, cy1 + ry1 * r_near)
