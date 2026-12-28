@@ -503,7 +503,6 @@ def test_vehicle_camera_modes_and_collision_rendering_fixes():
     """Verify V-key 3-mode driving camera, camera-safe vehicle bo_*, +Y legacy orientation,
     Linux OpenGL nobump material fix, and non-overexposed DXT1 vehicle textures."""
     import struct
-    from PIL import Image
 
     mt_src = (ROOT / "module_system/systems/world/yakuza_highway_battle_mission_templates.py").read_text(encoding="utf-8")
     sc_src = (ROOT / "module_system/systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
@@ -532,10 +531,19 @@ def test_vehicle_camera_modes_and_collision_rendering_fixes():
             continue
         raw = p.read_bytes()
         assert raw[:4] == b"DDS " and raw[84:88] == b"DXT1", f"{tex} must be DXT1 DDS"
-        im = Image.open(p).convert("RGB")
-        px = im.tobytes()
-        lums = sorted((px[i] + px[i + 1] + px[i + 2]) / 3.0 for i in range(0, len(px), 48))
+        h, w = struct.unpack_from("<II", raw, 12)
+        mips = struct.unpack_from("<I", raw, 28)[0]
+        assert mips >= 5, f"{tex} missing mipmaps: {mips}"
+        nblocks = (w // 4) * (h // 4)
+        lums = []
+        for bi in range(0, nblocks, 16):
+            c0, c1 = struct.unpack_from("<HH", raw, 128 + bi * 8)
+            for c in (c0, c1):
+                r = ((c >> 11) & 31) * (255.0 / 31.0)
+                g = ((c >> 5) & 63) * (255.0 / 63.0)
+                b = (c & 31) * (255.0 / 31.0)
+                lums.append((r + g + b) / 3.0)
         mean_l = sum(lums) / len(lums)
-        spread = lums[-1] - lums[0]
+        spread = max(lums) - min(lums)
         assert mean_l < 175.0, f"{tex} still overexposed: mean_lum={mean_l:.1f}"
         assert spread >= 80.0, f"{tex} lacks contrast: max-min={spread:.1f}"
