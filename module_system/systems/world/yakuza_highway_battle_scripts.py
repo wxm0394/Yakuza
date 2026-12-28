@@ -1001,7 +1001,7 @@ scripts = [
                 (try_end),
             )
         ],
-        # Neon billboards hover +2.5m above local ground
+        # Pole-mounted neon signs sit +4.0m up on their 11.5m utility poles
         (try_for_range, ":n_kind", "spr_b2o_neon_01", "spr_b2o_arcade_straight_10m"),
             (scene_prop_get_num_instances, ":cnt", ":n_kind"),
             (try_for_range, ":i", 0, ":cnt"),
@@ -1009,7 +1009,7 @@ scripts = [
                 (prop_instance_is_valid, ":inst"),
                 (prop_instance_get_position, pos46, ":inst"),
                 (position_set_z_to_ground_level, pos46),
-                (position_move_z, pos46, 250),
+                (position_move_z, pos46, 400),
                 (prop_instance_set_position, ":inst", pos46),
             (try_end),
         (try_end),

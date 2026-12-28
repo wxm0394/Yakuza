@@ -426,3 +426,74 @@ def test_kanjo_loop_cw_direction_straightaway_gantries_flush_z_guardrails_and_bo
     assert '("hw_enforce_kanjo_guardrails",' in hw_src
     assert '(call_script, "script_hw_enforce_kanjo_guardrails",' in hw_src
     assert '(store_add, ":cd_end", ":boost_end", 8)' in hw_src
+
+
+def test_kanjo_loop_aimesh_adjacency_elevation_pole_mounted_neon_and_se_tsutenkaku():
+    import math
+    sco = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
+    magic, ver, nobj = struct.unpack_from("<iii", sco, 0)
+    assert magic == -717 and ver == 4
+    off = 12
+    poles = []
+    neons = []
+    tsutenkaku = []
+    for _ in range(nobj):
+        ot, sid = struct.unpack_from("<ii", sco, off)
+        off += 8
+        _mflag, *mvals = struct.unpack_from("<I12f", sco, off)
+        off += 52
+        slen = struct.unpack_from("<i", sco, off)[0]
+        off += 4
+        sname = sco[off : off + slen].decode("latin1")
+        off += slen
+        off += 8 + 12  # v1, v2, scale
+        if ot == 0:
+            x, y = mvals[9], mvals[10]
+            if sname == "spr_b2o_utility_pole":
+                poles.append((x, y))
+            elif sname.startswith("spr_b2o_neon_"):
+                neons.append((x, y))
+            elif sname == "spr_b2o_tsutenkaku_tower":
+                tsutenkaku.append((x, y))
+
+    # 1. Tsutenkaku sits outside SE corner (Shinsekai/Ebisucho), inside 840x840 bounds
+    assert len(tsutenkaku) == 1
+    tx, ty = tsutenkaku[0]
+    assert tx > 720.0 and ty < 120.0, f"Tsutenkaku should be outside SE corner, got {(tx, ty)}"
+
+    # 2. Every neon sign is pole-mounted within 1.0m horizontally of a utility pole (no open-air floating)
+    assert len(neons) == 16
+    for nx, ny in neons:
+        min_d = min(math.hypot(nx - px, ny - py) for px, py in poles)
+        assert min_d <= 1.0, f"Neon sign at {(nx, ny)} is {min_d:.2f}m from nearest support pole"
+
+    # 3. AIMesh vertices sit at Z ~= 1.8m and interior edges carry valid (f0, f1) face adjacency
+    ai_len = struct.unpack_from("<I", sco, off)[0]
+    off += 4
+    assert ai_len > 0
+    nv = struct.unpack_from("<I", sco, off)[0]
+    off += 4
+    zs = []
+    for _ in range(nv):
+        _vx, _vy, vz = struct.unpack_from("<3f", sco, off)
+        off += 12
+        zs.append(vz)
+    assert all(1.5 <= z <= 2.2 for z in zs), f"AIMesh Z should match flat plain (~1.8m), got range {min(zs)}..{max(zs)}"
+
+    ne = struct.unpack_from("<I", sco, off)[0]
+    off += 4
+    shared_edges = 0
+    boundary_edges = 0
+    orphan_edges = 0
+    for _ in range(ne):
+        _ef, _v0, _v1, f0, f1 = struct.unpack_from("<5I", sco, off)
+        off += 20
+        if f0 == 0xFFFFFFFF and f1 == 0xFFFFFFFF:
+            orphan_edges += 1
+        elif f0 != 0xFFFFFFFF and f1 != 0xFFFFFFFF:
+            shared_edges += 1
+        else:
+            boundary_edges += 1
+    assert orphan_edges == 0, f"Found {orphan_edges} AIMesh edges with no adjacent face"
+    assert shared_edges >= 600, f"Expected >= 600 shared interior AIMesh edges, got {shared_edges}"
+    assert boundary_edges == 256, f"Expected 256 inner+outer loop boundary edges, got {boundary_edges}"
