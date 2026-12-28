@@ -527,13 +527,15 @@ scripts = [
                 (try_begin),
                     (agent_is_active, ":horse"),
                     (agent_is_alive, ":horse"),
-                    # Expire Shift boost if past deadline
+                    # Expire Shift boost speed at boost_end, and keep slot until 8s cooldown completes
                     (agent_get_slot, ":boost_end", ":horse", slot_agent_hw_boost_until),
                     (try_begin),
                         (gt, ":boost_end", 0),
                         (ge, ":now_sec", ":boost_end"),
-                        (agent_set_slot, ":horse", slot_agent_hw_boost_until, 0),
                         (agent_set_horse_speed_factor, ":horse", 100),
+                        (store_add, ":cd_end", ":boost_end", 8),
+                        (ge, ":now_sec", ":cd_end"),
+                        (agent_set_slot, ":horse", slot_agent_hw_boost_until, 0),
                     (try_end),
                     (set_fixed_point_multiplier, 1000),
                     (init_position, pos20),
@@ -739,6 +741,11 @@ scripts = [
                             (try_end),
                         (try_end),
                     (try_end),
+                    # --- (D) O(1) Kanjo Loop Guardrail Lane Containment (prevents clipping out of expressway) ---
+                    (try_begin),
+                        (eq, "$g_osaka_hw_is_kanjo_loop", 1),
+                        (call_script, "script_hw_enforce_kanjo_guardrails", ":inst", ":horse", ":now_sec"),
+                    (try_end),
                 (else_try),
                     (neg|scene_prop_slot_eq, ":inst", slot_hw_veh_moving_state, HW_VEH_STATE_DISABLED),
                     (scene_prop_set_slot, ":inst", slot_hw_veh_moving_state, HW_VEH_STATE_DISABLED),
@@ -868,6 +875,78 @@ scripts = [
     # Scheme 1: Hanshin Expressway Route 1 (Kanjo Loop — 2.37 km Closed Circuit)
     # ------------------------------------------------------------------
 
+    # script_hw_enforce_kanjo_guardrails
+    # Exact O(1) rounded-square SDF lane containment for the 2.37 km Kanjo Loop:
+    # Center=(42000,42000) cm, inner_half=21000 cm, corner R=11000 cm, drivable corridor=[9950..12050] cm.
+    # Clamps vehicles cleanly inside inner/outer steel guardrails with scrape sparks & audio.
+    # INPUT: arg1 = veh_inst, arg2 = horse_agent, arg3 = now_sec
+    ("hw_enforce_kanjo_guardrails", [
+        (store_script_param, ":inst", 1),
+        (store_script_param, ":horse", 2),
+        (store_script_param, ":now_sec", 3),
+        (set_fixed_point_multiplier, 100),
+        (agent_get_position, pos50, ":horse"),
+        (position_get_x, ":px", pos50),
+        (position_get_y, ":py", pos50),
+        (store_sub, ":dx", ":px", 42000),
+        (store_sub, ":dy", ":py", 42000),
+        (assign, ":qx", ":dx"),
+        (val_clamp, ":qx", -21000, 21001),
+        (assign, ":qy", ":dy"),
+        (val_clamp, ":qy", -21000, 21001),
+        (store_sub, ":vx", ":dx", ":qx"),
+        (store_sub, ":vy", ":dy", ":qy"),
+        # Compute exact distance from inner square boundary (straightaway or corner arc)
+        (try_begin),
+            (this_or_next|eq, ":vx", 0),
+            (eq, ":vy", 0),
+            (assign, ":ax", ":vx"),
+            (val_abs, ":ax"),
+            (assign, ":ay", ":vy"),
+            (val_abs, ":ay"),
+            (store_add, ":dist", ":ax", ":ay"),
+        (else_try),
+            (init_position, pos51),
+            (position_set_x, pos51, ":qx"),
+            (position_set_y, pos51, ":qy"),
+            (init_position, pos52),
+            (position_set_x, pos52, ":dx"),
+            (position_set_y, pos52, ":dy"),
+            (get_distance_between_positions, ":dist", pos51, pos52),
+        (try_end),
+        (try_begin),
+            (gt, ":dist", 0),
+            (this_or_next|lt, ":dist", 9950),
+            (gt, ":dist", 12050),
+            (assign, ":target_d", 12050),
+            (try_begin),
+                (lt, ":dist", 9950),
+                (assign, ":target_d", 9950),
+            (try_end),
+            (store_mul, ":nvx", ":vx", ":target_d"),
+            (val_div, ":nvx", ":dist"),
+            (store_mul, ":nvy", ":vy", ":target_d"),
+            (val_div, ":nvy", ":dist"),
+            (store_add, ":nx", 42000, ":qx"),
+            (val_add, ":nx", ":nvx"),
+            (store_add, ":ny", 42000, ":qy"),
+            (val_add, ":ny", ":nvy"),
+            (position_set_x, pos50, ":nx"),
+            (position_set_y, pos50, ":ny"),
+            (position_set_z_to_ground_level, pos50),
+            (agent_set_position, ":horse", pos50),
+            # Guardrail scrape feedback (throttled to 1s)
+            (scene_prop_get_slot, ":last_scrape", ":inst", slot_hw_veh_crash_timer),
+            (store_sub, ":sdt", ":now_sec", ":last_scrape"),
+            (try_begin),
+                (ge, ":sdt", 1),
+                (scene_prop_set_slot, ":inst", slot_hw_veh_crash_timer, ":now_sec"),
+                (particle_system_burst, "psys_torch_fire_sparks", pos50, 8),
+                (play_sound_at_position, "snd_veh_grind", pos50),
+            (try_end),
+        (try_end),
+    ]),
+
     # script_hw_snap_kanjo_world_to_ground
     # Warband generated flat plains sit above Z=0.0m (~1.5-2.0m), which would bury Z=0 SCO props
     # underground. This script measures true ground Z at EP 0 and lifts the 2.37 km asphalt loop,
@@ -877,8 +956,8 @@ scripts = [
         (entry_point_get_position, pos45, 0),
         (position_set_z_to_ground_level, pos45),
         (position_get_z, ":ground_z", pos45),
-        # Lift track surface to ground_z + 22 cm (clearly above grass, zero Z-fighting)
-        (store_add, ":road_z", ":ground_z", 22),
+        # Keep track surface flush at ground_z (mesh already has z_road=+5cm baked in, zero wheel sinking)
+        (assign, ":road_z", ":ground_z"),
         (scene_prop_get_num_instances, ":cnt", "spr_ykz_kanjo_track_surface"),
         (try_for_range, ":i", 0, ":cnt"),
             (scene_prop_get_instance, ":inst", "spr_ykz_kanjo_track_surface", ":i"),
@@ -887,8 +966,8 @@ scripts = [
             (position_set_z, pos46, ":road_z"),
             (prop_instance_set_position, ":inst", pos46),
         (try_end),
-        # Lift continuous steel guardrails to ground_z + 18 cm (flush on road shoulder)
-        (store_add, ":guard_z", ":ground_z", 18),
+        # Keep continuous steel guardrails flush at ground_z
+        (assign, ":guard_z", ":ground_z"),
         (scene_prop_get_num_instances, ":cnt", "spr_ykz_kanjo_guardrails"),
         (try_for_range, ":i", 0, ":cnt"),
             (scene_prop_get_instance, ":inst", "spr_ykz_kanjo_guardrails", ":i"),
