@@ -101,13 +101,18 @@ class AIMeshBuilder:
         self.vert_map[key] = idx
         return idx
 
-    def add_edge(self, v0: int, v1: int) -> int:
+    def add_edge(self, v0: int, v1: int, face_idx: int) -> int:
         key = (v0, v1) if v0 < v1 else (v1, v0)
         idx = self.edge_map.get(key)
         if idx is not None:
+            e = self.edges[idx]
+            if e[3] == 0xFFFFFFFF:
+                self.edges[idx] = (e[0], e[1], e[2], face_idx, e[4])
+            elif e[4] == 0xFFFFFFFF and e[3] != face_idx:
+                self.edges[idx] = (e[0], e[1], e[2], e[3], face_idx)
             return idx
         idx = len(self.edges)
-        self.edges.append((0xFFFFFFFF, v0, v1, 0xFFFFFFFF, 0xFFFFFFFF))
+        self.edges.append((0xFFFFFFFF, v0, v1, face_idx, 0xFFFFFFFF))
         self.edge_map[key] = idx
         return idx
 
@@ -119,11 +124,12 @@ class AIMeshBuilder:
         vs = [self.add_vert(*p) for p in (p0, p1, p2, p3)]
         if len(set(vs)) < 4:
             return
+        face_idx = len(self.faces)
         es = [
-            self.add_edge(vs[0], vs[1]),
-            self.add_edge(vs[1], vs[2]),
-            self.add_edge(vs[2], vs[3]),
-            self.add_edge(vs[3], vs[0]),
+            self.add_edge(vs[0], vs[1], face_idx),
+            self.add_edge(vs[1], vs[2], face_idx),
+            self.add_edge(vs[2], vs[3], face_idx),
+            self.add_edge(vs[3], vs[0], face_idx),
         ]
         self.faces.append((4, tuple(vs), tuple(es), 1, 0))
 
@@ -193,17 +199,20 @@ def build_kanjo_sco():
         yaw = tangent_to_yaw_deg(tx, ty)
         # Outer flank utility pole (10.5m tall, standing upright just outside outer guardrail at 14.5m)
         objs.append(make_prop(props_lower, "spr_b2o_utility_pole", CX + lx + rx * 14.5, CY + ly + ry * 14.5, 0.0, yaw, 1.1, 1.1, 1.1, y_up=True))
-        # Alternating upright neon billboard signs along outer/inner flanks facing the highway
+        # Pole-mounted upright neon signs along outer/inner flanks (never floating in open air)
         if pi % 2 == 0:
             neon_idx = (pi // 2) % 16 + 1
             side = 1.0 if (pi % 4 == 0) else -1.0
-            nx = CX + lx + rx * (side * 19.0)
-            ny = CY + ly + ry * (side * 19.0)
-            objs.append(make_prop(props_lower, f"spr_b2o_neon_{neon_idx:02d}", nx, ny, 3.0, yaw + (90.0 if side > 0 else -90.0), 2.0, 2.0, 2.0, y_up=True))
+            if side < 0:
+                # Add dedicated inner support pole right underneath each inner neon sign
+                objs.append(make_prop(props_lower, "spr_b2o_utility_pole", CX + lx - rx * 14.5, CY + ly - ry * 14.5, 0.0, yaw + 180.0, 1.1, 1.1, 1.1, y_up=True))
+            nx = CX + lx + rx * (side * 14.8)
+            ny = CY + ly + ry * (side * 14.8)
+            objs.append(make_prop(props_lower, f"spr_b2o_neon_{neon_idx:02d}", nx, ny, 4.0, yaw + (90.0 if side > 0 else -90.0), 1.6, 1.6, 1.6, y_up=True))
 
-    # 6. Upright 1993 Osaka Urban Skyline (Tsutenkaku center landmark + Danchi towers + Koban/Konbini)
-    # Tsutenkaku raw height = 42m -> 2.2x = 92.4m iconic centerpiece visible from every corner of the loop
-    objs.append(make_prop(props_lower, "spr_b2o_tsutenkaku_tower", CX, CY, 0.0, 0.0, 2.2, 2.2, 2.2, y_up=True))
+    # 6. Upright 1993 Osaka Urban Skyline (Tsutenkaku at SE exterior Shinsekai/Ebisucho + Danchi + Koban/Konbini)
+    # Real Osaka geography: Tsutenkaku sits outside the SE corner of Hanshin Route 1 (Shinsekai), not inside Semba
+    objs.append(make_prop(props_lower, "spr_b2o_tsutenkaku_tower", 765.0, 75.0, 0.0, 0.0, 2.2, 2.2, 2.2, y_up=True))
 
     danchi_types = ("spr_b2o_danchi_a", "spr_b2o_danchi_b", "spr_b2o_danchi_c")
     # Outer city ring (~44m outside centerline, safe 22m+ clearance beyond guardrails) + inner ring (~48m inside)
@@ -235,7 +244,7 @@ def build_kanjo_sco():
     for i in range(N_SEG):
         lx, ly, tx, ty, _ = kanjo_loop_point(i / N_SEG)
         rx, ry = -ty, tx
-        row = [(CX + lx + rx * off, CY + ly + ry * off, 0.0) for off in lane_offsets]
+        row = [(CX + lx + rx * off, CY + ly + ry * off, 1.8) for off in lane_offsets]
         rings.append(row)
     for i in range(N_SEG):
         r0 = rings[i]
