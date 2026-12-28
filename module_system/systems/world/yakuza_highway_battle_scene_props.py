@@ -44,12 +44,12 @@ HIGHWAY_VEHICLE_PROPS = [
     ("hw_veh_hiace_1996",           "ykz_veh_hiace_1996",                "bo_ykz_veh_hiace_1996",                1400, 3, HW_SEAT_PROFILE_VAN,    5),
     ("hw_veh_osaka_bus",            "ykz_veh_osaka_bus",                 "bo_ykz_veh_osaka_bus",                 2800, 3, HW_SEAT_PROFILE_BUS,    6),
     ("hw_veh_city_bus",             "ykz_veh_city_bus",                  "bo_ykz_veh_city_bus",                  2800, 3, HW_SEAT_PROFILE_BUS,    7),
-    # --- 5 Legacy OpenBRF Vehicles (already loaded in yakuza_prv_meshes_cz.brf) ---
-    ("hw_veh_legacy_car_01",        "pcz_scn_prop_car_01",               "pcz_bo_car_01",                         900, 3, HW_SEAT_PROFILE_SEDAN,  8),
-    ("hw_veh_legacy_car_2",         "pcz_scn_prop_car_2",                "pcz_bo_scn_prop_car_2",                1150, 3, HW_SEAT_PROFILE_SEDAN,  9),
-    ("hw_veh_legacy_car_3",         "pcz_scn_prop_car_3",                "pcz_bo_scn_prop_car_3",                2200, 3, HW_SEAT_PROFILE_VAN,   10),
-    ("hw_veh_legacy_utility_truck", "pcz_scn_prop_zombie_utility_truck", "pcz_bo_scn_prop_zombie_utility_truck", 1350, 3, HW_SEAT_PROFILE_TRUCK, 11),
-    ("hw_veh_legacy_fordminera",    "pcz_fordminera",                    "pcz_bo_fordminera",                    1550, 3, HW_SEAT_PROFILE_TRUCK, 12),
+    # --- 5 Legacy OpenBRF Vehicles (normalized +Y-forward in yakuza_hw_vehicles.brf, camera-safe bo_*) ---
+    ("hw_veh_legacy_car_01",        "ykz_legacy_car_01",                 "bo_ykz_legacy_car_01",                  900, 3, HW_SEAT_PROFILE_SEDAN,  8),
+    ("hw_veh_legacy_car_2",         "ykz_legacy_car_2",                  "bo_ykz_legacy_car_2",                  1150, 3, HW_SEAT_PROFILE_SEDAN,  9),
+    ("hw_veh_legacy_car_3",         "ykz_legacy_car_3",                  "bo_ykz_legacy_car_3",                  2200, 3, HW_SEAT_PROFILE_VAN,   10),
+    ("hw_veh_legacy_utility_truck", "ykz_legacy_utility_truck",          "bo_ykz_legacy_utility_truck",          1350, 3, HW_SEAT_PROFILE_TRUCK, 11),
+    ("hw_veh_legacy_fordminera",    "pcz_fordminera",                    "bo_ykz_legacy_fordminera",             1550, 3, HW_SEAT_PROFILE_TRUCK, 12),
 ]
 
 HIGHWAY_INFRA_PROPS = [

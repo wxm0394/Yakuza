@@ -314,7 +314,7 @@ def make_vehicle_composite_boxes(bbox: Tuple[float, float, float, float, float, 
     hw = max(0.35, w * 0.28)
     hl = max(0.80, l * 0.36)
     z_lo = max(0.25, z0 + 0.25)
-    z_hi = min(z1, max(z_lo + 0.65, z0 + h * 0.68))
+    z_hi = min(z1, min(1.35, max(z_lo + 0.65, z0 + h * 0.58)))
     return [(cx - hw, cx + hw, cy - hl, cy + hl, z_lo, z_hi)]
 
 

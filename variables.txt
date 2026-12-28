@@ -1945,3 +1945,5 @@ g_osaka_hw_is_kanjo_loop
 g_osaka_hw_player_lap
 g_osaka_hw_player_sector
 g_osaka_hw_lap_half_done
+g_osaka_hw_cam_mode
+g_osaka_hw_cam_active

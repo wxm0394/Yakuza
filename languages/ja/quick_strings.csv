@@ -287,3 +287,8 @@ qstr_LAP_{reg5}__SEC_{re|周回 {reg5} | 区間 {reg6}/4 | 衝突 {reg3} | 損�
 qstr_Kanjo_Loop_pursuit_w|環状線・敵追撃隊 {reg1} が出撃！（Silvia S13 + 銃手搭乗 HiAce）
 qstr_Kanjo_Loop_Lap_{reg1|阪神高速環状線 第 {reg1} 周完了！（2.37 km）
 qstr_Turbo_recharging..._|ターボ再充填中…（残り {reg1} 秒）
+qstr_Controls:_Mount_drive|操作：運転席に乗る または Fで射撃席 | G=降車 | V=視点切替 | Shift=ターボ | K=敵追撃スポーン | Tab=終了
+qstr_Camera:_Native_Warba|視点：Warband標準カメラ（Vキーで切替）
+qstr_Camera:_GTA_Chase_Vi|視点：GTA／レース後方チェイスカメラ（Vキーで切替）
+qstr_Camera:_Cabin_Cockpi|視点：車内運転席／助手席コクピットカメラ（Vキーで切替）
+qstr_[F]Gunner_[G]Exit_[V|[F]射撃席 [G]降車 [V]視点 [H]搭乗 [Shift]ターボ [K]追撃

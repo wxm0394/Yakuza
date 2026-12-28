@@ -915,3 +915,8 @@ qstr_LAP_{reg5}__SEC_{re|圈数 {reg5} | 区间 {reg6}/4 | 碰撞 {reg3} | 伤�
 qstr_Kanjo_Loop_pursuit_w|环状线敌方追车波次 {reg1} 已出动！（Silvia S13 + 满载枪手 HiAce）
 qstr_Kanjo_Loop_Lap_{reg1|阪神高速环状线第 {reg1} 圈完成！（2.37 km）
 qstr_Turbo_recharging..._|涡轮增压冷却中…（剩余 {reg1} 秒）
+qstr_Controls:_Mount_drive|操作：上驾驶位 或 按F上射击位 | G=下车 | V=切换视角 | Shift=涡轮加速 | K=刷新敌对追击 | Tab=退出
+qstr_Camera:_Native_Warba|视角：骑砍原版视角（按 V 切换）
+qstr_Camera:_GTA_Chase_Vi|视角：GTA / 赛车后上方视角（按 V 切换）
+qstr_Camera:_Cabin_Cockpi|视角：车内驾驶室 / 副驾驶视角（按 V 切换）
+qstr_[F]Gunner_[G]Exit_[V|[F]射击位 [G]下车 [V]视角 [H]登车 [Shift]涡轮 [K]追击
