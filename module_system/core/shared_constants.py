@@ -125,6 +125,26 @@ slot_party_veh_ai_obj_bak   = 554
 slot_party_veh_ai_bhvr_bak  = 555
 slot_party_veh_ai_ramp_bak  = 556
 
+# Town Dealership Dynamic Stock Slots (VC slots 8..10 equivalent, partition 520..569)
+slot_town_garage_stock_1_type       = 557
+slot_town_garage_stock_2_type       = 558
+slot_town_garage_stock_3_type       = 559
+slot_town_garage_stock_1_cond       = 560
+slot_town_garage_stock_2_cond       = 561
+slot_town_garage_stock_3_cond       = 562
+slot_town_garage_stock_1_spec       = 563
+slot_town_garage_stock_2_spec       = 564
+slot_town_garage_stock_3_spec       = 565
+slot_town_garage_stock_1_name       = 566
+slot_town_garage_stock_2_name       = 567
+slot_town_garage_stock_3_name       = 568
+slot_town_garage_stock_last_refresh = 569
+
+GARAGE_STOCK_SLOTS       = 3
+GARAGE_STOCK_OFFSET_COND = 3
+GARAGE_STOCK_OFFSET_SPEC = 6
+GARAGE_STOCK_OFFSET_NAME = 9
+
 MOTORPOOL_MAX_VEHICLES = 7
 VEH_TYPE_OFFSET_COND   = 7   # slot_party_veh_1_cond - slot_party_veh_1_type
 VEH_TYPE_OFFSET_SPEC   = 14  # slot_party_veh_1_spec - slot_party_veh_1_type
@@ -142,6 +162,18 @@ VEH_TYPE_BUS         = 6  # Clan Charter Bus (cap 80, speed 85%, 22,000 yen, ico
 VEH_SPEC_USED  = 0
 VEH_SPEC_STOCK = 1
 VEH_SPEC_TUNED = 2
+
+# Vehicle Chassis / Package Flags (encoded in tens digit of spec/props, VC tarred hull equiv)
+VEH_PKG_STANDARD   = 0
+VEH_PKG_REINFORCED = 1
+
+# Custom Build Order Durations in Game Days (VC shipyard build time equiv)
+VEH_BUILD_DAYS_SEDAN       = 2
+VEH_BUILD_DAYS_COUPE       = 3
+VEH_BUILD_DAYS_TRUCK       = 5
+VEH_BUILD_DAYS_VAN         = 3
+VEH_BUILD_DAYS_ARMORED_VAN = 5
+VEH_BUILD_DAYS_BUS         = 7
 
 # Architectural invariants enforced by core/validation.py Layer 4
 MAX_MAP_ICON_ID = 255
@@ -162,5 +194,48 @@ IC_RAMP_MIN_FALLBACK_WATER_RADIUS = 35
 
 # Phase 2: Right-click IC Ramp exit & single roadside parked convoy constants
 cmenu_osaka_exit_expressway = 20
-IC_RAMP_RIGHT_CLICK_EXIT_RADIUS = 18
+IC_RAMP_RIGHT_CLICK_EXIT_RADIUS = 10
 MOTORPOOL_MAX_PARKED_CONVOYS = 1
+
+# ---------------------------------------------------------------------------
+# Highway Tactical Chase & Collision Physics Slots
+# ---------------------------------------------------------------------------
+# Agent slots (inside yakuza_reserved_combat partition: 111..140)
+slot_agent_hw_veh_inst     = 111  # bound vehicle scene prop instance (-1 if none)
+slot_agent_hw_pax_of       = 112  # passenger's parent vehicle prop instance (-1 if on foot)
+slot_agent_hw_seat_no      = 113  # passenger seat index (1..3)
+slot_agent_hw_boost_until  = 114  # turbo/sprint deadline (mission seconds)
+slot_agent_hw_hit_cd       = 115  # bumper impact cooldown (mission ms)
+slot_agent_hw_waypoint     = 116  # current Kanjo Loop waypoint index (0..31 -> EP 10..41)
+slot_agent_hw_laps         = 117  # completed laps counter on Kanjo Loop
+
+KANJO_WP_EP_BEGIN = 10
+KANJO_WP_COUNT    = 32
+
+# Scene prop slots (collision-free range 70..85 for highway vehicle props)
+slot_hw_veh_horse            = 70  # bound engine horse agent
+slot_hw_veh_crash_timer      = 71  # last vehicle-to-vehicle crash second
+slot_hw_veh_type             = 72  # tactical vehicle catalog id (1..12)
+slot_hw_veh_max_pax          = 73  # max gunner seats (1..3)
+slot_hw_veh_pax_1            = 74
+slot_hw_veh_pax_2            = 75
+slot_hw_veh_pax_3            = 76
+slot_hw_veh_seat_profile     = 77  # 0=sedan/coupe, 1=van, 2=truck/pickup, 3=bus
+slot_hw_veh_hp_max           = 78
+slot_hw_veh_destroyed        = 79  # 0=operational, 1=wrecked
+slot_hw_veh_collision_count  = 80  # physics test telemetry: collision counter
+slot_hw_veh_last_impact_dmg  = 81  # physics test telemetry: last impact hull dmg
+slot_hw_veh_driver_anim      = 82  # seated driver animation (anim_car_driver_left / anim_truck_apc_driver)
+slot_hw_veh_drive_sound      = 83  # looping engine sound (snd_veh_car_loop / snd_veh_apc_loop)
+slot_hw_veh_moving_state     = 84  # 0=stopped, 1=forward, 2=backward, 3=disabled
+slot_hw_veh_init_state       = 85  # 0=uninit, 1=waiting_driver, 2=driver_seated
+
+HW_VEH_STATE_STOPPED  = 0
+HW_VEH_STATE_FORWARD  = 1
+HW_VEH_STATE_BACKWARD = 2
+HW_VEH_STATE_DISABLED = 3
+
+HW_SEAT_PROFILE_SEDAN = 0
+HW_SEAT_PROFILE_VAN   = 1
+HW_SEAT_PROFILE_TRUCK = 2
+HW_SEAT_PROFILE_BUS   = 3

@@ -38,6 +38,7 @@ class Phase3World:
         self.slots = {("p_town_1", mc.slot_town_port): "p_port_1"}
         self.gold = 50000
         self.driving_lv = 0
+        self.fleet_command_lv = 4
         self.companions = {"p_main_party": 10}
         self.prisoners = {"p_main_party": 0}
         self.active_parties = {"p_main_party": True, "p_port_1": True}
@@ -67,6 +68,11 @@ def _parse_ops(ops):
             cur = node[1][0]
         elif code in (op.try_for_range, op.try_for_range_backwards):
             node = ("for", t[1:], [])
+            cur.append(node)
+            stack.append((cur, node))
+            cur = node[2]
+        elif code == op.try_for_parties:
+            node = ("for_parties", t[1], [])
             cur.append(node)
             stack.append((cur, node))
             cur = node[2]
@@ -129,6 +135,12 @@ class Phase3VM:
                 var_name, lo_expr, hi_expr = node[1]
                 for idx in range(self._val(lo_expr, loc), self._val(hi_expr, loc)):
                     loc[var_name] = idx
+                    self._exec_block(node[2], loc, params)
+                continue
+            if kind == "for_parties":
+                var_name = node[1]
+                for pid in getattr(self.w, "all_parties", ()):
+                    loc[var_name] = pid
                     self._exec_block(node[2], loc, params)
                 continue
             t = node[1]
@@ -197,6 +209,9 @@ class Phase3VM:
         if code == op.party_get_skill_level:
             self._set(args[0], self.w.driving_lv if v(args[2]) == hs.skl_driving else 0, loc)
             return None
+        if code == op.store_skill_level:
+            self._set(args[0], self.w.fleet_command_lv if v(args[1]) == hs.skl_fleet_command else 0, loc)
+            return None
         if code == op.store_troop_gold:
             self._set(args[0], self.w.gold, loc)
             return None
@@ -221,6 +236,8 @@ class Phase3VM:
         if code == op.party_set_flags:
             self.w.party_flags[(v(args[0]), v(args[1]))] = v(args[2])
             return None
+        if code == op.check_quest_active:
+            return False
         if code == op.party_is_active:
             return bool(self.w.active_parties.get(v(args[0]), False))
         if code == op.remove_party:
@@ -240,14 +257,18 @@ class Phase3VM:
             return v(args[0]) == v(args[1])
         if code == op.neq:
             return v(args[0]) != v(args[1])
-        if code == op.gt:
-            return v(args[0]) > v(args[1])
-        if code == op.ge:
-            return v(args[0]) >= v(args[1])
-        if code == op.lt:
-            return v(args[0]) < v(args[1])
-        if code == op.le:
-            return v(args[0]) <= v(args[1])
+        if code in (op.gt, op.ge, op.lt, op.le):
+            a, b = v(args[0]), v(args[1])
+            if isinstance(a, str) != isinstance(b, str):
+                a = (0 if a in ("", "p_main_party") else 1) if isinstance(a, str) else a
+                b = (0 if b in ("", "p_main_party") else 1) if isinstance(b, str) else b
+            if code == op.gt:
+                return a > b
+            if code == op.ge:
+                return a >= b
+            if code == op.lt:
+                return a < b
+            return a <= b
         raise NotImplementedError(f"Unsupported opcode {code} with args {args!r}")
 
 
@@ -265,24 +286,24 @@ def test_buy_vehicle_stores_on_foot_deducts_gold_and_caps_at_7():
     assert w.get_slot("p_main_party", sc.slot_party_veh_1_type) == sc.VEH_TYPE_SEDAN
     assert w.get_slot("p_main_party", sc.slot_party_veh_1_cond) == 100
 
-    # Buy Used Coupe (70% of 7,000 = 4,900 yen, cond=75) -> slot 2
+    # Buy Used Coupe (VC value: 7000 * 80% * 87% = 4,872 yen, cond=75) -> slot 2
     vm.call("osaka_garage_buy_vehicle", sc.VEH_TYPE_COUPE, sc.VEH_SPEC_USED)
     assert w.regs[hc.reg0] == 1
-    assert w.gold == 30100
+    assert w.gold == 30128
     assert w.get_slot("p_main_party", sc.slot_party_veh_2_type) == sc.VEH_TYPE_COUPE
     assert w.get_slot("p_main_party", sc.slot_party_veh_2_cond) == 75
     assert w.get_slot("p_main_party", sc.slot_party_veh_2_spec) == sc.VEH_SPEC_USED
 
-    # Fill slots 3..7 with Sedans (5 * 5000 = 25000 -> 5100 left)
+    # Fill slots 3..7 with Sedans (5 * 5000 = 25000 -> 5128 left)
     for _ in range(5):
         vm.call("osaka_garage_buy_vehicle", sc.VEH_TYPE_SEDAN, sc.VEH_SPEC_STOCK)
         assert w.regs[hc.reg0] == 1
-    assert w.gold == 5100
+    assert w.gold == 5128
 
     # 8th vehicle rejected with -1 and gold untouched
     vm.call("osaka_garage_buy_vehicle", sc.VEH_TYPE_SEDAN, sc.VEH_SPEC_STOCK)
     assert w.regs[hc.reg0] == -1
-    assert w.gold == 5100
+    assert w.gold == 5128
 
 
 def test_flagship_swap_repair_tune_and_sell_lifecycle():
@@ -291,8 +312,8 @@ def test_flagship_swap_repair_tune_and_sell_lifecycle():
     vm = Phase3VM(w)
 
     vm.call("osaka_garage_buy_vehicle", sc.VEH_TYPE_SEDAN, sc.VEH_SPEC_STOCK)  # slot 1, 5000
-    vm.call("osaka_garage_buy_vehicle", sc.VEH_TYPE_COUPE, sc.VEH_SPEC_USED)   # slot 2, 4900, cond=75
-    assert w.gold == 20100
+    vm.call("osaka_garage_buy_vehicle", sc.VEH_TYPE_COUPE, sc.VEH_SPEC_USED)   # slot 2, 4872, cond=75
+    assert w.gold == 20128
 
     # Promote slot 2 (Coupe) to Flagship (slot 1)
     vm.call("osaka_garage_set_flagship", 2)
@@ -300,10 +321,10 @@ def test_flagship_swap_repair_tune_and_sell_lifecycle():
     assert w.get_slot("p_main_party", sc.slot_party_veh_2_type) == sc.VEH_TYPE_SEDAN
     assert w.get_slot("p_main_party", mc.slot_party_ship_type) == sc.VEH_TYPE_COUPE
 
-    # Repair slot 1 (missing 25 * 25 = 625 yen)
+    # Repair slot 1 (Coupe repair_unit = 7000 // 250 = 28 -> 25 * 28 = 700 yen)
     vm.call("osaka_garage_repair_vehicle", 1)
     assert w.regs[hc.reg0] == 1
-    assert w.gold == 20100 - 625
+    assert w.gold == 20128 - 700
     assert w.get_slot("p_main_party", sc.slot_party_veh_1_cond) == 100
 
     # Second repair skipped (already 100%)
@@ -317,17 +338,17 @@ def test_flagship_swap_repair_tune_and_sell_lifecycle():
     vm.call("osaka_garage_tune_vehicle", 1)
     assert w.regs[hc.reg0] == 1
     assert w.get_slot("p_main_party", sc.slot_party_veh_1_spec) == sc.VEH_SPEC_TUNED
-    assert w.gold == 20100 - 625 - 1750 - 2800
+    assert w.gold == 20128 - 700 - 1750 - 2800
 
     # Further tune skipped
     vm.call("osaka_garage_tune_vehicle", 1)
     assert w.regs[hc.reg0] == 0
 
-    # Sell slot 1 (Tuned Coupe at 100% -> 40 + 50 + 15 = 105% of 7000 = 7350)
+    # Sell slot 1 (Tuned Coupe at 100% -> market 9450 * 65% = 6142)
     gold_before = w.gold
     vm.call("osaka_garage_sell_vehicle", 1)
-    assert w.regs[hc.reg0] == 7350
-    assert w.gold == gold_before + 7350
+    assert w.regs[hc.reg0] == 6142
+    assert w.gold == gold_before + 6142
     assert w.get_slot("p_main_party", sc.slot_party_veh_1_type) == 0
     # Flagship cache automatically falls back to slot 2 (Sedan)
     assert w.get_slot("p_main_party", mc.slot_party_ship_type) == sc.VEH_TYPE_SEDAN
@@ -341,21 +362,24 @@ def test_convoy_speed_bonus_scales_with_driving_skill_spec_and_damage():
     vm.call("osaka_get_convoy_speed_bonus", "p_main_party")
     assert w.regs[hc.reg0] == 0
 
-    # Stock Coupe (+25) + Driving Lv.4 (+12) = +37
+    # VC speed formula: Stock Coupe (130) + Driving Lv.4 (+20% -> +26) = 156 -> bonus +56
     vm.call("osaka_party_add_vehicle", "p_main_party", sc.VEH_TYPE_COUPE, 100, sc.VEH_SPEC_STOCK)
     w.driving_lv = 4
     vm.call("osaka_get_convoy_speed_bonus", "p_main_party")
-    assert w.regs[hc.reg0] == 37
+    assert w.regs[hc.reg0] == 56
+    assert w.regs[hc.reg1] == 156
 
-    # Tuned (+8) -> 45
+    # Tuned Coupe (140) + Driving Lv.4 (+20% -> +28) = 168 -> bonus +68
     w.set_slot("p_main_party", sc.slot_party_veh_1_spec, sc.VEH_SPEC_TUNED)
     vm.call("osaka_get_convoy_speed_bonus", "p_main_party")
-    assert w.regs[hc.reg0] == 45
+    assert w.regs[hc.reg0] == 68
+    assert w.regs[hc.reg1] == 168
 
-    # Damaged cond=40 (<50 -> -10) -> 35
+    # Damaged cond=40 -> 140 * 70% = 98; +20% (+19) = 117 -> bonus +17
     w.set_slot("p_main_party", sc.slot_party_veh_1_cond, 40)
     vm.call("osaka_get_convoy_speed_bonus", "p_main_party")
-    assert w.regs[hc.reg0] == 35
+    assert w.regs[hc.reg0] == 17
+    assert w.regs[hc.reg1] == 117
 
 
 def test_garage_depart_enforces_capacity_gate():
@@ -376,3 +400,104 @@ def test_garage_depart_enforces_capacity_gate():
     assert w.g["$g_player_icon_state"] == mc.pis_ship
     assert w.returns == 1
     assert w.party_positions["p_main_party"] == (77, 88)
+
+
+def test_p0_zero_arbitrage_across_all_vehicles_and_specs():
+    """P0-3: Buying Used/Stock/Tuned and selling (immediately or after repair/tune) never yields profit."""
+    for vtype in range(1, 7):
+        w = Phase3World()
+        w.gold = 200000
+        vm = Phase3VM(w)
+
+        # 1) Buy Used (70%) -> immediate sell must strictly lose money
+        g0 = w.gold
+        vm.call("osaka_garage_buy_vehicle", vtype, sc.VEH_SPEC_USED)
+        assert w.regs[hc.reg0] == 1
+        vm.call("osaka_garage_sell_vehicle", 1)
+        assert w.gold < g0, f"Used buy->sell arbitrage on vtype={vtype}: {g0} -> {w.gold}"
+
+        # 2) Buy Used -> Repair to 100% -> Sell must strictly lose money
+        g1 = w.gold
+        vm.call("osaka_garage_buy_vehicle", vtype, sc.VEH_SPEC_USED)
+        vm.call("osaka_garage_repair_vehicle", 1)
+        vm.call("osaka_garage_sell_vehicle", 1)
+        assert w.gold < g1, f"Used buy->repair->sell arbitrage on vtype={vtype}: {g1} -> {w.gold}"
+
+        # 3) Buy Stock (100%) -> Sell must strictly lose money
+        g2 = w.gold
+        vm.call("osaka_garage_buy_vehicle", vtype, sc.VEH_SPEC_STOCK)
+        vm.call("osaka_garage_sell_vehicle", 1)
+        assert w.gold < g2, f"Stock buy->sell arbitrage on vtype={vtype}: {g2} -> {w.gold}"
+
+        # 4) Buy Stock -> Tune to Tuned -> Sell must strictly lose money
+        g3 = w.gold
+        vm.call("osaka_garage_buy_vehicle", vtype, sc.VEH_SPEC_STOCK)
+        vm.call("osaka_garage_tune_vehicle", 1)
+        vm.call("osaka_garage_sell_vehicle", 1)
+        assert w.gold < g3, f"Stock buy->tune->sell arbitrage on vtype={vtype}: {g3} -> {w.gold}"
+
+
+def test_p0_convoy_wear_degrades_and_clamps_at_10():
+    """P0-3: osaka_apply_convoy_wear degrades all occupied slots and clamps at 10%."""
+    w = Phase3World()
+    vm = Phase3VM(w)
+    vm.call("osaka_party_add_vehicle", "p_main_party", sc.VEH_TYPE_SEDAN, 100, sc.VEH_SPEC_STOCK)
+    vm.call("osaka_party_add_vehicle", "p_main_party", sc.VEH_TYPE_COUPE, 15, sc.VEH_SPEC_USED)
+
+    vm.call("osaka_apply_convoy_wear", "p_main_party", 8)
+    assert w.regs[hc.reg0] == 2
+    assert w.regs[hc.reg1] == 10
+    assert w.get_slot("p_main_party", sc.slot_party_veh_1_cond) == 92
+    assert w.get_slot("p_main_party", sc.slot_party_veh_2_cond) == 10
+
+
+def test_p0_garage_depart_preserves_nonempty_parked_convoy():
+    """P0-1: Departing from garage must NOT destroy an active parked convoy that still has vehicles."""
+    w = Phase3World()
+    w.g["$g_player_icon_state"] = mc.pis_normal
+    w.g["$g_main_ship_party"] = 500
+    w.active_parties[500] = True
+    w.companions["p_main_party"] = 5
+    vm = Phase3VM(w)
+
+    vm.call("osaka_party_add_vehicle", 500, sc.VEH_TYPE_TRUCK, 100, sc.VEH_SPEC_STOCK)
+    vm.call("osaka_party_add_vehicle", "p_main_party", sc.VEH_TYPE_SEDAN, 100, sc.VEH_SPEC_STOCK)
+
+    vm.call("osaka_garage_depart_expressway")
+    assert w.g["$g_player_icon_state"] == mc.pis_ship
+    assert w.active_parties[500] is True
+    assert w.g["$g_main_ship_party"] == 500
+    assert w.get_slot(500, sc.slot_party_veh_1_type) == sc.VEH_TYPE_TRUCK
+
+
+def test_p0_transfer_overflow_preserves_excess_vehicles():
+    """P0-1: Transferring into a nearly-full party must keep overflow vehicles in src_party."""
+    w = Phase3World()
+    vm = Phase3VM(w)
+    for _ in range(6):
+        vm.call("osaka_party_add_vehicle", "p_dst", sc.VEH_TYPE_SEDAN, 100, sc.VEH_SPEC_STOCK)
+    vm.call("osaka_party_add_vehicle", "p_src", sc.VEH_TYPE_COUPE, 90, sc.VEH_SPEC_STOCK)
+    vm.call("osaka_party_add_vehicle", "p_src", sc.VEH_TYPE_BUS, 80, sc.VEH_SPEC_TUNED)
+
+    vm.call("osaka_party_transfer_vehicles", "p_src", "p_dst")
+    # Slot 7 of p_dst gets the Coupe; the Bus stays intact in p_src!
+    assert w.get_slot("p_dst", sc.slot_party_veh_7_type) == sc.VEH_TYPE_COUPE
+    assert w.get_slot("p_src", sc.slot_party_veh_1_type) == 0
+    assert w.get_slot("p_src", sc.slot_party_veh_2_type) == sc.VEH_TYPE_BUS
+    assert w.get_slot("p_src", mc.slot_party_ship_type) == sc.VEH_TYPE_BUS
+
+
+def test_p0_static_invariants_ic_ramp_capacity_and_no_raw_slot_311():
+    """P0-1 & P0-2 static checks: IC ramp checks capacity, d2026_game_menus has zero raw slot 311."""
+    ic_menu = (MS_DIR / "systems" / "world" / "yakuza_ic_ramps_game_menus.py").read_text(encoding="utf-8")
+    assert "script_cf_osaka_crew_fit_in_vehicles" in ic_menu
+    assert "script_osaka_sync_flagship_cache" in ic_menu
+
+    d2026_menus = (MS_DIR / "d2026_game_menus.py").read_text(encoding="utf-8")
+    assert ", 311)" not in d2026_menus
+    assert "rt_water" in d2026_menus
+    assert "script_osaka_apply_convoy_wear" in d2026_menus
+
+    ic_trig = (MS_DIR / "systems" / "world" / "yakuza_ic_ramps_simple_triggers.py").read_text(encoding="utf-8")
+    assert "script_osaka_party_set_single_vehicle" in ic_trig
+    assert "script_osaka_party_clear_vehicles" in ic_trig

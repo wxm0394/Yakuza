@@ -19108,8 +19108,6 @@ mission_templates = [
          (store_trigger_param_1, ":agent_no"),
          (call_script, "script_agent_reassign_team", ":agent_no"),
 
-         (display_message, "@current mission: ship"),
-
          (assign, ":initial_courage_score", 5000),
 
          (agent_get_troop_id, ":troop_id", ":agent_no"),

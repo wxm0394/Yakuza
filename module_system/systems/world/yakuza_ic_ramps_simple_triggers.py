@@ -20,6 +20,7 @@ from header_operations import *
 from header_parties import *
 from header_terrain_types import *
 from module_constants import *
+from core.shared_constants import VEH_SPEC_STOCK, VEH_TYPE_COUPE, VEH_TYPE_TRUCK
 
 yakuza_ic_ramps_simple_triggers = [
     # One-time initialization (works on both new games and existing saves)
@@ -157,8 +158,10 @@ yakuza_ic_ramps_simple_triggers = [
                         (try_begin),
                             (eq, ":ptype", spt_kingdom_caravan),
                             (party_set_icon, ":party_no", "icon_carrack"),
+                            (call_script, "script_osaka_party_set_single_vehicle", ":party_no", VEH_TYPE_TRUCK, 100, VEH_SPEC_STOCK),
                         (else_try),
                             (party_set_icon, ":party_no", "icon_galley"),
+                            (call_script, "script_osaka_party_set_single_vehicle", ":party_no", VEH_TYPE_COUPE, 100, VEH_SPEC_STOCK),
                         (try_end),
                         (party_set_slot, ":party_no", slot_party_hw_state, 2),
                         (party_set_slot, ":party_no", slot_party_hw_timer, 0),
@@ -225,6 +228,7 @@ yakuza_ic_ramps_simple_triggers = [
                     (else_try),
                         (copy_position, pos2, pos1),
                     (try_end),
+                    (call_script, "script_osaka_party_clear_vehicles", ":party_no"),
                     (party_set_flags, ":party_no", pf_is_ship, 0),
                     (party_set_position, ":party_no", pos2),
                     (try_begin),

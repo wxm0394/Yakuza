@@ -3325,6 +3325,12 @@ simple_triggers = [
     (else_try),
       (eq, "$g_player_icon_state", pis_ship),
       (assign, ":new_icon", "icon_ship"),
+      (call_script, "script_osaka_party_get_flagship_type", "p_main_party"),
+      (try_begin),
+        (gt, reg0, 0),
+        (call_script, "script_osaka_get_vehicle_properties", reg0),
+        (assign, ":new_icon", reg3),
+      (try_end),
     (try_end),
     (neq, ":new_icon", "$g_player_party_icon"),
     (assign, "$g_player_party_icon", ":new_icon"),
@@ -5728,7 +5734,7 @@ simple_triggers = [
       (troop_add_item, "trp_bonus_chest_3","itm_black_greaves", imod_lordly),
       (troop_add_item, "trp_bonus_chest_3","itm_black_helmet", imod_lordly),
       (troop_add_item, "trp_bonus_chest_3","itm_steel_shield", imod_lordly),
-      (troop_add_item, "trp_bonus_chest_3","itm_charger", imod_lordly), #charger_plate_1
+      # Horses removed in 1993 Osaka
 
       #training ground variables based on global
       (try_for_range, ":npc", training_ground_trainers_begin, training_ground_trainers_end),

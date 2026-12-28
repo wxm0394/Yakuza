@@ -94,3 +94,6 @@ prsnt_mod_option = 92
 prsnt_custom_character_creation = 93
 prsnt_c3_kingdom_finalize = 94
 prsnt_recruit_volunteers = 95
+prsnt_osaka_garage_ui = 96
+prsnt_osaka_custom_build_ui = 97
+prsnt_osaka_highway_hud = 98

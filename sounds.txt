@@ -1,5 +1,5 @@
 soundsfile version 3
-968
+975
  drum_3.ogg 769
  tutorial_1.ogg 1793
  tutorial_2.ogg 1793
@@ -968,7 +968,14 @@ soundsfile version 3
  rvr/City/rvr_truck_come_in.ogg 2656
  rvr/City/rvr_truck_come_out.ogg 2656
  rvr/City/rvr_truck_horn_01.ogg 1888
-713
+ veh_car_loop.ogg 2464
+ veh_apc_loop.ogg 2720
+ veh_explosion.wav 3264
+ chariot_crash_1.ogg 3264
+ chariot_crash_2.ogg 3264
+ chariot_grind_1.ogg 2720
+ chariot_grind_2.ogg 2720
+718
 snd_click 769 1 0 0 
 snd_tutorial_1 1793 1 1 0 
 snd_tutorial_2 1793 1 2 0 
@@ -1682,3 +1689,8 @@ snd_truck_come_in 2656 1 965 0
 snd_truck_come_out 2656 1 966 0 
 snd_truck_horn 1888 1 967 0 
 snd_end 1280 1 441 0 
+snd_veh_car_loop 2464 1 968 0 
+snd_veh_apc_loop 2720 1 969 0 
+snd_veh_explosion 3264 1 970 0 
+snd_veh_crash 3264 2 971 0 972 0 
+snd_veh_grind 2720 2 973 0 974 0 

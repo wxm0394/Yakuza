@@ -849,3 +849,69 @@ qstr_Upgraded_{s10}_spec_|已升级{s10}规格并将耐久度恢复至 100%。
 qstr_Sold_{s10}_for_{reg1|已出售{s10}，获得 {reg1} 日元。
 qstr_Departed_onto_Hanshi|已率领车队驶入阪神高速！
 qstr_Tuned|爆改强化
+qstr_Motorpool_wear_alert|车队耐久降至 {reg1}%，请前往地下车库维修。
+qstr_Motorpool_stock_boug|已购入现车并停入当前车队 {reg1} 号车位。
+qstr_Motorpool_stock_stor|当前车队已满，现车已停入本城地下车库 {reg1} 号车位。
+qstr_Motorpool_custom_bui|新车改装已开始！将于 {reg2} 天后交付。
+qstr_Motorpool_custom_veh|新车已交付并停入 {reg1} 号车位！
+qstr_Motorpool_vehicle_st|已将车辆停入本城地下车库 {reg1} 号车位。
+qstr_Motorpool_vehicle_re|已将车辆从本城车库取出至当前车队 {reg1} 号车位。
+qstr_Motorpool_towing_dis|车队转运完成：已将 {reg1} 辆车调入本城车库（费用 {reg2} 日元）。
+qstr_Motorpool_fleet_limi|当前车队已满指挥上限！请提升【车队统御】技能或先将车辆停入本城车库。
+qstr_Motorpool_split_vehi|已将选中车辆停靠在 IC 匝道旁。
+qstr_Motorpool_charter_tr|已乘高速客车到 {s14}（费用 {reg1} 日元）。
+qstr_Motorpool_captured_e|已缴获敌方车辆并停入 {reg1} 号车位！
+qstr_Motorpool_marshal_co|车队高速同步：{reg0} 支队伍加入，{reg1} 支未加入。
+qstr_Not_enough_yen_to_pa|日元不足，无法支付拖车转运费。
+qstr_Not_enough_yen_for_e|日元不足，无法支付高速包车费。
+qstr_Hanshin_Expressway_P|阪神高速实车测试场：12 款实车就绪（7 款新 90 年代日系车 + 5 款既有车型）。
+qstr_Controls:_Mount_driv|操作：直接上驾驶位 或 按 F 上车当枪手 | G=下车 | Shift=加速 | K=刷敌方追车 | Tab=退出
+qstr_Turbo_boost_engaged!|涡轮增压启动！（4 秒内车速提升至 135%）
+qstr_Dismounted_vehicle_i|已下车转入地面战斗。
+qstr_Crew_boarded_vehicle|已登车就位枪手数：{reg1}
+qstr_OSAKA_1993_UNDERGROU|1993 大阪地下车库总控面板 — {s20}
+qstr_Convoy:_{reg1}/{reg5|车队：{reg1}/{reg5} | 座位：{reg2}（人员：{reg3}） | 高速时速：{reg14}% | 驾驶：Lv.{reg4} | 现金：{reg15} 日元
+qstr_ACTIVE_CONVOY_SLOTS_|当前车队车位（1-7）
+qstr_#{reg21}_{s12}_[{s11|#{reg21} {s12} [{s11}] 车况：{reg22}%
+qstr_Lead|头车
+qstr_Repair|维修
+qstr_Store|寄存
+qstr_#{reg21}_[Empty_Bay]|#{reg21} [空车位]
+qstr_DEALERSHIP_WEEKLY_ST|车行每周现车库存（1-3）
+qstr_{s10}__{s11}__{reg25|{s10}（{s11}）{reg25} 座 | 车况 {reg24}%
+qstr_Buy__{reg23}_yen_|购买（{reg23} 日元）
+qstr_[Lot_Slot_Empty]|[本周该车位无现车]
+qstr_Custom_Build_Worksho|定制改装车间（图形界面）
+qstr_Town_Storage_&_Towin|本城寄存车库与远程拖车
+qstr_Expressway_Charter_B|高速客车包车通行
+qstr_Highway_Chase_&_Phys|高速追车与碰撞物理测试场
+qstr_Depart_onto_Expressw|率领车队驶入阪神高速
+qstr_CUSTOM_VEHICLE_BUILD|1993 大阪定制改装车间
+qstr_Model:_{s10}____Spe|车型：{s10} | 规格：{s11} | 底盘：{s12} | 漆色：{s13}
+qstr_Seats:_{reg5}____Ba|座位：{reg5} | 基础速度：{reg6}% | 工期：{reg8} 天 | 价格：{reg7} 日元 | 现金：{reg4} 日元
+qstr_Cycle_Model:_{s10}|切换车型：{s10}
+qstr_Cycle_Spec:_{s11}|切换规格：{s11}
+qstr_Toggle_Chassis:_{s12|切换底盘包：{s12}
+qstr_Cycle_Paint:_{s13}|切换漆色：{s13}
+qstr_Commission_Order__{r|下单定制（{reg7} 日元，{reg8} 天）
+qstr_Order_Ready:_Collect|已完工：提取至当前车队
+qstr_Order_Ready:_Store_i|已完工：存入本城车库
+qstr_Build_in_progress:_{|定制施工中：剩余 {reg12} 天 / {reg11} 小时
+qstr_Back_to_Garage_Panel|返回地下车库面板
+qstr_HIGHWAY_SPEED:_0_km/|高速车速：0 km/h
+qstr_VEHICLE_HULL:_On_Foo|车辆耐久：步行状态
+qstr_COLLISIONS:_0__LAST|碰撞次数：0 | 最近撞击伤害：0
+qstr_[F]Gunner_[G]Dismoun|[F]上车当枪手 [G]下车 [H]全员登车 [Shift]加速 [K]刷敌车
+qstr_HIGHWAY_SPEED:_{reg1|高速车速：{reg1} km/h
+qstr_VEHICLE_HULL_HP:_{re|车辆耐久 HP：{reg2}
+qstr_COLLISIONS:_{reg3}_|碰撞次数：{reg3} | 最近撞击伤害：{reg4}
+qstr_Boarded_gunner_seat_|已进入 {reg1} 号枪手席！可自由瞄准射击（按 G 下车）。
+qstr_No_open_gunner_seat_|该车已无空枪手席（或请直接骑乘驾驶位）。
+qstr_Vehicle_wrecked!_Cre|车辆已撞毁报废！乘员被迫转入地面战斗。
+qstr_Vehicle_collision_im|车辆高速碰撞！车体受损：{reg10}
+qstr_Rival_pursuit_wave_{|敌对势力追车波次 {reg1} 已刷出！（2 辆武装追车 + 4 名路障暴徒）
+qstr_Hanshin_Route_1_Kanj|阪神高速 1 号环状线（2.37 km 闭合高架）：12 辆实车发车格就绪，敌方追车已上道！
+qstr_LAP_{reg5}__SEC_{re|圈数 {reg5} | 区间 {reg6}/4 | 碰撞 {reg3} | 伤害 {reg4}
+qstr_Kanjo_Loop_pursuit_w|环状线敌方追车波次 {reg1} 已出动！（Silvia S13 + 满载枪手 HiAce）
+qstr_Kanjo_Loop_Lap_{reg1|阪神高速环状线第 {reg1} 圈完成！（2.37 km）
+qstr_Turbo_recharging..._|涡轮增压冷却中…（剩余 {reg1} 秒）
