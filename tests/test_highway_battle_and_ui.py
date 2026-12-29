@@ -547,3 +547,39 @@ def test_vehicle_camera_modes_and_collision_rendering_fixes():
         spread = max(lums) - min(lums)
         assert mean_l < 175.0, f"{tex} still overexposed: mean_lum={mean_l:.1f}"
         assert spread >= 80.0, f"{tex} lacks contrast: max-min={spread:.1f}"
+
+
+def test_vehicle_dismount_driver_and_passenger_zero_wse2():
+    """Verify drivers and passengers can always dismount cleanly (G key and native F) without WSE2."""
+    import re
+
+    # 1. Driver animations must stay strictly below amf_priority_mount so native dismount_horse can interrupt
+    anims_src = (MS_DIR / "module_animations.py").read_text(encoding="utf-8")
+    for anim_name in ("bike_rider", "truck_apc_driver", "car_driver_left"):
+        m = re.search(rf'\["{anim_name}",[^\n]+\]', anims_src)
+        assert m, f"Missing animation {anim_name}"
+        line = m.group(0)
+        assert "amf_priority_mount+5" not in line, f"{anim_name} priority exceeds amf_priority_mount!"
+        assert "(amf_priority_mount - 1)|amf_keep" in line, f"{anim_name} must stay below amf_priority_mount"
+
+    # 2. Pure vanilla Warband 1.174 driver dismount script (no WSE2 agent_set_horse) + stop_flee park logic
+    sc_src = (MS_DIR / "systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
+    assert '("hw_dismount_driver",' in sc_src
+    assert '(agent_start_running_away, ":horse")' in sc_src
+    assert '(agent_stop_running_away, ":horse")' in sc_src
+    assert "slot_agent_hw_stop_flee" in sc_src
+    assert "(agent_set_horse," not in sc_src
+    # 0.10s driver loop must not overwrite native mount/dismount/fall animations
+    assert '(this_or_next|eq, ":cur_drv", "anim_dismount_horse")' in sc_src
+    assert '(eq, ":cur_drv", "anim_mount_horse")' in sc_src
+
+    # 3. Unified G-key dismount trigger handles both gunner passengers and mounted drivers in both highway templates
+    mt_src = (MS_DIR / "systems/world/yakuza_highway_battle_mission_templates.py").read_text(encoding="utf-8")
+    assert "_HW_DISMOUNT_TRIGGER = (" in mt_src
+    assert 'script_hw_dismount_driver' in mt_src
+    assert 'script_hw_disembark_passenger' in mt_src
+    assert mt_src.count("_HW_DISMOUNT_TRIGGER,") == 2
+
+    # 4. Compiled scripts ID includes script_hw_dismount_driver
+    ids_src = (MS_DIR / "ID_scripts.py").read_text(encoding="utf-8")
+    assert "script_hw_dismount_driver =" in ids_src

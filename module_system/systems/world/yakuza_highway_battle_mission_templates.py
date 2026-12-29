@@ -142,6 +142,28 @@ _HW_CAMERA_DEATH_TRIGGER = (
     ],
 )
 
+_HW_DISMOUNT_TRIGGER = (
+    0, 0, 0,
+    [(key_clicked, key_g)],
+    [
+        (get_player_agent_no, ":player"),
+        (gt, ":player", -1),
+        (agent_is_active, ":player"),
+        (agent_is_alive, ":player"),
+        (try_begin),
+            (agent_slot_ge, ":player", slot_agent_hw_pax_of, 1),
+            (call_script, "script_hw_disembark_passenger", ":player"),
+            (display_message, "@Dismounted vehicle into ground combat.", 0xFF88DDFF),
+        (else_try),
+            (agent_get_horse, ":p_horse", ":player"),
+            (ge, ":p_horse", 0),
+            (call_script, "script_hw_dismount_driver", ":player"),
+            (eq, reg0, 1),
+            (display_message, "@Dismounted vehicle into ground combat.", 0xFF88DDFF),
+        (try_end),
+    ],
+)
+
 highway_battle_mission_templates = [
     (
         "osaka_highway_proving_ground",
@@ -197,14 +219,7 @@ highway_battle_mission_templates = [
             _HW_TURBO_BOOST_TRIGGER,
 
             # 6. Key G: Dismount from drive-by gunner seat into ground combat
-            (0, 0, 0, [(key_clicked, key_g)], [
-                (get_player_agent_no, ":player"),
-                (gt, ":player", -1),
-                (agent_is_active, ":player"),
-                (agent_slot_ge, ":player", slot_agent_hw_pax_of, 1),
-                (call_script, "script_hw_disembark_passenger", ":player"),
-                (display_message, "@Dismounted vehicle into ground combat.", 0xFF88DDFF),
-            ]),
+            _HW_DISMOUNT_TRIGGER,
 
             # 7. Key K: Spawn rival pursuit wave (2 armed chase cars + 4 roadblock thugs)
             (0, 0, 0, [(key_clicked, key_k)], [
@@ -274,14 +289,7 @@ highway_battle_mission_templates = [
 
             _HW_TURBO_BOOST_TRIGGER,
 
-            (0, 0, 0, [(key_clicked, key_g)], [
-                (get_player_agent_no, ":player"),
-                (gt, ":player", -1),
-                (agent_is_active, ":player"),
-                (agent_slot_ge, ":player", slot_agent_hw_pax_of, 1),
-                (call_script, "script_hw_disembark_passenger", ":player"),
-                (display_message, "@Dismounted vehicle into ground combat.", 0xFF88DDFF),
-            ]),
+            _HW_DISMOUNT_TRIGGER,
 
             # Spawn next Kanjozoku pursuit wave 2 waypoints ahead of player's current sector
             (0, 0, 0, [(key_clicked, key_k)], [
