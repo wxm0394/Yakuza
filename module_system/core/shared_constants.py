@@ -208,6 +208,7 @@ slot_agent_hw_boost_until  = 114  # turbo/sprint deadline (mission seconds)
 slot_agent_hw_hit_cd       = 115  # bumper impact cooldown (mission ms)
 slot_agent_hw_waypoint     = 116  # current Kanjo Loop waypoint index (0..31 -> EP 10..41)
 slot_agent_hw_laps         = 117  # completed laps counter on Kanjo Loop
+slot_agent_hw_stop_flee    = 118  # frames remaining before stopping forced-dismount horse flee
 
 KANJO_WP_EP_BEGIN = 10
 KANJO_WP_COUNT    = 32
