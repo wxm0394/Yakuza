@@ -583,3 +583,61 @@ def test_vehicle_dismount_driver_and_passenger_zero_wse2():
     # 4. Compiled scripts ID includes script_hw_dismount_driver
     ids_src = (MS_DIR / "ID_scripts.py").read_text(encoding="utf-8")
     assert "script_hw_dismount_driver =" in ids_src
+
+
+def test_kanjo_loop_sco_topology_and_guardrail_audit():
+    """Verify scn_osaka_kanjo_loop.sco flatness, 32 EP centerline/tangent precision,
+    every-frame unconditional guardrail containment, and central exclusion-zone recovery."""
+    import math, struct
+
+    raw = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
+    magic, version, num_objs = struct.unpack_from("<iii", raw, 0)
+    assert magic == -717 and version == 4
+    off = 12
+    eps = {}
+    for _ in range(num_objs):
+        ot, sid = struct.unpack_from("<ii", raw, off); off += 8
+        _, sx, sy, sz, fx, fy, fz, ux, uy, uz, ox, oy, oz = struct.unpack_from("<I12f", raw, off); off += 52
+        slen = struct.unpack_from("<i", raw, off)[0]; off += 4
+        off += slen
+        v1, v2 = struct.unpack_from("<ii", raw, off); off += 8
+        off += 12  # scale
+        if ot == 1:
+            eps[v1] = (ox, oy, oz, fx, fy, fz)
+
+    ai_len = struct.unpack_from("<I", raw, off)[0]
+    gp_bytes = raw[off + 4 + ai_len:]
+    assert gp_bytes == b"\x00\x00\x00\x00", f"SCO has unexpected terrain/ground_paint edits: {gp_bytes[:16].hex()}"
+
+    zs = []
+    for ep_id in range(10, 42):
+        assert ep_id in eps, f"Missing Kanjo waypoint EP {ep_id}"
+        ox, oy, oz, fx, fy, fz = eps[ep_id]
+        zs.append(oz)
+        dx, dy = ox - 420.0, oy - 420.0
+        qx = max(-210.0, min(210.0, dx))
+        qy = max(-210.0, min(210.0, dy))
+        vx, vy = dx - qx, dy - qy
+        dist = math.hypot(vx, vy)
+        assert abs(dist - 110.0) <= 0.05, f"EP {ep_id} lateral error {dist - 110.0:.4f}m > 0.05m"
+        tx, ty = vy / dist, -vx / dist
+        dot = max(-1.0, min(1.0, fx * tx + fy * ty))
+        ang_err = math.degrees(math.acos(dot))
+        assert ang_err <= 0.5, f"EP {ep_id} CW tangent error {ang_err:.2f}deg > 0.5deg"
+    assert max(zs) - min(zs) <= 0.001, f"EP 10..41 Z delta too large: {max(zs) - min(zs):.4f}m"
+
+    sc_src = (MS_DIR / "systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
+    sync_start = sc_src.index('("hw_sync_vehicles_and_passengers",')
+    sync_end = sc_src.index('("hw_update_vehicle_camera",')
+    sync_body = sc_src[sync_start:sync_end]
+    assert 'script_hw_enforce_kanjo_guardrails' in sync_body, "Guardrail containment must run every frame in hw_sync_vehicles_and_passengers"
+
+    tick_start = sc_src.index('("hw_tick_collision_physics",')
+    tick_end = sc_src.index('("hw_ai_chase_tactics",')
+    tick_body = sc_src[tick_start:tick_end]
+    assert 'script_hw_enforce_kanjo_guardrails' not in tick_body, "Guardrail containment must not be speed-gated in hw_tick_collision_physics"
+
+    guard_start = sc_src.index('("hw_enforce_kanjo_guardrails",')
+    guard_body = sc_src[guard_start:guard_start + 3500]
+    assert '(eq, ":dist", 0)' in guard_body, "Central exclusion-zone zero-vector fallback missing"
+    assert '(assign, ":nx", 72950)' in guard_body and '(assign, ":nx", 11050)' in guard_body
