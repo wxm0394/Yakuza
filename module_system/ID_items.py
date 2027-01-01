@@ -1762,3 +1762,5 @@ itm_ykz_zombie_dagger1 = 1760
 itm_ykz_felt_hat = 1761
 itm_ykz_jacket_open_1a = 1762
 itm_items_end = 1763
+itm_decap_neck_stump_male = 1764
+itm_decap_neck_stump_female = 1765

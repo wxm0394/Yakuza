@@ -1709,27 +1709,23 @@ jacobhinds_morale_triggers = [
 
 
 common_gore = (
-	ti_on_agent_hit, 0, 0,
-	[],
+  ti_on_agent_hit, 0, 0,
+  [],
+  [
+    (store_trigger_param_1, ":inflicted_agent_id"),
+    (store_trigger_param_2, ":attacker_agent_id"),
+    (store_trigger_param_3, ":damage"),
+    (store_trigger_param, ":hit_bone", 4),
+    (store_trigger_param, ":missile_item", 5),
+    (assign, ":weapon", reg0),
 
-    [
-      (store_trigger_param_1, ":inflicted_agent_id"),
-      (store_trigger_param_2, ":attacker_agent_id"),
-      (store_trigger_param_3, ":damage"),
-	  (assign,":weapon",reg0),
-
-
-      (call_script, "script_cf_vc_decap_check_if_possible",
-        ":inflicted_agent_id",
-        ":damage",
-      ":weapon",
-	  ":attacker_agent_id"),
-      (call_script, "script_cf_vc_decap_probability",
-        ":inflicted_agent_id",
-        ":attacker_agent_id",
+    (call_script, "script_yakuza_gore_on_agent_hit",
+      ":inflicted_agent_id",
+      ":attacker_agent_id",
+      ":damage",
+      ":hit_bone",
+      ":missile_item",
       ":weapon"),
-      (call_script, "script_vc_decap_special_effects",
-      ":inflicted_agent_id"),
   ])
 
 

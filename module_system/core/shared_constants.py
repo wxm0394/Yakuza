@@ -211,6 +211,41 @@ slot_agent_hw_laps         = 117  # completed laps counter on Kanjo Loop
 slot_agent_hw_stop_flee         = 118  # frames remaining before stopping forced-dismount horse flee
 slot_agent_hw_scrape_slow_until = 119  # guardrail scrape speed penalty deadline (mission ms)
 
+# Gore & Decapitation Combat Slots (inside yakuza_reserved_combat partition: 111..140)
+slot_agent_gore_decapitated     = 120  # 1 once decapitated (prevents duplicate flying heads)
+slot_agent_gore_bleed_ticks     = 121  # remaining 0.25s arterial neck blood jet pulses
+
+# Firearms Full-Auto / Burst & Recoil Camera Slots (inside yakuza_reserved_combat: 111..140)
+slot_agent_firearm_next_shot_ms = 122  # next eligible autofire timestamp (mission ms)
+slot_agent_firearm_burst_left   = 123  # remaining extra rounds in a 3-round burst
+
+# Item slots for unified firearm profiles (range 90..96, collision-free above native 0..84)
+slot_item_firearm_mode          = 90   # 0=single, 1=full_auto, 2=burst_3
+slot_item_firearm_rpm_ms        = 91   # ms between consecutive automatic/burst rounds
+slot_item_firearm_recoil_pitch  = 92   # per-shot camera pitch kick (deg * 100)
+slot_item_firearm_shake         = 93   # per-shot camera shake amplitude
+slot_item_firearm_class         = 94   # firearm visual/ballistic profile class id (1..11)
+slot_item_firearm_sound         = 95   # gunshot sound_id used during autofire rounds
+slot_item_firearm_spread        = 96   # autofire dispersion (deg * 100)
+
+FIREARM_MODE_SINGLE    = 0
+FIREARM_MODE_FULL_AUTO = 1
+FIREARM_MODE_BURST_3   = 2
+
+FIREARM_CLASS_PISTOL            = 1
+FIREARM_CLASS_REVOLVER          = 2
+FIREARM_CLASS_SMG               = 3
+FIREARM_CLASS_RIFLE             = 4
+FIREARM_CLASS_SHOTGUN_PUMP      = 5
+FIREARM_CLASS_SHOTGUN_DB        = 6
+FIREARM_CLASS_SNIPER            = 7
+FIREARM_CLASS_SUPPRESSED_PISTOL = 8
+FIREARM_CLASS_SUPPRESSED_SMG    = 9
+FIREARM_CLASS_NAILGUN           = 10
+FIREARM_CLASS_BLACKPOWDER       = 11
+slot_agent_gore_decapitated    = 120  # 1 if agent has already been decapitated (prevents re-trigger)
+slot_agent_gore_bleed_ticks    = 121  # remaining arterial spray pulses after decapitation
+
 KANJO_WP_EP_BEGIN = 10
 KANJO_WP_COUNT    = 32
 

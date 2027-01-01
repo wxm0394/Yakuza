@@ -58,10 +58,13 @@ mods_active = [
     "yakuza_preview",
     "yakuza_scene_viewer",
 	"yakuza_rgg",
+	"yakuza_gore",
 	"yakuza_batch1",
 	"yakuza_batch2",
 	"yakuza_batch34",
-	"yakuza_no_horses"
+	"yakuza_no_horses",
+	"yakuza_gore",
+	"yakuza_firearms"
 ]
 
 

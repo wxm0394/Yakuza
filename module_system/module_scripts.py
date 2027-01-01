@@ -93,7 +93,7 @@ scripts = [
       (faction_set_slot, "fac_player_supporters_faction", slot_faction_state, sfs_inactive),
 
 #Decapitation settings
-      (assign, "$g_decapitation_enabled", 0),
+      (assign, "$g_decapitation_enabled", 1),
 #CC
       # hp bars
       (assign, "$g_hp_bar_dis_limit", 30),
@@ -77340,168 +77340,102 @@ Born at {s43}^Contact in {s44} of the {s45}.^\
 ]),
 #End Shield Bash Script
 
-#VIKING CONQUEST DECAP STUFF - NOTE THIS CODE IS SLIGHTLY ALTERED CODE FROM VC, WHICH IS LEGAL AS LONG AS YOU GIVE CREDIT - Ramaraunt
+#VIKING CONQUEST DECAP STUFF - FIXED & UPGRADED FOR YAKUZA C7K-STYLE GORE SYSTEM
 ("cf_vc_decap_check_if_possible",
-	[
-    #Check if the player has decapitation enabled first
-    (try_begin),
+  [
+    # NOTE: All conditions MUST stay at top level of a cf_ script (never wrapped in try_begin!)
+    # so any failed guard properly fails the cf_ script.
     (ge, "$g_decapitation_enabled", 1),
     (store_script_param_1, ":inflicted_agent_id"),
-	(store_script_param_2, ":damage"),
-	(store_script_param, ":weapon_id",3),
-	(store_script_param, ":attacker_id", 4),
+    (store_script_param_2, ":damage"),
+    (store_script_param, ":weapon_id", 3),
+    (store_script_param, ":attacker_id", 4),
 
-	# Can't be: player, hero or horse nor female
-	(agent_is_non_player, ":inflicted_agent_id"),
-	(agent_get_troop_id, ":troop_inflicted", ":inflicted_agent_id"),
-	(neg | troop_is_hero,":troop_inflicted"),
-	(agent_is_human, ":inflicted_agent_id"),
-	(troop_get_type, ":is_female", ":troop_inflicted"),
-	(val_mod, ":is_female", 2),
-	(neq, ":is_female", 1),
+    # Can't be: player, hero, horse, or already decapitated (male & female both supported)
+    (agent_is_non_player, ":inflicted_agent_id"),
+    (agent_is_human, ":inflicted_agent_id"),
+    (agent_slot_eq, ":inflicted_agent_id", slot_agent_gore_decapitated, 0),
+    (agent_get_troop_id, ":troop_inflicted", ":inflicted_agent_id"),
+    (neg | troop_is_hero, ":troop_inflicted"),
 
-	#test if head hit
-	(agent_get_position, pos1, ":inflicted_agent_id"),
-	(get_distance_between_positions, ":distance", pos1, pos0),
-	(is_between, ":distance", 90, 185), # *zing*
+    # Fallback head/neck height test when invoked directly without hit_bone
+    (agent_get_position, pos1, ":inflicted_agent_id"),
+    (get_distance_between_positions, ":distance", pos1, pos0),
+    (is_between, ":distance", 110, 195),
 
-	#test if within melee range (this stops most ranged decaps unless they are SUPER close, which doesnt happen often so its ok)
-	(agent_get_position, pos2, ":attacker_id"),
-	(get_distance_between_positions, ":distance", pos2, pos1),
-	(is_between, ":distance", 0, 200),
+    # Melee range check
+    (agent_get_position, pos2, ":attacker_id"),
+    (get_distance_between_positions, ":melee_dist", pos2, pos1),
+    (is_between, ":melee_dist", 0, 250),
 
+    # Cutting damage from a melee weapon
+    (gt, ":weapon_id", 0),
+    (item_get_swing_damage_type, ":damage_type", ":weapon_id"),
+    (eq, ":damage_type", cut),
 
-	# test weapon: cutting damage from a weapon (no missiles)
-	(gt, ":weapon_id", 0),
-	(item_get_swing_damage_type, ":damage_type", ":weapon_id"),
-	(eq, ":damage_type", cut),
-
-	# test to make sure it's a huge hit
-	(ge, ":damage", 40),
-
-	# test if agent is dying from the hit
-	(store_agent_hit_points, ":inflicted_hp", ":inflicted_agent_id", 1),
-	(store_sub, ":inflicted_new_hp", ":inflicted_hp", ":damage"),
-	(le, ":inflicted_new_hp", 0),
-    (try_end),
-      ]),
+    # High lethal hit
+    (ge, ":damage", 30),
+    (store_agent_hit_points, ":inflicted_hp", ":inflicted_agent_id", 1),
+    (store_sub, ":inflicted_new_hp", ":inflicted_hp", ":damage"),
+    (le, ":inflicted_new_hp", 0),
+  ]),
 
 ("cf_vc_decap_probability",
-    [(store_script_param_1, ":inflicted_agent_id"),
-      (store_script_param_2, ":attacker_agent_id"),
-      (store_script_param, ":weapon_id",3),
+  [
+    (store_script_param_1, ":inflicted_agent_id"),
+    (store_script_param_2, ":attacker_agent_id"),
+    (store_script_param, ":weapon_id", 3),
 
-      (agent_is_human, ":inflicted_agent_id"),
-      (agent_is_human, ":attacker_agent_id"),
-      (gt, ":weapon_id", 0),
-	  (get_player_agent_no,":player"),
+    (agent_is_human, ":inflicted_agent_id"),
+    (agent_is_human, ":attacker_agent_id"),
+    (gt, ":weapon_id", 0),
+    (get_player_agent_no, ":player"),
 
-      ### Probability ###
-      #BASE: 5
-      #IF PLAYER
-      #	BASE: +5
-      #	IF MOUNTED +30
-      #	IF STR>15 : +10
-      #	IF PS>7 : +10
-      #IF BOT
-      #	IF MOUNTED +10
-      #IF AXE +5
-      #IF HAS HELMET -5
-      #MIN CHANCE: 5
-      (assign, ":base_chance", 5),
+    (assign, ":base_chance", 15),
 
+    (try_begin),
+      (agent_get_horse, ":horse_id", ":attacker_agent_id"),
       (try_begin),
-
-        # Mounted bot
-        (agent_get_horse, ":horse_id", ":attacker_agent_id"),
+        (agent_is_non_player, ":attacker_agent_id"),
         (try_begin),
-          (agent_is_non_player, ":attacker_agent_id"),
-
-          (try_begin),
-            (neq, ":horse_id", -1),
-            (val_add, ":base_chance", 10),
-          (try_end),
-
-          #Player bonus
-        (else_try),
-		  (eq,":attacker_agent_id",":player"),
-		  (store_attribute_level, ":skill", ":player", ca_strength),
-          (val_add, ":base_chance", ":skill"),
-          (try_begin),
-            (neq, ":horse_id", -1),
-            (val_add, ":base_chance", 30),
-          (try_end),
+          (neq, ":horse_id", -1),
+          (val_add, ":base_chance", 10),
         (try_end),
-
-
-        # Helmet
+      (else_try),
+        (eq, ":attacker_agent_id", ":player"),
+        (store_attribute_level, ":skill", "trp_player", ca_strength),
+        (val_add, ":base_chance", ":skill"),
+        (val_add, ":base_chance", 10),
         (try_begin),
-          (agent_get_item_slot, ":head_gear", ":inflicted_agent_id", ek_head),
-          (ge, ":head_gear", 1),
-          (item_get_head_armor, ":armor", ":head_gear"),
-          (gt, ":armor", 20),
-          (val_sub, ":base_chance", 5),
+          (neq, ":horse_id", -1),
+          (val_add, ":base_chance", 25),
         (try_end),
-
-        (val_max, ":base_chance", 5),
       (try_end),
 
-      (store_random_in_range, ":rand", 0, 101),
-
-      #(val_div, ":base_chance", 2),#VC-3296
-      # Debugging
-      (ge, ":base_chance", ":rand"),]),
-
-  # Description: for decapitation -> blood, helmet, spawn head
-  # Input: inflicted_agent_id, head_position
-  # Output: none
-  ("vc_decap_special_effects",
-    [
-    #Check if the player has decapitation enabled first
-    (try_begin),
-    (ge, "$g_decapitation_enabled", 1),
-    (store_script_param_1, ":inflicted_agent_id"),
-
-      # Checks if agent was using a helmet
       (try_begin),
         (agent_get_item_slot, ":head_gear", ":inflicted_agent_id", ek_head),
         (ge, ":head_gear", 1),
-        (assign, ":spawn_for_timer", 60),
-
-        # helmet on the ground
-        (copy_position, pos2, pos1),
-        (position_move_x, pos2, 20, 0),
-        (position_move_z, pos2, -30, 0),
-        (store_random_in_range, ":rot_x", 10, 40),
-        (store_random_in_range, ":rot_z", 15, 75),
-        (position_rotate_x, pos2, ":rot_x", 1),
-        (position_rotate_z, pos2, ":rot_z", 1),
-        (position_set_z_to_ground_level, pos2),
-        (position_move_y, pos2, -5, 1),
-        (set_spawn_position, pos2),
-        (spawn_item, ":head_gear", 0, ":spawn_for_timer"),
-
-        (agent_unequip_item, ":inflicted_agent_id", ":head_gear"),
+        (item_get_head_armor, ":armor", ":head_gear"),
+        (gt, ":armor", 20),
+        (val_sub, ":base_chance", 8),
       (try_end),
 
-      # equip invisible head on agent
-      (agent_equip_item, ":inflicted_agent_id", "itm_untitled"),
+      (val_clamp, ":base_chance", 8, 86),
+    (try_end),
 
-      # blood
-      (copy_position, pos2, pos0),
-      (set_spawn_position, pos2),
-      (particle_system_burst, "psys_game_blood", pos2, 5),
+    (store_random_in_range, ":rand", 0, 101),
+    (ge, ":base_chance", ":rand"),
+  ]),
 
-      # fake head
-      (spawn_scene_prop, "spr_physics_head"),
-      (assign, ":head_id", reg0),
-
-      (prop_instance_enable_physics, ":head_id", 1),
-
-      # makes sure the agent dies
-      (agent_set_hit_points,":inflicted_agent_id", 0, 1),
+  # Description: delegates to unified Yakuza C7K-style gore execution
+  ("vc_decap_special_effects",
+    [
+      (store_script_param_1, ":inflicted_agent_id"),
+      (try_begin),
+        (ge, "$g_decapitation_enabled", 1),
+        (call_script, "script_yakuza_gore_execute_decapitation", ":inflicted_agent_id"),
       (try_end),
-      ]),
+    ]),
 
 
 #VIKING CONQUEST END

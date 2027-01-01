@@ -1947,3 +1947,8 @@ g_osaka_hw_player_sector
 g_osaka_hw_lap_half_done
 g_osaka_hw_cam_mode
 g_osaka_hw_cam_active
+g_ykz_recoil_pitch
+g_ykz_cam_shake
+g_ykz_recoil_active
+g_ykz_cam_offset_ready
+g_ykz_recoil_last_decay_ms

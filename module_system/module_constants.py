@@ -2730,3 +2730,18 @@ slot_party_hw_timer         = 516  # safety timeout counter (0.25h ticks)
 slot_party_hw_orig_ramp     = 517  # saved origin IC ramp village (prevents AI hijack in State 1)
 slot_party_hw_exit_x        = 518  # locked expressway water exit X (*100)
 slot_party_hw_exit_y        = 519  # locked expressway water exit Y (*100)
+
+# Gore & Decapitation Combat Agent Slots (mirrored from core/shared_constants.py)
+slot_agent_gore_decapitated = 120
+slot_agent_gore_bleed_ticks = 121
+
+# Firearms Full-Auto / Burst & Recoil Slots (mirrored from core/shared_constants.py)
+slot_agent_firearm_next_shot_ms = 122
+slot_agent_firearm_burst_left   = 123
+slot_item_firearm_mode          = 90
+slot_item_firearm_rpm_ms        = 91
+slot_item_firearm_recoil_pitch  = 92
+slot_item_firearm_shake         = 93
+slot_item_firearm_class         = 94
+slot_item_firearm_sound         = 95
+slot_item_firearm_spread        = 96
