@@ -47,7 +47,7 @@ _HW_TURBO_BOOST_TRIGGER = (
         (else_try),
             (store_add, ":until", ":now_s", 4),
             (agent_set_slot, "$g_osaka_hw_player_horse", slot_agent_hw_boost_until, ":until"),
-            (agent_set_horse_speed_factor, "$g_osaka_hw_player_horse", 135),
+            (call_script, "script_hw_refresh_vehicle_speed", "$g_osaka_hw_player_horse"),
             (display_message, "@Turbo boost engaged! (135% speed for 4s)", 0xFFFFDD44),
         (try_end),
     ],

@@ -36,10 +36,12 @@ from core.shared_constants import (
     slot_agent_hw_hit_cd,
     slot_agent_hw_laps,
     slot_agent_hw_pax_of,
+    slot_agent_hw_scrape_slow_until,
     slot_agent_hw_seat_no,
     slot_agent_hw_stop_flee,
     slot_agent_hw_veh_inst,
     slot_agent_hw_waypoint,
+    slot_hw_veh_barrier_timer,
     slot_hw_veh_collision_count,
     slot_hw_veh_crash_timer,
     slot_hw_veh_destroyed,
@@ -54,6 +56,7 @@ from core.shared_constants import (
     slot_hw_veh_pax_1,
     slot_hw_veh_pax_2,
     slot_hw_veh_pax_3,
+    slot_hw_veh_scrape_timer,
     slot_hw_veh_seat_profile,
     slot_hw_veh_type,
 )
@@ -201,22 +204,63 @@ scripts = [
     # INPUT: arg1 = horse_item_id; OUTPUT: reg0 = spr_hw_veh_* or -1
     ("hw_get_prop_for_item", _build_item_to_prop_ops()),
 
+    # script_hw_refresh_vehicle_speed
+    # Unified horse speed-factor resolver decoupling Shift turbo boost (135%) from Kanjo
+    # guardrail scrape slow penalty (70%) so expiring either timer always restores 100%.
+    # INPUT: arg1 = horse_agent
+    ("hw_refresh_vehicle_speed", [
+        (store_script_param, ":horse", 1),
+        (try_begin),
+            (gt, ":horse", -1),
+            (agent_is_active, ":horse"),
+            (agent_is_alive, ":horse"),
+            (store_mission_timer_a, ":now_sec"),
+            (store_mission_timer_a_msec, ":now_ms"),
+            (assign, ":spd_factor", 100),
+            (agent_get_slot, ":boost_end", ":horse", slot_agent_hw_boost_until),
+            (try_begin),
+                (gt, ":boost_end", 0),
+                (try_begin),
+                    (lt, ":now_sec", ":boost_end"),
+                    (assign, ":spd_factor", 135),
+                (else_try),
+                    (store_add, ":cd_end", ":boost_end", 8),
+                    (ge, ":now_sec", ":cd_end"),
+                    (agent_set_slot, ":horse", slot_agent_hw_boost_until, 0),
+                (try_end),
+            (try_end),
+            (agent_get_slot, ":slow_until", ":horse", slot_agent_hw_scrape_slow_until),
+            (try_begin),
+                (gt, ":slow_until", 0),
+                (try_begin),
+                    (lt, ":now_ms", ":slow_until"),
+                    (val_mul, ":spd_factor", 70),
+                    (val_div, ":spd_factor", 100),
+                (else_try),
+                    (agent_set_slot, ":horse", slot_agent_hw_scrape_slow_until, 0),
+                (try_end),
+            (try_end),
+            (agent_set_horse_speed_factor, ":horse", ":spd_factor"),
+        (try_end),
+    ]),
+
     # script_hw_get_seat_offset
     # Computes local (X, Y, Z) cm offset for armed drive-by passenger seats 1..3
-    # so passengers clear vehicle roofs/windows and fire firearms freely.
+    # aligned with 1993 Osaka RHD layout: Sedan/Van/Bus seat 1 is front-left (-X) co-driver,
+    # while Truck seat 1 remains the front-right (+X) truck-bed gunner.
     # INPUT: arg1 = seat_profile (0..3), arg2 = seat_no (1..3)
     # OUTPUT: reg1 = lx_cm, reg2 = ly_cm, reg3 = lz_cm
     ("hw_get_seat_offset", [
         (store_script_param, ":profile", 1),
         (store_script_param, ":seat", 2),
-        (assign, reg1, 65),
+        (assign, reg1, 0),
         (assign, reg2, -20),
         (assign, reg3, 55),
         (try_begin),
             (eq, ":profile", HW_SEAT_PROFILE_SEDAN),
             (try_begin),
-                (eq, ":seat", 1),  # Front passenger leaning out right window
-                (assign, reg1, 78),
+                (eq, ":seat", 1),  # RHD front-left co-driver leaning out left window
+                (assign, reg1, -78),
                 (assign, reg2, 10),
                 (assign, reg3, 45),
             (else_try),
@@ -224,7 +268,8 @@ scripts = [
                 (assign, reg1, -78),
                 (assign, reg2, -95),
                 (assign, reg3, 50),
-            (else_try),            # Rear right gunner
+            (else_try),
+                (eq, ":seat", 3),  # Rear right gunner
                 (assign, reg1, 78),
                 (assign, reg2, -95),
                 (assign, reg3, 50),
@@ -232,8 +277,8 @@ scripts = [
         (else_try),
             (eq, ":profile", HW_SEAT_PROFILE_VAN),
             (try_begin),
-                (eq, ":seat", 1),
-                (assign, reg1, 82),
+                (eq, ":seat", 1),  # RHD front-left co-driver
+                (assign, reg1, -82),
                 (assign, reg2, 40),
                 (assign, reg3, 75),
             (else_try),
@@ -242,6 +287,7 @@ scripts = [
                 (assign, reg2, -125),
                 (assign, reg3, 85),
             (else_try),
+                (eq, ":seat", 3),
                 (assign, reg1, 75),
                 (assign, reg2, -125),
                 (assign, reg3, 85),
@@ -258,7 +304,8 @@ scripts = [
                 (assign, reg1, -85),
                 (assign, reg2, -200),
                 (assign, reg3, 125),
-            (else_try),            # Truck bed rear-right gunner
+            (else_try),
+                (eq, ":seat", 3),  # Truck bed rear-right gunner
                 (assign, reg1, 85),
                 (assign, reg2, -200),
                 (assign, reg3, 125),
@@ -266,8 +313,8 @@ scripts = [
         (else_try),
             (eq, ":profile", HW_SEAT_PROFILE_BUS),
             (try_begin),
-                (eq, ":seat", 1),
-                (assign, reg1, 105),
+                (eq, ":seat", 1),  # RHD front-left co-driver
+                (assign, reg1, -105),
                 (assign, reg2, 120),
                 (assign, reg3, 130),
             (else_try),
@@ -276,6 +323,7 @@ scripts = [
                 (assign, reg2, -140),
                 (assign, reg3, 130),
             (else_try),
+                (eq, ":seat", 3),
                 (assign, reg1, 105),
                 (assign, reg2, -140),
                 (assign, reg3, 130),
@@ -380,6 +428,16 @@ scripts = [
             (agent_set_slot, ":pax", slot_agent_hw_pax_of, -1),
             (agent_set_slot, ":pax", slot_agent_hw_seat_no, 0),
             (try_begin),
+                (neg|agent_is_non_player, ":pax"),
+                (try_begin),
+                    (eq, "$g_osaka_hw_cam_active", 1),
+                    (mission_cam_set_mode, 0),
+                    (assign, "$g_osaka_hw_cam_active", 0),
+                (try_end),
+                (assign, "$g_osaka_hw_player_horse", -1),
+                (assign, "$g_osaka_hw_player_veh_inst", -1),
+            (try_end),
+            (try_begin),
                 (agent_is_alive, ":pax"),
                 (agent_set_animation, ":pax", "anim_stand"),
             (try_end),
@@ -432,7 +490,8 @@ scripts = [
     ]),
 
     # script_hw_toggle_passenger_on_vehicle
-    # Triggered by pressing F on a vehicle prop: exits driver seat if driving, else toggles gunner seat.
+    # Triggered by pressing F (use prop) on a vehicle: exits driver seat if driving, else toggles gunner seat.
+    # Once aboard, players can also press G anywhere (_HW_DISMOUNT_TRIGGER) without aiming at the prop.
     # INPUT: arg1 = user_agent, arg2 = veh_inst
     ("hw_toggle_passenger_on_vehicle", [
         (store_script_param, ":user", 1),
@@ -629,8 +688,11 @@ scripts = [
                 (assign, "$g_osaka_hw_cam_active", 0),
             (try_end),
         (else_try),
-            (assign, "$g_osaka_hw_cam_active", 1),
-            (mission_cam_set_mode, 1),
+            (try_begin),
+                (eq, "$g_osaka_hw_cam_active", 0),
+                (mission_cam_set_mode, 1),
+                (assign, "$g_osaka_hw_cam_active", 1),
+            (try_end),
             (agent_get_position, pos47, "$g_osaka_hw_player_horse"),
             (scene_prop_get_slot, ":prof", "$g_osaka_hw_player_veh_inst", slot_hw_veh_seat_profile),
             (try_begin),
@@ -656,6 +718,23 @@ scripts = [
                     (position_move_z, pos47, 265),
                     (position_rotate_x, pos47, -12),
                 (try_end),
+                # Kanjo Loop anti-clip: keep CHASE camera inside [100.0m, 120.0m] radial corridor
+                (try_begin),
+                    (eq, "$g_osaka_hw_is_kanjo_loop", 1),
+                    (copy_position, pos50, pos47),
+                    (call_script, "script_hw_clamp_pos_to_kanjo_corridor", 10000, 12000),
+                    (copy_position, pos47, pos50),
+                (try_end),
+                # Ground clearance floor: keep CHASE camera at least +1.2m above terrain
+                (copy_position, pos48, pos47),
+                (position_set_z_to_ground_level, pos48),
+                (position_get_z, ":cam_ground_z", pos48),
+                (store_add, ":min_cam_z", ":cam_ground_z", 120),
+                (position_get_z, ":cam_z", pos47),
+                (try_begin),
+                    (lt, ":cam_z", ":min_cam_z"),
+                    (position_set_z, pos47, ":min_cam_z"),
+                (try_end),
             (else_try),
                 # Cabin Cockpit / Co-Driver View (1993 Osaka RHD: driver +X, front co-driver -X)
                 (agent_get_slot, ":pax_of", ":player", slot_agent_hw_pax_of),
@@ -664,19 +743,14 @@ scripts = [
                     (agent_get_slot, ":seat_no", ":player", slot_agent_hw_seat_no),
                     (try_begin),
                         (eq, ":seat_no", 1),
-                        # Front-left co-driver cabin perspective
+                        (neq, ":prof", HW_SEAT_PROFILE_TRUCK),
+                        # Front-left co-driver cabin perspective (Sedan/Van/Bus; Truck seat 1 uses bed gunner view)
                         (try_begin),
                             (eq, ":prof", HW_SEAT_PROFILE_BUS),
                             (position_move_x, pos47, -55),
                             (position_move_y, pos47, 360),
                             (position_move_z, pos47, 188),
                             (position_rotate_x, pos47, -6),
-                        (else_try),
-                            (eq, ":prof", HW_SEAT_PROFILE_TRUCK),
-                            (position_move_x, pos47, -48),
-                            (position_move_y, pos47, 200),
-                            (position_move_z, pos47, 218),
-                            (position_rotate_x, pos47, -8),
                         (else_try),
                             (eq, ":prof", HW_SEAT_PROFILE_VAN),
                             (position_move_x, pos47, -40),
@@ -690,7 +764,7 @@ scripts = [
                             (position_rotate_x, pos47, -3),
                         (try_end),
                     (else_try),
-                        # Rear gunner seat first-person eye view
+                        # Gunner seat first-person eye view (rear gunners + Truck bed seat 1)
                         (call_script, "script_hw_get_seat_offset", ":prof", ":seat_no"),
                         (val_add, reg3, 95),
                         (position_move_x, pos47, reg1),
@@ -749,16 +823,8 @@ scripts = [
                 (try_begin),
                     (agent_is_active, ":horse"),
                     (agent_is_alive, ":horse"),
-                    # Expire Shift boost speed at boost_end, and keep slot until 8s cooldown completes
-                    (agent_get_slot, ":boost_end", ":horse", slot_agent_hw_boost_until),
-                    (try_begin),
-                        (gt, ":boost_end", 0),
-                        (ge, ":now_sec", ":boost_end"),
-                        (agent_set_horse_speed_factor, ":horse", 100),
-                        (store_add, ":cd_end", ":boost_end", 8),
-                        (ge, ":now_sec", ":cd_end"),
-                        (agent_set_slot, ":horse", slot_agent_hw_boost_until, 0),
-                    (try_end),
+                    # Reconcile decoupled Shift boost (135%) & guardrail scrape slow (70%) timers
+                    (call_script, "script_hw_refresh_vehicle_speed", ":horse"),
                     (set_fixed_point_multiplier, 1000),
                     (init_position, pos20),
                     (agent_get_speed, pos20, ":horse"),
@@ -880,6 +946,7 @@ scripts = [
                                 (scene_prop_get_instance, ":other", ":o_kind", ":oidx"),
                                 (prop_instance_is_valid, ":other"),
                                 (neq, ":other", ":inst"),
+                                (scene_prop_slot_eq, ":other", slot_hw_veh_destroyed, 0),
                                 (prop_instance_get_position, pos22, ":other"),
                                 (scene_prop_get_slot, ":o_prof", ":other", slot_hw_veh_seat_profile),
                                 (assign, ":r_other", 320),
@@ -924,6 +991,12 @@ scripts = [
                             (val_add, ":hy", ":push_y"),
                             (position_set_x, pos26, ":hx"),
                             (position_set_y, pos26, ":hy"),
+                            (try_begin),
+                                (eq, "$g_osaka_hw_is_kanjo_loop", 1),
+                                (copy_position, pos50, pos26),
+                                (call_script, "script_hw_clamp_pos_to_kanjo_corridor", 9950, 12050),
+                                (copy_position, pos26, pos50),
+                            (try_end),
                             (position_set_z_to_ground_level, pos26),
                             (agent_set_position, ":horse", pos26),
                         (try_end),
@@ -946,30 +1019,40 @@ scripts = [
                             (display_message, "@Vehicle collision impact! Hull damage: {reg10}", 0xFFFFAA33),
                         (try_end),
                     (try_end),
-                    # --- (B) Vehicle-vs-Barrier Impact (Steel & Toll Barriers) ---
-                    (try_for_range, ":b_kind", "spr_ykz_hw_steel_barrier", "spr_ykz_hw_parking_bar"),
-                        (scene_prop_get_num_instances, ":bcnt", ":b_kind"),
-                        (gt, ":bcnt", 0),
-                        (try_for_range, ":bidx", 0, ":bcnt"),
-                            (scene_prop_get_instance, ":binst", ":b_kind", ":bidx"),
-                            (prop_instance_is_valid, ":binst"),
-                            (prop_instance_get_position, pos23, ":binst"),
-                            (position_get_z, ":bz", pos23),
-                            (gt, ":bz", -100),
-                            (get_distance_between_positions, ":d_bar", pos21, pos23),
-                            (lt, ":d_bar", 260),
-                            (store_div, ":bdmg", ":spd", 35),
-                            (val_clamp, ":bdmg", 80, 450),
-                            (prop_instance_receive_damage, ":binst", ":attacker", ":bdmg"),
-                            (store_div, ":self_dmg", ":spd", 600),
-                            (val_clamp, ":self_dmg", 5, 35),
-                            (prop_instance_receive_damage, ":inst", ":attacker", ":self_dmg"),
-                            (particle_system_burst, "psys_torch_fire_sparks", pos23, 10),
-                            (play_sound_at_position, "snd_veh_grind", pos23),
-                            (try_begin),
-                                (eq, ":inst", "$g_osaka_hw_player_veh_inst"),
-                                (val_add, "$g_osaka_hw_total_collisions", 1),
-                                (assign, "$g_osaka_hw_last_impact_dmg", ":self_dmg"),
+                    # --- (B) Vehicle-vs-Barrier Impact (Steel & Toll Barriers, 500ms cooldown) ---
+                    (scene_prop_get_slot, ":bar_cd", ":inst", slot_hw_veh_barrier_timer),
+                    (try_begin),
+                        (ge, ":now_ms", ":bar_cd"),
+                        (assign, ":hit_barrier", 0),
+                        (try_for_range, ":b_kind", "spr_ykz_hw_steel_barrier", "spr_ykz_hw_parking_bar"),
+                            (eq, ":hit_barrier", 0),
+                            (scene_prop_get_num_instances, ":bcnt", ":b_kind"),
+                            (gt, ":bcnt", 0),
+                            (try_for_range, ":bidx", 0, ":bcnt"),
+                                (eq, ":hit_barrier", 0),
+                                (scene_prop_get_instance, ":binst", ":b_kind", ":bidx"),
+                                (prop_instance_is_valid, ":binst"),
+                                (prop_instance_get_position, pos23, ":binst"),
+                                (position_get_z, ":bz", pos23),
+                                (gt, ":bz", -100),
+                                (get_distance_between_positions, ":d_bar", pos21, pos23),
+                                (lt, ":d_bar", 260),
+                                (assign, ":hit_barrier", 1),
+                                (store_add, ":next_bar_cd", ":now_ms", 500),
+                                (scene_prop_set_slot, ":inst", slot_hw_veh_barrier_timer, ":next_bar_cd"),
+                                (store_div, ":bdmg", ":spd", 35),
+                                (val_clamp, ":bdmg", 80, 450),
+                                (prop_instance_receive_damage, ":binst", ":attacker", ":bdmg"),
+                                (store_div, ":self_dmg", ":spd", 600),
+                                (val_clamp, ":self_dmg", 5, 35),
+                                (prop_instance_receive_damage, ":inst", ":attacker", ":self_dmg"),
+                                (particle_system_burst, "psys_torch_fire_sparks", pos23, 10),
+                                (play_sound_at_position, "snd_veh_grind", pos23),
+                                (try_begin),
+                                    (eq, ":inst", "$g_osaka_hw_player_veh_inst"),
+                                    (val_add, "$g_osaka_hw_total_collisions", 1),
+                                    (assign, "$g_osaka_hw_last_impact_dmg", ":self_dmg"),
+                                (try_end),
                             (try_end),
                         (try_end),
                     (try_end),
@@ -1147,17 +1230,15 @@ scripts = [
     # Scheme 1: Hanshin Expressway Route 1 (Kanjo Loop — 2.37 km Closed Circuit)
     # ------------------------------------------------------------------
 
-    # script_hw_enforce_kanjo_guardrails
-    # Exact O(1) rounded-square SDF lane containment for the 2.37 km Kanjo Loop:
-    # Center=(42000,42000) cm, inner_half=21000 cm, corner R=11000 cm, drivable corridor=[9950..12050] cm.
-    # Clamps vehicles cleanly inside inner/outer steel guardrails with scrape sparks & audio.
-    # INPUT: arg1 = veh_inst, arg2 = horse_agent, arg3 = now_sec
-    ("hw_enforce_kanjo_guardrails", [
-        (store_script_param, ":inst", 1),
-        (store_script_param, ":horse", 2),
-        (store_script_param, ":now_sec", 3),
+    # script_hw_clamp_pos_to_kanjo_corridor
+    # Pure O(1) rounded-square SDF radial clamp for pos50 (preserves Z and orientation).
+    # Center=(42000,42000) cm, inner_half=21000 cm, centerline R=11000 cm.
+    # INPUT: pos50 (world pose), arg1 = min_dist_cm, arg2 = max_dist_cm
+    # OUTPUT: pos50 XY clamped into [min_dist_cm, max_dist_cm], reg0 = 1 if clamped else 0
+    ("hw_clamp_pos_to_kanjo_corridor", [
+        (store_script_param, ":min_d", 1),
+        (store_script_param, ":max_d", 2),
         (set_fixed_point_multiplier, 100),
-        (agent_get_position, pos50, ":horse"),
         (position_get_x, ":px", pos50),
         (position_get_y, ":py", pos50),
         (store_sub, ":dx", ":px", 42000),
@@ -1189,7 +1270,9 @@ scripts = [
         (assign, ":clamped", 0),
         (try_begin),
             (eq, ":dist", 0),
-            # Central 420x420m exclusion zone recovery (zero-vector fallback -> push to nearest inner lane)
+            # Central 420x420m exclusion zone recovery (zero-vector fallback -> nearest inner edge)
+            (store_add, ":hi_edge", 63000, ":min_d"),
+            (store_sub, ":lo_edge", 21000, ":min_d"),
             (assign, ":abs_dx", ":dx"),
             (val_abs, ":abs_dx"),
             (assign, ":abs_dy", ":dy"),
@@ -1200,26 +1283,26 @@ scripts = [
                 (ge, ":abs_dx", ":abs_dy"),
                 (try_begin),
                     (ge, ":dx", 0),
-                    (assign, ":nx", 72950),
+                    (assign, ":nx", ":hi_edge"),
                 (else_try),
-                    (assign, ":nx", 11050),
+                    (assign, ":nx", ":lo_edge"),
                 (try_end),
             (else_try),
                 (try_begin),
                     (ge, ":dy", 0),
-                    (assign, ":ny", 72950),
+                    (assign, ":ny", ":hi_edge"),
                 (else_try),
-                    (assign, ":ny", 11050),
+                    (assign, ":ny", ":lo_edge"),
                 (try_end),
             (try_end),
             (assign, ":clamped", 1),
         (else_try),
-            (this_or_next|lt, ":dist", 9950),
-            (gt, ":dist", 12050),
-            (assign, ":target_d", 12050),
+            (this_or_next|lt, ":dist", ":min_d"),
+            (gt, ":dist", ":max_d"),
+            (assign, ":target_d", ":max_d"),
             (try_begin),
-                (lt, ":dist", 9950),
-                (assign, ":target_d", 9950),
+                (lt, ":dist", ":min_d"),
+                (assign, ":target_d", ":min_d"),
             (try_end),
             (store_mul, ":nvx", ":vx", ":target_d"),
             (val_div, ":nvx", ":dist"),
@@ -1235,14 +1318,36 @@ scripts = [
             (eq, ":clamped", 1),
             (position_set_x, pos50, ":nx"),
             (position_set_y, pos50, ":ny"),
+        (try_end),
+        (assign, reg0, ":clamped"),
+    ]),
+
+    # script_hw_enforce_kanjo_guardrails
+    # Exact O(1) rounded-square SDF lane containment for the 2.37 km Kanjo Loop:
+    # drivable corridor=[9950..12050] cm (centerline 110.0m +/- 10.5m).
+    # Clamps vehicles cleanly inside inner/outer steel guardrails with scrape sparks, slow & audio.
+    # INPUT: arg1 = veh_inst, arg2 = horse_agent, arg3 = now_sec
+    ("hw_enforce_kanjo_guardrails", [
+        (store_script_param, ":inst", 1),
+        (store_script_param, ":horse", 2),
+        (store_script_param, ":now_sec", 3),
+        (agent_get_position, pos50, ":horse"),
+        (call_script, "script_hw_clamp_pos_to_kanjo_corridor", 9950, 12050),
+        (try_begin),
+            (eq, reg0, 1),
             (position_set_z_to_ground_level, pos50),
             (agent_set_position, ":horse", pos50),
-            # Guardrail scrape feedback (throttled to 1s)
-            (scene_prop_get_slot, ":last_scrape", ":inst", slot_hw_veh_crash_timer),
+            # Decoupled 0.5s guardrail scrape speed penalty (restored via hw_refresh_vehicle_speed)
+            (store_mission_timer_a_msec, ":now_ms"),
+            (store_add, ":slow_until", ":now_ms", 500),
+            (agent_set_slot, ":horse", slot_agent_hw_scrape_slow_until, ":slow_until"),
+            (call_script, "script_hw_refresh_vehicle_speed", ":horse"),
+            # Guardrail scrape feedback (isolated slot_hw_veh_scrape_timer, throttled to 1s)
+            (scene_prop_get_slot, ":last_scrape", ":inst", slot_hw_veh_scrape_timer),
             (store_sub, ":sdt", ":now_sec", ":last_scrape"),
             (try_begin),
                 (ge, ":sdt", 1),
-                (scene_prop_set_slot, ":inst", slot_hw_veh_crash_timer, ":now_sec"),
+                (scene_prop_set_slot, ":inst", slot_hw_veh_scrape_timer, ":now_sec"),
                 (particle_system_burst, "psys_torch_fire_sparks", pos50, 8),
                 (play_sound_at_position, "snd_veh_grind", pos50),
             (try_end),
@@ -1387,7 +1492,7 @@ scripts = [
     ("hw_spawn_kanjo_loop_grid", [
         (call_script, "script_hw_snap_kanjo_world_to_ground"),
         (entry_point_get_position, pos1, 0),
-        # 12 vehicles arrayed in 4 rows x 3 lanes ahead of EP 0 along +Y (facing downrange East)
+        # 12 vehicles arrayed in 4 rows x 3 lanes ahead of EP 0 along +Y (facing downrange West, CW South Straight)
         *[
             op_item
             for idx, (itm_id, _spr) in enumerate(HW_ITEM_TO_PROP)
@@ -1418,7 +1523,7 @@ scripts = [
             (agent_equip_item, ":ally", "itm_bullets"),
             (agent_set_wielded_item, ":ally", "itm_glock"),
         (try_end),
-        # Destructible collision test toll checkpoints on East Straight (EP 18) & North Straight (EP 26)
+        # Destructible collision test toll checkpoints on West Straight (EP 18) & North Straight (EP 26)
         (try_for_range, ":chk_ep", 18, 27),
             (this_or_next|eq, ":chk_ep", 18),
             (eq, ":chk_ep", 26),

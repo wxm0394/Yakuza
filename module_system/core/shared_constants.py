@@ -208,12 +208,13 @@ slot_agent_hw_boost_until  = 114  # turbo/sprint deadline (mission seconds)
 slot_agent_hw_hit_cd       = 115  # bumper impact cooldown (mission ms)
 slot_agent_hw_waypoint     = 116  # current Kanjo Loop waypoint index (0..31 -> EP 10..41)
 slot_agent_hw_laps         = 117  # completed laps counter on Kanjo Loop
-slot_agent_hw_stop_flee    = 118  # frames remaining before stopping forced-dismount horse flee
+slot_agent_hw_stop_flee         = 118  # frames remaining before stopping forced-dismount horse flee
+slot_agent_hw_scrape_slow_until = 119  # guardrail scrape speed penalty deadline (mission ms)
 
 KANJO_WP_EP_BEGIN = 10
 KANJO_WP_COUNT    = 32
 
-# Scene prop slots (collision-free range 70..85 for highway vehicle props)
+# Scene prop slots (collision-free range 70..87 for highway vehicle props)
 slot_hw_veh_horse            = 70  # bound engine horse agent
 slot_hw_veh_crash_timer      = 71  # last vehicle-to-vehicle crash second
 slot_hw_veh_type             = 72  # tactical vehicle catalog id (1..12)
@@ -230,6 +231,8 @@ slot_hw_veh_driver_anim      = 82  # seated driver animation (anim_car_driver_le
 slot_hw_veh_drive_sound      = 83  # looping engine sound (snd_veh_car_loop / snd_veh_apc_loop)
 slot_hw_veh_moving_state     = 84  # 0=stopped, 1=forward, 2=backward, 3=disabled
 slot_hw_veh_init_state       = 85  # 0=uninit, 1=waiting_driver, 2=driver_seated
+slot_hw_veh_scrape_timer     = 86  # last Kanjo guardrail scrape second (isolated from crash timer)
+slot_hw_veh_barrier_timer    = 87  # next allowed barrier collision timestamp (mission ms)
 
 HW_VEH_STATE_STOPPED  = 0
 HW_VEH_STATE_FORWARD  = 1

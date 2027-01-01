@@ -563,7 +563,6 @@ _PAINT_RESCUE_RGB = {
     "low_poly_highway":   ( 92,  95, 100),  # Expressway gray asphalt
     "bridge_and_highway": (118, 120, 124),  # Concrete highway overpass
     "parking_bar":        (206, 168,  48),  # Yellow/black barrier arm
-    "highway_sign_0":     ( 44, 138,  86),  # Hanshin Expressway green gantry signage & steel truss
     "toll_road_barrier":  (186,  62,  54),  # Red/white toll arm
     "highway_sign_0":     ( 38, 124,  78),  # Japanese expressway green overhead sign
 }
@@ -833,8 +832,12 @@ def _make_oriented_manifold_prism(pts: List[Tuple[float, float, float]]) -> byte
     return bytes(out)
 
 
-def build_kanjo_loop_meshes_and_body(mat_asphalt: str, mat_guard: str) -> Tuple[dict, dict, bytes]:
-    """Build seamless 2.37 km closed Kanjo Loop visual asphalt mesh + inner/outer guardrails mesh & composite body."""
+def build_kanjo_loop_meshes_and_body(
+    mat_asphalt: str,
+    mat_guard: str,
+    include_guard_body: bool = False,
+) -> Tuple[dict, dict, bytes]:
+    """Build seamless 2.37 km closed Kanjo Loop visual asphalt mesh + inner/outer guardrails mesh (& optional body)."""
     N = 96
     perim = kanjo_loop_perimeter()
     ring = [kanjo_loop_point(i / N) for i in range(N)]
@@ -916,16 +919,17 @@ def build_kanjo_loop_meshes_and_body(mat_asphalt: str, mat_guard: str) -> Tuple[
             b1 = (cx1 + rx1 * r_far, cy1 + ry1 * r_far)
             b0 = (cx0 + rx0 * r_far, cy0 + ry0 * r_far)
 
-            # Ensure bottom quad (p0,p1,p2,p3) is CCW in XY so outward normals point outside prism
-            area2 = (
-                (a1[0] - a0[0]) * (b1[1] - a0[1]) - (a1[1] - a0[1]) * (b1[0] - a0[0])
-            )
-            if area2 >= 0:
-                q_xy = [a0, a1, b1, b0]
-            else:
-                q_xy = [a0, b0, b1, a1]
-            pts = [(p[0], p[1], z0) for p in q_xy] + [(p[0], p[1], z1) for p in q_xy]
-            body_prisms.append(_make_oriented_manifold_prism(pts))
+            if include_guard_body:
+                # Ensure bottom quad (p0,p1,p2,p3) is CCW in XY so outward normals point outside prism
+                area2 = (
+                    (a1[0] - a0[0]) * (b1[1] - a0[1]) - (a1[1] - a0[1]) * (b1[0] - a0[0])
+                )
+                if area2 >= 0:
+                    q_xy = [a0, a1, b1, b0]
+                else:
+                    q_xy = [a0, b0, b1, a1]
+                pts = [(p[0], p[1], z0) for p in q_xy] + [(p[0], p[1], z1) for p in q_xy]
+                body_prisms.append(_make_oriented_manifold_prism(pts))
 
             seg_len = math.hypot(a1[0] - a0[0], a1[1] - a0[1])
             u_rep = max(1.0, seg_len / 6.0)
@@ -955,12 +959,14 @@ def build_kanjo_loop_meshes_and_body(mat_asphalt: str, mat_guard: str) -> Tuple[
         "vtx_raw": g_vtx,
         "tris": g_tris,
     }
-    guard_body = (
-        pack_tag("bo_ykz_kanjo_guardrails")
-        + pack_tag("composite")
-        + struct.pack("<I", len(body_prisms))
-        + b"".join(body_prisms)
-    )
+    guard_body = b""
+    if include_guard_body:
+        guard_body = (
+            pack_tag("bo_ykz_kanjo_guardrails")
+            + pack_tag("composite")
+            + struct.pack("<I", len(body_prisms))
+            + b"".join(body_prisms)
+        )
     return road_mesh, guard_mesh, guard_body
 
 
@@ -1072,7 +1078,7 @@ def build_all() -> None:
     # NOTE: Guardrail uses visual mesh only (no 192-box monolithic broadphase collider that tanks FPS);
     # lane containment is enforced in O(1) by highway battle scripts.
     mat_asphalt, mat_guard = generate_kanjo_procedural_textures(tex_seen, mat_seen)
-    road_mesh, guard_mesh, _unused_guard_body = build_kanjo_loop_meshes_and_body(mat_asphalt, mat_guard)
+    road_mesh, guard_mesh, _ = build_kanjo_loop_meshes_and_body(mat_asphalt, mat_guard, include_guard_body=False)
     mesh_recs.append(pack_mesh_full(road_mesh))
     mesh_recs.append(pack_mesh_full(guard_mesh))
     mapping_report["kanjo_loop_circuit"] = {

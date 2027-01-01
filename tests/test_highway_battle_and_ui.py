@@ -1,14 +1,222 @@
 # -*- coding: utf-8 -*-
 """Integration tests for Phase 2: Highway Chase/Collision Proving Ground, Asset Mapping & Graphical UI."""
 import json
+import math
 import pathlib
+import re
 import struct
 import sys
 
+import pytest
+
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 MS_DIR = ROOT / "module_system"
-if str(MS_DIR) not in sys.path:
-    sys.path.insert(0, str(MS_DIR))
+TOOLS_DIR = ROOT / "tools"
+for _p in (str(MS_DIR), str(TOOLS_DIR)):
+    if _p not in sys.path:
+        sys.path.insert(0, _p)
+
+
+def _read_brf_str(buf: bytes, off: int):
+    ln = struct.unpack_from("<I", buf, off)[0]
+    off += 4
+    return buf[off : off + ln].decode("latin1", "replace"), off + ln
+
+
+def _parse_brf_materials(path: pathlib.Path) -> dict:
+    buf = path.read_bytes()
+    off = 0
+    tag, off = _read_brf_str(buf, off)
+    if tag == "rfver ":
+        off += 4
+    else:
+        off = 0
+    mats = {}
+    while off < len(buf):
+        sec, off = _read_brf_str(buf, off)
+        if sec == "end":
+            break
+        cnt = struct.unpack_from("<I", buf, off)[0]
+        off += 4
+        if sec == "material":
+            for _ in range(cnt):
+                name, off = _read_brf_str(buf, off)
+                flags = struct.unpack_from("<I", buf, off)[0]
+                off += 4
+                shader, off = _read_brf_str(buf, off)
+                d1, off = _read_brf_str(buf, off)
+                d2, off = _read_brf_str(buf, off)
+                bp, off = _read_brf_str(buf, off)
+                env, off = _read_brf_str(buf, off)
+                sp, off = _read_brf_str(buf, off)
+                tail = struct.unpack_from("<4f", buf, off)
+                off += 16
+                mats[name] = {
+                    "flags": flags,
+                    "shader": shader,
+                    "d1": d1,
+                    "d2": d2,
+                    "bp": bp,
+                    "env": env,
+                    "sp": sp,
+                    "tail": tail,
+                }
+        elif sec == "texture":
+            for _ in range(cnt):
+                _, off = _read_brf_str(buf, off)
+                off += 4
+        else:
+            break
+    return mats
+
+
+def _read_brf_body_prim(buf: bytes, off: int, body_name: str):
+    ptype, off = _read_brf_str(buf, off)
+    zs = []
+    if ptype == "composite":
+        nsub = struct.unpack_from("<I", buf, off)[0]
+        off += 4
+        for _ in range(nsub):
+            sub_zs, off = _read_brf_body_prim(buf, off, body_name)
+            zs.extend(sub_zs)
+    elif ptype == "manifold":
+        npts = struct.unpack_from("<I", buf, off)[0]
+        off += 4
+        for i in range(npts):
+            _, _, z = struct.unpack_from("<3f", buf, off + i * 12)
+            zs.append(z)
+        off += npts * 12
+        nfaces = struct.unpack_from("<I", buf, off)[0]
+        off += 4
+        for _ in range(nfaces):
+            off += 8
+            nfv = struct.unpack_from("<I", buf, off)[0]
+            off += 4 + nfv * 4
+    elif ptype == "sphere":
+        r, _cx, _cy, cz, _fl = struct.unpack_from("<4fI", buf, off)
+        off += 20
+        zs.extend((cz - r, cz + r))
+    elif ptype == "capsule":
+        r, _ax, _ay, az, _bx, _by, bz, _fl = struct.unpack_from("<7fI", buf, off)
+        off += 32
+        zs.extend((min(az, bz) - r, max(az, bz) + r))
+    elif ptype == "face":
+        npts = struct.unpack_from("<I", buf, off)[0]
+        off += 4
+        for i in range(npts):
+            _, _, z = struct.unpack_from("<3f", buf, off + i * 12)
+            zs.append(z)
+        off += npts * 12 + 4
+    else:
+        raise AssertionError(f"Unsupported BRF body primitive {ptype!r} in {body_name}")
+    return zs, off
+
+
+def _parse_brf_meshes_and_bodies(path: pathlib.Path):
+    buf = path.read_bytes()
+    off = 0
+    tag, off = _read_brf_str(buf, off)
+    if tag == "rfver ":
+        off += 4
+    else:
+        off = 0
+    meshes = {}
+    bodies = {}
+    while off < len(buf):
+        sec, off = _read_brf_str(buf, off)
+        if sec == "end":
+            break
+        cnt = struct.unpack_from("<I", buf, off)[0]
+        off += 4
+        if sec == "mesh":
+            for _ in range(cnt):
+                name, off = _read_brf_str(buf, off)
+                off += 4  # flags
+                _mat, off = _read_brf_str(buf, off)
+                npos = struct.unpack_from("<I", buf, off)[0]
+                off += 4
+                pts = [struct.unpack_from("<3f", buf, off + i * 12) for i in range(npos)]
+                off += npos * 12
+                nb = struct.unpack_from("<I", buf, off)[0]
+                off += 4
+                for _ in range(nb):
+                    _, nw = struct.unpack_from("<II", buf, off)
+                    off += 8 + nw * 8
+                nef = struct.unpack_from("<I", buf, off)[0]
+                off += 4
+                for _ in range(nef):
+                    _, nv = struct.unpack_from("<II", buf, off)
+                    off += 8 + nv * 12
+                    nn = struct.unpack_from("<I", buf, off)[0]
+                    off += 4 + nn * 12
+                nvtx = struct.unpack_from("<I", buf, off)[0]
+                off += 4
+                v_pi, v_nrm = [], []
+                for i in range(nvtx):
+                    pi, _col, nx, ny, nz = struct.unpack_from("<II3f", buf, off + i * 36)
+                    v_pi.append(pi)
+                    v_nrm.append((nx, ny, nz))
+                off += nvtx * 36
+                ntris = struct.unpack_from("<I", buf, off)[0]
+                off += 4
+                tris = [struct.unpack_from("<3I", buf, off + i * 12) for i in range(ntris)]
+                off += ntris * 12
+                meshes[name] = {"pts": pts, "v_pi": v_pi, "v_nrm": v_nrm, "tris": tris}
+        elif sec == "body":
+            for _ in range(cnt):
+                bname, off = _read_brf_str(buf, off)
+                zs, off = _read_brf_body_prim(buf, off, bname)
+                bodies[bname] = {"min_z": min(zs), "max_z": max(zs), "n_pts": len(zs)}
+        else:
+            break
+    return meshes, bodies
+
+
+def _parse_sco(sco_path: pathlib.Path) -> dict:
+    raw = sco_path.read_bytes()
+    magic, ver, nobj = struct.unpack_from("<iii", raw, 0)
+    off = 12
+    objs = []
+    for _ in range(nobj):
+        ot, sid = struct.unpack_from("<ii", raw, off)
+        off += 8
+        _mflag, *mvals = struct.unpack_from("<I12f", raw, off)
+        off += 52
+        slen = struct.unpack_from("<i", raw, off)[0]
+        off += 4
+        sname = raw[off : off + slen].decode("latin1", "replace")
+        off += slen
+        v1, v2 = struct.unpack_from("<ii", raw, off)
+        off += 8
+        scale = struct.unpack_from("<3f", raw, off)
+        off += 12
+        objs.append((ot, sid, mvals, sname, v1, v2, scale))
+    ai_len = struct.unpack_from("<I", raw, off)[0]
+    off += 4
+    ai_start = off
+    ai_verts = []
+    ai_edges = []
+    if ai_len > 0:
+        nv = struct.unpack_from("<I", raw, off)[0]
+        off += 4
+        for _ in range(nv):
+            ai_verts.append(struct.unpack_from("<3f", raw, off))
+            off += 12
+        ne = struct.unpack_from("<I", raw, off)[0]
+        off += 4
+        for _ in range(ne):
+            ai_edges.append(struct.unpack_from("<5I", raw, off))
+            off += 20
+    gp_bytes = raw[ai_start + ai_len :]
+    return {
+        "magic": magic,
+        "ver": ver,
+        "objs": objs,
+        "ai_len": ai_len,
+        "ai_verts": ai_verts,
+        "ai_edges": ai_edges,
+        "ground_paint": gp_bytes,
+    }
 
 
 def test_highway_asset_mapping_and_brf_pack_complete():
@@ -28,7 +236,7 @@ def test_highway_asset_mapping_and_brf_pack_complete():
     # Validate local build_highway_assets.py mapping report when present
     report_path = ROOT / "build" / "reports" / "highway_asset_mapping.json"
     if not report_path.is_file():
-        return
+        pytest.skip("Optional local build/reports/highway_asset_mapping.json not present")
 
     data = json.loads(report_path.read_text(encoding="utf-8"))
     assert len(data["new_yakuza_assets_vehicles"]) == 7
@@ -278,8 +486,6 @@ def test_strict_ic_ramp_no_roadside_disembark_no_horses_and_alexander_driving_po
 
 
 def test_kanjo_loop_840m_flat_road_winding_gantry_scale_moveable_and_upright_skyline():
-    import struct
-
     # 1. True 840x840m zero-hill zero-tree flat terrain code (seg2=0x000d2348 -> 840x840m, s3..s5=0)
     scenes_src = (MS_DIR / "systems/world/yakuza_highway_battle_scenes.py").read_text(encoding="utf-8")
     assert "0x0000000030000500000d2348000000000000000000000000" in scenes_src
@@ -294,44 +500,14 @@ def test_kanjo_loop_840m_flat_road_winding_gantry_scale_moveable_and_upright_sky
         assert f"('{prop}', sokf_moveable," in b2_props
 
     # 3. Verify BRF track/guardrail 100% outward CCW winding & 29m gantry scale (not 121m giant!)
-    brf = (ROOT / "Resource/yakuza_hw_vehicles.brf").read_bytes()
+    meshes, _ = _parse_brf_meshes_and_bodies(ROOT / "Resource/yakuza_hw_vehicles.brf")
 
     def _inspect_mesh(name: str):
-        pat = struct.pack("<I", len(name)) + name.encode()
-        pos = brf.find(pat)
-        assert pos >= 0, f"Missing {name} in yakuza_hw_vehicles.brf"
-        off = pos + len(pat) + 4
-        mlen = struct.unpack_from("<I", brf, off)[0]
-        off += 4 + mlen
-        npos = struct.unpack_from("<I", brf, off)[0]
-        off += 4
-        pts = [struct.unpack_from("<3f", brf, off + i * 12) for i in range(npos)]
-        off += npos * 12
-        nb = struct.unpack_from("<I", brf, off)[0]
-        off += 4
-        for _ in range(nb):
-            _, nw = struct.unpack_from("<II", brf, off)
-            off += 8 + nw * 8
-        nef = struct.unpack_from("<I", brf, off)[0]
-        off += 4
-        for _ in range(nef):
-            _, nv = struct.unpack_from("<II", brf, off)
-            off += 8 + nv * 12
-            nn = struct.unpack_from("<I", brf, off)[0]
-            off += 4 + nn * 12
-        nvtx = struct.unpack_from("<I", brf, off)[0]
-        off += 4
-        v_pi, v_nrm = [], []
-        for i in range(nvtx):
-            pi, _col, nx, ny, nz = struct.unpack_from("<II3f", brf, off + i * 36)
-            v_pi.append(pi)
-            v_nrm.append((nx, ny, nz))
-        off += nvtx * 36
-        ntris = struct.unpack_from("<I", brf, off)[0]
-        off += 4
+        assert name in meshes, f"Missing {name} in yakuza_hw_vehicles.brf"
+        m = meshes[name]
+        pts, v_pi, v_nrm, tris = m["pts"], m["v_pi"], m["v_nrm"], m["tris"]
         ccw = cw = 0
-        for i in range(ntris):
-            t0, t1, t2 = struct.unpack_from("<3I", brf, off + i * 12)
+        for t0, t1, t2 in tris:
             p0, p1, p2 = pts[v_pi[t0]], pts[v_pi[t1]], pts[v_pi[t2]]
             ux, uy, uz = p1[0] - p0[0], p1[1] - p0[1], p1[2] - p0[2]
             vx, vy, vz = p2[0] - p0[0], p2[1] - p0[1], p2[2] - p0[2]
@@ -353,18 +529,9 @@ def test_kanjo_loop_840m_flat_road_winding_gantry_scale_moveable_and_upright_sky
     assert 25.0 <= gw <= 33.0 and 7.0 <= gh <= 10.5
 
     # 4. Verify all Y-up b2o_* skyline props in scn_osaka_kanjo_loop.sco stand upright (r1.z == 1.0)
-    sco = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
-    _magic, _ver, nobj = struct.unpack_from("<iii", sco, 0)
-    off = 12
+    sco = _parse_sco(ROOT / "SceneObj/scn_osaka_kanjo_loop.sco")
     yup_count = 0
-    for _ in range(nobj):
-        off += 12  # ot, sid, unk
-        m = struct.unpack_from("<12f", sco, off)
-        off += 48
-        slen = struct.unpack_from("<i", sco, off)[0]
-        off += 4
-        sname = sco[off : off + slen].decode("latin1", "replace")
-        off += slen + 20
+    for _ot, _sid, m, sname, _v1, _v2, _sc in sco["objs"]:
         assert sname != "spr_ykz_hw_bridge_overpass", "Diagonal clutter overpass must be removed"
         if sname.startswith("spr_b2o_"):
             assert abs(m[5] - 1.0) < 1e-4, f"{sname} is lying sideways instead of upright!"
@@ -373,8 +540,6 @@ def test_kanjo_loop_840m_flat_road_winding_gantry_scale_moveable_and_upright_sky
 
 
 def test_kanjo_loop_cw_direction_straightaway_gantries_flush_z_guardrails_and_boost_cd():
-    import sys
-    sys.path.insert(0, str(ROOT / "tools"))
     from build_highway_assets import (
         KANJO_CENTER_X,
         KANJO_CENTER_Y,
@@ -393,24 +558,14 @@ def test_kanjo_loop_cw_direction_straightaway_gantries_flush_z_guardrails_and_bo
     assert pts[0][2] == -1.0 and pts[0][3] == 0.0, f"South straight must face West (-X), got {pts[0][2:4]}"
 
     # 2. All 8 overhead gantry signs in scn_osaka_kanjo_loop.sco sit strictly on straightaways (0 on corners)
-    sco = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
-    magic, ver, nobj = struct.unpack_from("<iii", sco, 0)
-    assert magic == -717 and ver == 4
-    off = 12
-    gantry_coords = []
+    sco = _parse_sco(ROOT / "SceneObj/scn_osaka_kanjo_loop.sco")
+    assert sco["magic"] == -717 and sco["ver"] == 4
     inner = KANJO_HALF_SPAN - KANJO_CORNER_R
-    for _ in range(nobj):
-        ot, sid = struct.unpack_from("<ii", sco, off)
-        off += 8
-        _mflag, *mvals = struct.unpack_from("<I12f", sco, off)
-        off += 52
-        slen = struct.unpack_from("<i", sco, off)[0]
-        off += 4
-        sname = sco[off : off + slen].decode("latin1")
-        off += slen
-        off += 8 + 12  # v1, v2, scale
-        if ot == 0 and sname == "spr_ykz_hw_overhead_sign":
-            gantry_coords.append((mvals[9], mvals[10]))
+    gantry_coords = [
+        (mvals[9], mvals[10])
+        for ot, _sid, mvals, sname, _v1, _v2, _sc in sco["objs"]
+        if ot == 0 and sname == "spr_ykz_hw_overhead_sign"
+    ]
     assert len(gantry_coords) == 8, f"Expected 8 overhead gantries, found {len(gantry_coords)}"
     for gx, gy in gantry_coords:
         dx, dy = abs(gx - KANJO_CENTER_X), abs(gy - KANJO_CENTER_Y)
@@ -429,24 +584,10 @@ def test_kanjo_loop_cw_direction_straightaway_gantries_flush_z_guardrails_and_bo
 
 
 def test_kanjo_loop_aimesh_adjacency_elevation_pole_mounted_neon_and_se_tsutenkaku():
-    import math
-    sco = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
-    magic, ver, nobj = struct.unpack_from("<iii", sco, 0)
-    assert magic == -717 and ver == 4
-    off = 12
-    poles = []
-    neons = []
-    tsutenkaku = []
-    for _ in range(nobj):
-        ot, sid = struct.unpack_from("<ii", sco, off)
-        off += 8
-        _mflag, *mvals = struct.unpack_from("<I12f", sco, off)
-        off += 52
-        slen = struct.unpack_from("<i", sco, off)[0]
-        off += 4
-        sname = sco[off : off + slen].decode("latin1")
-        off += slen
-        off += 8 + 12  # v1, v2, scale
+    sco = _parse_sco(ROOT / "SceneObj/scn_osaka_kanjo_loop.sco")
+    assert sco["magic"] == -717 and sco["ver"] == 4
+    poles, neons, tsutenkaku = [], [], []
+    for ot, _sid, mvals, sname, _v1, _v2, _sc in sco["objs"]:
         if ot == 0:
             x, y = mvals[9], mvals[10]
             if sname == "spr_b2o_utility_pole":
@@ -468,26 +609,14 @@ def test_kanjo_loop_aimesh_adjacency_elevation_pole_mounted_neon_and_se_tsutenka
         assert min_d <= 1.0, f"Neon sign at {(nx, ny)} is {min_d:.2f}m from nearest support pole"
 
     # 3. AIMesh vertices sit at Z ~= 1.8m and interior edges carry valid (f0, f1) face adjacency
-    ai_len = struct.unpack_from("<I", sco, off)[0]
-    off += 4
-    assert ai_len > 0
-    nv = struct.unpack_from("<I", sco, off)[0]
-    off += 4
-    zs = []
-    for _ in range(nv):
-        _vx, _vy, vz = struct.unpack_from("<3f", sco, off)
-        off += 12
-        zs.append(vz)
+    assert sco["ai_len"] > 0
+    zs = [v[2] for v in sco["ai_verts"]]
     assert all(1.5 <= z <= 2.2 for z in zs), f"AIMesh Z should match flat plain (~1.8m), got range {min(zs)}..{max(zs)}"
 
-    ne = struct.unpack_from("<I", sco, off)[0]
-    off += 4
     shared_edges = 0
     boundary_edges = 0
     orphan_edges = 0
-    for _ in range(ne):
-        _ef, _v0, _v1, f0, f1 = struct.unpack_from("<5I", sco, off)
-        off += 20
+    for _ef, _v0, _v1, f0, f1 in sco["ai_edges"]:
         if f0 == 0xFFFFFFFF and f1 == 0xFFFFFFFF:
             orphan_edges += 1
         elif f0 != 0xFFFFFFFF and f1 != 0xFFFFFFFF:
@@ -500,9 +629,9 @@ def test_kanjo_loop_aimesh_adjacency_elevation_pole_mounted_neon_and_se_tsutenka
 
 
 def test_vehicle_camera_modes_and_collision_rendering_fixes():
-    """Verify V-key 3-mode driving camera, camera-safe vehicle bo_*, +Y legacy orientation,
-    Linux OpenGL nobump material fix, and non-overexposed DXT1 vehicle textures."""
-    import struct
+    """Verify V-key 3-mode driving camera, true binary bo_* z_hi<=1.35m for all 12 vehicles,
+    legacy +Y-forward orientation, exact BRF material record fix, and non-overexposed DXT1 textures."""
+    from systems.world.yakuza_highway_battle_scene_props import HIGHWAY_VEHICLE_PROPS
 
     mt_src = (ROOT / "module_system/systems/world/yakuza_highway_battle_mission_templates.py").read_text(encoding="utf-8")
     sc_src = (ROOT / "module_system/systems/world/yakuza_highway_battle_scripts.py").read_text(encoding="utf-8")
@@ -512,23 +641,36 @@ def test_vehicle_camera_modes_and_collision_rendering_fixes():
     assert "(mission_cam_set_mode, 1)" in sc_src and "(mission_cam_set_position, pos47)" in sc_src
     assert "_HW_CAMERA_DISMOUNT_TRIGGER" in mt_src and "_HW_CAMERA_DEATH_TRIGGER" in mt_src
 
-    # Check yakuza_hw_vehicles.brf: all 12 vehicle bo_* capped at z_hi <= 1.35m, legacy car_2 & utility_truck +Y-forward
-    hw_brf = (ROOT / "Resource/yakuza_hw_vehicles.brf").read_bytes()
-    for name in (b"ykz_legacy_car_2", b"ykz_legacy_utility_truck", b"bo_ykz_legacy_fordminera"):
-        assert (struct.pack("<I", len(name)) + name) in hw_brf, f"Missing {name} in yakuza_hw_vehicles.brf"
+    # 1. Real binary parse of yakuza_hw_vehicles.brf: verify ALL 12 vehicle bo_* capped at z_hi <= 1.35m
+    meshes, bodies = _parse_brf_meshes_and_bodies(ROOT / "Resource/yakuza_hw_vehicles.brf")
+    assert len(HIGHWAY_VEHICLE_PROPS) == 12
+    for prop_id, _mesh_name, body_name, *_rest in HIGHWAY_VEHICLE_PROPS:
+        assert body_name in bodies, f"Missing collision body {body_name} for {prop_id} in yakuza_hw_vehicles.brf"
+        b = bodies[body_name]
+        assert b["max_z"] <= 1.35 + 1e-4, f"{body_name} exceeds camera-safe z_hi=1.35m: {b['max_z']:.3f}m"
+        assert b["min_z"] < b["max_z"], f"{body_name} has degenerate Z bounds: {b}"
 
-    # Check yakuza_prv_materials.brf: pcz_car_01_mat must not use bump shader on tangentless mesh
-    prv_mat = (ROOT / "Resource/yakuza_prv_materials.brf").read_bytes()
-    idx = prv_mat.find(struct.pack("<I", len("pcz_car_01_mat")) + b"pcz_car_01_mat")
-    assert idx >= 0
-    window = prv_mat[idx : idx + 120]
-    assert b"standart_shader_nobump_nospec" in window, "pcz_car_01_mat still uses bump shader"
+    # 2. Verify rebuilt legacy vehicle meshes are oriented +Y-forward (length_y > width_x)
+    for legacy_mesh in ("ykz_legacy_car_2", "ykz_legacy_utility_truck"):
+        assert legacy_mesh in meshes, f"Missing {legacy_mesh} in yakuza_hw_vehicles.brf"
+        pts = meshes[legacy_mesh]["pts"]
+        span_x = max(p[0] for p in pts) - min(p[0] for p in pts)
+        span_y = max(p[1] for p in pts) - min(p[1] for p in pts)
+        assert span_y > span_x, f"{legacy_mesh} is sideways (span_x={span_x:.2f} >= span_y={span_y:.2f})"
 
-    # Check rebuilt DXT1 textures are not overexposed flat white
-    for tex in ("ykz_hw_cargo_truck_diff.dds", "ykz_hw_skyline_r32_gtr_diff.dds", "ykz_hw_silvia_s13_dlux_diff.dds"):
+    # 3. Real BRF material record parse of yakuza_prv_materials.brf (exact record boundaries)
+    prv_mats = _parse_brf_materials(ROOT / "Resource/yakuza_prv_materials.brf")
+    assert "pcz_car_01_mat" in prv_mats
+    assert prv_mats["pcz_car_01_mat"]["shader"] == "standart_shader_nobump_nospec"
+    assert prv_mats["pcz_car_01_mat"]["bp"] == "none"
+
+    # 4. Check rebuilt DXT1 textures are not overexposed flat white
+    tex_names = ("ykz_hw_cargo_truck_diff.dds", "ykz_hw_skyline_r32_gtr_diff.dds", "ykz_hw_silvia_s13_dlux_diff.dds")
+    missing_tex = [t for t in tex_names if not (ROOT / "Textures" / t).is_file()]
+    if missing_tex:
+        pytest.skip(f"Optional local DDS textures absent: {missing_tex}")
+    for tex in tex_names:
         p = ROOT / "Textures" / tex
-        if not p.is_file():
-            continue
         raw = p.read_bytes()
         assert raw[:4] == b"DDS " and raw[84:88] == b"DXT1", f"{tex} must be DXT1 DDS"
         h, w = struct.unpack_from("<II", raw, 12)
@@ -551,7 +693,6 @@ def test_vehicle_camera_modes_and_collision_rendering_fixes():
 
 def test_vehicle_dismount_driver_and_passenger_zero_wse2():
     """Verify drivers and passengers can always dismount cleanly (G key and native F) without WSE2."""
-    import re
 
     # 1. Driver animations must stay strictly below amf_priority_mount so native dismount_horse can interrupt
     anims_src = (MS_DIR / "module_animations.py").read_text(encoding="utf-8")
@@ -587,39 +728,32 @@ def test_vehicle_dismount_driver_and_passenger_zero_wse2():
 
 def test_kanjo_loop_sco_topology_and_guardrail_audit():
     """Verify scn_osaka_kanjo_loop.sco flatness, 32 EP centerline/tangent precision,
-    every-frame unconditional guardrail containment, and central exclusion-zone recovery."""
-    import math, struct
+    every-frame unconditional guardrail containment, and shared pure-geometry SDF helper."""
+    from build_highway_assets import KANJO_CENTER_X, KANJO_CENTER_Y, KANJO_CORNER_R, KANJO_HALF_SPAN
 
-    raw = (ROOT / "SceneObj/scn_osaka_kanjo_loop.sco").read_bytes()
-    magic, version, num_objs = struct.unpack_from("<iii", raw, 0)
-    assert magic == -717 and version == 4
-    off = 12
-    eps = {}
-    for _ in range(num_objs):
-        ot, sid = struct.unpack_from("<ii", raw, off); off += 8
-        _, sx, sy, sz, fx, fy, fz, ux, uy, uz, ox, oy, oz = struct.unpack_from("<I12f", raw, off); off += 52
-        slen = struct.unpack_from("<i", raw, off)[0]; off += 4
-        off += slen
-        v1, v2 = struct.unpack_from("<ii", raw, off); off += 8
-        off += 12  # scale
-        if ot == 1:
-            eps[v1] = (ox, oy, oz, fx, fy, fz)
+    sco = _parse_sco(ROOT / "SceneObj/scn_osaka_kanjo_loop.sco")
+    assert sco["magic"] == -717 and sco["ver"] == 4
+    assert sco["ground_paint"] == b"\x00\x00\x00\x00", (
+        f"SCO has unexpected terrain/ground_paint edits: {sco['ground_paint'][:16].hex()}"
+    )
 
-    ai_len = struct.unpack_from("<I", raw, off)[0]
-    gp_bytes = raw[off + 4 + ai_len:]
-    assert gp_bytes == b"\x00\x00\x00\x00", f"SCO has unexpected terrain/ground_paint edits: {gp_bytes[:16].hex()}"
-
+    eps = {
+        v1: (mvals[9], mvals[10], mvals[11], mvals[3], mvals[4], mvals[5])
+        for ot, _sid, mvals, _sname, v1, _v2, _sc in sco["objs"]
+        if ot == 1
+    }
+    inner = KANJO_HALF_SPAN - KANJO_CORNER_R
     zs = []
     for ep_id in range(10, 42):
         assert ep_id in eps, f"Missing Kanjo waypoint EP {ep_id}"
-        ox, oy, oz, fx, fy, fz = eps[ep_id]
+        ox, oy, oz, fx, fy, _fz = eps[ep_id]
         zs.append(oz)
-        dx, dy = ox - 420.0, oy - 420.0
-        qx = max(-210.0, min(210.0, dx))
-        qy = max(-210.0, min(210.0, dy))
+        dx, dy = ox - KANJO_CENTER_X, oy - KANJO_CENTER_Y
+        qx = max(-inner, min(inner, dx))
+        qy = max(-inner, min(inner, dy))
         vx, vy = dx - qx, dy - qy
         dist = math.hypot(vx, vy)
-        assert abs(dist - 110.0) <= 0.05, f"EP {ep_id} lateral error {dist - 110.0:.4f}m > 0.05m"
+        assert abs(dist - KANJO_CORNER_R) <= 0.05, f"EP {ep_id} lateral error {dist - KANJO_CORNER_R:.4f}m > 0.05m"
         tx, ty = vy / dist, -vx / dist
         dot = max(-1.0, min(1.0, fx * tx + fy * ty))
         ang_err = math.degrees(math.acos(dot))
@@ -630,14 +764,15 @@ def test_kanjo_loop_sco_topology_and_guardrail_audit():
     sync_start = sc_src.index('("hw_sync_vehicles_and_passengers",')
     sync_end = sc_src.index('("hw_update_vehicle_camera",')
     sync_body = sc_src[sync_start:sync_end]
-    assert 'script_hw_enforce_kanjo_guardrails' in sync_body, "Guardrail containment must run every frame in hw_sync_vehicles_and_passengers"
+    assert "script_hw_enforce_kanjo_guardrails" in sync_body, (
+        "Guardrail containment must run every frame in hw_sync_vehicles_and_passengers"
+    )
 
     tick_start = sc_src.index('("hw_tick_collision_physics",')
     tick_end = sc_src.index('("hw_ai_chase_tactics",')
     tick_body = sc_src[tick_start:tick_end]
-    assert 'script_hw_enforce_kanjo_guardrails' not in tick_body, "Guardrail containment must not be speed-gated in hw_tick_collision_physics"
-
-    guard_start = sc_src.index('("hw_enforce_kanjo_guardrails",')
-    guard_body = sc_src[guard_start:guard_start + 3500]
-    assert '(eq, ":dist", 0)' in guard_body, "Central exclusion-zone zero-vector fallback missing"
-    assert '(assign, ":nx", 72950)' in guard_body and '(assign, ":nx", 11050)' in guard_body
+    assert "script_hw_enforce_kanjo_guardrails" not in tick_body, (
+        "Guardrail containment must not be speed-gated in hw_tick_collision_physics"
+    )
+    assert "script_hw_clamp_pos_to_kanjo_corridor" in tick_body
+    assert '("hw_clamp_pos_to_kanjo_corridor",' in sc_src

@@ -6,7 +6,7 @@ Features:
   - Centered at (420, 420) inside an 840x840m flat zero-tree Warband plain
   - Seamless 24m-wide 4-lane asphalt loop (`spr_ykz_kanjo_track_surface`) +
     192-segment continuous inner/outer steel guardrail walls (`spr_ykz_kanjo_guardrails`)
-  - EP 0 player starting grid on South Straight (facing +X East)
+  - EP 0 player starting grid on South Straight (facing -X West, Clockwise Hanshin Route 1)
   - 32 clockwise-ordered loop waypoints (EP 10..41) spaced every ~74m for endless AI chases
   - 1993 Osaka skyline: Tsutenkaku Tower center landmark, Danchi apartment towers,
     16 Osaka neon signs, overhead highway gantry signs, overpass bridge, utility poles, koban & konbini
